@@ -194,6 +194,29 @@ class ScanTests(unittest.TestCase):
         self.assertEqual([(f["task_id"], f["scene_id"], f["final_status"]) for f in st["finished_known"] if f["task_id"] == T_NEW],
                          [(T_NEW, None, "success")])
 
+    def test_launcher_and_project_tasks_are_not_unknown_new(self):
+        """Stakhiy-style tasks: created by the launcher (queue item submitted + task_id) or listed in the other
+        projects' telemetry are accounted for. They keep scene_id None, but are not `unknown_new`."""
+        T_Q, T_P, T_Z = "5" * 32, "6" * 32, "7" * 32
+        (self.repo / "ops").mkdir()
+        (self.repo / "ops" / "topview-launch-queue.json").write_text(json.dumps({"items": [
+            {"id": "1-W02-WAN30", "state": "submitted", "task_id": T_Q},
+            {"id": "1-W03-WAN30", "state": "waiting_for_slot", "task_id": T_Z}]}), encoding="utf-8")
+        (self.repo / "projects").mkdir()
+        (self.repo / "projects" / "topview-projects.json").write_text(json.dumps({"active": [
+            {"project": "stikhiy", "scene_id": 1, "task_id": T_P}], "recent": []}), encoding="utf-8")
+        boards, tasks = world(extra_main=[task(T_Q, "init", 5), task(T_P, "init", 6), task(T_Z, "init", 4)])
+        details = {T_MAPPED: task(T_MAPPED, "running", 90), T_Q: task(T_Q, "init", 5),
+                   T_P: task(T_P, "init", 6), T_Z: task(T_Z, "init", 4)}
+        st = self.run_scan(FakeClient(boards, tasks, details))
+        by_id = {a["task_id"]: a for a in st["active_tasks"]}
+        self.assertEqual((by_id[T_Q]["mapping"], by_id[T_Q]["scene_id"]), ("launch_queue", None))
+        self.assertEqual((by_id[T_P]["mapping"], by_id[T_P]["scene_id"]), ("project_map", None))
+        # a queue item that is only waiting_for_slot does NOT vouch for a task: still unknown
+        self.assertEqual(by_id[T_Z]["mapping"], "unknown_new")
+        self.assertEqual([u["task_id"] for u in st["unknown_new"]], [T_Z])
+        self.assertEqual(st["slots"]["occupied"], 4)                     # slots still counted
+
     def test_known_active_task_that_vanished_is_reported_as_missing(self):
         boards, tasks = world()
         tasks[MAIN] = [t for t in tasks[MAIN] if t["boardTaskId"] != T_MAPPED]
