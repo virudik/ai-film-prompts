@@ -3,11 +3,13 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-28T17:40:28Z",
+  "checked_at": "2026-11-28T17:41:58Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "forced"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 1,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 7,
+    "pages_scanned": 18,
+    "tasks_seen": 694,
+    "api_requests": 25,
     "detail_failed": []
   },
   "cursor": {
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-11-28T15:50:34Z"
+    "last_full_scan_at": "2026-11-28T17:41:58Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 5,
     "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -70,7 +72,7 @@
       "scene_id": null,
       "mapping": "unknown_new",
       "queue_count": 2815,
-      "wait_seconds": 113775,
+      "wait_seconds": 113676,
       "process_seconds": null
     },
     {
@@ -83,7 +85,7 @@
       "scene_id": 89,
       "mapping": "task_map",
       "queue_count": 1716,
-      "wait_seconds": 53294,
+      "wait_seconds": 53196,
       "process_seconds": null
     },
     {
@@ -96,7 +98,7 @@
       "scene_id": 89,
       "mapping": "task_map",
       "queue_count": 1305,
-      "wait_seconds": 36015,
+      "wait_seconds": 35915,
       "process_seconds": null
     },
     {
@@ -109,7 +111,7 @@
       "scene_id": 89,
       "mapping": "task_map",
       "queue_count": 804,
-      "wait_seconds": 18734,
+      "wait_seconds": 18635,
       "process_seconds": null
     },
     {
@@ -122,7 +124,7 @@
       "scene_id": 28,
       "mapping": "task_map",
       "queue_count": 2523,
-      "wait_seconds": 96493,
+      "wait_seconds": 96396,
       "process_seconds": null
     }
   ],
@@ -134,7 +136,7 @@
       "created_at": "2026-11-27 13:33:27",
       "model": "Wan 3.0",
       "unlimited": true,
-      "prompt_head": ""
+      "prompt_head": "Stakhiy, scene 1, Wan 3.0 part 1-W01 (1-G01, 1-G02). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 23 s; join segments by one clear straight cut; after the last segment "
     }
   ],
   "finished_known": [],
@@ -150,7 +152,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-28T17:30:34Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 11,
     "monitor_occupied": 4,
     "robot_occupied": 5,
     "consistent": false,
