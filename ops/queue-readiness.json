@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "457901046e972a1b46912f5a44ef18c5a06c734df07f56072bc069a980137a0d",
+  "source_queue_sha256": "3ec0e37f453e6eb9507ef9dc36c2889461b24ebfeec3555be04040529b486a87",
   "source_task_map_sha256": "a276294ea8a055b0868bb94d15d8202eee24cc5702f5b2fefb8127e61404d45e",
   "topview_checked_at": "2026-11-28T17:30:34Z",
   "items": [
@@ -137,7 +137,7 @@
       "code": "preflight_required",
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "claimed"
+      "queue_state": "submitting"
     },
     {
       "id": "1-W03-WAN30",
@@ -213,5 +213,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-11-28T17:57:35.818147Z"
+  "checked_at": "2026-11-28T17:58:56.995329Z"
 }
