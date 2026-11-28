@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-11-28T19:23:54+00:00",
-  "source_head": "00f93ddf9e6c723a95fc9b13ee18e15e49a60a6e",
-  "source_fingerprint": "d92f01a91cde394b9de60c8ff2528b26d4bc447fb79095c23f26c65d6d614a11",
+  "checked_at": "2026-11-28T19:53:41+00:00",
+  "source_head": "2e5c4220d2dd46049bcd75d27441425e417152fa",
+  "source_fingerprint": "54ce5fcd9cf6ac056f9ac81630973f94fed6dd03b41e20e30499bdb1fbc563ea",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -712,8 +712,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "2d5575b73ffee2d431931178ab715d0fdda3284abc4e42711ae7902be6257a72",
-      "bytes": 29586
+      "sha256": "6133adba49ceb15d94e4f3ca74c1d0c4ef691a06137687d662add0162dd2a11e",
+      "bytes": 29584
     },
     {
       "file": "reports/current-work-checkpoint.md",
