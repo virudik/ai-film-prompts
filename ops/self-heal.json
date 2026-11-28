@@ -4,14 +4,14 @@
   "status": "escalated",
   "problems": {
     "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46148495049",
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/46148495049",
       "since": "2026-11-28T13:19:27Z",
       "fixes": 1,
       "last_fix_at": "2026-11-28T13:19:27Z",
-      "escalated_at": null
+      "escalated_at": "2026-11-28T13:49:25Z"
     },
     "pages-lag": {
-      "text": "Сайт показывает статус от 2026-11-27T14:12:30Z, а в main уже 2026-11-28T13:10:37Z (отставание 1378 мин).",
+      "text": "Сайт показывает статус от 2026-11-27T14:12:30Z, а в main уже 2026-11-28T13:20:32Z (отставание 1388 мин).",
       "since": "2026-11-27T15:19:33Z",
       "fixes": 1,
       "last_fix_at": "2026-11-27T15:19:33Z",
@@ -19,12 +19,6 @@
     }
   },
   "log": [
-    {
-      "at": "2026-11-26T17:49:25Z",
-      "kind": "resolved",
-      "key": "run-failed-canon-health",
-      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/45834545017"
-    },
     {
       "at": "2026-11-26T21:19:21Z",
       "kind": "resolved",
@@ -138,7 +132,13 @@
       "kind": "fixed",
       "key": "run-failed-canon-health",
       "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46148495049 Сделал: повторил упавший запуск «здоровье канона»."
+    },
+    {
+      "at": "2026-11-28T13:49:25Z",
+      "kind": "escalated",
+      "key": "run-failed-canon-health",
+      "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/46148495049 Передал агенту (задача в списке под очередью)."
     }
   ],
-  "changed_at": "2026-11-28T13:19:27Z"
+  "changed_at": "2026-11-28T13:49:25Z"
 }
