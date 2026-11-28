@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "item_id": "1-W02-WAN30",
+  "outcome": "submitted",
+  "task_id": "26e587023f8d49d08a89631fdf4dcd3b",
+  "submitted_at": "2026-11-28T17:59:20Z",
+  "create_clicked_at_approx": "2026-11-28T17:59:19Z",
+  "checked_at": "2026-11-28T18:00:09Z",
+  "create_click_count": 1,
+  "credits_spent": 0,
+  "credit_balance_before_after": [
+    11.05,
+    11.05
+  ],
+  "creditsCost": 0,
+  "useUnlimitMode": true,
+  "numeric_zero_displayed": false,
+  "ui_unlimited_label": "Безлимитный режим",
+  "credits_cost_evidence": "selected_free_unlimited_current_form",
+  "owner_free_label_rule": "owner t718s3708 19.11 03:30 MSK; ops/TOPVIEW-FREE-LAUNCH.md",
+  "browser": "parent-coordinated Grok computerUse helper; UI screenshot kept privately",
+  "board_id": "e4156a8c422a4904b88b7bce6018b796",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "topview_status_at_check": "init",
+  "canonical_prompt_sha256": "af898ad23078fa36fdf42dfddd226444b9a91eca1952fe2839c7012056bc04d6",
+  "normalized_prompt_sha256": null,
+  "submitted_prompt_sha256_raw": "02c17928acac848e1a110d694e2a65e33b8e01a1540657555618bbb19adadd3f",
+  "full_prompt_match": true,
+  "prompt_match_method": "provider positivePrompt with <<<ImageN>>> chips mapped to @ImageN equals canonical block ignoring whitespace",
+  "submitted_prompt_verbatim": "Stakhiy, scene 1, Wan 3.0 part 1-W02 (1-G03). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 15 s; join segments by one clear straight cut; after the last segment a calm hold.\n\nSTYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.\n\nRULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.\n\n[0–15 s · Дедушка и сладкая вата] REFERENCES: Interior of a modest late-1980s Lyubertsy apartment room <<<Image1>>> . Anatoly (maternal grandfather, around fifty, balding, zigzag knit sweater) <<<Image2>>>  <<<Image3>>>  — indoors, so no cigarette and no smoke; no cap needed indoors. Nadezhda <<<Image4>>>  <<<Image5>>> . Stakhiy about one and a half <<<Image6>>> .\nACTION: Soft window light. Anatoly comes into the room holding one parcel wrapped in brown kraft paper with a visible fold. He squats to the child's eye level and opens the paper: a fluffy pink cotton candy. Stakhiy, on the floor rug near Nadezhda, reaches for it with both hands; Anatoly smiles warmly, the paper rustles. Nadezhda is just behind the boy's shoulder. Only one parcel exists; the same kraft sheet stays in Anatoly's fingers at the end.\nSPEECH: At about 3 s Anatoly, kindly: «На, Стахий, тебе сладкую вату принёс.» Pause. At about 9 s Nadezhda, from behind the boy's shoulder: «Скажи деду спасибо.» The child does not speak, only reaches and smiles.\nNOTES: End on the kraft paper in Anatoly's hand and the boy's happy face.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.",
+  "references": [
+    {
+      "slot": "@Image1",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png",
+      "sha256": "2d9c9f55bf640e7532c2f1f9b8676f137de22b8c3cf193174310089c9464cedc",
+      "provider_input": "Image1"
+    },
+    {
+      "slot": "@Image2",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp",
+      "sha256": "57b61e7362cf72db9bb6a9cf7e98ce44232a21670de0031ca8a7703533cf1692",
+      "provider_input": "Image2"
+    },
+    {
+      "slot": "@Image3",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp",
+      "sha256": "349a4589d24ef2a1cdce703c28e274aaf015ddda89cf1d48a03b5fb15c3cff19",
+      "provider_input": "Image3"
+    },
+    {
+      "slot": "@Image4",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp",
+      "sha256": "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+      "provider_input": "Image4"
+    },
+    {
+      "slot": "@Image5",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+      "sha256": "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+      "provider_input": "Image5"
+    },
+    {
+      "slot": "@Image6",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp",
+      "sha256": "6c6c3c379444bcf95d4ad5969685c4124ae45d1189199af19c58ed5853023511",
+      "provider_input": "Image6"
+    }
+  ],
+  "reference_count": 6,
+  "reference_sha_and_order_verified": "repo SHA verified before upload; provider stores re-encoded copies, order Image1..6 matches",
+  "claim_before_submission": {
+    "claim_id": "eecbc277-b7a3-45d3-8929-48ac5aac89dc",
+    "intent_id": "f8506d0e-87ed-4395-bfeb-d2f5a73343ab",
+    "intent_at": "2026-11-28T17:58:20Z",
+    "intent_payload_sha256": "12360b3b7b5c553d5889f3a9819845f62daffb665ad25d0e95e6c71efc90fdb0",
+    "verify_main": "7465bc3a220f03eea8e18f9350958be30da5c62b",
+    "lease_holder": "grok:4fd7253f-321c-441d-9619-0ce506abf00b"
+  },
+  "trigger": "standing t413u-20261109; queue order owner t980u 2026-11-26T22:27:00Z (commit 73f29ab5b); wake #1122",
+  "event_id": "result:17c2f95f1f9349dabfe9a2e75fd9a18c",
+  "issue_number": 1122,
+  "evidence": {
+    "detection": "topview_list_board_tasks newest on My First Board + topview_get_board_task",
+    "credits_balance_ui": "11.05 before/after"
+  },
+  "artistic_acceptance": "pending_owner_review",
+  "retry_forbidden": true
+}
