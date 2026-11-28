@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "3ec0e37f453e6eb9507ef9dc36c2889461b24ebfeec3555be04040529b486a87",
-  "source_task_map_sha256": "a276294ea8a055b0868bb94d15d8202eee24cc5702f5b2fefb8127e61404d45e",
-  "topview_checked_at": "2026-11-28T17:30:34Z",
+  "source_queue_sha256": "48bd8addfec11f75b3d48a330efe5e9cdb37d967ee559fb9d3399de3446b959f",
+  "source_task_map_sha256": "b28a4d79d52226cfe24970eadcd90a9352a2587c48a8a1f14bbc78d290510087",
+  "topview_checked_at": "2026-11-28T18:00:29Z",
   "items": [
     {
       "id": "S13-S13",
@@ -131,15 +131,6 @@
       "queue_state": "submitting"
     },
     {
-      "id": "1-W02-WAN30",
-      "scene_id": 1,
-      "part_label": "1 · Wan 3.0 1-W02",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "submitting"
-    },
-    {
       "id": "1-W03-WAN30",
       "scene_id": 1,
       "part_label": "1 · Wan 3.0 1-W03",
@@ -213,5 +204,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-11-28T17:58:56.995329Z"
+  "checked_at": "2026-11-28T18:00:42.757235Z"
 }
