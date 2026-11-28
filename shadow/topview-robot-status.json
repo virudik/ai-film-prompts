@@ -3,14 +3,16 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-28T23:20:37Z",
+  "checked_at": "2026-11-28T23:30:36Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "board e4156a8c422a4904b88b7bce6018b796 count 2 -> 3"
+    ],
     "boards": 15,
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 2,
+      "e4156a8c422a4904b88b7bce6018b796": 3,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -26,14 +28,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 7,
+    "pages_scanned": 18,
+    "tasks_seen": 696,
+    "api_requests": 26,
     "detail_failed": []
   },
   "cursor": {
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 2,
+      "e4156a8c422a4904b88b7bce6018b796": 3,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-11-28T20:50:41Z"
+    "last_full_scan_at": "2026-11-28T23:30:36Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -69,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 2786,
-      "wait_seconds": 111266,
+      "queue_count": 2763,
+      "wait_seconds": 110657,
       "process_seconds": null
     },
     {
@@ -82,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 3075,
-      "wait_seconds": 128545,
+      "queue_count": 3052,
+      "wait_seconds": 127936,
       "process_seconds": null
     },
     {
@@ -95,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 1666,
-      "wait_seconds": 50785,
+      "queue_count": 1640,
+      "wait_seconds": 50177,
       "process_seconds": null
     },
     {
@@ -108,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 1260,
-      "wait_seconds": 33504,
+      "queue_count": 1232,
+      "wait_seconds": 32896,
       "process_seconds": null
     },
     {
@@ -121,8 +123,21 @@
       "model": "Seedance 2.0",
       "scene_id": 28,
       "mapping": "task_map",
-      "queue_count": 2496,
-      "wait_seconds": 93984,
+      "queue_count": 2473,
+      "wait_seconds": 93375,
+      "process_seconds": null
+    },
+    {
+      "task_id": "de5833911e9e4207ac5c8780dc6769ec",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-11-28 23:28:13",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 3341,
+      "wait_seconds": 145215,
       "process_seconds": null
     }
   ],
@@ -134,7 +149,7 @@
       "created_at": "2026-11-27 13:33:27",
       "model": "Wan 3.0",
       "unlimited": true,
-      "prompt_head": ""
+      "prompt_head": "Stakhiy, scene 1, Wan 3.0 part 1-W01 (1-G01, 1-G02). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 23 s; join segments by one clear straight cut; after the last segment "
     },
     {
       "task_id": "26e587023f8d49d08a89631fdf4dcd3b",
@@ -143,7 +158,16 @@
       "created_at": "2026-11-28 17:59:20",
       "model": "Wan 3.0",
       "unlimited": true,
-      "prompt_head": ""
+      "prompt_head": "Stakhiy, scene 1, Wan 3.0 part 1-W02 (1-G03). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 15 s; join segments by one clear straight cut; after the last segment a calm "
+    },
+    {
+      "task_id": "de5833911e9e4207ac5c8780dc6769ec",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "status": "init",
+      "created_at": "2026-11-28 23:28:13",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Stakhiy, scene 1, Wan 3.0 part 1-W03 (1-G04, 1-G05). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 24 s; join segments by one clear straight cut; after the last segment "
     }
   ],
   "finished_known": [],
@@ -166,9 +190,9 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-28T23:10:27Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 3,
-    "robot_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
@@ -185,9 +209,15 @@
         "mapping": "unknown_new"
       },
       {
+        "type": "only_in_robot",
+        "task_id": "de5833911e9e4207ac5c8780dc6769ec",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
         "type": "occupied_differs",
         "monitor": 3,
-        "robot": 5
+        "robot": 6
       }
     ]
   }
