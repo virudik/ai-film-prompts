@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-11-29T00:03:44+00:00",
-  "source_head": "d1c3a2c9b9a4e6b8b11be5e49f4446e086849c44",
-  "source_fingerprint": "9bd006cbee981333232039df1fff547a3cf7205c5b7e14ff26460201dab69046",
+  "checked_at": "2026-11-29T00:14:04+00:00",
+  "source_head": "542c885fc92201a8f66dcb1bb886e90fbdf8625d",
+  "source_fingerprint": "b73d85b920f177b3fb38d5b2b0f9950b120f7af31d4843f576de1049d94d9aa9",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -235,8 +235,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "c527ea39cd7b1570b7e1c78530418f55ebb97ff8e7893df04104ef88a10b5912",
-      "bytes": 8333
+      "sha256": "d4e0a93f72231658cf1ccb61c7de5d70bea31fda3488a1a825eb6335ad19470b",
+      "bytes": 8335
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
