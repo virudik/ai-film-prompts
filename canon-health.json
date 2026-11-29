@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T04:32:34Z",
+  "checked_at": "2026-11-29T18:46:07Z",
   "status": "warn",
   "warnings": 5,
   "info": 12,
@@ -99,13 +99,13 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (12).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (13).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» от 27.10.2026, старше 7 дней (32).",
+      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» от 27.10.2026, старше 7 дней (33).",
       "file": "projects/kot-detektiv/shadow/resume-packet.json"
     }
   ]
