@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:c6360395-8963-4807-b082-5cb9054dddfe",
   "task": "Grok 1161: short editor lease for started ACK (1-W05-WAN30, no Create)",
   "acquired_at": "2026-11-29T18:45:29Z",
-  "expires_at": "2026-11-29T19:00:29Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-11-29T18:45:40Z",
   "rules": "ops/CANON-LOCK.md"
 }
