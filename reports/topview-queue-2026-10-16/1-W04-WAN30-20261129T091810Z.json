@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "item_id": "1-W04-WAN30",
+  "outcome": "submitted",
+  "task_id": "06a0422c32ce49bab35a590a3e71d018",
+  "submitted_at": "2026-11-29T09:18:10Z",
+  "create_clicked_at_approx": "2026-11-29T09:18:08Z",
+  "checked_at": "2026-11-29T09:19:12Z",
+  "create_click_count": 1,
+  "credits_spent": 0,
+  "credit_balance_before_after": [
+    11.05,
+    11.05
+  ],
+  "creditsCost": 0,
+  "useUnlimitMode": true,
+  "numeric_zero_displayed": false,
+  "ui_unlimited_label": "Безлимитный режим",
+  "credits_cost_evidence": "selected_free_unlimited_current_form",
+  "owner_free_label_rule": "owner t718s3708 19.11 03:30 MSK; ops/TOPVIEW-FREE-LAUNCH.md",
+  "browser": "parent-coordinated Grok computerUse helper; UI screenshot kept privately",
+  "board_id": "e4156a8c422a4904b88b7bce6018b796",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "topview_status_at_check": "init",
+  "canonical_prompt_sha256": "4efff318b93f6af4a562929eb9d0a39f21dfc302d780bd90f46b4d16041fcc28",
+  "normalized_prompt_sha256": null,
+  "submitted_prompt_sha256_raw": "d2e5edfa8bc82dbde2f5a047072d30bb633c8c58791f43e1574c6ffe1cd644a9",
+  "full_prompt_match": true,
+  "prompt_match_method": "provider positivePrompt with <<<ImageN>>> chips mapped to @ImageN equals canonical block ignoring whitespace",
+  "submitted_prompt_verbatim": "Stakhiy, scene 1, Wan 3.0 part 1-W04 (1-G06, 1-G07). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 30 s; join segments by one clear straight cut; after the last segment a calm hold.\n\nSTYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.\n\nRULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.\n\n[0–15 s · Смерть дедушки Анатолия] REFERENCES: Same apartment room, ordinary daylight, an armchair and a small table <<<Image1>>>  . Anatoly <<<Image2>>>   <<<Image3>>>   (indoors: no cigarette, no cap). Nadezhda <<<Image4>>>   <<<Image5>>>  , Arkady <<<Image6>>>   <<<Image7>>>  , Stakhiy about two <<<Image8>>>  .\nACTION: Low camera at the child's eye level, Stakhiy in the foreground watching. Anatoly stands by his armchair, suddenly unwell, loses his balance and sinks out of the bottom of the frame — no close-up of the fall. Nadezhda and Arkady rush towards him, slightly out of focus. Then one straight time cut: the empty armchair, and on the table the same brown kraft paper from the cotton candy, now empty, lying still.\nSPEECH: At about 3 s Nadezhda, frightened: «Папа!» Right after her Arkady: «Держи его.» Then silence over the empty armchair.\nNOTES: End on the empty armchair and the motionless kraft paper; absence is the meaning of the shot. No medical details, no music.\n\n[15–30 s · Цех АЗЛК: первый кашель] REFERENCES: AZLK car factory workshop, late 1980s, a lathe, metal shavings, practical workshop light <<<Image9>>>  . Arkady in work overalls <<<Image6>>>   <<<Image7>>>  .\nACTION: Arkady works concentrated at the lathe, hands well away from rotating parts. A coughing fit interrupts his rhythm: he steps back from the machine, coughs into his fist, catches his breath, glances around and returns to his work place. No blood, no diagnosis.\nSPEECH: No speech at all. Only machine noise, steps and his coughing.\nNOTES: End on Arkady back at the lathe; a faint residual cough can bridge to home.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.",
+  "references": [
+    {
+      "slot": "@Image1",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png",
+      "sha256": "2d9c9f55bf640e7532c2f1f9b8676f137de22b8c3cf193174310089c9464cedc",
+      "provider_input": "Image1"
+    },
+    {
+      "slot": "@Image2",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp",
+      "sha256": "57b61e7362cf72db9bb6a9cf7e98ce44232a21670de0031ca8a7703533cf1692",
+      "provider_input": "Image2"
+    },
+    {
+      "slot": "@Image3",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp",
+      "sha256": "349a4589d24ef2a1cdce703c28e274aaf015ddda89cf1d48a03b5fb15c3cff19",
+      "provider_input": "Image3"
+    },
+    {
+      "slot": "@Image4",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp",
+      "sha256": "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+      "provider_input": "Image4"
+    },
+    {
+      "slot": "@Image5",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+      "sha256": "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+      "provider_input": "Image5"
+    },
+    {
+      "slot": "@Image6",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp",
+      "sha256": "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+      "provider_input": "Image6"
+    },
+    {
+      "slot": "@Image7",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+      "sha256": "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+      "provider_input": "Image7"
+    },
+    {
+      "slot": "@Image8",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp",
+      "sha256": "7ba78814eacf9914200c1de2da69920c4b0363cefb9e1a05a788eb5984b40722",
+      "provider_input": "Image8"
+    },
+    {
+      "slot": "@Image9",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png",
+      "sha256": "d0c143bfe758d6a241aeaf83246ea77896adbd42fbb59ddbf2c6e8dfc0f888b5",
+      "provider_input": "Image9"
+    }
+  ],
+  "reference_count": 9,
+  "reference_sha_and_order_verified": "repo SHA verified before upload; provider stores re-encoded copies, order Image1..9 matches",
+  "claim_before_submission": {
+    "claim_id": "bdfe61aa-62c3-4fb9-a730-cc097c523d76",
+    "intent_id": "964b2e6b-da83-46c3-baa1-b7dcf5370e88",
+    "intent_at": "2026-11-29T09:17:42Z",
+    "intent_payload_sha256": "c74c059dbf27afcda6a8e42aecd3d515fa286b70d13b5df391cdf459c65f2d40",
+    "verify_main": "3e3aa58d527d827bf1fb86dcf3a88609c93ad675",
+    "lease_holder": "grok:4b4d33f8-7737-4029-8eae-dd5a6cf2b707"
+  },
+  "trigger": "standing t413u-20261109; queue order owner t980u 2026-11-26T22:27:00Z (commit 73f29ab5b); wake #1149",
+  "event_id": "result:66dc44271e6f4336ad801102ca860e68",
+  "issue_number": 1149,
+  "evidence": {
+    "detection": "topview_list_board_tasks newest on Стахий + topview_get_board_task",
+    "credits_balance_ui": "11.05 before/after"
+  },
+  "artistic_acceptance": "pending_owner_review",
+  "retry_forbidden": true
+}

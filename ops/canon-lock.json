@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:4b4d33f8-7737-4029-8eae-dd5a6cf2b707",
   "task": "Grok wake #1149 standing t413u (order t980u): 1-W04-WAN30 lease/claim/intent/verify",
   "acquired_at": "2026-11-29T09:14:10Z",
-  "expires_at": "2026-11-29T09:29:10Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-11-29T09:19:12Z",
   "rules": "ops/CANON-LOCK.md"
 }
