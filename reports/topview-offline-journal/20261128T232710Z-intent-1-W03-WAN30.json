@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "intent",
+  "item_id": "1-W03-WAN30",
+  "created_at": "2026-11-28T23:27:10Z",
+  "mode": "offline_fallback",
+  "offline_reason": "github_no_token",
+  "payload": {
+    "issue": 1138,
+    "event_id": "result:79090d8a644f44068751a0d33cbfeb71",
+    "claim_id": "1b33c60f-52b3-455e-a0e9-54fa6e25a8c8",
+    "intent_id": "dd222fcd-0d83-45c3-8723-c99ae39612be",
+    "intent_at": "2026-11-28T23:27:10Z",
+    "intent_payload_sha256": "cbd04153d75db183f3c5751685286e56dcecdf5584ae6bab6866458c8d78b47a",
+    "execution_instance_id": "ccf93a32-6680-4458-88c6-69f7451c7d72",
+    "claim_base_main_sha": "84bd5efead5e481bb11ef24cea9000b1d85a49ef"
+  }
+}

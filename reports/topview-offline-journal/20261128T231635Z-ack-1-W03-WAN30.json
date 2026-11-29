@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "ack",
+  "item_id": "1-W03-WAN30",
+  "created_at": "2026-11-28T23:16:35Z",
+  "mode": "offline_fallback",
+  "offline_reason": "github_no_token",
+  "payload": {
+    "issue": 1138,
+    "event_id": "result:79090d8a644f44068751a0d33cbfeb71",
+    "outcome": "started",
+    "stage": "intake",
+    "execution_instance_id": "ccf93a32-6680-4458-88c6-69f7451c7d72",
+    "note": "started ACK not written to GitHub (offline mode); catchup.sh will add it"
+  }
+}

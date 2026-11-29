@@ -2804,6 +2804,38 @@
       "claim_id": "eecbc277-b7a3-45d3-8929-48ac5aac89dc",
       "submission_intent_id": "f8506d0e-87ed-4395-bfeb-d2f5a73343ab",
       "create_click_count": 1
+    },
+    {
+      "event_id": "result:79090d8a644f44068751a0d33cbfeb71",
+      "issue_number": 1138,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1138, OFFLINE fallback (GitHub unavailable), replayed by catchup.sh",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "ccf93a32-6680-4458-88c6-69f7451c7d72",
+      "route_generation": 7,
+      "outcome": "submitted",
+      "retryable": false,
+      "task_ids": [
+        "de5833911e9e4207ac5c8780dc6769ec"
+      ],
+      "new_submissions": 1,
+      "credits_spent": 0,
+      "checked_at": "2026-11-29T04:32:07Z",
+      "receipt": "reports/topview-queue-2026-10-16/1-W03-WAN30-20261128T232813Z.json",
+      "claim_id": "1b33c60f-52b3-455e-a0e9-54fa6e25a8c8",
+      "submission_intent_id": "dd222fcd-0d83-45c3-8723-c99ae39612be",
+      "create_click_count": 1,
+      "item_id": "1-W03-WAN30",
+      "mode": "offline_fallback",
+      "execution": {
+        "state": "completed",
+        "stage": "submitted",
+        "started_at": "2026-11-28T23:16:35Z",
+        "updated_at": "2026-11-29T04:32:07Z",
+        "completed_at": "2026-11-29T04:32:07Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",

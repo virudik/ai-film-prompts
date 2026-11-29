@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "kind": "claim",
+  "item_id": "1-W03-WAN30",
+  "created_at": "2026-11-28T23:27:10Z",
+  "mode": "offline_fallback",
+  "offline_reason": "github_no_token",
+  "payload": {
+    "issue": 1138,
+    "event_id": "result:79090d8a644f44068751a0d33cbfeb71",
+    "claim": {
+      "claim_id": "1b33c60f-52b3-455e-a0e9-54fa6e25a8c8",
+      "execution_instance_id": "ccf93a32-6680-4458-88c6-69f7451c7d72",
+      "route_generation": 7,
+      "source_sha": "84bd5efead5e481bb11ef24cea9000b1d85a49ef",
+      "claimed_at": "2026-11-28T23:27:10Z",
+      "lease_holder": "offline:ccf93a32-6680-4458-88c6-69f7451c7d72",
+      "board_reconciliation": {
+        "checked_at": "2026-11-28T23:26:49Z",
+        "board_id": "e4156a8c422a4904b88b7bce6018b796",
+        "tasks_seen": 2,
+        "total": 2,
+        "newest_task_id": "26e587023f8d49d08a89631fdf4dcd3b",
+        "newest_created_at": "2026-11-28 17:59:20",
+        "duplicate_found": false,
+        "method": "topview_list_board_tasks via Topview MCP (prompt normalized compare)"
+      },
+      "preflight": {
+        "owner_authorized": true,
+        "prompt_match": true,
+        "input_sha_match": true,
+        "input_order_match": true,
+        "qc_passed": true,
+        "website_unlimited": true,
+        "unlimited_mode_selected": true,
+        "ui_prompt_exact": true,
+        "numeric_zero_displayed": false,
+        "paid_credit_mode_selected": false,
+        "credits_cost": 0,
+        "credits_cost_evidence": "selected_free_unlimited_current_form",
+        "ui_unlimited_label": "Безлимитный режим",
+        "ui_create_button_text": "Создать (значок короны, без цены в кредитах)",
+        "quantity": 1,
+        "resolution": 720,
+        "aspect_ratio": "9:16",
+        "model": "Wan 3.0",
+        "model_id": "qwen-wan3.0-video",
+        "duration_seconds": 30,
+        "prompt_sha256": "defd388ea26774e134aadd286edb7e79e906f187be39b8d28b64f38957012799",
+        "reference_sha256": [
+          "4b550666f00a5b40927eed232db198d00f5b422727603b1786a0a1b03be8a560",
+          "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+          "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+          "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+          "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+          "6c6c3c379444bcf95d4ad5969685c4124ae45d1189199af19c58ed5853023511",
+          "2d9c9f55bf640e7532c2f1f9b8676f137de22b8c3cf193174310089c9464cedc",
+          "ad15ca87c37f6ad7a33ed0084938a1bb865480ed01feffcdf1e0353a225b1ed7"
+        ],
+        "owner_free_label_decision": {
+          "host_address": "t718s3708 answer",
+          "at": "2026-11-19T00:30:00Z",
+          "role": "user",
+          "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+        },
+        "form_evidence": {
+          "checked_at_msk": "2026-11-29T02:24:00+03:00",
+          "url": "https://www.topview.ai/board/e4156a8c422a4904b88b7bce6018b796?tool-type=video-edit",
+          "mode": "Омни-референс, Wan 3.0, 30s, 9:16, 720p, qty 1",
+          "payment": "Безлимитный режим выбран, Кредитный режим (12) не выбран, баланс 11.05",
+          "refs_order": [
+            "1-S6-LOC06-red-square.png",
+            "2-S6-Arkady.webp",
+            "3-S6-Arkady-Head-V2.webp",
+            "4-S6-Nadezhda.webp",
+            "5-S6-Nadezhda-Head-V2.webp",
+            "6-S6-Stakhiy-age-1-Head-V2.webp",
+            "7-S6-LOC02-apartment.png",
+            "8-S6-Shura-Head-V2.webp"
+          ],
+          "prompt_dom_check": "Редактор: 14 чипов @Image (8 уникальных файлов 1-S6-LOC06-red-square.png … 8-S6-Shura-Head-V2.webp). Сырой буфер form-readback-raw-clipboard.txt 3378 байт / 3225 символов — после каждого @ImageN лишний пробел перед пунктуацией; других различий нет. Нормализованный form-readback.txt 3364 байт / 3211 символов, sha256 defd388ea26774e134aadd286edb7e79e906f187be39b8d28b64f38957012799 = prompt.txt. Скрины верха и низа формы 29.11 02:24 МСК; Create с короной, без цены в кредитах.",
+          "board_id": "e4156a8c422a4904b88b7bce6018b796",
+          "board_name": "Стахий"
+        }
+      },
+      "owner_command": {
+        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
+        "source": "cursor_host",
+        "at": "2026-11-09T08:25:00Z",
+        "host_context": {
+          "observation_source": "parent_shell_os_environ",
+          "namespace": "cursor_host",
+          "raw_host_fields": {
+            "CURSOR_CONVERSATION_ID": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+            "CURSOR_REQUEST_ID": "da9449d5-c28c-4507-8cc4-9404f53fb340"
+          },
+          "standing_command": {
+            "id": "t413u-20261109",
+            "commit": "existing in ops/slot-backup.json",
+            "order_basis": "t980u-20261127 (73f29ab5b): Стахий next in queue"
+          }
+        }
+      },
+      "trigger": "owner_command",
+      "offline_reason": "github_no_token"
+    },
+    "next_ready_check": "qr.launch_candidates(mirror+journal overlay)[0] == item"
+  }
+}
