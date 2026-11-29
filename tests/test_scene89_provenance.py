@@ -43,9 +43,13 @@ class Scene89ProvenanceTests(unittest.TestCase):
     def test_queue_hashes_match_exact_production_prompts(self):
         blocks = dict(master_blocks((ROOT / 'video-prompts.md').read_text()))
         queue = json.loads((ROOT / 'ops/topview-launch-queue.json').read_text())
-        items = [x for x in queue['items'] if x['id'] in ['S89F-WAN30', 'S89G-WAN30']]
-        self.assertEqual(len(items), 2)
-        for item in items:
+        wanted = {'S89F-WAN30', 'S89G-WAN30'}
+        # Submitted parts are later moved from items into archived_items.
+        # Look in both lists so a launch/archive does not drop the hash check.
+        records = list(queue.get('items') or []) + list(queue.get('archived_items') or [])
+        found = [item for item in records if item.get('id') in wanted]
+        self.assertEqual({item['id'] for item in found}, wanted)
+        for item in found:
             body = blocks[item['canonical_block_label']]
             self.assertEqual(item['canonical_prompt_sha256'], hashlib.sha256(body.encode()).hexdigest())
             self.assertEqual(item['normalized_prompt_sha256'], hashlib.sha256(normalise(body).encode()).hexdigest())
