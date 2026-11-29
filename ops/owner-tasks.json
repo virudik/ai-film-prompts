@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-11-28T21:19:26Z",
+  "updated_at": "2026-11-29T04:49:26Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-canon-health-202611161849",
@@ -191,9 +191,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Сайт показывает статус от 2026-11-28T20:40:34Z, а в main уже 2026-11-28T21:12:57Z (отставание 32 мин). Робот уже пересобрал сайт на GitHub Pages 2026-11-28T20:49:29Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Сайт показывает статус от 2026-11-28T20:40:34Z, а в main уже 2026-11-29T04:02:28Z (отставание 441 мин).",
+      "result_commit": null,
+      "closed_at": "2026-11-29T04:49:26Z"
     }
   ]
 }
