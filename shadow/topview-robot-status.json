@@ -3,16 +3,16 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-29T18:56:09Z",
+  "checked_at": "2026-11-29T19:00:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "forced"
+      "board e4156a8c422a4904b88b7bce6018b796 count 4 -> 5"
     ],
     "boards": 15,
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 4,
+      "e4156a8c422a4904b88b7bce6018b796": 5,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -29,13 +29,13 @@
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
     "pages_scanned": 18,
-    "tasks_seen": 697,
-    "api_requests": 25,
+    "tasks_seen": 698,
+    "api_requests": 26,
     "detail_failed": []
   },
   "cursor": {
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 4,
+      "e4156a8c422a4904b88b7bce6018b796": 5,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -51,12 +51,12 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-11-29T18:56:09Z"
+    "last_full_scan_at": "2026-11-29T19:00:29Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
@@ -71,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3518,
-      "wait_seconds": 154311,
+      "queue_count": 3510,
+      "wait_seconds": 154053,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2650,
-      "wait_seconds": 102471,
+      "queue_count": 2642,
+      "wait_seconds": 102213,
       "process_seconds": null
     },
     {
@@ -97,8 +97,21 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2940,
-      "wait_seconds": 119751,
+      "queue_count": 2932,
+      "wait_seconds": 119493,
+      "process_seconds": null
+    },
+    {
+      "task_id": "44e670ecdf894a30a69ae1db52ee95e6",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-11-29 18:58:03",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "queue_count": 3799,
+      "wait_seconds": 171333,
       "process_seconds": null
     },
     {
@@ -110,8 +123,8 @@
       "model": "Seedance 2.0",
       "scene_id": 28,
       "mapping": "task_map",
-      "queue_count": 2355,
-      "wait_seconds": 85191,
+      "queue_count": 2347,
+      "wait_seconds": 84933,
       "process_seconds": null
     },
     {
@@ -123,8 +136,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3229,
-      "wait_seconds": 137031,
+      "queue_count": 3221,
+      "wait_seconds": 136773,
       "process_seconds": null
     }
   ],
@@ -156,9 +169,9 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-29T18:40:29Z",
-    "monitor_age_minutes": 16,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 1,
-    "robot_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
@@ -182,6 +195,12 @@
       },
       {
         "type": "only_in_robot",
+        "task_id": "44e670ecdf894a30a69ae1db52ee95e6",
+        "scene_id": null,
+        "mapping": "launch_queue"
+      },
+      {
+        "type": "only_in_robot",
         "task_id": "de5833911e9e4207ac5c8780dc6769ec",
         "scene_id": null,
         "mapping": "launch_queue"
@@ -189,7 +208,7 @@
       {
         "type": "occupied_differs",
         "monitor": 1,
-        "robot": 5
+        "robot": 6
       }
     ]
   }
