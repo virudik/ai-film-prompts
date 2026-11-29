@@ -482,11 +482,11 @@
     }
   },
   "launcher_health": {
-    "state": "capacity_full",
+    "state": "launch_confirmed",
     "unresolved": false,
     "episode": "76bdf332",
     "unresolved_since": null,
-    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "reason": "submitted_receipt_task_ids_match_queue_and_live_scan",
     "free_slots_global": 0,
     "actionable_items": [
       "S49B",
@@ -495,7 +495,6 @@
       "S28-A11-20261023",
       "S62-SEED20-P1-R2-20261108",
       "S49A-WAN30-20261118",
-      "1-W03-WAN30",
       "1-W04-WAN30",
       "1-W05-WAN30",
       "1-W06-WAN30",
@@ -511,17 +510,19 @@
       "S89F-WAN30-R2"
     ],
     "last_event_id": "result:79090d8a644f44068751a0d33cbfeb71",
-    "receipt_present": false,
-    "handler_outcome": null,
-    "execution_stage": null,
-    "execution_updated_at": null,
+    "receipt_present": true,
+    "handler_outcome": "submitted",
+    "execution_stage": "submitted",
+    "execution_updated_at": "2026-11-29T04:32:07Z",
     "runtime_run_id": null,
-    "confirmed_launch_task_ids": [],
-    "last_confirmed_event_id": "result:a841c617d6ee4590adde0f8377ed43b9",
-    "last_confirmed_launch_task_ids": [
-      "24fb1b34b52b442aaef1a14b208bb419"
+    "confirmed_launch_task_ids": [
+      "de5833911e9e4207ac5c8780dc6769ec"
     ],
-    "escalation_attempted_episode": "ebd159d3",
-    "checked_at": "2026-11-29T04:31:16Z"
+    "last_confirmed_event_id": "result:79090d8a644f44068751a0d33cbfeb71",
+    "last_confirmed_launch_task_ids": [
+      "de5833911e9e4207ac5c8780dc6769ec"
+    ],
+    "escalation_attempted_episode": null,
+    "checked_at": "2026-11-29T04:40:38Z"
   }
 }
