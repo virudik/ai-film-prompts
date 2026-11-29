@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-29T00:00:33Z",
+  "checked_at": "2026-11-29T00:10:37Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 2736,
-      "wait_seconds": 108870,
+      "queue_count": 2735,
+      "wait_seconds": 108266,
       "process_seconds": null
     },
     {
@@ -83,7 +83,7 @@
       "scene_id": null,
       "mapping": "unknown_new",
       "queue_count": 3026,
-      "wait_seconds": 126151,
+      "wait_seconds": 125546,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 1603,
-      "wait_seconds": 48389,
+      "queue_count": 1599,
+      "wait_seconds": 47785,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 1182,
-      "wait_seconds": 31109,
+      "queue_count": 1172,
+      "wait_seconds": 30505,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Seedance 2.0",
       "scene_id": 28,
       "mapping": "task_map",
-      "queue_count": 2446,
-      "wait_seconds": 91589,
+      "queue_count": 2444,
+      "wait_seconds": 90985,
       "process_seconds": null
     },
     {
@@ -135,7 +135,7 @@
       "scene_id": null,
       "mapping": "unknown_new",
       "queue_count": 3315,
-      "wait_seconds": 143428,
+      "wait_seconds": 142824,
       "process_seconds": null
     }
   ],
@@ -188,7 +188,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-28T23:30:36Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 3,
     "robot_occupied": 6,
     "consistent": false,
