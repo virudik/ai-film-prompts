@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-29T03:50:29Z",
+  "checked_at": "2026-11-29T04:00:33Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 2520,
-      "wait_seconds": 95075,
+      "queue_count": 2507,
+      "wait_seconds": 94470,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 2811,
-      "wait_seconds": 112355,
+      "queue_count": 2798,
+      "wait_seconds": 111750,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 1305,
-      "wait_seconds": 34594,
+      "queue_count": 1286,
+      "wait_seconds": 33991,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 89,
       "mapping": "task_map",
-      "queue_count": 766,
-      "wait_seconds": 17314,
+      "queue_count": 746,
+      "wait_seconds": 16709,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Seedance 2.0",
       "scene_id": 28,
       "mapping": "task_map",
-      "queue_count": 2217,
-      "wait_seconds": 77794,
+      "queue_count": 2205,
+      "wait_seconds": 77189,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 3100,
-      "wait_seconds": 129634,
+      "queue_count": 3088,
+      "wait_seconds": 129029,
       "process_seconds": null
     }
   ],
@@ -188,7 +188,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-29T03:30:44Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 3,
     "robot_occupied": 6,
     "consistent": false,
