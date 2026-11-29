@@ -41,7 +41,11 @@ class ProjectLaunchScopeTests(unittest.TestCase):
         for item in items.values():
             self.assertEqual((item['project'], item['board_id'], item['aspect_ratio']), ('stikhiy', BOARD, '9:16'))
             self.assertEqual((item['actual_resolution'], item['quantity'], item['max_credits'], item['max_new_submissions']), (720, 1, 0, 1))
-            self.assertEqual((item['model'], item['mode'], item['state']), ('Wan 3.0', 'omni_reference', 'waiting_for_slot'))
+            self.assertEqual((item['model'], item['mode']), ('Wan 3.0', 'omni_reference'))
+            # parts move to submitted/completed as they are launched
+            self.assertIn(item['state'], ('waiting_for_slot', 'submitted', 'completed', 'done', 'success'))
+            if item['state'] != 'waiting_for_slot':
+                self.assertTrue(item.get('task_id'), item['id'])
             for ref in item['references']:
                 self.assertTrue(ref['path'].startswith('projects/stikhiy/references/'), ref['path'])
         project_queue = json.loads((ROOT / 'projects/stikhiy/ops/topview-launch-queue.json').read_text())
@@ -52,9 +56,11 @@ class ProjectLaunchScopeTests(unittest.TestCase):
         self.assertEqual(order[:10], IDS)
         self.assertLess(order.index(IDS[-1]), order.index('S28-A10-20261023'))
         self.assertEqual(len(order), len(set(order)))
+        waiting = [i['id'] for i in self.queue['items'] if i['id'] in IDS and i['state'] == 'waiting_for_slot']
+        waiting = [i for i in IDS if i in waiting]
         chosen = qr.launch_candidates(ROOT)['chosen']
-        self.assertEqual([i for i in chosen if i in IDS], IDS)
-        self.assertEqual(chosen[:len(IDS)], IDS)
+        self.assertEqual([i for i in chosen if i in IDS], waiting)
+        self.assertEqual(chosen[:len(waiting)], waiting)
 
     def test_board_guard_refuses_shared_or_inherited_board(self):
         from datetime import datetime, timezone

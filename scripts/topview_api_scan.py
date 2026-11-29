@@ -42,6 +42,8 @@ VOLATILE = {"checked_at", "generated_at", "last_full_scan_at", "api_requests", "
 MAX_PAGES_PER_BOARD = 60
 DETAIL_CAP = 40
 OUTPUT = "shadow/topview-robot-status.json"
+# A task the launcher itself created is not "unknown": ops/topview-launch-queue.json item with this state + task_id.
+QUEUE_KNOWN_STATES = {"submitted", "completed", "done", "success"}
 
 
 class ApiError(RuntimeError):
@@ -157,6 +159,23 @@ def scan(c, repo, prev, *, mode="auto", now=None):
     # Occupied slots published without a scene are watched the same way. Their ids are not scene keys.
     known_active |= {tid for tid in (tm.get("unmapped_active") or []) if isinstance(tid, str) and tid}
     prev_active = {a["task_id"] for a in prev.get("active_tasks", []) if a.get("task_id")}
+    # Tasks that are accounted for outside the Seregius scene map are NOT `unknown_new`: tasks the launcher created
+    # (launch queue, incl. other projects such as Stakhiy) and tasks of the other projects' telemetry. They keep
+    # scene_id=None (a Scene ID is never invented) but get their own mapping label.
+    queue = read_json(repo / "ops" / "topview-launch-queue.json", {}) or {}
+    queue_known = {it["task_id"]: it.get("id") for it in (queue.get("items") or []) + (queue.get("archived_items") or [])
+                   if isinstance(it, dict) and it.get("task_id") and it.get("state") in QUEUE_KNOWN_STATES}
+    project_known = {t["task_id"]: t.get("project") for key in ("active", "recent")
+                     for t in projects_tel.get(key, []) if t.get("task_id")}
+
+    def mapping_of(tid, scene):
+        if scene is not None:
+            return "task_map"
+        if tid in queue_known:
+            return "launch_queue"
+        if tid in project_known:
+            return "project_map"
+        return "unknown_new"
 
     boards = list_boards(c)
     main_items, _ = list_tasks(c, MAIN_BOARD, 1, 20)
@@ -214,7 +233,7 @@ def scan(c, repo, prev, *, mode="auto", now=None):
             active.append({"task_id": tid, "board_id": rec.get("boardId") or seen.get(tid, {}).get("_board"),
                            "status": st, "unlimited": is_unlimited(rec), "created_at": rec.get("gmtCreate"),
                            "model": p.get("modelName"), "scene_id": sid,
-                           "mapping": "task_map" if sid is not None else "unknown_new",
+                           "mapping": mapping_of(tid, sid),
                            "queue_count": est.get("queueCount"), "wait_seconds": est.get("estimatedWaitSeconds"),
                            "process_seconds": est.get("estimatedProcessSeconds")})
         elif st in TERMINAL and (tid in known_active or tid in prev_active):
@@ -226,7 +245,7 @@ def scan(c, repo, prev, *, mode="auto", now=None):
     unknown = {}
     for tid, t in seen.items():
         created = light.ts(t.get("gmtCreate"))
-        if tid in scene_of or tid in done_scene:
+        if tid in scene_of or tid in done_scene or tid in queue_known or tid in project_known:
             continue
         if (last_scan and created and created > last_scan) or status_of(t) in ACTIVE:
             p = t.get("parameters") if isinstance(t.get("parameters"), dict) else {}
@@ -246,7 +265,8 @@ def scan(c, repo, prev, *, mode="auto", now=None):
         done = light.ts(t.get("completedAt"))
         if status_of(t) in TERMINAL and done and done >= cutoff:
             recent.append({"task_id": tid, "scene_id": scene_of.get(tid, done_scene.get(tid)),
-                           "mapping": "task_map" if (tid in scene_of or tid in done_scene) else "unknown_new",
+                           "mapping": "task_map" if (tid in scene_of or tid in done_scene)
+                           else mapping_of(tid, None),
                            "final_status": status_of(t), "completed_at": t.get("completedAt")})
     recent.sort(key=lambda r: r["completed_at"] or "", reverse=True)
 
