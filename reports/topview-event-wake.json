@@ -2602,7 +2602,7 @@
         "at_local": "2026-11-27T01:27 Europe/Moscow",
         "commit": "73f29ab5b"
       },
-      "checked_at": "2026-11-29T18:45:40Z",
+      "checked_at": "2026-11-29T18:53:28Z",
       "completed_result": {
         "task_id": "45fb0ba125114ba48b48dd8a129f9015",
         "item_id": "S89J-WAN30",
@@ -2611,9 +2611,9 @@
       },
       "execution": {
         "state": "started",
-        "stage": "intake",
+        "stage": "lease",
         "started_at": "2026-11-29T18:45:40Z",
-        "updated_at": "2026-11-29T18:45:40Z"
+        "updated_at": "2026-11-29T18:53:28Z"
       }
     }
   ],
