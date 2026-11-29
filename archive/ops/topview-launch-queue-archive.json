@@ -3,6 +3,734 @@
   "description": "Finished launch-queue items moved verbatim at the weekly cleanup; newest first. History only: never relaunch from here.",
   "items": [
     {
+      "id": "S28-A6-20261023",
+      "scene_id": 28,
+      "prompt_id": "A6",
+      "canonical_block_label": "28 A6",
+      "canonical_prompt_sha256": "f819e63371850fa773ceaca7720fb1b5feaf8051d7169c9fe984f9cdfc899d1f",
+      "normalized_prompt_sha256": "80cf42e08bb7aaf8e95031b89a11457dc5e43d77f4ba0a9ac865c12c17faaa72",
+      "priority": 0.312,
+      "state": "submitted",
+      "model": "Seedance 2.0",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-28/H28B-disco.png",
+          "sha256": "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+          "role": "location",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/masha-laguna.webp",
+          "sha256": "71a739a2ab872f7fcca6decd87e26d0d75f583ecbfbd89c8c26253b17a01bab0",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/full/lesha.jpg",
+          "sha256": "e3d1ddd90c4e4b141b9d1f06ab74c5bf706243f59ed94cce582d17f6b187aad9",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/full/vitalik.jpg",
+          "sha256": "69a25930e321ebf8a37a8d2e48ad4eba95854b2bc06d9a34859899df10f5c00d",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        }
+      ],
+      "task_id": "2891ed5c97be4438ac3a23f9b19ea193",
+      "claim": {
+        "claim_id": "c3526cd7-c977-4555-8966-325807b66c2a",
+        "execution_instance_id": "81da5783-64e1-420c-b3af-a6d685482813",
+        "route_generation": 7,
+        "source_sha": "66bc1656de197018e82a57ec66abb9d9018c1a18",
+        "claimed_at": "2026-11-21T20:17:48Z",
+        "lease_holder": "grok:81da5783-64e1-420c-b3af-a6d685482813",
+        "lease_acquired_at": "2026-11-21T20:16:08Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "paid_credit_mode_selected": false,
+          "paid_18_credit_mode_selected": false,
+          "numeric_zero_displayed": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "16:9",
+          "model": "Seedance 2.0",
+          "model_id": "seedance-2.0-style",
+          "duration_seconds": 15,
+          "mode": "omni_reference",
+          "prompt_sha256": "f819e63371850fa773ceaca7720fb1b5feaf8051d7169c9fe984f9cdfc899d1f",
+          "canonical_prompt_sha256": "f819e63371850fa773ceaca7720fb1b5feaf8051d7169c9fe984f9cdfc899d1f",
+          "reference_sha256": [
+            "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+            "71a739a2ab872f7fcca6decd87e26d0d75f583ecbfbd89c8c26253b17a01bab0",
+            "e3d1ddd90c4e4b141b9d1f06ab74c5bf706243f59ed94cce582d17f6b187aad9",
+            "69a25930e321ebf8a37a8d2e48ad4eba95854b2bc06d9a34859899df10f5c00d"
+          ],
+          "ui_unlimited_label": "Безлимитный режим — бесплатно",
+          "ui_prompt_exact": true,
+          "ui_create_button_text": "Создать",
+          "form_evidence": {
+            "checked_at_msk": "2026-11-21T23:15:00+03:00",
+            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
+            "mode": "Омни-референс / Seedance 2.0, 16:9, 15s, HD 720p, Количество 1",
+            "payment": "Безлимитный режим — бесплатно выбран, кредитный режим не выбран (в нём было «Создать 15»), кнопка «Создать» без цены, баланс 11.05",
+            "refs_order": [
+              "1_H28B-disco.png",
+              "2_masha-laguna.webp",
+              "3_lesha.jpg",
+              "4_vitalik.jpg"
+            ],
+            "prompt_dom_check": "4 чипа @Image1..4 на 1_H28B-disco.png, 2_masha-laguna.webp, 3_lesha.jpg, 4_vitalik.jpg; счётчик 5397/10000; readback /workspace/afp-t782-brief/A6/form-readback.txt идентичен prompt.txt (cmp)"
+          },
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          }
+        },
+        "coordination_version": 2,
+        "submission_intent_id": "1c108c67-2430-4f58-81a5-6ccb96ab35a9",
+        "submission_intent_at": "2026-11-21T20:19:27Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "b262dac4-2c06-405b-ab93-3894d812eb56",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "owner_response_kind": "answered_card",
+          "owner_response_to_card_address": "t782s4180",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "provider_run_key": "ac9c354fec9781b51a17173bc625f1acda635cf6dda14ace806638798a2b782b",
+        "owner_event_keys": [
+          "03293f3018c60161ea0d079000a330b9b5df20cac4a41fdb6c078ef1d1585c3f"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Да, запускай следующую сцену в Topview",
+          "source": "cursor_host",
+          "at": "2026-11-21T19:56:00Z",
+          "owner_response_to_card_address": "t782s4180",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "intent_payload_sha256": "23e0d789ebf19605cfc2ac546a5723053643910eb9eb8d5a1214dd35495f1f73"
+      },
+      "authorization": "Owner25Oct2026: story priorities retained, then63→49→50→51→all selected dances28 A1–A12. Old unsuccessful takes do not count done; preserve tasks/receipts and require fresh quality review. Wan B versions are alternatives, not extra selected dances. Skip true blocked dependencies without reserving a slot; no paid Topview.",
+      "owner_launch_authorized_at": "2026-10-25T09:29:18.695660Z",
+      "blocker": null,
+      "launch_readiness": "authorized_inputs_available",
+      "result_review_required": true,
+      "result_review_policy": "Inspect each new28 result as soon as available, before further28 dispatch in that cycle. Record energy/amplitude, identity, anatomy/feet, contact/support, chronology, usable time ranges and honest viewing scope. Critical defects block only dependent shots; do not repeat automatically. A pending independent28 result does not reserve a slot or reinstate an owner-review gate for49-51.",
+      "editorial_completion": false,
+      "previous_prompt_sha256": [
+        "c1f2d7ad68c35f09f09a6c32463920971ff1b220ff4edc34a3847126fa452067",
+        "fd55e69175b5c3a2f58dddf933a064e8a89b59f8a4b5c569690a0c311f5122e3",
+        "03e3e48977b61a80f6ab13be61822aff613c74cbd9ddb590ff40c7d13d5cee62"
+      ],
+      "revision_note_20261025": "Owner explicitly requested prompt/instruction edits after dance audit. Freer performance; identity, critical gags/contact and continuity preserved. Existing authorization/order/dependencies unchanged; this revision has not been submitted.",
+      "revision_note_20261027": "Owner27Oct «Вносить сейчас»: shared Claude+ChatGPT dance variant (2–3 signature moves, ~120 BPM energy cue, A2 two cheek passes, small hops only without supports/contact/cats). Authorization, order, inputs and dependencies unchanged; this revision has not been submitted.",
+      "owner_music_consent": true,
+      "owner_music_consent_record": {
+        "id": "owner-20261113-t601u",
+        "at_local": "2026-11-13T14:40 Europe/Moscow",
+        "also": [
+          "t576u",
+          "t578u"
+        ],
+        "quote": "Порядок очереди запуска: 1) S48-P4-R2; 2) совет джедаев на балконе S89A–S89E и голограммы S89F–S89G; 3) оставшиеся танцы сцены 28; 4) остальные разговорные S89H–S89J. Это согласие запускать танцы 28 в этом месте очереди.",
+        "scope": "remaining scene 28 dances listed in owner_policy_20261113_t601u only",
+        "not_consent_for_other_music": true
+      },
+      "submitted_at": "2026-11-21T20:20:13Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/S28-A6-20261023-20261121T202013Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
+    },
+    {
+      "id": "S28-A7-20261023",
+      "scene_id": 28,
+      "prompt_id": "A7",
+      "canonical_block_label": "28 A7",
+      "canonical_prompt_sha256": "8c608514e1a03bf5b36798f18aa3f96b9af5a52c55589360940f958e44ee83da",
+      "normalized_prompt_sha256": "e6e7e3f053272cbee0ec0f6f913c191ed2166db2907e328dd17e77896f5792fc",
+      "priority": 0.313,
+      "state": "submitted",
+      "model": "Seedance 2.0",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-28/H28B-disco.png",
+          "sha256": "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+          "role": "location",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/luchik.jpg",
+          "sha256": "0ce4cf58ef98552c9b745e3371689a7c50577526747e026b782043aa2eccdec6",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/ryzhik.jpg",
+          "sha256": "9a62895d1f84a5e39ba90eccf7b587f496c84f544906d97498ce854b15bca13d",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-28/Ale28-Alesya-model-sheet.png",
+          "sha256": "cc79d93bc2d0482b792807b391e12f1905b09a296d8f7225dca9f8930e2e146f",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        }
+      ],
+      "task_id": "d6fb29ca214e42ec9b8c950657b26832",
+      "claim": {
+        "claim_id": "aa627597-23e2-40e5-8c18-074799cbee24",
+        "execution_instance_id": "857fc83e-b8b8-43b1-ae01-e6cf483cc9b9",
+        "route_generation": 7,
+        "source_sha": "3cb2dc93628e1e9f4878482146539fdfb454d463",
+        "claimed_at": "2026-11-21T20:27:54Z",
+        "lease_holder": "grok:857fc83e-b8b8-43b1-ae01-e6cf483cc9b9",
+        "lease_acquired_at": "2026-11-21T20:26:03Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "paid_credit_mode_selected": false,
+          "paid_18_credit_mode_selected": false,
+          "numeric_zero_displayed": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "16:9",
+          "model": "Seedance 2.0",
+          "model_id": "seedance-2.0-style",
+          "duration_seconds": 15,
+          "mode": "omni_reference",
+          "prompt_sha256": "8c608514e1a03bf5b36798f18aa3f96b9af5a52c55589360940f958e44ee83da",
+          "canonical_prompt_sha256": "8c608514e1a03bf5b36798f18aa3f96b9af5a52c55589360940f958e44ee83da",
+          "reference_sha256": [
+            "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+            "0ce4cf58ef98552c9b745e3371689a7c50577526747e026b782043aa2eccdec6",
+            "9a62895d1f84a5e39ba90eccf7b587f496c84f544906d97498ce854b15bca13d",
+            "cc79d93bc2d0482b792807b391e12f1905b09a296d8f7225dca9f8930e2e146f"
+          ],
+          "ui_unlimited_label": "Безлимитный режим — бесплатно",
+          "ui_prompt_exact": true,
+          "ui_create_button_text": "Создать",
+          "form_evidence": {
+            "checked_at_msk": "2026-11-21T23:24:00+03:00",
+            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
+            "mode": "Омни-референс / Seedance 2.0, 16:9, 15s, HD 720p, Количество 1",
+            "payment": "Безлимитный режим — бесплатно выбран, кредитный режим не выбран, кнопка «Создать» без цены, баланс 11.05",
+            "refs_order": [
+              "1_H28B-disco.png",
+              "2_luchik.jpg",
+              "3_ryzhik.jpg",
+              "4_Ale28-Alesya-model-sheet.png"
+            ],
+            "prompt_dom_check": "4 чипа @Image1..4 на 1_H28B-disco.png, 2_luchik.jpg, 3_ryzhik.jpg, 4_Ale28-Alesya-model-sheet.png; счётчик 5323/10000; readback /workspace/afp-t782-brief/A7/form-readback.txt идентичен prompt.txt (cmp)"
+          },
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          }
+        },
+        "coordination_version": 2,
+        "submission_intent_id": "3b6b8f29-4bc1-4aac-8a2f-52d875234581",
+        "submission_intent_at": "2026-11-21T20:33:28Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "b262dac4-2c06-405b-ab93-3894d812eb56",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "owner_response_kind": "answered_card",
+          "owner_response_to_card_address": "t782s4180",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "provider_run_key": "ac9c354fec9781b51a17173bc625f1acda635cf6dda14ace806638798a2b782b",
+        "owner_event_keys": [
+          "03293f3018c60161ea0d079000a330b9b5df20cac4a41fdb6c078ef1d1585c3f"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Да, запускай следующую сцену в Topview",
+          "source": "cursor_host",
+          "at": "2026-11-21T19:56:00Z",
+          "owner_response_to_card_address": "t782s4180",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "intent_payload_sha256": "756a61a692f56a64685a2f73d330416d152e52095bcfdcd2f3c5b7e8790d2f3e"
+      },
+      "authorization": "Owner25Oct2026: story priorities retained, then63→49→50→51→all selected dances28 A1–A12. Old unsuccessful takes do not count done; preserve tasks/receipts and require fresh quality review. Wan B versions are alternatives, not extra selected dances. Skip true blocked dependencies without reserving a slot; no paid Topview.",
+      "owner_launch_authorized_at": "2026-10-25T09:29:18.695660Z",
+      "blocker": null,
+      "launch_readiness": "authorized_inputs_available",
+      "result_review_required": true,
+      "result_review_policy": "Inspect each new28 result as soon as available, before further28 dispatch in that cycle. Record energy/amplitude, identity, anatomy/feet, contact/support, chronology, usable time ranges and honest viewing scope. Critical defects block only dependent shots; do not repeat automatically. A pending independent28 result does not reserve a slot or reinstate an owner-review gate for49-51.",
+      "editorial_completion": false,
+      "previous_prompt_sha256": [
+        "7aa2598060614992f4fe9ab1e6b312d1f9de3f41012fa4b2233a84badd75a271",
+        "6378e7df098a2eeebfa94aa44efc58142db12441d1d92c75fb843c295d40ec05",
+        "4e4b39b0007965f457e550bf2d9841081757943d9d443b796a902b80cb10fd5d"
+      ],
+      "revision_note_20261025": "Owner explicitly requested prompt/instruction edits after dance audit. Freer performance; identity, critical gags/contact and continuity preserved. Existing authorization/order/dependencies unchanged; this revision has not been submitted.",
+      "revision_note_20261027": "Owner27Oct «Вносить сейчас»: shared Claude+ChatGPT dance variant (2–3 signature moves, ~120 BPM energy cue, A2 two cheek passes, small hops only without supports/contact/cats). Authorization, order, inputs and dependencies unchanged; this revision has not been submitted.",
+      "owner_music_consent": true,
+      "owner_music_consent_record": {
+        "id": "owner-20261113-t601u",
+        "at_local": "2026-11-13T14:40 Europe/Moscow",
+        "also": [
+          "t576u",
+          "t578u"
+        ],
+        "quote": "Порядок очереди запуска: 1) S48-P4-R2; 2) совет джедаев на балконе S89A–S89E и голограммы S89F–S89G; 3) оставшиеся танцы сцены 28; 4) остальные разговорные S89H–S89J. Это согласие запускать танцы 28 в этом месте очереди.",
+        "scope": "remaining scene 28 dances listed in owner_policy_20261113_t601u only",
+        "not_consent_for_other_music": true
+      },
+      "submitted_at": "2026-11-21T20:34:17Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/S28-A7-20261023-20261121T203417Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
+    },
+    {
+      "id": "S28-A8-20261023",
+      "scene_id": 28,
+      "prompt_id": "A8",
+      "canonical_block_label": "28 A8",
+      "canonical_prompt_sha256": "a7ec1b1bdac01eff682f8644c8cff6f801b60f8f1c1980e15cbadc5c53a31f53",
+      "normalized_prompt_sha256": "20333cb56211659671f3b10a754453fdd490b43eb01d2d70c60835c434ec4be6",
+      "priority": 0.314,
+      "state": "submitted",
+      "model": "Seedance 2.0",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-28/H28B-disco.png",
+          "sha256": "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+          "role": "location",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/full/serega.jpg",
+          "sha256": "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/full/yulya.jpg",
+          "sha256": "c1f4cbda2c7733131f5309e1397938c951e8b957274bf3da83fc66efd277694a",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-28/L28-carry.webp",
+          "sha256": "2016742079c44d40deaf3644eb1d054a38db1f6194fb38d63c2e5b8fd140c120",
+          "role": "pose_composition_helper",
+          "required": true,
+          "input_status": "available"
+        }
+      ],
+      "task_id": "a841c617d6ee4590adde0f8377ed43b9",
+      "claim": {
+        "claim_id": "7505ffcd-3683-47d0-95de-a98722aef9ab",
+        "execution_instance_id": "cc503806-85c6-436b-8602-0f238e6a70eb",
+        "route_generation": 7,
+        "source_sha": "73e2dc2871dfd51e84e317399b003794ee7b99bb",
+        "claimed_at": "2026-11-22T10:35:14Z",
+        "lease_holder": "grok:cc503806-85c6-436b-8602-0f238e6a70eb",
+        "lease_acquired_at": "2026-11-22T10:33:34Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "paid_credit_mode_selected": false,
+          "paid_18_credit_mode_selected": false,
+          "numeric_zero_displayed": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "16:9",
+          "model": "Seedance 2.0",
+          "model_id": "seedance-2.0-style",
+          "duration_seconds": 15,
+          "mode": "omni_reference",
+          "prompt_sha256": "a7ec1b1bdac01eff682f8644c8cff6f801b60f8f1c1980e15cbadc5c53a31f53",
+          "canonical_prompt_sha256": "a7ec1b1bdac01eff682f8644c8cff6f801b60f8f1c1980e15cbadc5c53a31f53",
+          "reference_sha256": [
+            "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+            "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+            "c1f4cbda2c7733131f5309e1397938c951e8b957274bf3da83fc66efd277694a",
+            "2016742079c44d40deaf3644eb1d054a38db1f6194fb38d63c2e5b8fd140c120"
+          ],
+          "ui_unlimited_label": "Безлимитный режим — бесплатно",
+          "ui_prompt_exact": true,
+          "ui_create_button_text": "Создать",
+          "form_evidence": {
+            "checked_at_msk": "2026-11-22T13:30:00+03:00",
+            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
+            "mode": "Омни-референс / Seedance 2.0, 16:9, 15s, HD 720p, Количество 1",
+            "payment": "Безлимитный режим — бесплатно выбран, кредитный режим (15 кредитов) не выбран, кнопка «Создать» без цены, баланс 11.05",
+            "refs_order": [
+              "Image1-H28B-disco.png",
+              "Image2-serega.jpg",
+              "Image3-yulya.jpg",
+              "Image4-L28-carry.webp"
+            ],
+            "prompt_dom_check": "4 чипа @Image1..4 на Image1-H28B-disco.png, Image2-serega.jpg, Image3-yulya.jpg, Image4-L28-carry.webp; счётчик 5729/10000; readback /workspace/topview-s28a8/form-readback.txt идентичен prompt.txt (cmp)"
+          },
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          }
+        },
+        "coordination_version": 2,
+        "submission_intent_id": "de8ecdc3-d02a-4d81-b799-8747e5e7bc59",
+        "submission_intent_at": "2026-11-22T10:36:49Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "4906c7f7-8bc2-4277-a28a-7c33700bf0b4",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "owner_response_kind": "answered_card",
+          "owner_response_to_card_address": "t815s4432",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "provider_run_key": "83037b751bf85905a2ecfc8d52b026faba0d2d5616d9c6221340da21966db0f4",
+        "owner_event_keys": [
+          "d7daf0158c2ed7e236f032ab02ffb7c69149ae98e0345704a5c2dfd8eae0e1b2"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Разрешаю запустить танец S28-A8",
+          "source": "cursor_host",
+          "at": "2026-11-22T10:19:00Z",
+          "owner_response_to_card_address": "t815s4432",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "intent_payload_sha256": "253c7b8f7f62bcdf11a13bddfd1bc91a14f5a7839be9b86c78bb1ec9f6202406"
+      },
+      "authorization": "Owner25Oct2026: story priorities retained, then63→49→50→51→all selected dances28 A1–A12. Old unsuccessful takes do not count done; preserve tasks/receipts and require fresh quality review. Wan B versions are alternatives, not extra selected dances. Skip true blocked dependencies without reserving a slot; no paid Topview.",
+      "owner_launch_authorized_at": "2026-10-25T09:29:18.695660Z",
+      "blocker": null,
+      "launch_readiness": "authorized_inputs_available",
+      "result_review_required": true,
+      "result_review_policy": "Inspect each new28 result as soon as available, before further28 dispatch in that cycle. Record energy/amplitude, identity, anatomy/feet, contact/support, chronology, usable time ranges and honest viewing scope. Critical defects block only dependent shots; do not repeat automatically. A pending independent28 result does not reserve a slot or reinstate an owner-review gate for49-51.",
+      "editorial_completion": false,
+      "previous_prompt_sha256": [
+        "1e2860fac56f47b8c5ba0d44ff57785862de7f335316659a79cc93ff2f704e20",
+        "f90af37b3c76e644cbcb229e22cee44e3dae2d66117569ea3b34f2a35eb6115f",
+        "b708bd6ae0a798baa8bad71df2983edb5ead5d62f5a60837f3f0b6a203c5571e"
+      ],
+      "revision_note_20261025": "Owner explicitly requested prompt/instruction edits after dance audit. Freer performance; identity, critical gags/contact and continuity preserved. Existing authorization/order/dependencies unchanged; this revision has not been submitted.",
+      "revision_note_20261027": "Owner27Oct «Вносить сейчас»: shared Claude+ChatGPT dance variant (2–3 signature moves, ~120 BPM energy cue, A2 two cheek passes, small hops only without supports/contact/cats). Authorization, order, inputs and dependencies unchanged; this revision has not been submitted.",
+      "owner_music_consent": true,
+      "owner_music_consent_record": {
+        "id": "owner-20261113-t601u",
+        "at_local": "2026-11-13T14:40 Europe/Moscow",
+        "also": [
+          "t576u",
+          "t578u"
+        ],
+        "quote": "Порядок очереди запуска: 1) S48-P4-R2; 2) совет джедаев на балконе S89A–S89E и голограммы S89F–S89G; 3) оставшиеся танцы сцены 28; 4) остальные разговорные S89H–S89J. Это согласие запускать танцы 28 в этом месте очереди.",
+        "scope": "remaining scene 28 dances listed in owner_policy_20261113_t601u only",
+        "not_consent_for_other_music": true
+      },
+      "submitted_at": "2026-11-22T10:37:37Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/S28-A8-20261023-20261122T103737Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
+    },
+    {
+      "id": "S28-A9-20261023",
+      "scene_id": 28,
+      "prompt_id": "A9",
+      "canonical_block_label": "28 A9",
+      "canonical_prompt_sha256": "a972b5e38551a4be3b71888b0959f1b2398b583aaeea91474071d0b5150a942d",
+      "normalized_prompt_sha256": "c290f6358ebc5ee9459aebc03e6db2f1b71bb29c8a82b0de8c40bd2a28913a01",
+      "priority": 0.315,
+      "state": "submitted",
+      "model": "Seedance 2.0",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-28/H28B-disco.png",
+          "sha256": "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+          "role": "location",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/full/serega.jpg",
+          "sha256": "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/full/yulya.jpg",
+          "sha256": "c1f4cbda2c7733131f5309e1397938c951e8b957274bf3da83fc66efd277694a",
+          "role": "identity",
+          "required": true,
+          "input_status": "available"
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-28/S28-shoulder.png",
+          "sha256": "f7f61144684f0fe3831a6a3f82d8a87a4dff41e69b162a6af569884f5dd5a912",
+          "role": "pose_composition_helper",
+          "required": true,
+          "input_status": "available"
+        }
+      ],
+      "task_id": "17c2f95f1f9349dabfe9a2e75fd9a18c",
+      "claim": {
+        "claim_id": "4fc5bbb0-dc0e-4f9a-8726-859baac44a35",
+        "execution_instance_id": "4a3c5e20-ac8a-4ffd-b3f5-de8175cf65a2",
+        "route_generation": 7,
+        "source_sha": "e89b4a1d91a6fa1bd311993e9ff51853d27e4076",
+        "claimed_at": "2026-11-22T12:57:42Z",
+        "lease_holder": "grok:4a3c5e20-ac8a-4ffd-b3f5-de8175cf65a2",
+        "lease_acquired_at": "2026-11-22T12:55:58Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "paid_credit_mode_selected": false,
+          "paid_18_credit_mode_selected": false,
+          "numeric_zero_displayed": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "16:9",
+          "model": "Seedance 2.0",
+          "model_id": "seedance-2.0-style",
+          "duration_seconds": 15,
+          "mode": "omni_reference",
+          "prompt_sha256": "a972b5e38551a4be3b71888b0959f1b2398b583aaeea91474071d0b5150a942d",
+          "canonical_prompt_sha256": "a972b5e38551a4be3b71888b0959f1b2398b583aaeea91474071d0b5150a942d",
+          "reference_sha256": [
+            "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+            "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+            "c1f4cbda2c7733131f5309e1397938c951e8b957274bf3da83fc66efd277694a",
+            "f7f61144684f0fe3831a6a3f82d8a87a4dff41e69b162a6af569884f5dd5a912"
+          ],
+          "ui_unlimited_label": "Безлимитный режим — бесплатно",
+          "ui_prompt_exact": true,
+          "ui_create_button_text": "Создать",
+          "form_evidence": {
+            "checked_at_msk": "2026-11-22T15:55:38+03:00",
+            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
+            "mode": "Омни-референс / Seedance 2.0, 16:9, 15s, HD 720p, Количество 1",
+            "payment": "Выбран 'Безлимитный режим — бесплатно' (радио отмечено, статус 'Загружено' — большая очередь); 'Кредитный режим' (Приоритетная скорость · 15 кредитов) не выбран; кнопка 'Создать' без цены в кредитах; баланс 11.05/600 кредитов",
+            "refs_order": [
+              "Image1-H28B-disco.png",
+              "Image2-serega.jpg",
+              "Image3-yulya.jpg",
+              "Image4-S28-shoulder.png"
+            ],
+            "prompt_dom_check": "4 mentionChip: @Image1..@Image4, data-url совпадает с blob-миниатюрами референсов 1..4 по порядку; счётчик 5853 / 10000 = 5853 символов prompt.txt; cmp form-readback.txt prompt.txt: идентичны (5855 байт)"
+          },
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          }
+        },
+        "coordination_version": 2,
+        "submission_intent_id": "01a91d88-afec-44b8-af6c-2aa62cf21e3d",
+        "submission_intent_at": "2026-11-22T12:59:25Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "9ec993e3-a995-46c8-a3ec-5158de48c06a",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "owner_response_kind": "answered_card",
+          "owner_response_to_card_address": "t819s4466",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "provider_run_key": "108d9f21f997fe8ecb1707568a47126891f24f1bf96c599a7983d899ceb6c80d",
+        "owner_event_keys": [
+          "204399893302c20c99cbab18f8fdc6b04aadf9ed99b74669d52d6591a1336f4b"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Да, запускай S28-A9",
+          "source": "cursor_host",
+          "at": "2026-11-22T12:49:00Z",
+          "owner_response_to_card_address": "t819s4466",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "intent_payload_sha256": "8af2ded7afd0834f3e06b987a9710cef8f76dca032ef55c339d995ed4a946c25"
+      },
+      "authorization": "Owner25Oct2026: story priorities retained, then63→49→50→51→all selected dances28 A1–A12. Old unsuccessful takes do not count done; preserve tasks/receipts and require fresh quality review. Wan B versions are alternatives, not extra selected dances. Skip true blocked dependencies without reserving a slot; no paid Topview.",
+      "owner_launch_authorized_at": "2026-10-25T09:29:18.695660Z",
+      "blocker": null,
+      "launch_readiness": "authorized_inputs_available",
+      "result_review_required": true,
+      "result_review_policy": "Inspect each new28 result as soon as available, before further28 dispatch in that cycle. Record energy/amplitude, identity, anatomy/feet, contact/support, chronology, usable time ranges and honest viewing scope. Critical defects block only dependent shots; do not repeat automatically. A pending independent28 result does not reserve a slot or reinstate an owner-review gate for49-51.",
+      "editorial_completion": false,
+      "previous_prompt_sha256": [
+        "43b12c821fd71780e03bf8b5b6953ce075a58e7bb362729e7376888f61902b07",
+        "a1a3c7517af29fcf7f230e448e1035c35a9540c5c2c060f79e69e5fcda9041e7",
+        "35539c88876c515eb9164b28a53e45d04500ec5ed06514da0802cb5d624e760f"
+      ],
+      "revision_note_20261025": "Owner explicitly requested prompt/instruction edits after dance audit. Freer performance; identity, critical gags/contact and continuity preserved. Existing authorization/order/dependencies unchanged; this revision has not been submitted.",
+      "revision_note_20261027": "Owner27Oct «Вносить сейчас»: shared Claude+ChatGPT dance variant (2–3 signature moves, ~120 BPM energy cue, A2 two cheek passes, small hops only without supports/contact/cats). Authorization, order, inputs and dependencies unchanged; this revision has not been submitted.",
+      "owner_music_consent": true,
+      "owner_music_consent_record": {
+        "id": "owner-20261113-t601u",
+        "at_local": "2026-11-13T14:40 Europe/Moscow",
+        "also": [
+          "t576u",
+          "t578u"
+        ],
+        "quote": "Порядок очереди запуска: 1) S48-P4-R2; 2) совет джедаев на балконе S89A–S89E и голограммы S89F–S89G; 3) оставшиеся танцы сцены 28; 4) остальные разговорные S89H–S89J. Это согласие запускать танцы 28 в этом месте очереди.",
+        "scope": "remaining scene 28 dances listed in owner_policy_20261113_t601u only",
+        "not_consent_for_other_music": true
+      },
+      "submitted_at": "2026-11-22T12:59:58Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/S28-A9-20261023-20261122T125958Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
+    },
+    {
       "id": "S28-A4-20261023",
       "scene_id": 28,
       "prompt_id": "A4",
