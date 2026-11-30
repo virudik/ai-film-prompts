@@ -6,7 +6,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**46 сцен к генерации/доработке · 265 полных текстов промта**
+**46 сцен к генерации/доработке · 292 полных текстов промта**
 
 - **🛠️ 11** рабочих направлений в блоке **«Сцены в работе»**: W5–W15. Из них W14–W15 — «обдумать», а не отдельные сцены для автоматической генерации.
 - **⏳ 25** сцен сейчас в медленной генерации: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89** — **1 активная Topview-задача / 1 занятый слот из 6**. Редакционная приёмка будущих результатов отдельно. Новые генерации автоматически не запускать.
@@ -17,7 +17,7 @@
 
 **Статусы V3.5 для обсуждения правок:** `NEEDS_FIX` означает, что сцену/промт нужно отдельно обсудить и решить, требуется ли изменение; это не разрешение автоматически переписывать промт или запускать новый рендер. `NEEDS_RERENDER` означает, что предыдущий результат уже признан кандидатом на повторную генерацию, но для slow-сцен повторный запуск всё равно запрещён до результата/ошибки или отдельного решения пользователя.
 
-**Синхронизация контекста:** **29.11.2026**. Точное техническое время зеркала хранится в `project-status.json` и здесь не дублируется. Фактическая карта — `film-analysis.md`, статусы и зависимости — `film-backlog.md`. Новые решения пользователя имеют приоритет над старым Notion. В active master остаются **46 актуальных сцен и 265 полных текстов промта**. Сцены **1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 34, 35, 37, 38, 39, 40, 43, 44, 45, 46, 47, 53, 54 и 55** удалены из active master; их Scene ID зарезервированы и не переиспользуются. Scenes 10, 11, 17, 19, 22, 23, 29 помечены владельцем «🎞 В фильме» 10.10.2026; подтверждение хранится в review-ledger.json, а не означает новую генерацию. По явному решению пользователя Scene 3 и 4 признаны неудачными и больше не дорабатываются, а Scene 5 принята как выбранный монтажный вариант и пойдёт в фильм, поэтому её prompt также больше не нужен в active master. Canonical slow-list сейчас: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89**. Полная live Topview сверка 10.10.2026 (ручная сверка Claude, пока «AI Film — единый монитор» не публикует): 11 boards, 554 video tasks, **1/6 active task slots**, свободно 5. Активна одна Wan 3.0 задача со статусом `init`: Scene 16 — `36e8320e34da4f1b97c35e1e765e3e63`. Scene 20 — `2c28a4161c8f459d8bf0c0460ac21ec5` технически завершена 10.10.2026 17:08:14 UTC (`success`). Технически завершены со статусом `success`: Scene 30 — `e369529cc93d465ba14127e4712f7bbd` (09.10.2026 13:57:32 UTC); Scene 31 — `32a4df3b18714cde9c55f0281cc2dd41` (09.10.2026 21:25:14 UTC); Scene 32 — `9746bfed635c451e97095c35b4e3b2bf` (10.10.2026 07:21:04 UTC); ранее Scene 33 — `e95f1bab9ab24f528b55fa58495d7adb` и Scene 34 — `3fb3d9ee26474b62982ae8ef062afc32`. Результаты требуют отдельной редакционной проверки и не считаются одобренными. Это попытки уже существующих сцен; production/approval state не менялся. Scene 28 здесь не запускалась. Никакие старые промты Notion сюда автоматически не добавлены. Непрерывный аудиовизуальный контроль не выполнялся.
+**Синхронизация контекста:** **29.11.2026**. Точное техническое время зеркала хранится в `project-status.json` и здесь не дублируется. Фактическая карта — `film-analysis.md`, статусы и зависимости — `film-backlog.md`. Новые решения пользователя имеют приоритет над старым Notion. В active master остаются **46 актуальных сцен и 292 полных текстов промта**. Сцены **1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 34, 35, 37, 38, 39, 40, 43, 44, 45, 46, 47, 53, 54 и 55** удалены из active master; их Scene ID зарезервированы и не переиспользуются. Scenes 10, 11, 17, 19, 22, 23, 29 помечены владельцем «🎞 В фильме» 10.10.2026; подтверждение хранится в review-ledger.json, а не означает новую генерацию. По явному решению пользователя Scene 3 и 4 признаны неудачными и больше не дорабатываются, а Scene 5 принята как выбранный монтажный вариант и пойдёт в фильм, поэтому её prompt также больше не нужен в active master. Canonical slow-list сейчас: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89**. Полная live Topview сверка 10.10.2026 (ручная сверка Claude, пока «AI Film — единый монитор» не публикует): 11 boards, 554 video tasks, **1/6 active task slots**, свободно 5. Активна одна Wan 3.0 задача со статусом `init`: Scene 16 — `36e8320e34da4f1b97c35e1e765e3e63`. Scene 20 — `2c28a4161c8f459d8bf0c0460ac21ec5` технически завершена 10.10.2026 17:08:14 UTC (`success`). Технически завершены со статусом `success`: Scene 30 — `e369529cc93d465ba14127e4712f7bbd` (09.10.2026 13:57:32 UTC); Scene 31 — `32a4df3b18714cde9c55f0281cc2dd41` (09.10.2026 21:25:14 UTC); Scene 32 — `9746bfed635c451e97095c35b4e3b2bf` (10.10.2026 07:21:04 UTC); ранее Scene 33 — `e95f1bab9ab24f528b55fa58495d7adb` и Scene 34 — `3fb3d9ee26474b62982ae8ef062afc32`. Результаты требуют отдельной редакционной проверки и не считаются одобренными. Это попытки уже существующих сцен; production/approval state не менялся. Scene 28 здесь не запускалась. Никакие старые промты Notion сюда автоматически не добавлены. Непрерывный аудиовизуальный контроль не выполнялся.
 
 **Новые промты 09.10.2026:** Scene 20 расширена вставками 12–13, добавлены Scenes 29–34 с полными production-промтами и имеющимися референсами: кантина (часть 3), три разрушительных боя, исследование руин и вход в храм. Это новые тексты для запуска, а не уже выполненные/одобренные Topview-результаты. Танцы Scene 28 и их неподтверждённые вспомогательные фото не менялись.
 
@@ -11343,10 +11343,9 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 ---
 
-
 <a id="scene-74-v3"></a>
 
-## Сцена 74 · Версия 3 заставок (30.11.2026)
+### Сцена 74 · Версия 3 заставок (30.11.2026)
 
 По отзыву владельца (t1034u): в сдержанной версии 2 «вообще ничего не происходит», «так не рычит, нет движений». Дополнение t1035u: первые версии казались длиннее. Версия 3 сохраняет торжественную подачу настоящей студийной заставки, но в каждом ролике есть явное действие, движение камеры (облёт, наезд, кран), работают свет, частицы, ткань, вода/леска. Структура: начало → кульминация → финальная поза логотипа. Два клипа GenerateVideo по 15 с, стык по последнему кадру первой части, склейка без видимого шва, итог **30.083 с** — не короче исходных P1+P2 (каждый исходный был 15.041667 с). Лицо и возраст — с `references/full/vitalik.jpg`. 16:9, без титров и логотипов реальных студий. Файлы: `Нейровидео/Пародии/Заставки кинокомпаний/.Грок/2026-11-30`, папка [на Яндекс Диске](https://yadi.sk/d/2YMrugXfu8UktA).
 
@@ -11562,7 +11561,6 @@ Continue from this exact first frame. Beams at their climax, a slight orbit, fin
 
 <a id="scene-75"></a>
 
-
 <a id="scene-74-calm"></a>
 
 ### Сдержанные версии заставок · сцена 74 (29.11.2026)
@@ -11588,7 +11586,6 @@ Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic 
 Start from the given still. Slow ceremonial camera push-in toward the gold laurel ring. Vitalik almost motionless, barely breathing, calm regal gaze, mouth closed. A highlight travels along the gold ring. Black curtains stir only slightly. No roar, no squeak, no grimace, no wide-open mouth. Optional ending: a barely audible calm whisper «Виталик представляет» with a small mouth movement, or only a slight solemn nod and silence.
 ```
 
-
 ### 74B · сдержанная версия · Факел в тоге
 
 **Кадр:** `references/scenes/scene-74/S74B-calm-torch-toga.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
@@ -11605,7 +11602,6 @@ Start from the given still. Slow ceremonial camera push-in toward the gold laure
 Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
 Start from the given still. Vitalik stands like a statue on the pedestal, toga fully and modestly draped, never slipping. The torch flame burns steadily. Sunset clouds drift slowly, camera rises slightly. No comedy, no tired arm, no line «факел тяжёлый», mouth stays closed.
 ```
-
 
 ### 74C · сдержанная версия · Гора хлама
 
@@ -11624,7 +11620,6 @@ Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic 
 Start from the given still. Camera slowly flies up to the summit as in a classic mountain studio bumper — the summit is a pile of junk. Vitalik holds the monumental pose, face calm and proud, mouth closed. The cloak stirs slightly in the wind, gold stars glow softly. No panic, no wide smile, no shout.
 ```
 
-
 ### 74D · сдержанная версия · Глобус на пальце
 
 **Кадр:** `references/scenes/scene-74/S74D-calm-globe.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
@@ -11641,7 +11636,6 @@ Start from the given still. Camera slowly flies up to the summit as in a classic
 Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
 Start from the given still. Camera slowly approaches or slightly orbits the gold ring. The globe rotates evenly and majestically on the fingertip as a solid intact sphere; it does not fall, wobble, melt, stretch, or deform at the finger. Light beams glide over the columns. Face stays restrained, mouth closed. No catching the globe, no line «Глобально». End on the same intact spherical globe on the finger.
 ```
-
 
 ### 74E · сдержанная версия · Прожекторы на крыше гаража
 
@@ -11660,7 +11654,6 @@ Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic 
 Start from the given still. Both searchlight beams slowly and solemnly cut the night sky. Vitalik stands like a monument on the garage roof, both feet planted, mouth closed. Camera slowly pushes in. No neighbor appears, beams do not gag into windows, nobody shouts «Это кино!». Only the courtyard treated as a solemn studio bumper.
 ```
 
-
 ### 74F · сдержанная версия · Факел в шторе
 
 **Кадр:** `references/scenes/scene-74/S74F-calm-torch-curtain.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
@@ -11677,7 +11670,6 @@ Start from the given still. Both searchlight beams slowly and solemnly cut the n
 Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
 Start from the given still. Statue pose, the cream curtain stays in place over the chest and does not slip. The flame stays even. Slow cloud movement, camera rises slightly. No horror, no slipping curtain, no turning the torch into a flashlight gag. Homemade costume remains; the mood is ceremonial.
 ```
-
 
 ### 74G · сдержанная версия · Гора из картошки
 
@@ -11696,7 +11688,6 @@ Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic 
 Start from the given still. Slow camera flight up to the summit as in a mountain studio bumper — the summit is a mountain of potatoes. Vitalik holds the pose in the same black suit only; no extra fabric, cloak, or flowing cloth appears behind his back at any time, especially in the finale. Stars glow softly, wind barely stirs existing clothes. Face calm, mouth closed. No panic, no lines.
 ```
 
-
 ### 74H · сдержанная версия · Прожекторы у ящиков
 
 **Кадр:** `references/scenes/scene-74/S74H-calm-searchlights-crates.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
@@ -11714,7 +11705,6 @@ Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic 
 Start from the given still. Both lantern beams stand evenly and solemnly in the night sky, or travel very slowly. Vitalik is almost motionless, camera slowly pushes in. Lanterns do not go out, no horror, mouth nearly closed. The parody is only that the “searchlights” are handheld lanterns and the monument is a crate tower.
 ```
 
-
 <details><summary>Полные промпты сдержанных версий 74A–74H</summary>
 
 Тот же кадр и бренд, игра сдержанная. Кратко по роликам:
@@ -11729,7 +11719,6 @@ Start from the given still. Both lantern beams stand evenly and solemnly in the 
 - **74H.** Оба фонаря горят ровно, без ужаса и погасшего луча.
 
 </details>
-
 
 ## Сцена 75 — Лунная студия: Виталик рыбачит на месяце
 
@@ -11921,12 +11910,11 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 ---
 
-
 ---
 
 <a id="scene-75-v3"></a>
 
-## Сцена 75 · Версия 3 (30.11.2026)
+### Сцена 75 · Версия 3 (30.11.2026)
 
 ### 75 · версия 3 · Рыбалка на месяце
 
@@ -11956,7 +11944,6 @@ Continue from this exact first frame. The line tightens, a larger circle on the 
 
 <a id="scene-76"></a>
 
-
 <a id="scene-75-calm"></a>
 
 ### 75 · сдержанная версия · Рыбалка на месяце (29.11.2026)
@@ -11979,8 +11966,6 @@ Continue from this exact first frame. The line tightens, a larger circle on the 
 Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
 Start from the given still. Clouds drift, camera slowly approaches the glowing crescent over a calm night river, like a classic studio bumper. Vitalik quietly fishes, looking down at the water or the rod, not at the camera. Mouth stays closed; no smile, no grin, no shout «Клюёт!», no kissing the air over a fish, no overacting. The line may tremble slightly, a quiet ripple on the water. If a tiny fish appears, he looks at it calmly and gently releases it, or simply keeps fishing in silence. Finale: a calm classic silhouette on the crescent with the rod; face still unsmiling.
 ```
-
-
 
 ## Сцена 76 — Мем-театр: кандибобер, нормально, язь
 
