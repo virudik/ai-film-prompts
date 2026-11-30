@@ -310,6 +310,21 @@
       "result": "Исправлена причина нового предупреждения canon-health: файл work-resume-register.json занимал 105201 байт (лимит 100 КиБ), поскольку штатная чистка не переносит незавершённые работы. Все 19 активных работ, 10 completed, resume_focus, recovery и любые поля сохранены без изменений; только отступ JSON сокращён с 2 до 1 пробела, размер 98555 байт. Сравнение разобранных JSON с исходным Git blob дало полное семантическое совпадение. После исправления canon-health GitHub Actions run 43641246854 завершился success. Долговременные предупреждения по NEW-CHAT-HANDOFF и info не являются причиной нового сбоя.",
       "result_commit": "aeb5de1eba2d6ab5b511ca88790d331db3388fcc",
       "closed_at": "2026-11-14T21:09:50.569Z"
+    },
+    {
+      "id": "self-heal-run-failed-canon-health-202611161849",
+      "heal_key": "run-failed-canon-health",
+      "created_at": "2026-11-16T18:49:24Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/43925539517 Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "done",
+      "taken_by": "chatgpt:ordinary:d52a0ae1-d360-4473-9b80-a18da6d52090",
+      "taken_at": "2026-11-16T19:07:21.887Z",
+      "result": "Устранено предупреждение Canon health: work-resume-register.json уменьшен с 104167 до 96944 байт (лимит 100000). Две старые записи recovery_history и сохранённый снимок phase A/B перенесены дословно в archive/work-resume-register-archive.json; рабочие next_action/recovery и незавершённые задачи не изменены. Новый workflow 43936302258 завершился success, canon-health.json status=ok, warnings=0.",
+      "result_commit": "48f13e0ec6d023a89740525b3a9b60811fd049a4",
+      "closed_at": "2026-11-16T19:10:41.600Z"
     }
   ]
 }
