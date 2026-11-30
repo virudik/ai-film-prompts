@@ -171,7 +171,8 @@
       "result:17c2f95f1f9349dabfe9a2e75fd9a18c",
       "result:79090d8a644f44068751a0d33cbfeb71",
       "result:66dc44271e6f4336ad801102ca860e68",
-      "result:45fb0ba125114ba48b48dd8a129f9015"
+      "result:45fb0ba125114ba48b48dd8a129f9015",
+      "publish_failed:ValueError: validator: declared_scene_count_matches_sections, scene_numbers_match_toc_and_sections, declared_prompt_coun"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -265,7 +266,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-11-30T11:20:26Z",
+      "checked_at": "2026-11-30T12:10:36Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -281,22 +282,19 @@
       "blocking": false
     }
   },
-  "health": "ok",
+  "health": "degraded",
   "last_scheduled_cycle": {
-    "started_at": "2026-11-30T11:20:31Z",
-    "completed_at": "2026-11-30T11:20:31Z",
-    "health": "ok",
+    "started_at": "2026-11-30T12:10:42Z",
+    "completed_at": "2026-11-30T12:10:42Z",
+    "health": "degraded",
     "phases_completed": [
-      "role_check",
-      "topview_scan_api",
-      "task_map_master_consistency",
-      "telemetry_publish",
-      "project_status_health_ok",
-      "checkpoint_last"
+      "topview_scan"
     ],
-    "phases_missing": [],
+    "phases_missing": [
+      "telemetry_publish"
+    ],
     "runner": "robot_scheduled_task",
-    "note": "GitHub robot: 1 из 6 слотов занято, новых 0, завершено 0."
+    "note": "publish failed: ValueError: validator: declared_scene_count_matches_sections, scene_numbers_match_toc_and_sections, declared_prompt_count_matches_fences, scene_numbers_are_unique_and_incre"
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -355,7 +353,7 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-11-30T11:20:31Z",
+  "last_completed_cycle_at": "2026-11-30T12:10:42Z",
   "last_successful_cycle_at": "2026-11-30T11:20:31Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
@@ -371,7 +369,7 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-11-30T11:20:31Z"
+    "robot": "2026-11-30T12:10:42Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
