@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-11-30T07:04:06.762Z",
+  "checked_at": "2026-11-30T12:09:32.391Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -23,8 +23,8 @@
       "drive_copy_sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
       "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
       "drive_copy_modified_at": "2026-11-26T12:37:03.995Z",
-      "github_blob": "25424d230dee9789e8051cf35840c53efd4c9430",
-      "mirror_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
+      "github_blob": "af8f58561f1ee609cc9e96f1af02e3953948472e",
+      "mirror_sha256": "7f4fc1ddfb574c5dafa223709a221184d04fc2f663ec5944792d0e7ae745a28c",
       "match": true,
       "drive_copy_match": false
     },
@@ -33,10 +33,10 @@
       "drive_copy_sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
       "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
       "drive_copy_modified_at": "2026-11-26T12:37:07.871Z",
-      "github_blob": "f0af77e6b027b2d8f76f2474cfc09ec797e25c75",
-      "mirror_sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
+      "github_blob": "3634acf077d9b35b8810aee031ea6411ba671c5f",
+      "mirror_sha256": "e43447f1a4d5771f716cbf1900fe10d718e5085ab8c165ef7b1c5263ce1c96b0",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     },
     "PROMPT-STYLE-GUIDE.md": {
       "drive_file_id": "14VzE8DwjKIquGJWENci6rYWj_1xEn34d",
@@ -53,8 +53,8 @@
       "drive_copy_sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
       "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
       "drive_copy_modified_at": "2026-11-26T12:37:12.224Z",
-      "github_blob": "6ef77f3ee5290b0681242dea9e89475f846d8a6d",
-      "mirror_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
+      "github_blob": "275d9d06dda7e181ba1551186cc24a870ebbbf1c",
+      "mirror_sha256": "612b68ba35c19d64b264761404d55be1469f1ab0a203f80e09c60b46b28a79c5",
       "match": true,
       "drive_copy_match": false
     },
@@ -63,20 +63,20 @@
       "drive_copy_sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
       "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
       "drive_copy_modified_at": "2026-11-26T12:37:15.633Z",
-      "github_blob": "a026441db20451f92545ac3200d4815081a3096c",
-      "mirror_sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
+      "github_blob": "f206866bff583ba23cca27f4e94ec05f899706b8",
+      "mirror_sha256": "cde3f7398d7a39500969fd7b385a6cc0999baa7a997e926f3ba4cb230995cacc",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     },
     "BACKUP-AI-RUNBOOK.md": {
       "drive_file_id": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
       "drive_copy_sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
       "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
       "drive_copy_modified_at": "2026-11-26T12:37:18.962Z",
-      "github_blob": "1d2d66be482d2a506070a427e77ac331b11019b8",
-      "mirror_sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
+      "github_blob": "3cc53747cfc8e7d14cc483b1b4bd4afbdee9359f",
+      "mirror_sha256": "e80345002c330e8abdc8618e17665a13ca4207e4fcea194e09e5bb30ce11467c",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     }
   },
   "rules": "SYNC-RUNBOOK.md",

@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-11-30T12:03:56+00:00",
-  "source_head": "7eafe4e3c09d24f3861b1a5de985a79005f68cd4",
-  "source_fingerprint": "bf12dfcced882552d9c059ea8d58054d25ba0958edc796dedf81270f450d1412",
+  "checked_at": "2026-11-30T12:09:32+00:00",
+  "source_head": "9c68f387dab6952947fd8182f8e7c6d2af30b2ee",
+  "source_fingerprint": "a7850b5c38e0d3428af8eadbc5a21578256dcdae2476b6a69ec2f5bca8200a38",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -57,7 +57,7 @@
     {
       "id": "INV-SLOTS",
       "rule": "Slot capacity 6; one active task = one slot; a terminal task frees its slot at once; canonical slow is cleared only by an explicit owner button (11.10.2026), never by a technical terminal.",
-      "owner_doc": "SYNC-RUNBOOK.md",
+      "owner_doc": "ops/TOPVIEW-CANONICAL-STATE.md",
       "anchor": "^### Точное ТЗ — Topview slow slots"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": "INV-NO-FAKE-TIME",
       "rule": "Never fake checked_at/queue/ETA; partial phases keep last confirmed timestamps.",
-      "owner_doc": "SYNC-RUNBOOK.md",
+      "owner_doc": "ops/TOPVIEW-CANONICAL-STATE.md",
       "anchor": "^### Background connector degradation"
     },
     {
@@ -142,13 +142,13 @@
   "sources": [
     {
       "file": "AI-PROJECT-GUIDE.md",
-      "sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
-      "bytes": 41079
+      "sha256": "e43447f1a4d5771f716cbf1900fe10d718e5085ab8c165ef7b1c5263ce1c96b0",
+      "bytes": 41073
     },
     {
       "file": "BACKUP-AI-RUNBOOK.md",
-      "sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
-      "bytes": 21708
+      "sha256": "e80345002c330e8abdc8618e17665a13ca4207e4fcea194e09e5bb30ce11467c",
+      "bytes": 21695
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
@@ -162,23 +162,23 @@
     },
     {
       "file": "README-AI-SYNC.md",
-      "sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
-      "bytes": 18027
+      "sha256": "cde3f7398d7a39500969fd7b385a6cc0999baa7a997e926f3ba4cb230995cacc",
+      "bytes": 18094
     },
     {
       "file": "SYNC-RUNBOOK.md",
-      "sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
-      "bytes": 127064
+      "sha256": "7f4fc1ddfb574c5dafa223709a221184d04fc2f663ec5944792d0e7ae745a28c",
+      "bytes": 98007
     },
     {
       "file": "USER-GUIDE.md",
-      "sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
-      "bytes": 84036
+      "sha256": "612b68ba35c19d64b264761404d55be1469f1ab0a203f80e09c60b46b28a79c5",
+      "bytes": 84064
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "8355faa0bb7e5292a4d65e058152993e30184a93b24fd9a13895a1c2f7be9bf1",
-      "bytes": 5137
+      "sha256": "ca3be89b196c2d3973274f4cb3599da2803ce8a6f3bff0e6322a8502a5fb0f33",
+      "bytes": 5140
     },
     {
       "file": "monitor-role.json",
@@ -257,8 +257,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "7720b006f424c5b7b142f730d08e27d4f42577c507931b0ad0781505fac2e60c",
-      "bytes": 32428
+      "sha256": "fbf87f56705ca809f2b30619b81d16ac60273df9de58cbacfdce2b445e176c23",
+      "bytes": 32503
     },
     {
       "file": "video-prompts.md",
@@ -266,5 +266,5 @@
       "bytes": 2049614
     }
   ],
-  "packet_bytes": 6993
+  "packet_bytes": 7023
 }

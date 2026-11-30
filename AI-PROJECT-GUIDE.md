@@ -17,9 +17,9 @@
 |---|---|
 | Authority, запись в канон, один писатель, проверка «готово» | `SYNC-RUNBOOK.md` (верх, §1–9, §14) |
 | Робот, мониторы, внешний запуск, архив MP4 | `SYNC-RUNBOOK.md` (верхние блоки, «Мониторы и расписание») |
-| Topview: slow, слоты, телеметрия, привязка задач | `SYNC-RUNBOOK.md` (§10, §18, «Canonical Topview state») |
+| Topview: slow, слоты, телеметрия, привязка задач | `SYNC-RUNBOOK.md` (§10, §18) и `ops/TOPVIEW-CANONICAL-STATE.md` |
 | Кнопки владельца и `owner_task` | `SYNC-RUNBOOK.md` «Кнопки владельца и задачи текстом»; для владельца — `USER-GUIDE.md` §20 |
-| Валидатор, сайт, комментарии | `SYNC-RUNBOOK.md` §6, §11, «Валидатор, health и Control Center» |
+| Валидатор, сайт, комментарии | `SYNC-RUNBOOK.md` §6, §11 и `ops/VALIDATOR-AND-CONTROL-CENTER.md` |
 | Референсы (reference-first, QC, запуск сцены) | `SYNC-RUNBOOK.md` «Scene Reference Pack automation» |
 | Как писать промты, выбор движка | `PROMPT-STYLE-GUIDE.md` |
 | Приём смены, master, поведение агента, персонажи, монтаж | этот файл |
@@ -88,7 +88,7 @@
 
 ## 8. Control Center — текущий baseline
 
-Сайт: `https://virudik.github.io/ai-film-prompts/` (GitHub Pages, только чтение). Базовый состав и site-only процедура — `SYNC-RUNBOOK.md` §6; контракты UI — «Валидатор, health и Control Center»; что видит владелец — `USER-GUIDE.md` §7. Постоянную функцию или архитектурное правило документировать по разделу 6.
+Сайт: `https://virudik.github.io/ai-film-prompts/` (GitHub Pages, только чтение). Базовый состав и site-only процедура — `SYNC-RUNBOOK.md` §6; контракты UI — `ops/VALIDATOR-AND-CONTROL-CENTER.md`; что видит владелец — `USER-GUIDE.md` §7. Постоянную функцию или архитектурное правило документировать по разделу 6.
 
 ## 9. Comments security
 
@@ -96,7 +96,7 @@
 
 ## 10. Slow / Topview
 
-Canonical slow, слоты (ёмкость 6), телеметрия, publish gate и запреты писателя телеметрии — `SYNC-RUNBOOK.md` (верхние блоки, §10, «Canonical Topview state»). Коротко: технический `success` ≠ approval; slow снимает только кнопка владельца; ничего не одобрять, не удалять, не перезапускать и не создавать Scene ID без указания владельца.
+Canonical slow, слоты (ёмкость 6), телеметрия, publish gate и запреты писателя телеметрии — `SYNC-RUNBOOK.md` (верхние блоки, §10) и `ops/TOPVIEW-CANONICAL-STATE.md`. Коротко: технический `success` ≠ approval; slow снимает только кнопка владельца; ничего не одобрять, не удалять, не перезапускать и не создавать Scene ID без указания владельца.
 
 ## 11. Runtime state и исторические снимки
 

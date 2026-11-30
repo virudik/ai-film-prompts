@@ -22,7 +22,7 @@ class ContinueRecoveryTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
-        for p in list(brief.DOCS) + [brief.MASTER[0], "ops/CONTINUE-PROTOCOL.md"]:
+        for p in list(brief.DOCS) + [brief.MASTER[0], "ops/CONTINUE-PROTOCOL.md"] + list(brief.EXTRA_INVARIANT_DOCS):
             self.put(p, (REPO / p).read_bytes())
         self.js("instruction-sync-status.json", {"health": "ok", "source_of_truth": "github",
             "files": {p: {"mirror_sha256": state.digest((self.root / p).read_bytes())} for p in brief.DOCS}})
