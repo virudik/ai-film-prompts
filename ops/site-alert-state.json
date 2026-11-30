@@ -1,9 +1,6 @@
 {
   "schema_version": 1,
   "signature": [
-    "banner:monitor-degraded|publish failed: ValueError: validator: declared_scene_count_matches_sections, scene_numbers_match_toc_and_sections, declared_prompt_count_matches_fences, scene_numbers_are_unique_a",
-    "banner:sync-error|error",
-    "banner:topview-stale|older-than-2h",
     "canon:queue-scene-gone:ops/topview-launch-queue.json|В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 1. Их элементы очереди закрыть.",
     "canon:resume-selected-stale:shadow/resume-packet.json|shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (14).",
     "canon:status-health:project-status.json|project-status.json: health = error."
@@ -11,7 +8,7 @@
   "sequence": 0,
   "relay": {
     "status": "sent",
-    "detail": "message_id=253209711221444608",
-    "at": "2026-11-30T17:24:55Z"
+    "detail": "message_id=253269284043214848",
+    "at": "2026-11-30T21:21:39Z"
   }
 }
