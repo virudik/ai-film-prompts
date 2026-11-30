@@ -1,5 +1,6 @@
 import hashlib,json,re,sys,unittest
 from pathlib import Path
+from tests.heavy_originals import assert_original, sha256_file
 def scene_section(master, scene_id):
  # Bound a scene by the next actual scene anchor, not end-of-file or ID+1.
  anchors=list(re.finditer(r'^<a id="scene-(\d+)"></a>[ \t]*$',master,re.M))
@@ -38,7 +39,10 @@ class HonorBindings(unittest.TestCase):
  def test_six_originals_and_previews_exact(self):
   r=json.loads((P/'reports/honor-reference-integration.json').read_text());self.assertEqual(len(r['assets']),6)
   for a in r['assets']:
-   for key,hkey in [('path','sha256'),('preview','preview_sha256')]:self.assertEqual(hashlib.sha256((R/a[key]).read_bytes()).hexdigest(),a[hkey])
+   for key,hkey in [('path','sha256'),('preview','preview_sha256')]:
+    path=R/a[key]
+    if key=='path':assert_original(self,path,a[hkey])
+    else:self.assertEqual(sha256_file(path),a[hkey])
  def test_illustrations_never_official(self):
   for sid in [4,5]:
    m=json.loads((P/f'references/scenes/scene-{sid}/manifest.json').read_text())

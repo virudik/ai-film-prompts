@@ -38,7 +38,8 @@
 - **Supabase** (проект `ai-film-comments`, ref `vzohfatqzyioydtgjiyd`, организация `Vint`) — backend комментариев (`submit-comment`) и решений владельца (`owner_decisions`, Edge Function `owner-decision`, исходник `ops/supabase/owner-decision/`) и внешний запуск workflow (pg_cron + pg_net → `workflow_dispatch`, `ops/ROBOT-TRIGGER.md`). Применяют решения только робот / монитор / агент по канону; Supabase не получает прав на master, Scene ID, slow-lock, approval или запуск генераций.
 - **GitHub Actions (роботы)** — детерминированные исполнители: телеметрия Topview, кнопки владельца, статус, копия канона на Drive. Копии роликов на Google Drive выключены.
 - **Ролики всех проектов** — Яндекс Диск, не Google Drive; когда раскладывать — `ops/TOPVIEW-VIDEO-ARCHIVE.md`. Старый индекс Drive не удалять.
-- **Референсы** — принятые кадры сцены в `references/scenes/scene-N/` в `main` с manifest (сайт показывает миниатюры `references/thumbs/`); `scene-reference-plan.json` / `.md` — аудит недостающих кадров; рабочие копии пакетов — Drive «Scene Reference Packs» и Library (`BACKUP-AI-RUNBOOK.md`). Референсы не заменяют текст промта и сами не меняют состав сцен.
+- **Тяжёлые медиа (≥1 МБ, 30.11.2026):** оригинал на `ya-api:GitHub/<Проект>/<путь в репозитории>`; в `main` остаётся превью ~200 КБ под тем же путём; клик на сайте открывает оригинал на Яндексе. `video-prompts.md` и большие HTML в репозитории не заменяются. Историю git не переписывать, на Яндексе не удалять. Индекс — `ops/github-heavy-files.json`, правила — `ops/GITHUB-HEAVY-FILES.md`.
+- **Референсы** — принятые кадры сцены в `references/scenes/scene-N/` в `main` с manifest (сайт показывает миниатюры `references/thumbs/`; если оригинал ≥1 МБ, он на Яндексе, клик открывает его оттуда); `scene-reference-plan.json` / `.md` — аудит недостающих кадров; рабочие копии пакетов — Drive «Scene Reference Packs» и Library (`BACKUP-AI-RUNBOOK.md`). Референсы не заменяют текст промта и сами не меняют состав сцен.
 - **Очередь и задачи** — `ops/topview-launch-queue.json` (очередь бесплатных запусков), `ops/owner-tasks.json` (входящие задачи владельца), `ops/canon-lock.json` (кто сейчас правит канон), `work-resume-register.json` (точка продолжения работы).
 
 ## Компоненты и workflow
@@ -73,7 +74,7 @@ Workflow (`.github/workflows/`):
 
 ## Где остальные правила
 
-Master и Scene ID — `AI-PROJECT-GUIDE.md` §3; промты — `PROMPT-STYLE-GUIDE.md`; запись, проверка «готово», материальные изменения, известные сбои — `SYNC-RUNBOOK.md` §1–9, §13–14; сайт, комментарии, служебные файлы, ревизия и свежесть — `SYNC-RUNBOOK.md` §6, §11, §19 и [`ops/VALIDATOR-AND-CONTROL-CENTER.md`](ops/VALIDATOR-AND-CONTROL-CENTER.md); персонажи, монтаж и доклад о готовности — `AI-PROJECT-GUIDE.md` §15–17; референсы — `SYNC-RUNBOOK.md` «Scene Reference Pack automation»; резервные копии и восстановление — `BACKUP-AI-RUNBOOK.md`.
+Master и Scene ID — `AI-PROJECT-GUIDE.md` §3; промты — `PROMPT-STYLE-GUIDE.md`; запись, проверка «готово», материальные изменения, известные сбои — `SYNC-RUNBOOK.md` §1–9, §13–14; сайт, комментарии, служебные файлы, ревизия и свежесть — `SYNC-RUNBOOK.md` §6, §11, §19 и [`ops/VALIDATOR-AND-CONTROL-CENTER.md`](ops/VALIDATOR-AND-CONTROL-CENTER.md); персонажи, монтаж и доклад о готовности — `AI-PROJECT-GUIDE.md` §15–17; референсы — `SYNC-RUNBOOK.md` «Scene Reference Pack automation»; тяжёлые медиа и размер инструкций — `ops/GITHUB-HEAVY-FILES.md`, `ops/HANDOFF-CLEANUP.md` п. 13; pages-lag — `ops/SELF-HEAL.md`; резервные копии и восстановление — `BACKUP-AI-RUNBOOK.md`.
 
 ## Claude Code bootstrap adapter
 

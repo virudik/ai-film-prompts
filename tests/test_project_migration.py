@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 import sys
 sys.path.insert(0, str(ROOT / "scripts"))
 import projects as prj  # noqa: E402
+from tests.heavy_originals import is_yandex_preview, PNG_MAGIC, PREVIEW_SOFT
 
 
 class MigrationTests(unittest.TestCase):
@@ -97,8 +98,11 @@ class MigrationTests(unittest.TestCase):
             live = [p for p in pngs if not p.name.endswith("-old.png")]
             self.assertEqual(len(live), {26: 4, 27: 2, 28: 4, 29: 2, 30: 2}[n], n)
             for png in pngs:
+                if is_yandex_preview(png):
+                    self.assertLessEqual(png.stat().st_size, PREVIEW_SOFT, png.name)
+                    continue
                 head = png.read_bytes()[:24]
-                self.assertEqual(head[:8], b"\x89PNG\r\n\x1a\n", png.name)
+                self.assertEqual(head[:8], PNG_MAGIC, png.name)
                 self.assertEqual(struct.unpack(">II", head[16:24]), (1672, 941), png.name)
         tail = master[master.find('<a id="scene-26">'):]
         self.assertIn("Aspect ratio: 16:9", tail)

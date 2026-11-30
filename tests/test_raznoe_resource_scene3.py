@@ -6,6 +6,7 @@ import re
 import struct
 import unittest
 from pathlib import Path
+from tests.heavy_originals import assert_original, original_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENE = ROOT / "projects/raznoe/references/scenes/scene-3"
@@ -27,12 +28,15 @@ METAL = "a2b77312b07d7afca0dfd47752423624c8c1afc9424d2320fac21dcc18b3e977"
 
 
 def sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return original_sha256(path)
 
 
 def png_size(path: Path):
+    from tests.heavy_originals import is_yandex_preview, PNG_MAGIC
+    if is_yandex_preview(path):
+        return None
     head = path.read_bytes()[:24]
-    if head[:8] != b"\x89PNG\r\n\x1a\n":
+    if head[:8] != PNG_MAGIC:
         raise AssertionError(path.name)
     return struct.unpack(">II", head[16:24])
 
@@ -53,10 +57,14 @@ class RaznoeResourceScene3(unittest.TestCase):
             self.assertEqual(sha256(SCENE / name), digest, name)
         finale = SCENE / "10-45737.png"
         self.assertEqual(sha256(finale), POLYMER)
-        self.assertEqual(png_size(finale), (1280, 720))
+        size = png_size(finale)
+        if size is not None:
+            self.assertEqual(size, (1280, 720))
         old = ROOT / "projects/raznoe/archive/scene-3/45737-old.png"
         self.assertEqual(sha256(old), METAL)
-        self.assertEqual(png_size(old), (1672, 941))
+        size = png_size(old)
+        if size is not None:
+            self.assertEqual(size, (1672, 941))
         self.assertFalse((SCENE / "45737-old.png").exists())
         self.assertFalse(list(SCENE.rglob("*45737-old*")))
         brief = SCENE / "source/source-prompt.txt"

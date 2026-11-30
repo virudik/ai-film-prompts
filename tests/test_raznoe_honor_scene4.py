@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import topview_prompt_match as pm  # noqa: E402
+from tests.heavy_originals import assert_original
 
 SCENE = ROOT / "projects/raznoe/references/scenes/scene-4"
 EXPECT = {
@@ -22,10 +23,7 @@ EXPECT = {
 class HonorScene4(unittest.TestCase):
     def test_mood_frames_and_package(self):
         for name, digest in EXPECT.items():
-            path = SCENE / name
-            data = path.read_bytes()
-            self.assertEqual(hashlib.sha256(data).hexdigest(), digest)
-            self.assertEqual(struct.unpack(">II", data[16:24]), (1280, 720))
+            assert_original(self, SCENE / name, digest, png_size=(1280, 720))
         master = (ROOT / "projects/raznoe/video-prompts.md").read_text(encoding="utf-8")
         self.assertIn('id="scene-3"', master)
         self.assertNotIn("</pr<a", master)
