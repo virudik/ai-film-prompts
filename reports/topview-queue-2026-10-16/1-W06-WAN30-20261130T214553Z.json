@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "item_id": "1-W06-WAN30",
+  "outcome": "submitted",
+  "task_id": "f28f3a77132d40349ba7f977c91ffa86",
+  "submitted_at": "2026-11-30T21:45:53Z",
+  "create_clicked_at_approx": "2026-11-30T21:45:47Z",
+  "checked_at": "2026-11-30T21:47:24Z",
+  "create_click_count": 1,
+  "credits_spent": 0,
+  "credit_balance_before_after": [
+    11.05,
+    11.05
+  ],
+  "creditsCost": 0,
+  "useUnlimitMode": true,
+  "numeric_zero_displayed": false,
+  "ui_unlimited_label": "Безлимитный режим",
+  "credits_cost_evidence": "selected_free_unlimited_current_form",
+  "owner_free_label_rule": "owner t718s3708 19.11 03:30 MSK; ops/TOPVIEW-FREE-LAUNCH.md",
+  "browser": "parent-coordinated Grok computerUse helper; UI screenshot kept privately",
+  "board_id": "e4156a8c422a4904b88b7bce6018b796",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "topview_status_at_check": "init",
+  "canonical_prompt_sha256": "6b6a0ce063ea01aab3e952d1b14a3d1e1f3330c6818da0ac412db7c4b10d3f9a",
+  "normalized_prompt_sha256": null,
+  "submitted_prompt_sha256_raw": "b934b018e822102a201fcf1bb3683d31b08d17f57050e576920ed5e3cbf7d79a",
+  "full_prompt_match": true,
+  "prompt_match_method": "provider positivePrompt with <<<ImageN>>> chips mapped to @ImageN equals canonical block ignoring whitespace",
+  "submitted_prompt_verbatim": "Stakhiy, scene 1, Wan 3.0 part 1-W06 (1-G10, 1-G11). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 30 s; join segments by one clear straight cut; after the last segment a calm hold.\n\nSTYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.\n\nRULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.\n\n[0–15 s · 06c · Ночной разговор 2] REFERENCES: Same night bedroom <<<Image1>>> , same clothes and positions. Arkady <<<Image2>>>  <<<Image3>>> , Nadezhda <<<Image4>>>  <<<Image5>>> , Stakhiy asleep <<<Image6>>> .\nACTION: Calm two-shot or Nadezhda's listening face; soft side light. Only Arkady's mouth moves on his lines; Nadezhda's reaction and hands in the pause.\nSPEECH: Arkady at about 1 s: «Да так… Просто иногда забываем, как быстро всё может измениться.» A short pause. Then Arkady again: «Я уже давно кашляю. И мне всё хуже. Кажется, опять температура.»\nNOTES: End just before her answer. No new people, no symptoms in close-up, no diagnosis, no music.\n\n[15–30 s · 06d · «Не откладывай»] REFERENCES: Same night bedroom <<<Image1>>> . Arkady <<<Image2>>>  <<<Image3>>> , Nadezhda <<<Image4>>>  <<<Image5>>> , Stakhiy about two asleep in the cot <<<Image6>>> .\nACTION: Nadezhda looks at Arkady and speaks firmly but gently; he nods slightly. Then the camera slowly racks focus to the sleeping child in the cot and holds on him.\nSPEECH: At about 1 s Nadezhda: «Аркаш, завтра обязательно к врачу. Не откладывай.» Then silence.\nNOTES: End on the sleeping boy.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.",
+  "references": [
+    {
+      "slot": "@Image1",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png",
+      "sha256": "c20fb33409a9abec6159bc41b317682398e24051a99df99f951ff48a2ebaf5bf",
+      "provider_input": "Image1"
+    },
+    {
+      "slot": "@Image2",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp",
+      "sha256": "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+      "provider_input": "Image2"
+    },
+    {
+      "slot": "@Image3",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+      "sha256": "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+      "provider_input": "Image3"
+    },
+    {
+      "slot": "@Image4",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp",
+      "sha256": "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+      "provider_input": "Image4"
+    },
+    {
+      "slot": "@Image5",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+      "sha256": "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+      "provider_input": "Image5"
+    },
+    {
+      "slot": "@Image6",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp",
+      "sha256": "7ba78814eacf9914200c1de2da69920c4b0363cefb9e1a05a788eb5984b40722",
+      "provider_input": "Image6"
+    }
+  ],
+  "reference_count": 6,
+  "reference_sha_and_order_verified": "repo SHA verified before upload; provider stores re-encoded copies, order Image1..6 matches",
+  "claim_before_submission": {
+    "claim_id": "a7b9f57f-32f1-43f2-9745-b06c1cb43003",
+    "intent_id": "620d5c74-0b33-4516-9780-47ef2356a0dc",
+    "intent_at": "2026-11-30T21:44:55Z",
+    "intent_payload_sha256": "8db4b242537d78c93be523f3ee93b015b863b50941d8d2ce2efe0e25992e411a",
+    "verify_main": "cf687739109e55d31ad477ea6d3518899ee6743c",
+    "lease_holder": "grok:c08e3df3-9df1-43f1-92d7-c8ca47726276"
+  },
+  "trigger": "standing t413u-20261109; queue order owner t980u 2026-11-26T22:27:00Z (commit 73f29ab5b); wake #1187",
+  "event_id": "result:be8cd77be15147d68e9ae4e1b8140472",
+  "issue_number": 1187,
+  "evidence": {
+    "detection": "topview_list_board_tasks newest on Стахий + topview_get_board_task",
+    "credits_balance_ui": "11.05 before/after"
+  },
+  "artistic_acceptance": "pending_owner_review",
+  "retry_forbidden": true
+}

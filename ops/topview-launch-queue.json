@@ -3738,7 +3738,7 @@
       "canonical_block_label": "1 · Wan 3.0 1-W06",
       "canonical_prompt_sha256": "6b6a0ce063ea01aab3e952d1b14a3d1e1f3330c6818da0ac412db7c4b10d3f9a",
       "priority": 0.006,
-      "state": "submitting",
+      "state": "submitted",
       "model": "Wan 3.0",
       "mode": "omni_reference",
       "duration_seconds": 30,
@@ -3790,7 +3790,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "f28f3a77132d40349ba7f977c91ffa86",
       "claim": {
         "claim_id": "a7b9f57f-32f1-43f2-9745-b06c1cb43003",
         "execution_instance_id": "c08e3df3-9df1-43f1-92d7-c8ca47726276",
@@ -3893,7 +3893,16 @@
         "anchor": "1-W06",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
-      }
+      },
+      "submitted_at": "2026-11-30T21:45:53Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/1-W06-WAN30-20261130T214553Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
     },
     {
       "id": "1-W07-WAN30",
