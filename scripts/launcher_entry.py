@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import launcher_coordination as lc
 import launcher_run_ledger as ledger_tools
+import queue_readiness
 
 
 def digest(value):
@@ -59,7 +60,8 @@ def materialize_snapshot(root, sha, destination):
         target.write_bytes(data)
     for path in (lc.CONFIG, lc.LOCK, lc.QUEUE):
         copy_blob(path, required=True)
-    for path in (ledger_tools.PATH, 'topview-task-map.json', 'topview-status.json'):
+    # The heavy-file index proves original SHAs of inputs that are only previews in the tree.
+    for path in (ledger_tools.PATH, 'topview-task-map.json', 'topview-status.json', queue_readiness.HEAVY_INDEX):
         copy_blob(path)
     queue = lc.read(destination / lc.QUEUE)
     paths = {ref['path'] for item in queue.get('items', []) + queue.get('archived_items', [])

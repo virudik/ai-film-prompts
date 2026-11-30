@@ -43,6 +43,12 @@ class PromptMatch(unittest.TestCase):
         # Two engine versions per scene since 19.10 (PROMPT-STYLE-GUIDE §7А): one 30 s text for Wan 3.0 /
         # Seedance 2.5 and Seedance 2.0 2 × 15 s; the separate Seedance 2.5 tabs are gone.
         self.assertIn("42", labels)
+        # Parody alternatives (74/75 · версия 3, сдержанная версия) keep their own labels.
+        self.assertIn("74A · версия 3", labels)
+        self.assertIn("74A · версия 3 · часть 2", labels)
+        self.assertIn("74H · сдержанная версия", labels)
+        self.assertIn("75 · версия 3", labels)
+        self.assertEqual(labels.count("74"), 1)
         self.assertNotIn("42 · Seedance 2.5", labels)
         self.assertFalse([l for l in labels if "Seedance 2.5" in l])
         self.assertIn("49 · Wan 3.0 часть 3", labels)
