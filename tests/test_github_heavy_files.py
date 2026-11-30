@@ -21,7 +21,10 @@ class GithubHeavyFilesTests(unittest.TestCase):
         self.assertEqual(heavy.project_for("projects/raznoe/x.mp4"), ("raznoe", "Разное"))
 
     def test_image_preview_fits_budget(self):
-        from PIL import Image
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed in this environment")
         with tempfile.TemporaryDirectory() as d:
             src = Path(d) / "photo.png"
             Image.new("RGB", (1600, 900), (40, 80, 120)).save(src, format="PNG")
