@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-11-30T21:19:40Z",
+  "updated_at": "2026-11-30T21:49:43Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-canon-health-202611191249",
@@ -266,9 +266,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Статус проекта: health = error, предупреждения: нет. Робот уже перезапустил проверку канона (она же чинит сертификат) 2026-11-30T11:49:26Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Статус проекта: health = error, предупреждения: нет.",
+      "result_commit": null,
+      "closed_at": "2026-11-30T21:49:43Z"
     },
     {
       "id": "self-heal-run-failed-canon-health-202611301219",
@@ -293,9 +296,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот сканирует, но статус Topview на сайте не обновлялся 149 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации. Робот уже запустил полный скан Topview 2026-11-30T13:19:28Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот сканирует, но статус Topview на сайте не обновлялся 599 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации.",
+      "result_commit": null,
+      "closed_at": "2026-11-30T21:49:43Z"
     },
     {
       "id": "self-heal-pages-lag-202611301519",
