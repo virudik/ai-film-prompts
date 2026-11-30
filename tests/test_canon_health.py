@@ -115,6 +115,20 @@ class CanonHealthTests(unittest.TestCase):
             self.assertIn("pages-size", codes(res))
 
 
+    def test_media_over_1mb_is_a_warning_documents_are_not(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = repo(d)
+            (root / "references" / "scenes").mkdir(parents=True)
+            (root / "references" / "scenes" / "big.png").write_bytes(b"x" * 1_000_001)
+            (root / "video-prompts.md").write_bytes(b"y" * 1_200_000)
+            res = ch.check(root, NOW)
+            levels = {(p["code"], p["level"]) for p in res["problems"]}
+            self.assertIn(("heavy-repo-file", "warn"), levels)
+            text = " ".join(p["text"] for p in res["problems"] if p["code"] == "heavy-repo-file")
+            self.assertIn("references/scenes/big.png", text)
+            self.assertNotIn("video-prompts.md", text)
+
+
 if __name__ == "__main__":
     unittest.main()
 

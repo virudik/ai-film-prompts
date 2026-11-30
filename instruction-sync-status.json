@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-11-30T17:17:05.843Z",
+  "checked_at": "2026-11-30T17:57:41.555Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -13,18 +13,18 @@
       "drive_copy_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-30T13:43:00.191Z",
-      "github_blob": "f27d941af716f39881c11c50b68bda545d182acf",
-      "mirror_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+      "github_blob": "e8844039c08463c59d874f7b76a6d74f133d77fc",
+      "mirror_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     },
     "SYNC-RUNBOOK.md": {
       "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
       "drive_copy_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-30T13:43:03.808Z",
-      "github_blob": "af8f58561f1ee609cc9e96f1af02e3953948472e",
-      "mirror_sha256": "7f4fc1ddfb574c5dafa223709a221184d04fc2f663ec5944792d0e7ae745a28c",
+      "github_blob": "ce1149ff08f62125ee01b7358c58082a4c089d0c",
+      "mirror_sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
       "match": true,
       "drive_copy_match": false
     },
@@ -33,8 +33,8 @@
       "drive_copy_sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-26T12:37:07.871Z",
-      "github_blob": "3634acf077d9b35b8810aee031ea6411ba671c5f",
-      "mirror_sha256": "e43447f1a4d5771f716cbf1900fe10d718e5085ab8c165ef7b1c5263ce1c96b0",
+      "github_blob": "154e60ae23ec490e9f951d08d75269bee70f0821",
+      "mirror_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
       "match": true,
       "drive_copy_match": false
     },
@@ -53,8 +53,8 @@
       "drive_copy_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-30T13:43:09.199Z",
-      "github_blob": "275d9d06dda7e181ba1551186cc24a870ebbbf1c",
-      "mirror_sha256": "612b68ba35c19d64b264761404d55be1469f1ab0a203f80e09c60b46b28a79c5",
+      "github_blob": "d24818ed014be6278bbe1acae284f78b33f57fa9",
+      "mirror_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
       "match": true,
       "drive_copy_match": false
     },
@@ -63,8 +63,8 @@
       "drive_copy_sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-26T12:37:15.633Z",
-      "github_blob": "f206866bff583ba23cca27f4e94ec05f899706b8",
-      "mirror_sha256": "cde3f7398d7a39500969fd7b385a6cc0999baa7a997e926f3ba4cb230995cacc",
+      "github_blob": "084999b5a02eb87a1324a3f1a1277caed8c48fa6",
+      "mirror_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
       "match": true,
       "drive_copy_match": false
     },
@@ -73,8 +73,8 @@
       "drive_copy_sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
       "drive_copy_checked_at": "2026-11-30T13:43:14.150Z",
       "drive_copy_modified_at": "2026-11-26T12:37:18.962Z",
-      "github_blob": "3cc53747cfc8e7d14cc483b1b4bd4afbdee9359f",
-      "mirror_sha256": "e80345002c330e8abdc8618e17665a13ca4207e4fcea194e09e5bb30ce11467c",
+      "github_blob": "2859e74fb39611d2aeba4a7408b2f7e143c682cf",
+      "mirror_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
       "match": true,
       "drive_copy_match": false
     }

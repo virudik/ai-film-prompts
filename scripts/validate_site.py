@@ -217,7 +217,7 @@ for required in ("topview-video-archive.json", "functions/v1/drive-video?id=", "
 # Yandex Disk playback for every project (owner decision 26.11.2026): Yandex answers 403 to a video request
 # with a foreign Referer, so pages that play or link videos must send none; the shared logic is video-source.js.
 REFERRER_META = '<meta name="referrer" content="no-referrer">'
-for page in ("videos.html", "film.html"):
+for page in ("videos.html", "film.html", "references.html"):
     if REFERRER_META not in (root / page).read_text(encoding="utf-8"):
         raise SystemExit(page + " must keep " + REFERRER_META + " (Yandex Disk refuses foreign Referer)")
 if "video-source.js" not in video_page or "AIFP_VIDEO" not in video_page:
@@ -281,9 +281,29 @@ for required in ("film-order.json", "action:'queue_add'", "action:'owner_task'")
     if required not in film:
         raise SystemExit("film.html regression: " + required)
 refs = (root / "references.html").read_text(encoding="utf-8")
-for required in ("action:'ref_feedback'", "references/reference-review.json"):
+for required in ("action:'ref_feedback'", "references/reference-review.json",
+                 "ops/github-heavy-files.json",
+                 "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key=",
+                 'referrerpolicy="no-referrer"'):
     if required not in refs:
         raise SystemExit("references.html regression: " + required)
+if "raw.githubusercontent.com/virudik/ai-film-prompts/main/" in refs:
+    raise SystemExit("references.html must open full stills from Yandex, not GitHub raw")
+heavy_idx_path = root / "ops" / "github-heavy-files.json"
+if not heavy_idx_path.is_file():
+    raise SystemExit("ops/github-heavy-files.json is required for Yandex originals")
+heavy_idx = json.loads(heavy_idx_path.read_text(encoding="utf-8"))
+items = heavy_idx.get("items") or {}
+if not isinstance(items, dict) or not items:
+    raise SystemExit("ops/github-heavy-files.json must list moved originals")
+for _rel, _e in items.items():
+    _key = _e.get("yandex_public_key")
+    if not _YA_KEY.match(str(_key or "")):
+        raise SystemExit(f"github-heavy-files {_rel}: yandex_public_key must be a Yandex Disk public link")
+    if not str(_e.get("yandex_path") or "").strip():
+        raise SystemExit(f"github-heavy-files {_rel}: yandex_public_key needs yandex_path")
+    if int(_e.get("size_bytes") or 0) <= 0:
+        raise SystemExit(f"github-heavy-files {_rel}: size_bytes missing")
 json.loads((root / "film-order.json").read_text(encoding="utf-8"))
 print("owner site panel, film.html and references.html ok")
 

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Film — Персонажи / Референсы</title>
+<meta name="referrer" content="no-referrer">
 <script src="projects.js?v=yandex20261126"></script>
 <style>
 :root{color-scheme:dark;--bg:#090b0e;--panel:#101419;--panel2:#151b22;--text:#edf2f7;--muted:#8f9aa6;--line:#28313b;--accent:#7dbbff;--warn:#ffd179}
@@ -26,22 +27,53 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wr
 <h2 class="scenehead" id="assets-head" hidden>Корабли, места, предметы</h2><div id="assets"></div>
 <h2 class="scenehead" id="scene-refs">Картинки сцен</h2><div class="sub" id="sceneRefsSub">Референсы и стартовые кадры активных сцен. В режиме владельца (пароль вводится на главной странице) у каждой картинки есть «✓ подходит» и «✎ перерисовать»: перерисовка с вашим комментарием сразу становится задачей ChatGPT.</div><div id="sceneRefs"></div>
 </main>
-<div id="lightbox" class="lightbox" aria-hidden="true"><button id="lightboxClose" class="lightbox-close" aria-label="Закрыть">×</button><img id="lightboxImage" alt="Полноразмерный оригинал"></div>
+<div id="lightbox" class="lightbox" aria-hidden="true"><button id="lightboxClose" class="lightbox-close" aria-label="Закрыть">×</button><img id="lightboxImage" alt="Полноразмерный оригинал" referrerpolicy="no-referrer"></div>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let reg=null;
-// The lightbox opens the full-size original. Heavy PNG/JPEG stills are not in the Pages artifact
-// (scripts/pages_publish.py), so they open from the public repository; the preview is the fallback.
-const FULL_RAW_BASE='https://raw.githubusercontent.com/virudik/ai-film-prompts/main/';
+// The lightbox opens the full-size original from Yandex Disk (ops/github-heavy-files.json):
+// each file has its own public link; the page asks the public Yandex API for a short-lived
+// download URL on every open (same pattern as video-source.js). Yandex answers 403 when the
+// request carries a foreign Referer, so this page has <meta name="referrer" content="no-referrer">.
+// Fallback: the ~200 KB preview at the same repository path (now included in the Pages artifact).
+const HEAVY_INDEX_URL='ops/github-heavy-files.json';
+const YANDEX_DOWNLOAD='https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key=';
+const YANDEX_KEY_RE=/^https:\/\/(yadi\.sk|disk\.yandex\.(ru|com))\/(i|d)\/[A-Za-z0-9_-]{6,}$/;
+const YANDEX_HREF_RE=/^https:\/\/[a-z0-9.-]+\.yandex\.(net|ru)\//;
+let heavyIndex=null,yandexHrefCache={};
+function loadHeavyIndex(){
+ if(heavyIndex)return Promise.resolve(heavyIndex);
+ return fetch(HEAVY_INDEX_URL+'?fresh='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{heavyIndex=j||{};return heavyIndex},()=>{heavyIndex={items:{}};return heavyIndex})
+}
 function heavyStillPath(u){if(!u||/^[a-z][a-z0-9+.-]*:|^\/\/|^#/i.test(u))return '';const p=u.split('#')[0].split('?')[0].replace(/^\.\//,'');if(!/\.(png|jpe?g)$/i.test(p)||/(^|\/)(thumbs|previews)\//.test(p))return '';return (/^(references|archive)\//.test(p)||/\/references\//.test(p))?p:''}
-function fullOriginalUrl(u){const p=heavyStillPath(u);return p?FULL_RAW_BASE+p.split('/').map(s=>encodeURIComponent(decodeURIComponent(s))).join('/'):u}
+function yandexOriginalHref(p){
+ const item=(heavyIndex&&heavyIndex.items||{})[p];
+ const key=item&&item.yandex_public_key;
+ if(!YANDEX_KEY_RE.test(String(key||'')))return Promise.resolve('');
+ const c=yandexHrefCache[key];if(c&&Date.now()-c.at<3*3600e3)return Promise.resolve(c.href);
+ return fetch(YANDEX_DOWNLOAD+encodeURIComponent(key),{cache:'no-store',referrerPolicy:'no-referrer'}).then(r=>{
+  if(!r.ok)throw new Error('Yandex '+r.status);return r.json()}).then(j=>{
+  const h=String(j&&j.href||'');if(!YANDEX_HREF_RE.test(h))throw new Error('Yandex link');
+  yandexHrefCache[key]={at:Date.now(),href:h};return h})
+}
 function openLightbox(src,alt,fallback){
  const box=document.getElementById('lightbox'),img=document.getElementById('lightboxImage');
- img.onerror=fallback&&fallback!==src?()=>{img.onerror=null;img.src=fallback}:null;
- img.src=src;img.alt=alt||'Model sheet';box.classList.add('open');box.setAttribute('aria-hidden','false');
+ const p=heavyStillPath(src)||heavyStillPath(fallback)||heavyStillPath(alt)||'';
+ const preview=fallback||p||src;
+ function show(url,next){
+  img.onerror=next&&next!==url?()=>{img.onerror=null;img.src=next}:null;
+  img.referrerPolicy='no-referrer';
+  img.src=url;img.alt=alt||'Model sheet';box.classList.add('open');box.setAttribute('aria-hidden','false');
+ }
+ box.classList.add('open');box.setAttribute('aria-hidden','false');
+ img.alt=alt||'Model sheet';
+ if(!p){show(src,fallback);return}
+ const token=String(Date.now())+Math.random();img.dataset.lbToken=token;
+ yandexOriginalHref(p).then(h=>{if(img.dataset.lbToken!==token)return;show(h||preview,preview)},()=>{if(img.dataset.lbToken!==token)return;show(preview)})
 }
 function closeLightbox(){const box=document.getElementById('lightbox');box.classList.remove('open');box.setAttribute('aria-hidden','true')}
 let thumbs=null;
+loadHeavyIndex();
 // Ships, places, props of a project (projects/<id>/character-references.json → assets), owner decision 20.10.2026
 function renderAssets(q){const list=(reg?.assets||[]).filter(a=>JSON.stringify(a).toLowerCase().includes(q));const head=document.getElementById('assets-head'),box=document.getElementById('assets');if(!head||!box)return;head.hidden=!(reg?.assets||[]).length;
  box.innerHTML=list.map(a=>'<div class="scenehead" style="font-size:15px">'+esc(a.name)+'</div>'+(a.notes?'<div class="sub">'+esc(a.notes)+'</div>':'')+'<div class="scenegrid">'+((a.images||[]).length?(a.images||[]).map(im=>{const shown=(thumbs&&thumbs[im.path]&&thumbs[im.path].thumb)||im.path;return '<div class="sceneref assetref"><img class="zoomable" src="'+esc(shown)+'" data-full="'+esc(shown)+'" data-orig="'+esc(im.path)+'" alt="'+esc(im.caption||a.name)+'" loading="lazy" decoding="async"><div class="fn">'+esc(im.caption||im.path.split('/').pop())+'</div></div>'}).join(''):'<div class="empty">Картинок пока нет.</div>')+'</div>').join('')}
@@ -62,14 +94,14 @@ function render(){
   return '<article class="card"><div>'+(galleryHtml||'<div class="photo">'+img+'</div>')+'</div><div><div class="name">'+esc(ch.name)+'</div>'+((ch.aliases||[]).length?'<div class="alias">'+((ch.relationship||(window.AIFP&&window.AIFP.id==='stikhiy'))?'Также: ':'Технические имена: ')+esc((ch.aliases||[]).join(' · '))+'</div>':'')+(ch.relationship?'<div class="role">'+esc(ch.relationship)+'</div>':'')+(sceneList.length?'<div class="scenes">'+scenes+'</div>':'<span class="unassigned">Пока не привязана к активной сцене</span>')+(ch.blocker?'<span class="blocker">блокер: '+esc(ch.blocker)+'</span>':'')+'<div class="row"><b>Основной референс:</b> '+esc(ch.model_sheet?.primary||'—')+esc(add)+'</div><div class="row"><b>Одежда / образ:</b> '+esc(ch.outfit_variant||'—')+'</div>'+(variants?'<div class="variants"><b>'+ (gallery.length?'Варианты внешности':'Сценические варианты') +'</b>'+variants+'</div>':'')+'</div></article>';
  }).join(''):'<div class="empty">Ничего не найдено.</div>';
  renderAssets(q);
- document.querySelectorAll('.zoomable').forEach(img=>{img.addEventListener('click',()=>openLightbox(fullOriginalUrl(img.dataset.orig)||img.dataset.full||img.src,img.alt,img.dataset.full||img.src));img.addEventListener('error',()=>{if(img.dataset.orig&&img.getAttribute('src')!==img.dataset.orig)img.src=img.dataset.orig},{once:true})});
+ document.querySelectorAll('.zoomable').forEach(img=>{img.addEventListener('click',()=>openLightbox(img.dataset.orig||img.dataset.full||img.src,img.alt,img.dataset.full||img.src));img.addEventListener('error',()=>{if(img.dataset.orig&&img.getAttribute('src')!==img.dataset.orig)img.src=img.dataset.orig},{once:true})});
  const rules=reg?.non_character_reference_rules||[];
  document.getElementById('rules').innerHTML='<b>Правило референсов:</b> '+esc(rules.join(' · '));
  const fam=reg&&reg.family,fbox=document.getElementById('family');
  if(fbox){if(fam&&(window.AIFP&&window.AIFP.id==='stikhiy')){fbox.hidden=false;fbox.innerHTML='<b>'+esc(fam.title||'Семья')+'</b>'+(fam.source?'<div class="sub">'+esc(fam.source)+'</div>':'')+(fam.tree_text?'<div class="tree">'+esc(fam.tree_text)+'</div>':'')+(fam.notes&&fam.notes.length?'<div class="sub" style="margin-top:8px">'+fam.notes.map(esc).join(' ')+'</div>':'');}else{fbox.hidden=true;fbox.innerHTML='';}}
 }
 
-Promise.all([fetch('character-references.json',{cache:'no-store'}).then(r=>r.json()),fetch('references/thumbs/manifest.json?fresh='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([x,m])=>{reg=x;thumbs=m?.items||null;render()}).catch(e=>document.getElementById('grid').innerHTML='<div class="empty">Не удалось загрузить character-references.json</div>');
+Promise.all([fetch('character-references.json',{cache:'no-store'}).then(r=>r.json()),fetch('references/thumbs/manifest.json?fresh='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),loadHeavyIndex()]).then(([x,m])=>{reg=x;thumbs=m?.items||null;render()}).catch(e=>document.getElementById('grid').innerHTML='<div class="empty">Не удалось загрузить character-references.json</div>');
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('lightboxClose').onclick=closeLightbox;
 document.getElementById('lightbox').addEventListener('click',e=>{if(e.target.id==='lightbox')closeLightbox()});
@@ -97,7 +129,7 @@ function renderScenes(){const el=document.getElementById('sceneRefs');if(!el)ret
  Object.keys(THUMBS).forEach(p=>{const m=p.match(SCENE_DIR);if(!m)return;const sid=Number(m[1]);if(active.size&&!active.has(sid))return;if(!by.has(sid))by.set(sid,[]);by.get(sid).push(p)});
  const sids=[...by.keys()].sort((a,b)=>a-b);
  el.innerHTML=sids.length?sids.map(sid=>'<div class="scenehead" style="font-size:15px"><a href="index.html#scene-'+sid+'">Сцена '+sid+'</a></div><div class="scenegrid">'+by.get(sid).sort().map(p=>{const shown=THUMBS[p].thumb||p;return '<div class="sceneref"><img class="zoomable-scene" src="'+esc(shown)+'" data-full="'+esc(shown)+'" alt="'+esc(p)+'" loading="lazy" decoding="async"><div class="fn">'+esc(p.split('/').pop())+'</div>'+box(p,sid)+'</div>'}).join('')+'</div>').join(''):'<div class="empty">Картинок сцен пока нет.</div>';
- el.querySelectorAll('.zoomable-scene').forEach(img=>img.addEventListener('click',()=>openLightbox(fullOriginalUrl(img.alt)||img.dataset.full,img.alt,img.dataset.full)))}
+ el.querySelectorAll('.zoomable-scene').forEach(img=>img.addEventListener('click',()=>openLightbox(img.alt||img.dataset.full,img.alt,img.dataset.full)))}
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-ref]');if(!b)return;const w=b.closest('.refbtns');const path=w.dataset.path,sid=Number(w.dataset.sid)||null;
  if(b.dataset.ref==='form'){w.querySelector('.refform').classList.toggle('open');return}
  const send=(value,note,done)=>{b.disabled=true;call({value,note,scene_id:sid}).then(()=>{toast(value==='ok'?'Записано: подходит':'Записано: перерисовать. Задача уйдёт ChatGPT в ближайшие 10 минут');done&&done()}).catch(err=>toast('Не записано: '+(ERR[err.message]||err.message))).finally(()=>{b.disabled=false})};

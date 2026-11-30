@@ -3,7 +3,7 @@
 
 GitHub Pages from the root of main publishes the whole repository and fails or
 gets cancelled when that tree is near the 1 GB site limit. The site shows
-thumbs and previews; the full PNG/JPEG stills stay in git for prompts.
+thumbs and previews; full-size PNG/JPEG stills live on Yandex Disk (ops/GITHUB-HEAVY-FILES.md); the repository keeps ~200 KB previews at the same paths, and those previews ship with the artifact.
 
 `ops/pages-deploy.json` `source` says what is live:
 * legacy — the whole tracked tree (today's branch deploy)
@@ -77,18 +77,23 @@ def static_image_refs(root, files):
     return refs
 
 
-def is_heavy_still(rel):
+PREVIEW_PUBLISH_MAX = 250_000
+
+
+def is_heavy_still(rel, size=None):
     norm = rel.replace("\\", "/")
     if Path(norm).suffix.lower() not in HEAVY_EXT:
         return False
     if "/thumbs/" in f"/{norm}" or "/previews/" in f"/{norm}":
         return False
+    if size is not None and size <= PREVIEW_PUBLISH_MAX:
+        return False
     return norm.startswith("references/") or "/references/" in norm or norm.startswith("archive/")
 
 
-def include_file(rel, image_refs):
+def include_file(rel, image_refs, size=None):
     norm = rel.replace("\\", "/")
-    if is_heavy_still(norm) and norm not in image_refs:
+    if is_heavy_still(norm, size) and norm not in image_refs:
         return False
     return True
 
@@ -98,7 +103,16 @@ def selected_files(root, mode):
     if mode != "workflow":
         return files
     refs = static_image_refs(root, files)
-    return [rel for rel in files if include_file(rel, refs)]
+    root = Path(root)
+    selected = []
+    for rel in files:
+        try:
+            size = (root / rel).stat().st_size
+        except OSError:
+            size = None
+        if include_file(rel, refs, size):
+            selected.append(rel)
+    return selected
 
 
 def published_bytes(root, mode=None):

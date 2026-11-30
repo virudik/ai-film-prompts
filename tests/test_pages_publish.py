@@ -13,7 +13,8 @@ class PagesPublishTests(unittest.TestCase):
             root = Path(d)
             (root / "references" / "scenes").mkdir(parents=True)
             (root / "references" / "thumbs").mkdir()
-            (root / "references" / "scenes" / "big.png").write_bytes(b"x" * 1000)
+            (root / "references" / "scenes" / "big.png").write_bytes(b"x" * 1_000_001)
+            (root / "references" / "scenes" / "preview.png").write_bytes(b"z" * 150_000)
             (root / "references" / "thumbs" / "big.webp").write_bytes(b"y" * 10)
             (root / "index.html").write_text('<img src="references/thumbs/big.webp">', encoding="utf-8")
             (root / "keep.txt").write_text("status", encoding="utf-8")
@@ -25,6 +26,7 @@ class PagesPublishTests(unittest.TestCase):
             self.assertTrue((dest / "references" / "thumbs" / "big.webp").is_file())
             self.assertTrue((dest / "keep.txt").is_file())
             self.assertFalse((dest / "references" / "scenes" / "big.png").exists())
+            self.assertTrue((dest / "references" / "scenes" / "preview.png").is_file())
 
     def test_an_image_named_by_html_stays(self):
         with tempfile.TemporaryDirectory() as d:

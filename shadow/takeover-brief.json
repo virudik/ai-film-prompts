@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-11-30T12:09:32+00:00",
+ "generated_at": "2026-11-30T17:57:41+00:00",
  "valid_at_generation": false,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -10,20 +10,20 @@
   {
    "file": "NEW-CHAT-HANDOFF.md",
    "drive_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-   "sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
-   "bytes": 30219
+   "sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
+   "bytes": 31423
   },
   {
    "file": "SYNC-RUNBOOK.md",
    "drive_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-   "sha256": "7f4fc1ddfb574c5dafa223709a221184d04fc2f663ec5944792d0e7ae745a28c",
-   "bytes": 98007
+   "sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
+   "bytes": 98740
   },
   {
    "file": "AI-PROJECT-GUIDE.md",
    "drive_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-   "sha256": "e43447f1a4d5771f716cbf1900fe10d718e5085ab8c165ef7b1c5263ce1c96b0",
-   "bytes": 41073
+   "sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
+   "bytes": 42141
   },
   {
    "file": "PROMPT-STYLE-GUIDE.md",
@@ -34,20 +34,20 @@
   {
    "file": "USER-GUIDE.md",
    "drive_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
-   "sha256": "612b68ba35c19d64b264761404d55be1469f1ab0a203f80e09c60b46b28a79c5",
-   "bytes": 84064
+   "sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
+   "bytes": 85769
   },
   {
    "file": "README-AI-SYNC.md",
    "drive_id": "1hYMZ14esluB-kucasD6LjHWb_cBW_3wX",
-   "sha256": "cde3f7398d7a39500969fd7b385a6cc0999baa7a997e926f3ba4cb230995cacc",
-   "bytes": 18094
+   "sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
+   "bytes": 18962
   },
   {
    "file": "BACKUP-AI-RUNBOOK.md",
    "drive_id": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
-   "sha256": "e80345002c330e8abdc8618e17665a13ca4207e4fcea194e09e5bb30ce11467c",
-   "bytes": 21695
+   "sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
+   "bytes": 23014
   },
   {
    "file": "video-prompts.md",
@@ -159,7 +159,7 @@
    "owner_doc": "SYNC-RUNBOOK.md",
    "anchor": "^## Scene Reference Pack automation",
    "anchor_ok": true,
-   "section_sha256_12": "db1afc66b84e"
+   "section_sha256_12": "9477d4c28290"
   },
   {
    "id": "INV-LIBRARY-NONBLOCKING",
@@ -180,11 +180,11 @@
  ],
  "current_checkpoint": {
   "source": "NEW-CHAT-HANDOFF.md",
-  "chars": 20286,
-  "above_marker_chars": 20286,
+  "chars": 21061,
+  "above_marker_chars": 21061,
   "recent_sections_below_marker": [],
-  "sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
-  "sha256_12": "fb028170645a",
+  "sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
+  "sha256_12": "fe8716caa75d",
   "extra_current_sections": []
  },
  "runtime": {

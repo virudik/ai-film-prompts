@@ -120,7 +120,10 @@ def check(root, now):
             kb = nbytes // 1000
             if nbytes > INSTRUCTION_WARN_BYTES:
                 add("warn", "instruction-size",
-                    f"{d}: {kb} КБ, порог предупреждения {INSTRUCTION_WARN_BYTES // 1000} КБ.", d)
+                    f"{d}: {kb} КБ, порог предупреждения {INSTRUCTION_WARN_BYTES // 1000} КБ. "
+                    "Крупные технические разделы вынести в ops/<ТЕМА>.md, на месте короткие ссылки; "
+                    "решения владельца оставить в инструкции; обновить ссылки, якоря и сертификат "
+                    "(как в PR 1183). Шаг чистки: ops/HANDOFF-CLEANUP.md п. 13.", d)
             elif nbytes > INSTRUCTION_REMINDER_BYTES:
                 add("info", "instruction-size", f"{d}: {kb} КБ, проверить на повторы.", d)
         missing = set()
@@ -251,6 +254,29 @@ def check(root, now):
     # 10. Published Pages size. Legacy branch-root publish includes the whole tree.
     import pages_publish
     mode = pages_publish.deploy_mode(root)
+    # Media ≥1 MB must not stay in the working tree (t1042u–t1044u, 30.11.2026).
+    # Originals go to ya-api:GitHub/<Проект>/<path>; the repo keeps a ~200 KB preview.
+    try:
+        import github_heavy_files as heavy_files
+        heavy = heavy_files.media_over_threshold(root)
+    except Exception:
+        heavy = []
+        # Fallback if the helper cannot be imported: scan tracked media here.
+        media_ext = {".png", ".jpg", ".jpeg", ".mp4", ".mov", ".webm", ".webp", ".gif"}
+        for rel in sorted(files):
+            path = Path(root) / rel
+            if path.suffix.lower() in media_ext and path.is_file() and path.stat().st_size >= 1_000_000:
+                heavy.append((rel, path.stat().st_size))
+    if heavy:
+        shown = heavy[:20]
+        more = f" и ещё {len(heavy) - 20}" if len(heavy) > 20 else ""
+        listing = ", ".join(f"{rel} ({size // 1_000_000} МБ)" for rel, size in shown)
+        add("warn", "heavy-repo-file",
+            "В репозитории медиа ≥1 МБ" + more + ": " + listing + ". "
+            "Залить оригинал на ya-api:GitHub/<Проект>/<путь>, сверить размер, заменить превью ~200 КБ, "
+            "клик на сайте — прямая ссылка Яндекса. Историю git не переписывать, на Яндексе не удалять. "
+            "См. ops/GITHUB-HEAVY-FILES.md.", shown[0][0])
+
     published = pages_publish.published_bytes(root, mode)
     if published >= PAGES_WARN_BYTES:
         mb = published // 1_000_000
