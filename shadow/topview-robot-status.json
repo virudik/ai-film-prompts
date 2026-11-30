@@ -3,16 +3,16 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-11-30T21:43:49Z",
+  "checked_at": "2026-11-30T21:50:27Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "forced"
+      "board e4156a8c422a4904b88b7bce6018b796 count 5 -> 6"
     ],
     "boards": 15,
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 5,
+      "e4156a8c422a4904b88b7bce6018b796": 6,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -29,13 +29,13 @@
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
     "pages_scanned": 18,
-    "tasks_seen": 698,
-    "api_requests": 25,
+    "tasks_seen": 699,
+    "api_requests": 26,
     "detail_failed": []
   },
   "cursor": {
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 5,
+      "e4156a8c422a4904b88b7bce6018b796": 6,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -51,12 +51,12 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-11-30T21:43:49Z"
+    "last_full_scan_at": "2026-11-30T21:50:27Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
@@ -71,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2191,
-      "wait_seconds": 75516,
+      "queue_count": 2184,
+      "wait_seconds": 75125,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 999,
-      "wait_seconds": 23676,
+      "queue_count": 983,
+      "wait_seconds": 23285,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1474,
-      "wait_seconds": 40956,
+      "queue_count": 1460,
+      "wait_seconds": 40565,
       "process_seconds": null
     },
     {
@@ -110,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2493,
-      "wait_seconds": 92795,
+      "queue_count": 2485,
+      "wait_seconds": 92405,
       "process_seconds": null
     },
     {
@@ -123,8 +123,21 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1849,
-      "wait_seconds": 58235,
+      "queue_count": 1840,
+      "wait_seconds": 57845,
+      "process_seconds": null
+    },
+    {
+      "task_id": "f28f3a77132d40349ba7f977c91ffa86",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-11-30 21:45:53",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "queue_count": 2776,
+      "wait_seconds": 109685,
       "process_seconds": null
     }
   ],
@@ -142,9 +155,9 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-11-30T21:20:27Z",
-    "monitor_age_minutes": 23,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 0,
-    "robot_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
@@ -179,9 +192,15 @@
         "mapping": "launch_queue"
       },
       {
+        "type": "only_in_robot",
+        "task_id": "f28f3a77132d40349ba7f977c91ffa86",
+        "scene_id": null,
+        "mapping": "launch_queue"
+      },
+      {
         "type": "occupied_differs",
         "monitor": 0,
-        "robot": 5
+        "robot": 6
       }
     ]
   }
