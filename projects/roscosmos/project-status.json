@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/roscosmos/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-11-30T07:12:29Z",
+  "synced_at": "2026-11-30T10:12:29Z",
   "revision_date": "26.11.2026",
   "master_declared_last_full_sync": "05.11.2026 · Терра Тех 26–30: пять восстановленных PNG ChatGPT на местах, прежние байты как *-old.png, 15 видеопромтов горизонтальные; очередь не менялась",
   "canonical_master_sha256": "6483a585291928b56b4071c88d7f88d1beb36367b1a3446d4e978fbbcb9a209a",
@@ -51,31 +51,31 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-11-29T11:58:11.905Z",
+    "snapshot_at": "2026-11-30T07:04:06.762Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 19.238,
+    "age_hours_at_status_build": 3.14,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
         "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
         "drive_copy_modified_at": "2026-11-26T12:37:00.443Z",
-        "github_blob": "769bfa8d2f2bbb14660f7c1175e6f0e761b42c64",
-        "mirror_sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
+        "github_blob": "f27d941af716f39881c11c50b68bda545d182acf",
+        "mirror_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
         "drive_copy_sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
         "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
         "drive_copy_modified_at": "2026-11-26T12:37:03.995Z",
-        "github_blob": "ebf0e1deccb1300797fb6619e77cc01a86f02060",
-        "mirror_sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
+        "github_blob": "25424d230dee9789e8051cf35840c53efd4c9430",
+        "mirror_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "AI-PROJECT-GUIDE.md": {
         "drive_file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
@@ -102,10 +102,10 @@
         "drive_copy_sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
         "drive_copy_checked_at": "2026-11-29T11:58:11.905Z",
         "drive_copy_modified_at": "2026-11-26T12:37:12.224Z",
-        "github_blob": "154356f33d3aadc16801f4fdab87177dd9546d0e",
-        "mirror_sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
+        "github_blob": "6ef77f3ee5290b0681242dea9e89475f846d8a6d",
+        "mirror_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "README-AI-SYNC.md": {
         "drive_file_id": "1hYMZ14esluB-kucasD6LjHWb_cBW_3wX",
@@ -133,7 +133,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 19.238,
+      "age_hours": 3.14,
       "blocking": false
     },
     "topview_task_map": {
@@ -752,7 +752,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "26.11.2026",
-    "synced_at": "2026-11-30T07:12:29Z",
+    "synced_at": "2026-11-30T10:12:29Z",
     "canonical_master_sha256": "6483a585291928b56b4071c88d7f88d1beb36367b1a3446d4e978fbbcb9a209a",
     "canonical_revision_sha256": "ab163ae09a2f54a9687239da1c032e8e64fc93b838f62c1e568e16800fdbbe40",
     "scene_count": 30,
