@@ -53,7 +53,12 @@ def active_fixture(top, task):
     if task["active_by_scene"]:
         return master
     scenes = json.loads((ROOT / "project-status.json").read_text())["scene_ids"]
-    sid = next(str(n) for n in scenes if str(n) in top["scenes"])
+    # The canonical slow-list may stay non-empty while no film task is active (owner holds, other
+    # projects' tasks only). Then reuse a listed slow scene and keep the master text untouched.
+    slow_line = re.search(r"^- \*\*⏳ \d+\*\*[^\n]*?: \*\*([\d, ]+)\*\*", master, re.M)
+    slow = [s.strip() for s in slow_line.group(1).split(",")] if slow_line else []
+    listed = [s for s in slow if s in top["scenes"]]
+    sid = listed[0] if listed else next(str(n) for n in scenes if str(n) in top["scenes"])
     task_id = "offline-active-fixture"
     row = copy.deepcopy(top["scenes"][sid])
     row.update(scene_id=int(sid), task_id=task_id, topview_status="running",
@@ -61,6 +66,8 @@ def active_fixture(top, task):
     top["scenes"][sid] = copy.deepcopy(row)
     top.update(active_tasks=[row], occupied_slots=1, free_slots=5)
     task["active_by_scene"] = {sid: [task_id]}
+    if listed:
+        return master
     master = re.sub(r"^- \*\*⏳.*$", f"- **⏳ 1** сцена сейчас в медленной генерации: **{sid}**.", master, count=1, flags=re.M)
     label = "⏳ В МЕДЛЕННОЙ ГЕНЕРАЦИИ"
     master = master.replace("|---|---|---|\n", f"|---|---|---|\n| {sid} — Offline fixture | {label} | Wait |\n", 1)
