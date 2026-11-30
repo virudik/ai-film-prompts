@@ -332,11 +332,171 @@
       "active_prompt_input": false,
       "variant": "calm",
       "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74A-v3-studio-roar.jpg",
+      "asset_id": "references/scenes/scene-74/S74A-v3-studio-roar.jpg",
+      "caption": "74A — версия 3: рык в золотом кольце",
+      "role": "scene_staging",
+      "sha256": "a9b148cd552c0ca22e7c84f8d117c0e5ec80288b617a32a4947abb076e26c271",
+      "bytes": 352306,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74A-v3-studio-roar.webp",
+      "clip": "74A-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74B-v3-torch-toga.jpg",
+      "asset_id": "references/scenes/scene-74/S74B-v3-torch-toga.jpg",
+      "caption": "74B — версия 3: факел в тоге",
+      "role": "scene_staging",
+      "sha256": "2d373a9e82b2f50c3db54a4270af9d1be1c9a98ee09dd4a0967f7f3adf5d762f",
+      "bytes": 341797,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74B-v3-torch-toga.webp",
+      "clip": "74B-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74C-v3-trash-pile.jpg",
+      "asset_id": "references/scenes/scene-74/S74C-v3-trash-pile.jpg",
+      "caption": "74C — версия 3: гора хлама",
+      "role": "scene_staging",
+      "sha256": "466b1d5a1357da7799266e529ab9d02918688f8affde9cd7f4184a539626be90",
+      "bytes": 465603,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74C-v3-trash-pile.webp",
+      "clip": "74C-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74D-v3-globe.jpg",
+      "asset_id": "references/scenes/scene-74/S74D-v3-globe.jpg",
+      "caption": "74D — версия 3: глобус на пальце",
+      "role": "scene_staging",
+      "sha256": "1d34f160338ccf6f38195d695932c8e348938feee8cc9cb336d22fbd3e000199",
+      "bytes": 400391,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74D-v3-globe.webp",
+      "clip": "74D-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74E-v3-garage-roof.jpg",
+      "asset_id": "references/scenes/scene-74/S74E-v3-garage-roof.jpg",
+      "caption": "74E — версия 3: прожекторы на крыше гаража",
+      "role": "scene_staging",
+      "sha256": "ce2dc25da02dc7dfc330a5716df47c0d3cc010193f370903ec356830a76b1579",
+      "bytes": 387773,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74E-v3-garage-roof.webp",
+      "clip": "74E-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74F-v3-torch-curtain.jpg",
+      "asset_id": "references/scenes/scene-74/S74F-v3-torch-curtain.jpg",
+      "caption": "74F — версия 3: факел в шторе",
+      "role": "scene_staging",
+      "sha256": "764decc30d87f3df04aa8a5d85376db34759a7cbf6bef61b0ed4c7093e73ebce",
+      "bytes": 254028,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74F-v3-torch-curtain.webp",
+      "clip": "74F-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74G-v3-potato-mountain.jpg",
+      "asset_id": "references/scenes/scene-74/S74G-v3-potato-mountain.jpg",
+      "caption": "74G — версия 3: гора из картошки",
+      "role": "scene_staging",
+      "sha256": "a0ce7bab5b52fc316e280f4870ab60720660e7db50e0895a8fb287d2af398183",
+      "bytes": 399846,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74G-v3-potato-mountain.webp",
+      "clip": "74G-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74H-v3-searchlights-crates.jpg",
+      "asset_id": "references/scenes/scene-74/S74H-v3-searchlights-crates.jpg",
+      "caption": "74H — версия 3: прожекторы у ящиков",
+      "role": "scene_staging",
+      "sha256": "b2045cda816d1db570183b0f099f41858a939da4ce0862449f298cb036dbd46d",
+      "bytes": 249196,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74H-v3-searchlights-crates.webp",
+      "clip": "74H-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
     }
   ],
   "approved": [],
   "rejected": [],
-  "updated_at": "2026-11-29T09:53:18+00:00",
+  "updated_at": "2026-11-30T13:15:00+03:00",
   "publication": "t506u 2026-11-10; stills and prompts published, video not launched",
   "clips": [
     {
@@ -498,6 +658,78 @@
       ],
       "yandex_video": "https://yadi.sk/d/qyd8y4fVUDjeSQ",
       "variant": "calm"
+    },
+    {
+      "id": "74A-v3",
+      "heading": "74A · версия 3 · Рык в золотом кольце",
+      "stills": [
+        "references/scenes/scene-74/S74A-v3-studio-roar.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/nTk8liScJSeRqg",
+      "variant": "v3"
+    },
+    {
+      "id": "74B-v3",
+      "heading": "74B · версия 3 · Факел в тоге",
+      "stills": [
+        "references/scenes/scene-74/S74B-v3-torch-toga.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/y-uB0rC7uIh5uQ",
+      "variant": "v3"
+    },
+    {
+      "id": "74C-v3",
+      "heading": "74C · версия 3 · Гора хлама",
+      "stills": [
+        "references/scenes/scene-74/S74C-v3-trash-pile.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/zzFhhZOd-ONgTA",
+      "variant": "v3"
+    },
+    {
+      "id": "74D-v3",
+      "heading": "74D · версия 3 · Глобус на пальце",
+      "stills": [
+        "references/scenes/scene-74/S74D-v3-globe.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/UmI-Bb1GiEnCCw",
+      "variant": "v3"
+    },
+    {
+      "id": "74E-v3",
+      "heading": "74E · версия 3 · Прожекторы на крыше гаража",
+      "stills": [
+        "references/scenes/scene-74/S74E-v3-garage-roof.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/UwUYeo8OsFqe9g",
+      "variant": "v3"
+    },
+    {
+      "id": "74F-v3",
+      "heading": "74F · версия 3 · Факел в шторе",
+      "stills": [
+        "references/scenes/scene-74/S74F-v3-torch-curtain.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/6hRbspLrpaVXtw",
+      "variant": "v3"
+    },
+    {
+      "id": "74G-v3",
+      "heading": "74G · версия 3 · Гора из картошки",
+      "stills": [
+        "references/scenes/scene-74/S74G-v3-potato-mountain.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/EWpcMXNqOrOaNQ",
+      "variant": "v3"
+    },
+    {
+      "id": "74H-v3",
+      "heading": "74H · версия 3 · Прожекторы у ящиков",
+      "stills": [
+        "references/scenes/scene-74/S74H-v3-searchlights-crates.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/mzrysxbyldWVYw",
+      "variant": "v3"
     }
   ],
   "additional_references_pending": [],

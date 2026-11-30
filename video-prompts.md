@@ -10023,7 +10023,7 @@ Full landscape 16:9, 1280×720 edge-to-edge; no cropping, pillarboxing, watermar
 
 **Статус:** DRAFT. Подготовлено 10.11.2026, ~05:15 МСК. Опубликовано как DRAFT по команде t506u. Не READY и не запуск видео. Формат как у остальных сцен: 30 с Wan 3.0 / Seedance 2.5 **и** 2×15 с Seedance 2.0 (P2 ждёт настоящие последние 3 с своей P1 через @Video1).
 
-Парад пародийных заставок. Сдержанные альтернативы (29.11.2026, t1026u) — ниже, в [Сдержанные версии заставок · сцена 74](#scene-74-calm); основные эмоциональные промпты 74A–74H сохранены. **Каждая заставка — отдельная полноценная подсцена со своими 30 с и 2×15 с** (t499u: все невыбранные кадры — подсценами, не отложенный выбор). 74A рык — `references/scenes/scene-74/S74-studio-roar.png` (смокинг; официальный чёрный театральный пиджак не берём); 74B факел в тоге — `references/scenes/scene-74/S74-torch-toga-vitalik.jpg`; 74C куча хлама — `references/scenes/scene-74/S74-trash-pile-vitalik.jpg`; 74D глобус — `references/scenes/scene-74/S74-globe-silly-vitalik.jpg`; 74E крыша гаража — `references/scenes/scene-74/S74-garage-roof-vitalik.jpg`; 74F факел со шторой — `references/scenes/scene-74/S74-torch-curtain-silly-vitalik.jpg`; 74G гора из картошки — `references/scenes/scene-74/S74-potato-mountain.jpg`; 74H прожекторы у ящиков — `references/scenes/scene-74/S74-searchlights-crates.jpg`. Гонг (`S74-gong-pot`) не берём. Римский постер не переделывался. Одежда в доборах нарочно нелепее.
+Парад пародийных заставок. Сдержанные альтернативы (29.11.2026, t1026u) — в [Сдержанные версии заставок · сцена 74](#scene-74-calm). Версия 3 с явным движением (30.11.2026, t1034u / t1035u) — в [Версия 3 заставок · сцена 74](#scene-74-v3); основные эмоциональные промпты 74A–74H сохранены. **Каждая заставка — отдельная полноценная подсцена со своими 30 с и 2×15 с** (t499u: все невыбранные кадры — подсценами, не отложенный выбор). 74A рык — `references/scenes/scene-74/S74-studio-roar.png` (смокинг; официальный чёрный театральный пиджак не берём); 74B факел в тоге — `references/scenes/scene-74/S74-torch-toga-vitalik.jpg`; 74C куча хлама — `references/scenes/scene-74/S74-trash-pile-vitalik.jpg`; 74D глобус — `references/scenes/scene-74/S74-globe-silly-vitalik.jpg`; 74E крыша гаража — `references/scenes/scene-74/S74-garage-roof-vitalik.jpg`; 74F факел со шторой — `references/scenes/scene-74/S74-torch-curtain-silly-vitalik.jpg`; 74G гора из картошки — `references/scenes/scene-74/S74-potato-mountain.jpg`; 74H прожекторы у ящиков — `references/scenes/scene-74/S74-searchlights-crates.jpg`. Гонг (`S74-gong-pot`) не берём. Римский постер не переделывался. Одежда в доборах нарочно нелепее.
 
 **Общее:** лица — только с референсов лиц (`references/full/*` и листы Маши Р / Алины), одежда — по сцене и стиллу, не с листов персонажей. 16:9, 720p, 24 fps, родной звук. Стиллы — постановка и гардероб, не буквальный первый кадр.
 
@@ -11343,6 +11343,223 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 ---
 
+
+<a id="scene-74-v3"></a>
+
+## Сцена 74 · Версия 3 заставок (30.11.2026)
+
+По отзыву владельца (t1034u): в сдержанной версии 2 «вообще ничего не происходит», «так не рычит, нет движений». Дополнение t1035u: первые версии казались длиннее. Версия 3 сохраняет торжественную подачу настоящей студийной заставки, но в каждом ролике есть явное действие, движение камеры (облёт, наезд, кран), работают свет, частицы, ткань, вода/леска. Структура: начало → кульминация → финальная поза логотипа. Два клипа GenerateVideo по 15 с, стык по последнему кадру первой части, склейка без видимого шва, итог **30.083 с** — не короче исходных P1+P2 (каждый исходный был 15.041667 с). Лицо и возраст — с `references/full/vitalik.jpg`. 16:9, без титров и логотипов реальных студий. Файлы: `Нейровидео/Пародии/Заставки кинокомпаний/.Грок/2026-11-30`, папка [на Яндекс Диске](https://yadi.sk/d/2YMrugXfu8UktA).
+
+<a id="scene-74A-v3"></a>
+
+### 74A · версия 3 · Рык в золотом кольце
+
+**Кадр:** `references/scenes/scene-74/S74A-v3-studio-roar.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74A-v3-studio-roar.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74A-v3-studio-roar.webp" alt="74A — версия 3: рык в золотом кольце" loading="lazy" width="480"></a><figcaption>74A — версия 3: рык в золотом кольце</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/nTk8liScJSeRqg). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: Vitalik in a tuxedo, white shirt and black bow tie inside an ornate golden cinema ring with laurel and film-ribbon, black velvet curtains. Slow ceremonial push-in and slight orbit around the ring. He inhales, chest rises, short human hair stirs as if it were a mane. Culmination: a real powerful lion roar — mouth wide open, a deep roar is heard, hair moves, gold highlights flash, gold dust in the beams, curtains stir. Not a comic squeak and not a smile. By 15s the roar is still going or at its peak; camera does not freeze. CRITICAL: he must NOT transform into a lion or any animal. No muzzle, whiskers, fangs, fur, or lion mane growing on his head. He stays the same human man. Solemn studio-logo tone, no gags, no titles, no real studio logos.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. The roar reaches a second powerful climax, mouth open, hair in motion. Then the mouth closes and he takes the final majestic pose in the ring, like a studio logo: eyes forward, mouth closed, proud and calm. Camera slowly finishes the push-in and holds. A quiet whisper «Виталик представляет» is allowed without a wide mouth. No gag, no squeak, no smile, no animal transformation.
+```
+
+<a id="scene-74B-v3"></a>
+
+### 74B · версия 3 · Факел в тоге
+
+**Кадр:** `references/scenes/scene-74/S74B-v3-torch-toga.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74B-v3-torch-toga.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74B-v3-torch-toga.webp" alt="74B — версия 3: факел в тоге" loading="lazy" width="480"></a><figcaption>74B — версия 3: факел в тоге</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/y-uB0rC7uIh5uQ). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: modestly draped burgundy-and-gold toga, gold sandals, torch high in the right hand, left hand at the chest, pedestal with a gold mask, columns, sunset. Camera cranes up from the pedestal to the torch with a slight orbit. The toga clearly billows in the wind but does not slip off. The flame is alive and grows. Sunset clouds drift, sparks and particles. Statue pose, mouth closed, no 'the torch is heavy' gag. Solemn studio-logo tone.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. The flame flares to a climax, sparks, fabric flows on the wind, camera orbits and pushes in. Final statue pose with the torch high, like a studio logo, flame even and tall. Toga stays in place. Face solemn, mouth closed, no smile.
+```
+
+<a id="scene-74C-v3"></a>
+
+### 74C · версия 3 · Гора хлама
+
+**Кадр:** `references/scenes/scene-74/S74C-v3-trash-pile.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74C-v3-trash-pile.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74C-v3-trash-pile.webp" alt="74C — версия 3: гора хлама" loading="lazy" width="480"></a><figcaption>74C — версия 3: гора хлама</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/zzFhhZOd-ONgTA). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: a summit of washing machines, TVs, bicycles and a toilet; an arc of golden stars; tracksuit and a rug-cape. Face serious, mouth closed. Camera flies toward the 'mountain' as in a real mountain studio bumper, then cranes up. Wind billows the cape, stars light one by one, dust and particles. He holds a monumental pose, face calm and proud, no panic and no smile.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Orbit the summit, the cape keeps living, the star arc completes and shines. Push-in to the final logo pose on the summit. No shout, no smile.
+```
+
+<a id="scene-74D-v3"></a>
+
+### 74D · версия 3 · Глобус на пальце
+
+**Кадр:** `references/scenes/scene-74/S74D-v3-globe.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74D-v3-globe.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74D-v3-globe.webp" alt="74D — версия 3: глобус на пальце" loading="lazy" width="480"></a><figcaption>74D — версия 3: глобус на пальце</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/UmI-Bb1GiEnCCw). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: golden cinema ring, mask, columns with searchlights, sport jacket with stripes and a gold chain. A solid complete earthly globe rests stably on the fingertip as a perfect sphere. Camera approaches and slightly orbits the ring. The globe rotates evenly and majestically as one solid ball: it does not melt, stretch, warp at the finger, or fall. Beams glide over the columns, particles in the light. Face restrained, mouth closed. No 'Глобально'.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Rotation continues, camera orbits, lights peak. Final logo pose: the globe whole and stable on the finger. CRITICAL: no smile, no grin, no smirk. Lips closed and neutral. The globe stays a solid unbroken ball at the finger contact.
+```
+
+<a id="scene-74E-v3"></a>
+
+### 74E · версия 3 · Прожекторы на крыше гаража
+
+**Кадр:** `references/scenes/scene-74/S74E-v3-garage-roof.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74E-v3-garage-roof.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74E-v3-garage-roof.webp" alt="74E — версия 3: прожекторы на крыше гаража" loading="lazy" width="480"></a><figcaption>74E — версия 3: прожекторы на крыше гаража</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/UwUYeo8OsFqe9g). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: a rusty garage by a panel housing block, laundry, tires, jacket open, both feet on the roof, arms in a ceremonial gesture, mouth closed. Camera cranes up from the yard and pushes in. Both beams are alive: slowly, then wider, they cut the night sky; dust in the light. Wind stirs the jacket and laundry. No neighbour appears, no shout 'Это кино!'.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Beams reach a climax and cross the sky as in a searchlight studio bumper. Settle into the final monument pose on the roof. Feet stay on the roof. Face solemn, mouth closed.
+```
+
+<a id="scene-74F-v3"></a>
+
+### 74F · версия 3 · Факел в шторе
+
+**Кадр:** `references/scenes/scene-74/S74F-v3-torch-curtain.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74F-v3-torch-curtain.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74F-v3-torch-curtain.webp" alt="74F — версия 3: факел в шторе" loading="lazy" width="480"></a><figcaption>74F — версия 3: факел в шторе</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/6hRbspLrpaVXtw). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: a cream curtain over a undershirt, home trousers, red slippers, a torch, the curtain held at the chest. Camera cranes up, clouds drift. The curtain clearly billows but does not slip off and does not turn into a lantern. Flame is alive, sparks. Statue pose, mouth closed. Red slippers stay on.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Flame and fabric at their peak, a slight orbit, final homemade-statue logo pose, flame even, curtain in place, slippers on. Face solemn, no smile.
+```
+
+<a id="scene-74G-v3"></a>
+
+### 74G · версия 3 · Гора из картошки
+
+**Кадр:** `references/scenes/scene-74/S74G-v3-potato-mountain.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74G-v3-potato-mountain.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74G-v3-potato-mountain.webp" alt="74G — версия 3: гора из картошки" loading="lazy" width="480"></a><figcaption>74G — версия 3: гора из картошки</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/EWpcMXNqOrOaNQ). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: a summit of potatoes and sacks, an arc of golden stars, sunset, only a black suit. Mouth closed. Camera flies up to the summit as in a mountain studio bumper, then cranes. Stars light up, a light wind only slightly moves the existing jacket. CRITICAL: no new fabric, cape or cloth appears behind his back. Face calm.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Orbit, the star arc completes. Final pose on the summit. Still only the black suit, no extra fabric behind him. CRITICAL: no smile, no grin, no laugh. Face stays solemn, lips closed.
+```
+
+<a id="scene-74H-v3"></a>
+
+### 74H · версия 3 · Прожекторы у ящиков
+
+**Кадр:** `references/scenes/scene-74/S74H-v3-searchlights-crates.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74H-v3-searchlights-crates.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74H-v3-searchlights-crates.webp" alt="74H — версия 3: прожекторы у ящиков" loading="lazy" width="480"></a><figcaption>74H — версия 3: прожекторы у ящиков</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/mzrysxbyldWVYw). Также на [странице роликов](videos.html) в группе «Сцена 74 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: a tower of wooden crates, black suit, a flashlight in each hand, two beams into the sky. Camera pushes in and cranes. Both beams slowly, then wider, cut the sky; dust in the light. Flashlights do not go out. Face serious, mouth almost closed, no terror.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. Beams at their climax, a slight orbit, final logo pose at the tower, both beams lit. Face solemn, no smile.
+```
+
+---
+
 <a id="scene-75"></a>
 
 
@@ -11520,7 +11737,7 @@ Start from the given still. Both lantern beams stand evenly and solemnly in the 
 
 **Статус:** DRAFT. Подготовлено 10.11.2026, ~05:15 МСК. Опубликовано как DRAFT по команде t506u. Не READY и не запуск видео. Формат как у остальных сцен: 30 с Wan 3.0 / Seedance 2.5 **и** 2×15 с Seedance 2.0 (P2 ждёт настоящие последние 3 с своей P1 через @Video1).
 
-Пародия на заставку с мальчиком на месяце. Сдержанная альтернатива (29.11.2026, без улыбки и без крика «Клюёт!») — в [75 · сдержанная версия](#scene-75-calm). Основной кадр — `references/scenes/scene-75/S75-fishing-start.png`: Виталик на светящемся месяце-серпе над ночной рекой, в халате и колпаке, с удочкой, леска в воде. По просьбе владельца (t504u) рыбка возвращена: клюёт крошечная рыбка, он кричит «Клюёт!», показывает её, целует воздух над ней, отпускает и снова закидывает удочку. Дроида и зонтика нет; официальный кадр со струёй основным не берём.
+Пародия на заставку с мальчиком на месяце. Сдержанная альтернатива (29.11.2026, без улыбки и без крика «Клюёт!») — в [75 · сдержанная версия](#scene-75-calm). Версия 3 (30.11.2026, спокойное лицо, живая леска и вода, без крика «Клюёт!») — в [75 · версия 3](#scene-75-v3). Основной кадр — `references/scenes/scene-75/S75-fishing-start.png`: Виталик на светящемся месяце-серпе над ночной рекой, в халате и колпаке, с удочкой, леска в воде. По просьбе владельца (t504u) рыбка возвращена: клюёт крошечная рыбка, он кричит «Клюёт!», показывает её, целует воздух над ней, отпускает и снова закидывает удочку. Дроида и зонтика нет; официальный кадр со струёй основным не берём.
 
 **Общее:** лица — только с референсов лиц (`references/full/*` и листы Маши Р / Алины), одежда — по сцене и стиллу, не с листов персонажей. 16:9, 720p, 24 fps, родной звук. Стиллы — постановка и гардероб, не буквальный первый кадр.
 
@@ -11701,6 +11918,39 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 </div>
 
 </div>
+
+---
+
+
+---
+
+<a id="scene-75-v3"></a>
+
+## Сцена 75 · Версия 3 (30.11.2026)
+
+### 75 · версия 3 · Рыбалка на месяце
+
+**Кадр:** `references/scenes/scene-75/S75-v3-fishing.jpg`. Та же бренд-пародия и постановка, что у основной заставки, но подача торжественная, с явным движением камеры, светом и действием, без гримас и гэгов.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-75/S75-v3-fishing.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-75/previews/S75-v3-fishing.webp" alt="75 — версия 3: рыбалка на месяце" loading="lazy" width="480"></a><figcaption>75 — версия 3: рыбалка на месяце</figcaption></figure>
+</div>
+
+**Ролик (30.083 с, склейка двух генераций по 15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/g6Ob_xl_XV4a8w). Также на [странице роликов](videos.html) в группе «Сцена 75 · Версия 3». MP4 в репозиторий не входит.
+
+**Промпт видео, часть 1 (0–15 с, Grok Imagine / image-to-video):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Photoreal cinematic studio-logo parody, solemn, with clear action
+Continue from this still: the same crescent moon, robe, nightcap, fishing rod; face calm, no smile, gaze on the water or the rod. Clouds part, camera approaches and slightly cranes to the crescent. River water is alive — ripples, highlights. The fishing line is visible and moves, circles on the water. He quietly works the rod (a tug, a hand shift), looks down, mouth closed, no smile and no shout 'Клюёт!'. Brown slippers stay on both feet.
+```
+
+**Промпт видео, часть 2 (15–30 с, старт с последнего кадра части 1):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Resolution: 1080p | Continue from the last frame of part 1, seamless
+Continue from this exact first frame. The line tightens, a larger circle on the water, perhaps a tiny fish appears and he calmly looks down and gently releases it, no kiss in the air and no shout. Camera settles into the classic calm silhouette on the moon with the rod: final logo pose. CRITICAL: no smile, no smirk. Brown slippers remain on both feet the entire time. The fishing line stays visible and moves.
+```
 
 ---
 

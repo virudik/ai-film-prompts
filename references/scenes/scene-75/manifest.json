@@ -59,11 +59,31 @@
       "active_prompt_input": false,
       "variant": "calm",
       "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-75/S75-v3-fishing.jpg",
+      "asset_id": "references/scenes/scene-75/S75-v3-fishing.jpg",
+      "caption": "75 — версия 3: рыбалка на месяце",
+      "role": "scene_staging",
+      "sha256": "33ffa44f1d7bf1054551eb0eeef042f5886ad3bb6d4b9a9f41dfa470105131c8",
+      "bytes": 370887,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-75/previews/S75-v3-fishing.webp",
+      "clip": "S75-v3",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "v3",
+      "video_launch_approval": false
     }
   ],
   "approved": [],
   "rejected": [],
-  "updated_at": "2026-11-29T09:53:18+00:00",
+  "updated_at": "2026-11-30T13:15:00+03:00",
   "publication": "t506u 2026-11-10; stills and prompts published, video not launched",
   "clips": [
     {
@@ -85,6 +105,15 @@
       ],
       "yandex_video": "https://yadi.sk/i/1QNnj3_k9DDbNw",
       "variant": "calm"
+    },
+    {
+      "id": "S75-v3",
+      "heading": "75 · версия 3 · Рыбалка на месяце",
+      "stills": [
+        "references/scenes/scene-75/S75-v3-fishing.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/g6Ob_xl_XV4a8w",
+      "variant": "v3"
     }
   ],
   "additional_references_pending": [],
