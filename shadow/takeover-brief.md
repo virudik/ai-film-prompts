@@ -2,7 +2,7 @@
 
 > **Порядок короткого приёма:** (1) `git pull` в `main`; (2) этот файл: «Валиден при генерации» = True и все 15 правил ✓ — иначе полное чтение 7 инструкций; (3) `shadow/current-checkpoint.md` целиком (верхние блоки NEW-CHAT-HANDOFF.md дословно); (4) живые статусы и открытые `owner_decisions`; (5) под задачу — разделы из «Что читать под задачу». Полное чтение обязательно при любом триггере в конце файла. Бриф — навигатор, не authority: свежий `main` всегда важнее.
 
-Сгенерирован 2026-11-30T11:44:23+00:00. Валиден при генерации: **False**
+Сгенерирован 2026-11-30T11:53:47+00:00. Валиден при генерации: **False**
 Brief — навигатор. При любом триггере ниже — полный fresh-read канона.
 
 ## Authority
@@ -16,7 +16,7 @@ GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry 
 - USER-GUIDE.md · копия на Drive `1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO` · 84036 B · `e819d2ce8ca94777`
 - README-AI-SYNC.md · копия на Drive `1hYMZ14esluB-kucasD6LjHWb_cBW_3wX` · 18027 B · `b072999f994bdbb0`
 - BACKUP-AI-RUNBOOK.md · копия на Drive `1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1` · 21708 B · `56017d0dae803cbf`
-- video-prompts.md · копия на Drive `1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj` · 2026220 B · `506310531a7fbb46`
+- video-prompts.md · копия на Drive `1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj` · 2049614 B · `2b9481c30163c8d9`
 
 ## Обязательные инварианты
 - **INV-AUTH** — Since 11.10.2026: GitHub main = canon (master + 7 docs, status, site); Drive / Notion / Library / Project files = read-only backups; Topview = telemetry; Notion = story. → `NEW-CHAT-HANDOFF.md` ✓
@@ -72,8 +72,8 @@ GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry 
 | 71 | Виталик на троне из кальянов: «Вот такая вот история получил | Wan 3 | DRAFT/SLOW_PENDING | 4 | @Image1 @Image2 @Image3 @Image4 | [] | 998cc6c3fafe |
 | 72 | Виталик на троне из кальянов: «Всем привет» — пролог | Wan 3 | DRAFT/SLOW_PENDING | 4 | @Image1 @Image2 @Image3 @Image4 | [] | 5a9a477848a6 |
 | 73 | Виталик на троне: «Думаете это уже конец?» — перед титрами | Wan 3.0 | DRAFT/SLOW_PENDING | 3 | @Image1 @Image2 @Image3 @Image4 | [] | 44a3e069731c |
-| 74 | Виталик представляет: парад киностудий | Wan 3.0 | DRAFT/IDLE | 32 | @Image1 @Image2 | [] | 90d4e7084113 |
-| 75 | Лунная студия: Виталик рыбачит на месяце | Wan 3.0 | DRAFT/IDLE | 4 | @Image1 @Image2 | [] | 82b291213183 |
+| 74 | Виталик представляет: парад киностудий | Wan 3.0 | DRAFT/IDLE | 48 | @Image1 @Image2 | [] | ae0fe1d2ec8b |
+| 75 | Лунная студия: Виталик рыбачит на месяце | Wan 3.0 | DRAFT/IDLE | 6 | @Image1 @Image2 | [] | fce35a509c26 |
 | 76 | Мем-театр: кандибобер, нормально, язь | Wan 3.0 | DRAFT/IDLE | 9 | @Image1 @Image2 @Image3 | [] | 04fe044e7ca3 |
 | 77 | «Она отказала мне»: мелодрама у космического забора | Wan 3.0 | DRAFT/IDLE | 3 | @Image1 @Image2 @Image3 @Image4 | [] | 7a39ca78b911 |
 | 78 | Майонез: салат больше не нужен | Wan 3.0 | DRAFT/IDLE | 3 | @Image1 @Image2 @Image3 @Image4 @Image5 @Image6 @Image7 | [] | 31de319bf584 |
