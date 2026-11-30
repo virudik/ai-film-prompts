@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-11-30T12:09:32+00:00",
-  "source_head": "9c68f387dab6952947fd8182f8e7c6d2af30b2ee",
-  "source_fingerprint": "6c263b1f470964f4c22c7a8324fab0e01c821afc7eb82a492d914c3a085efa8d",
+  "checked_at": "2026-11-30T17:10:20+00:00",
+  "source_head": "25cebc00061f004c6128b1fb34f7b77cdf9bd7dd",
+  "source_fingerprint": "029c8b08cfccdbba9135e8daf81d8927fcb6d6f8f64620fe759e091db36cd060",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -224,10 +224,6 @@
         "task_id": "be8cd77be15147d68e9ae4e1b8140472"
       },
       {
-        "item_id": "S89H-WAN30",
-        "task_id": "79090d8a644f44068751a0d33cbfeb71"
-      },
-      {
         "item_id": "S89I-WAN30",
         "task_id": "66dc44271e6f4336ad801102ca860e68"
       },
@@ -254,6 +250,10 @@
       {
         "item_id": "1-W05-WAN30",
         "task_id": "44e670ecdf894a30a69ae1db52ee95e6"
+      },
+      {
+        "item_id": "S89H-WAN30",
+        "task_id": "79090d8a644f44068751a0d33cbfeb71"
       },
       {
         "item_id": "S28-A6-20261023",
@@ -707,8 +707,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "ca3be89b196c2d3973274f4cb3599da2803ce8a6f3bff0e6322a8502a5fb0f33",
-      "bytes": 5140
+      "sha256": "472afb7f3c781c4369a60ec114c541f9e455d1c985d796d891e4490f6001526c",
+      "bytes": 5139
     },
     {
       "file": "monitor-role.json",
@@ -722,13 +722,13 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "637361715ec94da862fd519403f08b7e7a45d9fff2cfb9c67083f916ea0d8d87",
-      "bytes": 291746
+      "sha256": "3aa27310f5664fa8d7083066b6e54cb72df9ed758637317c492203b7c0d30c4f",
+      "bytes": 284330
     },
     {
       "file": "project-status.json",
-      "sha256": "2500d6f89863730d3e3581ac56be08984d900f58f6efc0894a62b73546438482",
-      "bytes": 29638
+      "sha256": "21a57b30af4c1ec8034d08b4cbcb695438c7f4c000726877c7e089778318678e",
+      "bytes": 29635
     },
     {
       "file": "reports/current-work-checkpoint.md",

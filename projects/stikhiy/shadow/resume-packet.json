@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-11-30T12:09:32+00:00",
-  "source_head": "9c68f387dab6952947fd8182f8e7c6d2af30b2ee",
-  "source_fingerprint": "1e17d5952d80c8eb3b81916da07db94a86709205de13817c4439a8f06f0c6a30",
+  "checked_at": "2026-11-30T17:10:21+00:00",
+  "source_head": "25cebc00061f004c6128b1fb34f7b77cdf9bd7dd",
+  "source_fingerprint": "9998fc0f83a8dc7a1673dcc7d61a93abf5bbafb65b2fb11dc8bc0de4ce2259b1",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -193,8 +193,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "ca3be89b196c2d3973274f4cb3599da2803ce8a6f3bff0e6322a8502a5fb0f33",
-      "bytes": 5140
+      "sha256": "472afb7f3c781c4369a60ec114c541f9e455d1c985d796d891e4490f6001526c",
+      "bytes": 5139
     },
     {
       "file": "monitor-role.json",
@@ -208,8 +208,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "2500d6f89863730d3e3581ac56be08984d900f58f6efc0894a62b73546438482",
-      "bytes": 29638
+      "sha256": "21a57b30af4c1ec8034d08b4cbcb695438c7f4c000726877c7e089778318678e",
+      "bytes": 29635
     },
     {
       "file": "projects/README.md",
@@ -238,8 +238,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "d61a509e67449a353bee3756362475126107fc5a9084506cc2941b30a948face",
-      "bytes": 8334
+      "sha256": "8f7d323e95941bc54dfe102b4e7857fa418868b068c56fc8333b4e5f39a95f80",
+      "bytes": 8333
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",

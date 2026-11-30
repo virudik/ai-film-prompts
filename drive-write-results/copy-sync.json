@@ -1,34 +1,34 @@
 {
-  "checked_at": "2026-11-29T11:58:11Z",
+  "checked_at": "2026-11-30T13:43:14Z",
   "mode": "sync",
   "summary": {
-    "written": 1,
-    "current": 9
+    "written": 4,
+    "current": 6
   },
   "files": [
     {
       "name": "video-prompts.md",
-      "github_sha256": "32e9eeca324c3f3f2a9fa0a6daeaad9f68c5f74acc165ac5750a7c0ad1f04a48",
+      "github_sha256": "2b9481c30163c8d9bf6f34cdbed28d01492053a9b9dbbf123ccc8bae470acc5d",
       "file_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-      "drive_sha256": "32e9eeca324c3f3f2a9fa0a6daeaad9f68c5f74acc165ac5750a7c0ad1f04a48",
+      "drive_sha256": "2b9481c30163c8d9bf6f34cdbed28d01492053a9b9dbbf123ccc8bae470acc5d",
       "status": "written",
-      "drive_modified": "2026-11-29T11:58:04.959Z"
+      "drive_modified": "2026-11-30T13:42:54.143Z"
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
-      "github_sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
+      "github_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:00.443Z"
+      "drive_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+      "status": "written",
+      "drive_modified": "2026-11-30T13:43:00.191Z"
     },
     {
       "name": "SYNC-RUNBOOK.md",
-      "github_sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
+      "github_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
       "file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-      "drive_sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:03.995Z"
+      "drive_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
+      "status": "written",
+      "drive_modified": "2026-11-30T13:43:03.808Z"
     },
     {
       "name": "AI-PROJECT-GUIDE.md",
@@ -48,11 +48,11 @@
     },
     {
       "name": "USER-GUIDE.md",
-      "github_sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
+      "github_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
       "file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
-      "drive_sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:12.224Z"
+      "drive_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
+      "status": "written",
+      "drive_modified": "2026-11-30T13:43:09.199Z"
     },
     {
       "name": "README-AI-SYNC.md",
