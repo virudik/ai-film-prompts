@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project kot-detektiv`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-11-30T21:14:31+00:00
+Проверено: 2026-11-30T21:22:20+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -53,7 +53,4 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- brief was invalid at generation
-- project-status health not ok
-- master vs project-status sha256 mismatch
 - recovery evidence changed: projects/kot-detektiv/HANDOFF.md
