@@ -5243,8 +5243,28 @@
    "thumb_bytes": 38024,
    "src_sha256": "a9b148cd552c0ca22e7c84f8d117c0e5ec80288b617a32a4947abb076e26c271"
   },
+  "references/scenes/scene-74/S74A-v3-studio-roar.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74A-v3-studio-roar.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 352306,
+   "thumb_bytes": 38024,
+   "src_sha256": "a9b148cd552c0ca22e7c84f8d117c0e5ec80288b617a32a4947abb076e26c271"
+  },
   "references/scenes/scene-74/S74B-calm-torch-toga.jpg": {
    "thumb": "references/thumbs/scenes/scene-74/S74B-calm-torch-toga.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 341797,
+   "thumb_bytes": 38292,
+   "src_sha256": "2d373a9e82b2f50c3db54a4270af9d1be1c9a98ee09dd4a0967f7f3adf5d762f"
+  },
+  "references/scenes/scene-74/S74B-v3-torch-toga.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74B-v3-torch-toga.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -5263,8 +5283,28 @@
    "thumb_bytes": 54872,
    "src_sha256": "466b1d5a1357da7799266e529ab9d02918688f8affde9cd7f4184a539626be90"
   },
+  "references/scenes/scene-74/S74C-v3-trash-pile.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74C-v3-trash-pile.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 465603,
+   "thumb_bytes": 54872,
+   "src_sha256": "466b1d5a1357da7799266e529ab9d02918688f8affde9cd7f4184a539626be90"
+  },
   "references/scenes/scene-74/S74D-calm-globe.jpg": {
    "thumb": "references/thumbs/scenes/scene-74/S74D-calm-globe.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 400391,
+   "thumb_bytes": 49022,
+   "src_sha256": "1d34f160338ccf6f38195d695932c8e348938feee8cc9cb336d22fbd3e000199"
+  },
+  "references/scenes/scene-74/S74D-v3-globe.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74D-v3-globe.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -5283,8 +5323,28 @@
    "thumb_bytes": 43682,
    "src_sha256": "ce2dc25da02dc7dfc330a5716df47c0d3cc010193f370903ec356830a76b1579"
   },
+  "references/scenes/scene-74/S74E-v3-garage-roof.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74E-v3-garage-roof.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 387773,
+   "thumb_bytes": 43682,
+   "src_sha256": "ce2dc25da02dc7dfc330a5716df47c0d3cc010193f370903ec356830a76b1579"
+  },
   "references/scenes/scene-74/S74F-calm-torch-curtain.jpg": {
    "thumb": "references/thumbs/scenes/scene-74/S74F-calm-torch-curtain.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 254028,
+   "thumb_bytes": 23700,
+   "src_sha256": "764decc30d87f3df04aa8a5d85376db34759a7cbf6bef61b0ed4c7093e73ebce"
+  },
+  "references/scenes/scene-74/S74F-v3-torch-curtain.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74F-v3-torch-curtain.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -5303,8 +5363,28 @@
    "thumb_bytes": 42226,
    "src_sha256": "a0ce7bab5b52fc316e280f4870ab60720660e7db50e0895a8fb287d2af398183"
   },
+  "references/scenes/scene-74/S74G-v3-potato-mountain.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74G-v3-potato-mountain.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 399846,
+   "thumb_bytes": 42226,
+   "src_sha256": "a0ce7bab5b52fc316e280f4870ab60720660e7db50e0895a8fb287d2af398183"
+  },
   "references/scenes/scene-74/S74H-calm-searchlights-crates.jpg": {
    "thumb": "references/thumbs/scenes/scene-74/S74H-calm-searchlights-crates.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 249196,
+   "thumb_bytes": 16178,
+   "src_sha256": "b2045cda816d1db570183b0f099f41858a939da4ce0862449f298cb036dbd46d"
+  },
+  "references/scenes/scene-74/S74H-v3-searchlights-crates.jpg": {
+   "thumb": "references/thumbs/scenes/scene-74/S74H-v3-searchlights-crates.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -5342,6 +5422,16 @@
    "src_bytes": 2354190,
    "thumb_bytes": 45976,
    "src_sha256": "82cf2a58e8c89ee641fb41e595815734a56b484da4f636ee5b2461929ab739d9"
+  },
+  "references/scenes/scene-75/S75-v3-fishing.jpg": {
+   "thumb": "references/thumbs/scenes/scene-75/S75-v3-fishing.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 370887,
+   "thumb_bytes": 38232,
+   "src_sha256": "33ffa44f1d7bf1054551eb0eeef042f5886ad3bb6d4b9a9f41dfa470105131c8"
   },
   "references/scenes/scene-76/S76-kandibober.png": {
    "thumb": "references/thumbs/scenes/scene-76/S76-kandibober.png.webp",
