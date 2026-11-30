@@ -517,15 +517,15 @@
     "last_event_id": "result:be8cd77be15147d68e9ae4e1b8140472",
     "receipt_present": true,
     "handler_outcome": "started",
-    "execution_stage": "intake",
-    "execution_updated_at": "2026-11-30T21:21:59Z",
+    "execution_stage": "lease",
+    "execution_updated_at": "2026-11-30T21:40:10Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:45fb0ba125114ba48b48dd8a129f9015",
     "last_confirmed_launch_task_ids": [
       "44e670ecdf894a30a69ae1db52ee95e6"
     ],
-    "escalation_attempted_episode": null,
-    "checked_at": "2026-11-30T21:30:30Z"
+    "escalation_attempted_episode": "328b947d",
+    "checked_at": "2026-11-30T21:40:37Z"
   }
 }
