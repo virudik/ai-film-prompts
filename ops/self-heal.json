@@ -11,40 +11,14 @@
       "escalated_at": "2026-11-30T12:19:26Z"
     },
     "telemetry-stale": {
-      "text": "Робот сканирует, но статус Topview на сайте не обновлялся 389 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации.",
+      "text": "Робот сканирует, но статус Topview на сайте не обновлялся 419 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации.",
       "since": "2026-11-30T13:19:28Z",
       "fixes": 1,
       "last_fix_at": "2026-11-30T13:19:28Z",
       "escalated_at": "2026-11-30T13:49:27Z"
-    },
-    "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46472821526",
-      "since": "2026-11-30T17:49:28Z",
-      "fixes": 1,
-      "last_fix_at": "2026-11-30T17:49:28Z",
-      "escalated_at": null
-    },
-    "pages-lag": {
-      "text": "Сайт показывает статус от 2026-11-30T14:32:31Z, а в main уже 2026-11-30T17:24:10Z (отставание 171 мин).",
-      "since": "2026-11-30T14:49:28Z",
-      "fixes": 2,
-      "last_fix_at": "2026-11-30T17:49:28Z",
-      "escalated_at": "2026-11-30T15:19:30Z"
     }
   },
   "log": [
-    {
-      "at": "2026-11-30T09:19:31Z",
-      "kind": "escalated",
-      "key": "run-failed-canon-health",
-      "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/46383014460 Передал агенту (задача в списке под очередью)."
-    },
-    {
-      "at": "2026-11-30T09:49:26Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Нашёл: Сайт показывает статус от 2026-11-30T08:32:26Z, а в main уже 2026-11-30T09:40:36Z (отставание 68 мин). Сделал: пересобрал сайт на GitHub Pages."
-    },
     {
       "at": "2026-11-30T10:19:39Z",
       "kind": "escalated",
@@ -152,7 +126,19 @@
       "kind": "fixed",
       "key": "pages-lag",
       "text": "Сайт всё ещё отстаёт: Сайт показывает статус от 2026-11-30T14:32:31Z, а в main уже 2026-11-30T17:24:10Z (отставание 171 мин). Снова пересобрал сайт на GitHub Pages (попытка 2, каждый час, пока сайт не догонит)."
+    },
+    {
+      "at": "2026-11-30T18:19:43Z",
+      "kind": "resolved",
+      "key": "run-failed-canon-health",
+      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46472821526"
+    },
+    {
+      "at": "2026-11-30T18:19:43Z",
+      "kind": "resolved",
+      "key": "pages-lag",
+      "text": "Прошло: Сайт показывает статус от 2026-11-30T14:32:31Z, а в main уже 2026-11-30T17:24:10Z (отставание 171 мин)."
     }
   ],
-  "changed_at": "2026-11-30T17:49:28Z"
+  "changed_at": "2026-11-30T18:19:43Z"
 }
