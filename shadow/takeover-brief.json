@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-11-29T18:43:44+00:00",
+ "generated_at": "2026-11-30T08:35:57+00:00",
  "valid_at_generation": true,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -10,14 +10,14 @@
   {
    "file": "NEW-CHAT-HANDOFF.md",
    "drive_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-   "sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
-   "bytes": 29238
+   "sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+   "bytes": 30219
   },
   {
    "file": "SYNC-RUNBOOK.md",
    "drive_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-   "sha256": "b66245b481140083ac6ae5733214570f79d758e4e2d7309d6389657416156398",
-   "bytes": 129436
+   "sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
+   "bytes": 127064
   },
   {
    "file": "AI-PROJECT-GUIDE.md",
@@ -34,8 +34,8 @@
   {
    "file": "USER-GUIDE.md",
    "drive_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
-   "sha256": "a049556aa027dabce0e9c50ea36a6ba3f1e191c09b364233ce60702a1d14550b",
-   "bytes": 83535
+   "sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
+   "bytes": 84036
   },
   {
    "file": "README-AI-SYNC.md",
@@ -127,7 +127,7 @@
    "owner_doc": "SYNC-RUNBOOK.md",
    "anchor": "^### Background connector degradation",
    "anchor_ok": true,
-   "section_sha256_12": "461c6cfdafbb"
+   "section_sha256_12": "01bf9628187c"
   },
   {
    "id": "INV-OWNER-BOUNDARY",
@@ -180,11 +180,11 @@
  ],
  "current_checkpoint": {
   "source": "NEW-CHAT-HANDOFF.md",
-  "chars": 19505,
-  "above_marker_chars": 19505,
+  "chars": 20286,
+  "above_marker_chars": 20286,
   "recent_sections_below_marker": [],
-  "sha256": "af63fc7cff7ddfc310caadc28f42b244786a869ec9e277e3695881bde9ed079c",
-  "sha256_12": "af63fc7cff7d",
+  "sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+  "sha256_12": "fb028170645a",
   "extra_current_sections": []
  },
  "runtime": {
