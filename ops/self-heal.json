@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-11-30T21:20:31Z, а в main уже 2026-11-30T21:50:34Z (отставание 30 мин).",
+      "since": "2026-11-30T22:19:41Z",
+      "fixes": 1,
+      "last_fix_at": "2026-11-30T22:19:41Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-11-30T12:19:26Z",
-      "kind": "escalated",
-      "key": "run-failed-canon-health",
-      "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/46413404516 Передал агенту (задача в списке под очередью)."
-    },
     {
       "at": "2026-11-30T12:49:26Z",
       "kind": "fixed",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "telemetry-stale",
       "text": "Прошло: Робот сканирует, но статус Topview на сайте не обновлялся 599 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации."
+    },
+    {
+      "at": "2026-11-30T22:19:41Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-11-30T21:20:31Z, а в main уже 2026-11-30T21:50:34Z (отставание 30 мин). Сделал: пересобрал сайт на GitHub Pages."
     }
   ],
-  "changed_at": "2026-11-30T21:49:43Z"
+  "changed_at": "2026-11-30T22:19:41Z"
 }
