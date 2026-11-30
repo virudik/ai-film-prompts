@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T11:53:45Z",
+  "checked_at": "2026-11-30T17:24:18Z",
   "status": "warn",
-  "warnings": 4,
+  "warnings": 3,
   "info": 5,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
-      "level": "warn",
+      "level": "info",
       "code": "instruction-size",
-      "text": "SYNC-RUNBOOK.md: 127 КБ, порог предупреждения 100 КБ.",
+      "text": "SYNC-RUNBOOK.md: 98 КБ, проверить на повторы.",
       "file": "SYNC-RUNBOOK.md"
     },
     {
@@ -23,12 +23,6 @@
       "code": "instruction-size",
       "text": "USER-GUIDE.md: 84 КБ, проверить на повторы.",
       "file": "USER-GUIDE.md"
-    },
-    {
-      "level": "info",
-      "code": "ops-stale",
-      "text": "ops/SELF-HEAL.md: проверялся 16.11.2026, больше 14 дней назад.",
-      "file": "ops/SELF-HEAL.md"
     },
     {
       "level": "info",
@@ -57,7 +51,7 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (13).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (14).",
       "file": "shadow/resume-packet.json"
     }
   ]
