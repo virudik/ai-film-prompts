@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-11-30T13:23:44+00:00",
-  "source_head": "947083a5775e0e02711bdbd9a7999f06a63bebb2",
-  "source_fingerprint": "87fba12e1b8a0a1274072149c20581ef0ce67fce9a393744c14ab90c477831bc",
+  "checked_at": "2026-11-30T13:44:03+00:00",
+  "source_head": "200d0f88a6c7d0e957be59e8ec2dbe4e3d0b3a42",
+  "source_fingerprint": "868af6a8738e840030b258ac396eed3c5c2ea086dda6db04d119195d583fe69b",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -160,8 +160,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "8355faa0bb7e5292a4d65e058152993e30184a93b24fd9a13895a1c2f7be9bf1",
-      "bytes": 5137
+      "sha256": "6647e430758f993614f98149d0d9039358857a3b2e955b88622ccb58b3637c05",
+      "bytes": 5134
     },
     {
       "file": "monitor-role.json",
