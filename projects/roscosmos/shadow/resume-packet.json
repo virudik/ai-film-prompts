@@ -3,14 +3,16 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-11-30T09:43:30+00:00",
-  "source_head": "54a4cc20a88072ddf6dfa4253bb8b58b53a4cc78",
-  "source_fingerprint": "4637d093578fd2bc19c4f7f94fe4c6444b292b0b3f295491173cbaab3ae39305",
+  "checked_at": "2026-11-30T11:40:52+00:00",
+  "source_head": "63edb6aeabbdc5dd4358b4e676790037b9298de0",
+  "source_fingerprint": "3791e209f4ccc4ae5aca352387893588c6951caf8150f533717fcb70fa0e5fbc",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -173,7 +175,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "fce5232f00db0be0cfe0c0e0a80b91b80bc993a11b031b5b7b83a4d76f49dfd4",
+      "sha256": "c07c09a9d7d4435828e07cc2199187e3b70eecb64d50e9b67561a2d37daaded8",
       "bytes": 29589
     },
     {
@@ -203,8 +205,8 @@
     },
     {
       "file": "projects/roscosmos/project-status.json",
-      "sha256": "ae3ed94fd58047def8beefeba02dd20cb5ace8d65e675332ab301bc57ced9b3d",
-      "bytes": 21826
+      "sha256": "ea0573fc6ea70e8559b0d5c4b80b2cf2155f7096fd0d1adc0811c6c662d8237c",
+      "bytes": 21825
     },
     {
       "file": "projects/roscosmos/reports/current-work-checkpoint.md",
@@ -233,14 +235,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "57ff4d3d23833eb012bf40b476204f96067a8389572621e1164ba531be375cd9",
-      "bytes": 32409
+      "sha256": "5ed40d0766e2e6945f7e27ebb89eb95fc589b56603ffafb629fe009d948e2425",
+      "bytes": 32411
     },
     {
       "file": "video-prompts.md",
-      "sha256": "b6442b0833088eb3032e8b1bb909812049fc9dd5fa35458aaaf3736f3ffcfe17",
-      "bytes": 2006588
+      "sha256": "506310531a7fbb461f05050e8d1c654840c26c516b97db8c221c2157c756117f",
+      "bytes": 2026220
     }
   ],
-  "packet_bytes": 4683
+  "packet_bytes": 4760
 }

@@ -174,6 +174,166 @@
       "video_launch_approval": false
     },
     {
+      "path": "references/scenes/scene-74/S74A-calm-studio-roar.jpg",
+      "asset_id": "references/scenes/scene-74/S74A-calm-studio-roar.jpg",
+      "caption": "74A — сдержанная: рык в золотом кольце",
+      "role": "scene_staging",
+      "sha256": "a9b148cd552c0ca22e7c84f8d117c0e5ec80288b617a32a4947abb076e26c271",
+      "bytes": 352306,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74A-calm-studio-roar.webp",
+      "clip": "74A-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74B-calm-torch-toga.jpg",
+      "asset_id": "references/scenes/scene-74/S74B-calm-torch-toga.jpg",
+      "caption": "74B — сдержанная: факел в тоге",
+      "role": "scene_staging",
+      "sha256": "2d373a9e82b2f50c3db54a4270af9d1be1c9a98ee09dd4a0967f7f3adf5d762f",
+      "bytes": 341797,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74B-calm-torch-toga.webp",
+      "clip": "74B-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74C-calm-trash-pile.jpg",
+      "asset_id": "references/scenes/scene-74/S74C-calm-trash-pile.jpg",
+      "caption": "74C — сдержанная: гора хлама",
+      "role": "scene_staging",
+      "sha256": "466b1d5a1357da7799266e529ab9d02918688f8affde9cd7f4184a539626be90",
+      "bytes": 465603,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74C-calm-trash-pile.webp",
+      "clip": "74C-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74D-calm-globe.jpg",
+      "asset_id": "references/scenes/scene-74/S74D-calm-globe.jpg",
+      "caption": "74D — сдержанная: глобус на пальце",
+      "role": "scene_staging",
+      "sha256": "1d34f160338ccf6f38195d695932c8e348938feee8cc9cb336d22fbd3e000199",
+      "bytes": 400391,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74D-calm-globe.webp",
+      "clip": "74D-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74E-calm-garage-roof.jpg",
+      "asset_id": "references/scenes/scene-74/S74E-calm-garage-roof.jpg",
+      "caption": "74E — сдержанная: прожекторы на крыше гаража",
+      "role": "scene_staging",
+      "sha256": "ce2dc25da02dc7dfc330a5716df47c0d3cc010193f370903ec356830a76b1579",
+      "bytes": 387773,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74E-calm-garage-roof.webp",
+      "clip": "74E-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74F-calm-torch-curtain.jpg",
+      "asset_id": "references/scenes/scene-74/S74F-calm-torch-curtain.jpg",
+      "caption": "74F — сдержанная: факел в шторе",
+      "role": "scene_staging",
+      "sha256": "764decc30d87f3df04aa8a5d85376db34759a7cbf6bef61b0ed4c7093e73ebce",
+      "bytes": 254028,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74F-calm-torch-curtain.webp",
+      "clip": "74F-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74G-calm-potato-mountain.jpg",
+      "asset_id": "references/scenes/scene-74/S74G-calm-potato-mountain.jpg",
+      "caption": "74G — сдержанная: гора из картошки",
+      "role": "scene_staging",
+      "sha256": "a0ce7bab5b52fc316e280f4870ab60720660e7db50e0895a8fb287d2af398183",
+      "bytes": 399846,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74G-calm-potato-mountain.webp",
+      "clip": "74G-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
+      "path": "references/scenes/scene-74/S74H-calm-searchlights-crates.jpg",
+      "asset_id": "references/scenes/scene-74/S74H-calm-searchlights-crates.jpg",
+      "caption": "74H — сдержанная: прожекторы у ящиков",
+      "role": "scene_staging",
+      "sha256": "b2045cda816d1db570183b0f099f41858a939da4ce0862449f298cb036dbd46d",
+      "bytes": 249196,
+      "width": 1280,
+      "height": 720,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "not_reviewed",
+      "technical_success_is_editorial_approval": false,
+      "preview": "references/scenes/scene-74/previews/S74H-calm-searchlights-crates.webp",
+      "clip": "74H-calm",
+      "primary_still": false,
+      "active_prompt_input": false,
+      "variant": "calm",
+      "video_launch_approval": false
+    },
+    {
       "path": "references/scenes/scene-74/S74A-v3-studio-roar.jpg",
       "asset_id": "references/scenes/scene-74/S74A-v3-studio-roar.jpg",
       "caption": "74A — версия 3: рык в золотом кольце",
@@ -426,6 +586,78 @@
         "@Image1": "references/full/vitalik.jpg",
         "@Image2": "references/scenes/scene-74/S74-searchlights-crates.jpg"
       }
+    },
+    {
+      "id": "74A-calm",
+      "heading": "74A · сдержанная версия · Рык в золотом кольце",
+      "stills": [
+        "references/scenes/scene-74/S74A-calm-studio-roar.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/GPUlstdj1Tjqpg",
+      "variant": "calm"
+    },
+    {
+      "id": "74B-calm",
+      "heading": "74B · сдержанная версия · Факел в тоге",
+      "stills": [
+        "references/scenes/scene-74/S74B-calm-torch-toga.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/t-j6ySWJztMr7A",
+      "variant": "calm"
+    },
+    {
+      "id": "74C-calm",
+      "heading": "74C · сдержанная версия · Гора хлама",
+      "stills": [
+        "references/scenes/scene-74/S74C-calm-trash-pile.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/8inVvrnjAs_qrg",
+      "variant": "calm"
+    },
+    {
+      "id": "74D-calm",
+      "heading": "74D · сдержанная версия · Глобус на пальце",
+      "stills": [
+        "references/scenes/scene-74/S74D-calm-globe.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/5TcwFZIG8UaHkw",
+      "variant": "calm"
+    },
+    {
+      "id": "74E-calm",
+      "heading": "74E · сдержанная версия · Прожекторы на крыше гаража",
+      "stills": [
+        "references/scenes/scene-74/S74E-calm-garage-roof.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/LP6dpfpy5jFc4w",
+      "variant": "calm"
+    },
+    {
+      "id": "74F-calm",
+      "heading": "74F · сдержанная версия · Факел в шторе",
+      "stills": [
+        "references/scenes/scene-74/S74F-calm-torch-curtain.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/zKyu_sohM8u0mw",
+      "variant": "calm"
+    },
+    {
+      "id": "74G-calm",
+      "heading": "74G · сдержанная версия · Гора из картошки",
+      "stills": [
+        "references/scenes/scene-74/S74G-calm-potato-mountain.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/i/btLFnSK3nG7_mg",
+      "variant": "calm"
+    },
+    {
+      "id": "74H-calm",
+      "heading": "74H · сдержанная версия · Прожекторы у ящиков",
+      "stills": [
+        "references/scenes/scene-74/S74H-calm-searchlights-crates.jpg"
+      ],
+      "yandex_video": "https://yadi.sk/d/qyd8y4fVUDjeSQ",
+      "variant": "calm"
     },
     {
       "id": "74A-v3",

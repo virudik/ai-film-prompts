@@ -3,14 +3,16 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-11-30T09:43:30+00:00",
-  "source_head": "54a4cc20a88072ddf6dfa4253bb8b58b53a4cc78",
-  "source_fingerprint": "55713a0b8a5c52f74cc1363eadf2dd74535df17af3f961efc84f9e1d5ff73948",
+  "checked_at": "2026-11-30T11:40:52+00:00",
+  "source_head": "63edb6aeabbdc5dd4358b4e676790037b9298de0",
+  "source_fingerprint": "93d5c8475451c4b110bb835b88b6b89dba0d20aede5640b7859bbae26598aef8",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch",
     "recovery evidence changed: projects/kotmonavty/reports/KM09-WAN30-20261030.json"
   ],
   "selected_work": null,
@@ -190,7 +192,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "fce5232f00db0be0cfe0c0e0a80b91b80bc993a11b031b5b7b83a4d76f49dfd4",
+      "sha256": "c07c09a9d7d4435828e07cc2199187e3b70eecb64d50e9b67561a2d37daaded8",
       "bytes": 29589
     },
     {
@@ -215,8 +217,8 @@
     },
     {
       "file": "projects/kotmonavty/project-status.json",
-      "sha256": "67c1d3fbcb08224c902bce471086601a24f9e36aa50ccefb13d5b41163b04034",
-      "bytes": 17155
+      "sha256": "feea31221d90ac1ecb9cc04ea666d07bbb80f15c8b2d3d4830968f7099f70950",
+      "bytes": 17156
     },
     {
       "file": "projects/kotmonavty/reports/KM04-WAN30-20261030.json",
@@ -255,14 +257,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "57ff4d3d23833eb012bf40b476204f96067a8389572621e1164ba531be375cd9",
-      "bytes": 32409
+      "sha256": "5ed40d0766e2e6945f7e27ebb89eb95fc589b56603ffafb629fe009d948e2425",
+      "bytes": 32411
     },
     {
       "file": "video-prompts.md",
-      "sha256": "b6442b0833088eb3032e8b1bb909812049fc9dd5fa35458aaaf3736f3ffcfe17",
-      "bytes": 2006588
+      "sha256": "506310531a7fbb461f05050e8d1c654840c26c516b97db8c221c2157c756117f",
+      "bytes": 2026220
     }
   ],
-  "packet_bytes": 6928
+  "packet_bytes": 7005
 }

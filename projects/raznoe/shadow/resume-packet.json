@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-11-30T09:43:30+00:00",
-  "source_head": "54a4cc20a88072ddf6dfa4253bb8b58b53a4cc78",
-  "source_fingerprint": "c7a2cec8599044191fdaf3d89afd26ca189315d6931e4e4d708e186827145b1d",
+  "checked_at": "2026-11-30T11:40:52+00:00",
+  "source_head": "63edb6aeabbdc5dd4358b4e676790037b9298de0",
+  "source_fingerprint": "644a49c8395a1c70087a7e91b0a0a22dbbaa5f9c9d5b04afc9ad4e7ff99e5618",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,6 +32,8 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -194,7 +196,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "fce5232f00db0be0cfe0c0e0a80b91b80bc993a11b031b5b7b83a4d76f49dfd4",
+      "sha256": "c07c09a9d7d4435828e07cc2199187e3b70eecb64d50e9b67561a2d37daaded8",
       "bytes": 29589
     },
     {
@@ -224,8 +226,8 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "fa5e48d80d211e18ec4860b06653b4ac13f0270d444c9c2093c93cfbda77dd0d",
-      "bytes": 13554
+      "sha256": "68edb315ad2717c5e544806d3e0143da7b670209cbd1255e6c88fa31f6cf39fa",
+      "bytes": 13555
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
@@ -254,14 +256,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "57ff4d3d23833eb012bf40b476204f96067a8389572621e1164ba531be375cd9",
-      "bytes": 32409
+      "sha256": "5ed40d0766e2e6945f7e27ebb89eb95fc589b56603ffafb629fe009d948e2425",
+      "bytes": 32411
     },
     {
       "file": "video-prompts.md",
-      "sha256": "b6442b0833088eb3032e8b1bb909812049fc9dd5fa35458aaaf3736f3ffcfe17",
-      "bytes": 2006588
+      "sha256": "506310531a7fbb461f05050e8d1c654840c26c516b97db8c221c2157c756117f",
+      "bytes": 2026220
     }
   ],
-  "packet_bytes": 3876
+  "packet_bytes": 3953
 }

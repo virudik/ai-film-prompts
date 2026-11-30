@@ -3,14 +3,17 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-11-30T09:43:30+00:00",
-  "source_head": "54a4cc20a88072ddf6dfa4253bb8b58b53a4cc78",
-  "source_fingerprint": "025f2db38ef7605320f65ba1c66f6846680f77d03f9b713446c4db0bb0ecc1e4",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-11-30T11:40:52+00:00",
+  "source_head": "63edb6aeabbdc5dd4358b4e676790037b9298de0",
+  "source_fingerprint": "17dbae58382b9219a74fc612912ea6389f7556d060119a13f13964f3b5c63c14",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch"
+  ],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -205,7 +208,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "fce5232f00db0be0cfe0c0e0a80b91b80bc993a11b031b5b7b83a4d76f49dfd4",
+      "sha256": "c07c09a9d7d4435828e07cc2199187e3b70eecb64d50e9b67561a2d37daaded8",
       "bytes": 29589
     },
     {
@@ -235,8 +238,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "71067878bc40bbd00bf46b6e92ccf628ffe80e64ea108545a3e049b64607509e",
-      "bytes": 8335
+      "sha256": "d61a509e67449a353bee3756362475126107fc5a9084506cc2941b30a948face",
+      "bytes": 8334
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
@@ -275,14 +278,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "57ff4d3d23833eb012bf40b476204f96067a8389572621e1164ba531be375cd9",
-      "bytes": 32409
+      "sha256": "5ed40d0766e2e6945f7e27ebb89eb95fc589b56603ffafb629fe009d948e2425",
+      "bytes": 32411
     },
     {
       "file": "video-prompts.md",
-      "sha256": "b6442b0833088eb3032e8b1bb909812049fc9dd5fa35458aaaf3736f3ffcfe17",
-      "bytes": 2006588
+      "sha256": "506310531a7fbb461f05050e8d1c654840c26c516b97db8c221c2157c756117f",
+      "bytes": 2026220
     }
   ],
-  "packet_bytes": 5923
+  "packet_bytes": 5891
 }
