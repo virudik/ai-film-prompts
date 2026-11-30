@@ -10023,7 +10023,7 @@ Full landscape 16:9, 1280×720 edge-to-edge; no cropping, pillarboxing, watermar
 
 **Статус:** DRAFT. Подготовлено 10.11.2026, ~05:15 МСК. Опубликовано как DRAFT по команде t506u. Не READY и не запуск видео. Формат как у остальных сцен: 30 с Wan 3.0 / Seedance 2.5 **и** 2×15 с Seedance 2.0 (P2 ждёт настоящие последние 3 с своей P1 через @Video1).
 
-Парад пародийных заставок. **Каждая заставка — отдельная полноценная подсцена со своими 30 с и 2×15 с** (t499u: все невыбранные кадры — подсценами, не отложенный выбор). 74A рык — `references/scenes/scene-74/S74-studio-roar.png` (смокинг; официальный чёрный театральный пиджак не берём); 74B факел в тоге — `references/scenes/scene-74/S74-torch-toga-vitalik.jpg`; 74C куча хлама — `references/scenes/scene-74/S74-trash-pile-vitalik.jpg`; 74D глобус — `references/scenes/scene-74/S74-globe-silly-vitalik.jpg`; 74E крыша гаража — `references/scenes/scene-74/S74-garage-roof-vitalik.jpg`; 74F факел со шторой — `references/scenes/scene-74/S74-torch-curtain-silly-vitalik.jpg`; 74G гора из картошки — `references/scenes/scene-74/S74-potato-mountain.jpg`; 74H прожекторы у ящиков — `references/scenes/scene-74/S74-searchlights-crates.jpg`. Гонг (`S74-gong-pot`) не берём. Римский постер не переделывался. Одежда в доборах нарочно нелепее.
+Парад пародийных заставок. Сдержанные альтернативы (29.11.2026, t1026u) — ниже, в [Сдержанные версии заставок · сцена 74](#scene-74-calm); основные эмоциональные промпты 74A–74H сохранены. **Каждая заставка — отдельная полноценная подсцена со своими 30 с и 2×15 с** (t499u: все невыбранные кадры — подсценами, не отложенный выбор). 74A рык — `references/scenes/scene-74/S74-studio-roar.png` (смокинг; официальный чёрный театральный пиджак не берём); 74B факел в тоге — `references/scenes/scene-74/S74-torch-toga-vitalik.jpg`; 74C куча хлама — `references/scenes/scene-74/S74-trash-pile-vitalik.jpg`; 74D глобус — `references/scenes/scene-74/S74-globe-silly-vitalik.jpg`; 74E крыша гаража — `references/scenes/scene-74/S74-garage-roof-vitalik.jpg`; 74F факел со шторой — `references/scenes/scene-74/S74-torch-curtain-silly-vitalik.jpg`; 74G гора из картошки — `references/scenes/scene-74/S74-potato-mountain.jpg`; 74H прожекторы у ящиков — `references/scenes/scene-74/S74-searchlights-crates.jpg`. Гонг (`S74-gong-pot`) не берём. Римский постер не переделывался. Одежда в доборах нарочно нелепее.
 
 **Общее:** лица — только с референсов лиц (`references/full/*` и листы Маши Р / Алины), одежда — по сцене и стиллу, не с листов персонажей. 16:9, 720p, 24 fps, родной звук. Стиллы — постановка и гардероб, не буквальный первый кадр.
 
@@ -11345,13 +11345,182 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 <a id="scene-75"></a>
 
+
+<a id="scene-74-calm"></a>
+
+### Сдержанные версии заставок · сцена 74 (29.11.2026)
+
+По команде t1025u / t1026u: альтернативные версии пародийных заставок кинокомпаний. Тот же кадр, бренд-пародия, персонаж и гардероб, но эмоции спокойнее, без гримас, срыва голоса и комедийных гэгов. Настрой — солидный и величественный, как у настоящей студийной заставки. Это не замена основных (более эмоциональных) промптов 74A–74H выше и не удаление уже опубликованных P1/P2 от 17.11.
+
+**Общее:** лицо и возраст — только с `references/full/vitalik.jpg`; одежда и постановка — со стилла сдержанной версии. 16:9, кинематографично, без титров и логотипов реальных студий. Ролики сделаны GenerateVideo 29.11.2026 и лежат на Яндекс Диске в `Нейровидео/Пародии/Заставки кинокомпаний/.Грок/2026-11-29`. Для 74D и 74G на сайте — исправленные v2 (глобус не деформируется, за спиной нет лишней ткани).
+
+### 74A · сдержанная версия · Рык в золотом кольце
+
+**Кадр:** `references/scenes/scene-74/S74A-calm-studio-roar.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74A-calm-studio-roar.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74A-calm-studio-roar.webp" alt="74A — сдержанная: рык в золотом кольце" loading="lazy" width="480"></a><figcaption>74A — сдержанная: рык в золотом кольце</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/GPUlstdj1Tjqpg). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Slow ceremonial camera push-in toward the gold laurel ring. Vitalik almost motionless, barely breathing, calm regal gaze, mouth closed. A highlight travels along the gold ring. Black curtains stir only slightly. No roar, no squeak, no grimace, no wide-open mouth. Optional ending: a barely audible calm whisper «Виталик представляет» with a small mouth movement, or only a slight solemn nod and silence.
+```
+
+
+### 74B · сдержанная версия · Факел в тоге
+
+**Кадр:** `references/scenes/scene-74/S74B-calm-torch-toga.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74B-calm-torch-toga.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74B-calm-torch-toga.webp" alt="74B — сдержанная: факел в тоге" loading="lazy" width="480"></a><figcaption>74B — сдержанная: факел в тоге</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/t-j6ySWJztMr7A). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Vitalik stands like a statue on the pedestal, toga fully and modestly draped, never slipping. The torch flame burns steadily. Sunset clouds drift slowly, camera rises slightly. No comedy, no tired arm, no line «факел тяжёлый», mouth stays closed.
+```
+
+
+### 74C · сдержанная версия · Гора хлама
+
+**Кадр:** `references/scenes/scene-74/S74C-calm-trash-pile.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74C-calm-trash-pile.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74C-calm-trash-pile.webp" alt="74C — сдержанная: гора хлама" loading="lazy" width="480"></a><figcaption>74C — сдержанная: гора хлама</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/8inVvrnjAs_qrg). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Camera slowly flies up to the summit as in a classic mountain studio bumper — the summit is a pile of junk. Vitalik holds the monumental pose, face calm and proud, mouth closed. The cloak stirs slightly in the wind, gold stars glow softly. No panic, no wide smile, no shout.
+```
+
+
+### 74D · сдержанная версия · Глобус на пальце
+
+**Кадр:** `references/scenes/scene-74/S74D-calm-globe.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74D-calm-globe.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74D-calm-globe.webp" alt="74D — сдержанная: глобус на пальце" loading="lazy" width="480"></a><figcaption>74D — сдержанная: глобус на пальце</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/5TcwFZIG8UaHkw). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Camera slowly approaches or slightly orbits the gold ring. The globe rotates evenly and majestically on the fingertip as a solid intact sphere; it does not fall, wobble, melt, stretch, or deform at the finger. Light beams glide over the columns. Face stays restrained, mouth closed. No catching the globe, no line «Глобально». End on the same intact spherical globe on the finger.
+```
+
+
+### 74E · сдержанная версия · Прожекторы на крыше гаража
+
+**Кадр:** `references/scenes/scene-74/S74E-calm-garage-roof.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74E-calm-garage-roof.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74E-calm-garage-roof.webp" alt="74E — сдержанная: прожекторы на крыше гаража" loading="lazy" width="480"></a><figcaption>74E — сдержанная: прожекторы на крыше гаража</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/LP6dpfpy5jFc4w). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Both searchlight beams slowly and solemnly cut the night sky. Vitalik stands like a monument on the garage roof, both feet planted, mouth closed. Camera slowly pushes in. No neighbor appears, beams do not gag into windows, nobody shouts «Это кино!». Only the courtyard treated as a solemn studio bumper.
+```
+
+
+### 74F · сдержанная версия · Факел в шторе
+
+**Кадр:** `references/scenes/scene-74/S74F-calm-torch-curtain.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74F-calm-torch-curtain.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74F-calm-torch-curtain.webp" alt="74F — сдержанная: факел в шторе" loading="lazy" width="480"></a><figcaption>74F — сдержанная: факел в шторе</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/zKyu_sohM8u0mw). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Statue pose, the cream curtain stays in place over the chest and does not slip. The flame stays even. Slow cloud movement, camera rises slightly. No horror, no slipping curtain, no turning the torch into a flashlight gag. Homemade costume remains; the mood is ceremonial.
+```
+
+
+### 74G · сдержанная версия · Гора из картошки
+
+**Кадр:** `references/scenes/scene-74/S74G-calm-potato-mountain.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74G-calm-potato-mountain.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74G-calm-potato-mountain.webp" alt="74G — сдержанная: гора из картошки" loading="lazy" width="480"></a><figcaption>74G — сдержанная: гора из картошки</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/btLFnSK3nG7_mg). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Slow camera flight up to the summit as in a mountain studio bumper — the summit is a mountain of potatoes. Vitalik holds the pose in the same black suit only; no extra fabric, cloak, or flowing cloth appears behind his back at any time, especially in the finale. Stars glow softly, wind barely stirs existing clothes. Face calm, mouth closed. No panic, no lines.
+```
+
+
+### 74H · сдержанная версия · Прожекторы у ящиков
+
+**Кадр:** `references/scenes/scene-74/S74H-calm-searchlights-crates.jpg`. Тот же бренд-пародия и постановка, что у основной заставки, но лицо и игра спокойные, без гримас и переигрывания.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-74/S74H-calm-searchlights-crates.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-74/previews/S74H-calm-searchlights-crates.webp" alt="74H — сдержанная: прожекторы у ящиков" loading="lazy" width="480"></a><figcaption>74H — сдержанная: прожекторы у ящиков</figcaption></figure>
+</div>
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/d/qyd8y4fVUDjeSQ). Также на [странице роликов](videos.html) в группе «Сцена 74 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Both lantern beams stand evenly and solemnly in the night sky, or travel very slowly. Vitalik is almost motionless, camera slowly pushes in. Lanterns do not go out, no horror, mouth nearly closed. The parody is only that the “searchlights” are handheld lanterns and the monument is a crate tower.
+```
+
+
+<details><summary>Полные промпты сдержанных версий 74A–74H</summary>
+
+Тот же кадр и бренд, игра сдержанная. Кратко по роликам:
+
+- **74A.** Медленный торжественный наезд к золотому кольцу. Виталик почти неподвижен, рот закрыт, без рыка и писка. В конце тихий кивок или едва слышный шёпот «Виталик представляет».
+- **74B.** Стоит как статуя, тога не сползает, пламя ровное, без «факел тяжёлый».
+- **74C.** Подлёт камеры к горе хлама, лицо спокойное и гордое, без паники.
+- **74D.** Глобус ровно вращается на пальце как цельный шар, не падает и не деформируется у пальца, без реплики «Глобально».
+- **74E.** Лучи медленно режут небо, стоит как памятник, без соседа и крика «Это кино!».
+- **74F.** Домашняя статуя, штора на месте, без гэга с фонариком.
+- **74G.** Подлёт к горе картошки, только чёрный костюм, без паники и без ткани, появляющейся за спиной.
+- **74H.** Оба фонаря горят ровно, без ужаса и погасшего луча.
+
+</details>
+
+
 ## Сцена 75 — Лунная студия: Виталик рыбачит на месяце
 
 <!-- scene-meta: {"target_engine":"Wan 3.0","production_state":"DRAFT","duration_s":30,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["parody","comedy","draft","stills_published","not_a_video_launch"]} -->
 
 **Статус:** DRAFT. Подготовлено 10.11.2026, ~05:15 МСК. Опубликовано как DRAFT по команде t506u. Не READY и не запуск видео. Формат как у остальных сцен: 30 с Wan 3.0 / Seedance 2.5 **и** 2×15 с Seedance 2.0 (P2 ждёт настоящие последние 3 с своей P1 через @Video1).
 
-Пародия на заставку с мальчиком на месяце. Основной кадр — `references/scenes/scene-75/S75-fishing-start.png`: Виталик на светящемся месяце-серпе над ночной рекой, в халате и колпаке, с удочкой, леска в воде. По просьбе владельца (t504u) рыбка возвращена: клюёт крошечная рыбка, он кричит «Клюёт!», показывает её, целует воздух над ней, отпускает и снова закидывает удочку. Дроида и зонтика нет; официальный кадр со струёй основным не берём.
+Пародия на заставку с мальчиком на месяце. Сдержанная альтернатива (29.11.2026, без улыбки и без крика «Клюёт!») — в [75 · сдержанная версия](#scene-75-calm). Основной кадр — `references/scenes/scene-75/S75-fishing-start.png`: Виталик на светящемся месяце-серпе над ночной рекой, в халате и колпаке, с удочкой, леска в воде. По просьбе владельца (t504u) рыбка возвращена: клюёт крошечная рыбка, он кричит «Клюёт!», показывает её, целует воздух над ней, отпускает и снова закидывает удочку. Дроида и зонтика нет; официальный кадр со струёй основным не берём.
 
 **Общее:** лица — только с референсов лиц (`references/full/*` и листы Маши Р / Алины), одежда — по сцене и стиллу, не с листов персонажей. 16:9, 720p, 24 fps, родной звук. Стиллы — постановка и гардероб, не буквальный первый кадр.
 
@@ -11536,6 +11705,32 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 ---
 
 <a id="scene-76"></a>
+
+
+<a id="scene-75-calm"></a>
+
+### 75 · сдержанная версия · Рыбалка на месяце (29.11.2026)
+
+Альтернатива основной (более эмоциональной) подсцене 75: тот же месяц, халат и удочка, но лицо спокойное, без улыбки в камеру и без крика «Клюёт!». На сайте — исправленный стилл и ролик v2 от 29.11.2026.
+
+**Кадр:** `references/scenes/scene-75/S75-calm-fishing.jpg` — Виталик сидит на светящемся золотом серпе над ночной рекой, смотрит вниз на воду, рот закрыт, выражение созерцательное.
+
+<div class="scene-ref-gallery">
+<figure><a href="references/scenes/scene-75/S75-calm-fishing.jpg" target="_blank" rel="noopener"><img src="references/scenes/scene-75/previews/S75-calm-fishing.webp" alt="75 — сдержанная: рыбалка на месяце" loading="lazy" width="480"></a><figcaption>75 — сдержанная: рыбалка на месяце</figcaption></figure>
+</div>
+
+**Что происходит в ролике (15 с):** облака медленно плывут, камера осторожно приближается к месяцу. Виталик тихо рыбачит, не поворачивается к камере, рот остаётся закрытым, без улыбки и без крика. Леска едва дрогнет, на воде тихий кружок. Финал — спокойный крупный план, взгляд вниз на удочку.
+
+**Ролик (15 с), Яндекс Диск, исходное качество:** [смотреть / скачать](https://yadi.sk/i/1QNnj3_k9DDbNw). Также на [странице роликов](videos.html) в группе «Сцена 75 · Сдержанные версии». MP4 в репозиторий не входит.
+
+**Промпт видео (Grok Imagine / image-to-video, 15 с):**
+
+```text
+Mode: image-to-video | Duration: 15s | Aspect ratio: 16:9 | Photoreal cinematic studio-logo parody, solemn and restrained
+Start from the given still. Clouds drift, camera slowly approaches the glowing crescent over a calm night river, like a classic studio bumper. Vitalik quietly fishes, looking down at the water or the rod, not at the camera. Mouth stays closed; no smile, no grin, no shout «Клюёт!», no kissing the air over a fish, no overacting. The line may tremble slightly, a quiet ripple on the water. If a tiny fish appears, he looks at it calmly and gently releases it, or simply keeps fishing in silence. Finale: a calm classic silhouette on the crescent with the rod; face still unsmiling.
+```
+
+
 
 ## Сцена 76 — Мем-театр: кандибобер, нормально, язь
 
