@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-11-30T12:19:26Z",
+  "updated_at": "2026-11-30T13:49:27Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-canon-health-202611161849",
@@ -293,6 +293,18 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/46413404516 Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
+    },
+    {
+      "id": "self-heal-telemetry-stale-202611301349",
+      "heal_key": "telemetry-stale",
+      "created_at": "2026-11-30T13:49:27Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Робот сканирует, но статус Topview на сайте не обновлялся 149 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации. Робот уже запустил полный скан Topview 2026-11-30T13:19:28Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
       "status": "open",
       "taken_by": null,
       "taken_at": null
