@@ -40,14 +40,16 @@ def master_blocks(text):
     heading = ""
     subscene = None
     seen_in_scene = 0
+    seen_in_heading = 0
     for line in lines:
         if line.startswith("```"):
             if not in_block:
                 in_block, body = True, []
             else:
                 in_block = False
-                out.append((label_for(scene, heading, seen_in_scene, subscene), "\n".join(body)))
+                out.append((label_for(scene, heading, seen_in_scene, subscene, seen_in_heading), "\n".join(body)))
                 seen_in_scene += 1
+                seen_in_heading += 1
             continue
         if in_block:
             body.append(line)
@@ -62,11 +64,17 @@ def master_blocks(text):
         code = re.match(r"^(\d{2}[A-Z])\b", title)
         if code and level >= 3:
             subscene = code.group(1)
-        heading = title
+        heading, seen_in_heading = title, 0
     return out
 
 
-def label_for(scene, heading, index_in_scene, subscene=None):
+def label_for(scene, heading, index_in_scene, subscene=None, index_in_heading=0):
+    # Alternative parody versions (scenes 74/75, 29–30.11.2026): "### 74A · версия 3 · …",
+    # "### 75 · сдержанная версия · …". Grok Imagine texts, not Topview renders; they must not
+    # reuse the bare scene label "74"/"75" of the main Wan block.
+    m = re.match(r"(\d{2}[A-Z]?)\s*·\s*(версия\s+\d+|сдержанная версия)\b", heading or "")
+    if m and index_in_scene > 0:
+        return f"{m.group(1)} · {m.group(2)}" + (f" · часть {index_in_heading + 1}" if index_in_heading else "")
     if scene == 20:
         m = re.search(r"Песня Маши\s+(\d+)", heading)
         if m:

@@ -24,6 +24,35 @@ def read(p, default=None):
 def digest(p):
     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
+HEAVY_INDEX = 'ops/github-heavy-files.json'
+
+def heavy_original(root, path):
+    """Index entry of a media file whose original moved to Yandex (ops/GITHUB-HEAVY-FILES.md), else None."""
+    index = read(Path(root) / HEAVY_INDEX, {}) or {}
+    items = index.get('items') if isinstance(index, dict) else None
+    entry = items.get(path) if isinstance(items, dict) else None
+    return entry if isinstance(entry, dict) else None
+
+def reference_sha_ok(root, path, sha):
+    """The recorded SHA describes the ORIGINAL input bytes.
+
+    The working tree may hold only a preview of a heavy file (owner t1042u-t1047u, 30.11.2026).
+    Then the original is accepted only through its index entry: same SHA-256, size and Yandex copy
+    verified, and the preview in the tree is the one recorded for that original (same byte size).
+    The preview bytes themselves never count as the input. Nothing is downloaded here."""
+    file = Path(root) / path
+    if not file.is_file():
+        return False
+    if not sha or digest(file) == sha:
+        return True
+    entry = heavy_original(root, path)
+    if not entry or entry.get('sha256') != sha:
+        return False
+    if not (entry.get('size_verified_at') and entry.get('yandex_verified_at') and entry.get('yandex_path')):
+        return False
+    preview = entry.get('preview_bytes')
+    return isinstance(preview, int) and file.stat().st_size == preview
+
 def label(item):
     text = item.get('canonical_block_label') or item.get('id', '')
     part = re.search(r'часть\s+(\d+)', text)
@@ -69,7 +98,7 @@ def derive(root):
             available = ref.get('input_status') in (None, 'available')
             if path:
                 p = root / path
-                available = available and p.is_file() and (not ref.get('sha256') or digest(p) == ref['sha256'])
+                available = available and reference_sha_ok(root, path, ref.get('sha256'))
             else:
                 available = available and bool((ref.get('drive_file_id') or ref.get('library_file_id')) and ref.get('sha256'))
             if available:
@@ -138,8 +167,7 @@ def excerpt_materialized(ref, root=None):
     if path:
         if root is None:
             return False
-        file = Path(root) / path
-        return file.is_file() and digest(file) == sha
+        return reference_sha_ok(root, path, sha)
     return bool(ref.get('drive_file_id') or ref.get('library_file_id'))
 
 
