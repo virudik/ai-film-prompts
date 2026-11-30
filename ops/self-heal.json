@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "run-failed-canon-health": {
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46383014460",
+      "since": "2026-11-30T08:49:28Z",
+      "fixes": 1,
+      "last_fix_at": "2026-11-30T08:49:28Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-11-29T14:19:25Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Нашёл: Сайт показывает статус от 2026-11-29T08:50:31Z, а в main уже 2026-11-29T14:12:29Z (отставание 321 мин). Сделал: пересобрал сайт на GitHub Pages."
-    },
     {
       "at": "2026-11-29T14:49:31Z",
       "kind": "resolved",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-11-30T06:52:37Z, а в main уже 2026-11-30T07:42:30Z (отставание 49 мин)."
+    },
+    {
+      "at": "2026-11-30T08:49:28Z",
+      "kind": "fixed",
+      "key": "run-failed-canon-health",
+      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46383014460 Сделал: повторил упавший запуск «здоровье канона»."
     }
   ],
-  "changed_at": "2026-11-30T08:19:26Z"
+  "changed_at": "2026-11-30T08:49:28Z"
 }
