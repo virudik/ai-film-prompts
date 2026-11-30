@@ -2,6 +2,14 @@
 
 История, не правила. Новые записи сверху. Действующее состояние — `projects/kotmonavty/HANDOFF.md`.
 
+## 30.11.2026 — кабинный PNG снят, в очереди две submitted
+
+История, не действующее правило. Дословно, как стояло в `projects/kotmonavty/HANDOFF.md`:
+
+- Мастер: **22 сцены / 66 промтов**, 20 DRAFT, сцены 2 и 22 RESULT_RECEIVED; все без художественной приёмки; 34 изображения проекта (26 производных), все привязаны к промтам — `references/usage-index.json`, просмотр — `visual-catalog.md`.
+
+- Если понадобится кабина сзади в хорошем качестве — нарисовать ChatGPT (задача в очередь проекта, тип reference_preparation) по `ship-interior-cockpit.png` и `ship-interior-window.webp`.
+
 ## 23.11.2026 — сцены 4 и 9 больше не «running»
 
 История, не действующее правило. Дословно, как стояло в `projects/kotmonavty/HANDOFF.md`:
