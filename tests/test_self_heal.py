@@ -128,6 +128,46 @@ class SelfHeal(unittest.TestCase):
         f["lock"]["expires_at"] = ago(5)
         self.assertEqual(sh.detect(f, NOW), {})
 
+    def test_pages_lag_retries_every_hour_until_site_catches_up(self):
+        def lagging(at):
+            f = healthy(at)
+            f["pages_synced_at"] = ago(80, at)
+            return f
+
+        acts, st, inbox, _ = sh.plan(lagging(NOW), {}, {"tasks": []}, NOW)
+        self.assertEqual(acts, [{"kind": "pages_build"}])
+        self.assertEqual(st["status"], "fixing")
+        self.assertEqual(st["problems"]["pages-lag"]["fixes"], 1)
+
+        # Next cycle (~30 min): tell an agent, but do not rebuild again yet.
+        later = NOW + timedelta(minutes=30)
+        acts, st, inbox, _ = sh.plan(lagging(later), st, inbox, later)
+        self.assertEqual(acts, [])
+        self.assertEqual(st["status"], "escalated")
+        self.assertEqual(inbox["tasks"][-1]["heal_key"], "pages-lag")
+
+        almost = NOW + timedelta(minutes=59)
+        acts, st, inbox, _ = sh.plan(lagging(almost), st, inbox, almost)
+        self.assertEqual(acts, [])
+        self.assertEqual(len([task for task in inbox["tasks"] if task.get("heal_key") == "pages-lag"]), 1)
+
+        # One hour after the first rebuild: try again even though already escalated.
+        hour = NOW + timedelta(hours=1)
+        acts, st, inbox, _ = sh.plan(lagging(hour), st, inbox, hour)
+        self.assertEqual(acts, [{"kind": "pages_build"}])
+        self.assertEqual(st["problems"]["pages-lag"]["fixes"], 2)
+
+        two = NOW + timedelta(hours=2)
+        acts, st, inbox, _ = sh.plan(lagging(two), st, inbox, two)
+        self.assertEqual(acts, [{"kind": "pages_build"}])
+        self.assertEqual(st["problems"]["pages-lag"]["fixes"], 3)
+        self.assertEqual(len([task for task in inbox["tasks"] if task.get("heal_key") == "pages-lag"]), 1)
+
+        when = two + timedelta(minutes=30)
+        acts, st, inbox, _ = sh.plan(healthy(when), st, inbox, when)
+        self.assertEqual(st["status"], "ok")
+        self.assertEqual(inbox["tasks"][0]["status"], "done")
+
     def test_bad_health_restarts_canon_check(self):
         f = healthy()
         f["project_status"].update(health="error", warnings=["instruction_sync_error"])

@@ -10,7 +10,7 @@ schedules three times a day.
 Fixes it may do (nothing else):
   * re-start the canon check (sync-from-drive.yml) or the Topview robot (topview-robot.yml) when their output is stale;
   * re-run the failed jobs of a failed robot run once;
-  * rebuild GitHub Pages when the live site lags behind main;
+  * rebuild GitHub Pages when the live site lags behind main, and retry that rebuild every hour until the site catches up;
   * mark an expired, never-released canon lock as free.
 When a self-heal alert is already marked passed/resolved and is not a current problem, the matching
 inbox task (source self-heal, same heal_key, still open/taken/needs_owner) is closed as done.
@@ -43,6 +43,7 @@ TELEMETRY_STALE = timedelta(minutes=110)  # topview-status.json: heartbeat 50 mi
 PAGES_LAG = timedelta(minutes=30)
 LOCK_FORGOTTEN = timedelta(minutes=30)
 ESCALATE_AFTER = timedelta(minutes=25)    # a fix gets one cycle to work before an agent is asked
+PAGES_RETRY = timedelta(hours=1)          # pages-lag keeps rebuilding hourly until the live site catches up
 RUN_FRESH = timedelta(hours=3)            # older failed runs are history, not a current problem
 LOG_KEEP = 20
 
@@ -182,7 +183,13 @@ def plan(f, prev, inbox, now):
             actions.append(p["fix"])
             st["fixes"], st["last_fix_at"] = 1, iso(now)
             log.append({"at": iso(now), "kind": "fixed", "key": key, "text": f"Нашёл: {p['text']} Сделал: {p['fix_text']}."})
-        elif not st["escalated_at"] and (not p["fix"] or (last_fix and now - last_fix >= ESCALATE_AFTER)):
+        elif p["fix"] and key == "pages-lag" and last_fix and now - last_fix >= PAGES_RETRY:
+            actions.append(p["fix"])
+            st["fixes"] = st["fixes"] + 1
+            st["last_fix_at"] = iso(now)
+            log.append({"at": iso(now), "kind": "fixed", "key": key,
+                        "text": f"Сайт всё ещё отстаёт: {p['text']} Снова {p['fix_text']} (попытка {st['fixes']}, каждый час, пока сайт не догонит)."})
+        if not st["escalated_at"] and (not p["fix"] or (last_fix and now - last_fix >= ESCALATE_AFTER)):
             if key not in open_keys:
                 tried = f" Робот уже {p['fix_text']} {st['last_fix_at']}, не помогло." if p["fix"] else ""
                 inbox.setdefault("tasks", []).append({

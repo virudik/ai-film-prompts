@@ -65,7 +65,7 @@ Workflow (`.github/workflows/`):
 
 ## Topview flow
 
-`project-status.json.slow_scenes` → точная проверенная задача Topview → `topview-robot.yml` (`topview_api_scan.py` → `robot_telemetry.py`): очередь / статус / ETA по задаче → `topview-task-map.json` → `topview-status.json` → `topview-checkpoint.json` (одним коммитом) → сайт. Правила (slow, слоты, publish gate, привязка задач) — `SYNC-RUNBOOK.md` §10, §18 и «Canonical Topview state».
+`project-status.json.slow_scenes` → точная проверенная задача Topview → `topview-robot.yml` (`topview_api_scan.py` → `robot_telemetry.py`): очередь / статус / ETA по задаче → `topview-task-map.json` → `topview-status.json` → `topview-checkpoint.json` (одним коммитом) → сайт. Правила (slow, слоты, publish gate, привязка задач) — `SYNC-RUNBOOK.md` §10, §18 и [`ops/TOPVIEW-CANONICAL-STATE.md`](ops/TOPVIEW-CANONICAL-STATE.md).
 
 ## Мониторы
 
@@ -73,7 +73,7 @@ Workflow (`.github/workflows/`):
 
 ## Где остальные правила
 
-Master и Scene ID — `AI-PROJECT-GUIDE.md` §3; промты — `PROMPT-STYLE-GUIDE.md`; запись, проверка «готово», материальные изменения, известные сбои — `SYNC-RUNBOOK.md` §1–9, §13–14; сайт, комментарии, служебные файлы, ревизия и свежесть — `SYNC-RUNBOOK.md` §6, §11, §19 и «Валидатор, health и Control Center»; персонажи, монтаж и доклад о готовности — `AI-PROJECT-GUIDE.md` §15–17; референсы — `SYNC-RUNBOOK.md` «Scene Reference Pack automation»; резервные копии и восстановление — `BACKUP-AI-RUNBOOK.md`.
+Master и Scene ID — `AI-PROJECT-GUIDE.md` §3; промты — `PROMPT-STYLE-GUIDE.md`; запись, проверка «готово», материальные изменения, известные сбои — `SYNC-RUNBOOK.md` §1–9, §13–14; сайт, комментарии, служебные файлы, ревизия и свежесть — `SYNC-RUNBOOK.md` §6, §11, §19 и [`ops/VALIDATOR-AND-CONTROL-CENTER.md`](ops/VALIDATOR-AND-CONTROL-CENTER.md); персонажи, монтаж и доклад о готовности — `AI-PROJECT-GUIDE.md` §15–17; референсы — `SYNC-RUNBOOK.md` «Scene Reference Pack automation»; резервные копии и восстановление — `BACKUP-AI-RUNBOOK.md`.
 
 ## Claude Code bootstrap adapter
 

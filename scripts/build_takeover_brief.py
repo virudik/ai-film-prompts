@@ -28,6 +28,7 @@ DOCS = {
     "BACKUP-AI-RUNBOOK.md": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
 }
 MASTER = ("video-prompts.md", "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj")
+EXTRA_INVARIANT_DOCS = ("ops/TOPVIEW-CANONICAL-STATE.md",)
 RECENT_DAYS = 7
 HISTORY_MARKER = re.compile(r"^## Предыдущая история", re.M)
 CURRENT_POINTER = re.compile(r"^## ТЕКУЩЕЕ ДОПОЛНЕНИЕ", re.M)
@@ -46,10 +47,10 @@ INVARIANTS = [
     ("INV-SUCCESS-NOT-APPROVAL", "Topview technical success ≠ editorial approval; never auto approve/rerun/delete/close.",
      "SYNC-RUNBOOK.md", r"^## 10\. Topview telemetry", ["approval"]),
     ("INV-SLOTS", "Slot capacity 6; one active task = one slot; a terminal task frees its slot at once; canonical slow is cleared only by an explicit owner button (11.10.2026), never by a technical terminal.",
-     "SYNC-RUNBOOK.md", r"^### Точное ТЗ — Topview slow slots", ["6"]),
+     "ops/TOPVIEW-CANONICAL-STATE.md", r"^### Точное ТЗ — Topview slow slots", ["6"]),
     ("INV-ONE-MONITOR", "One writer, decided by monitor-role.json + scripts/monitor_role.py: since 13.10.2026 the GitHub robot (topview-robot.yml → robot_telemetry.py, every 10 min via Supabase pg_cron) is primary, ChatGPT is standby and takes over only after 180 min without a verified healthy robot cycle; the Claude monitor is off; kill switch ROBOT_TELEMETRY=shadow. Old ChatGPT HH:00 monitor and archived Recovery/slot-watcher stay off.",
      "NEW-CHAT-HANDOFF.md", r"^## ИЗМЕНЕНИЕ ИСТОЧНИКА ИСТИНЫ", ["monitor-role.json"]),
-    ("INV-NO-FAKE-TIME", "Never fake checked_at/queue/ETA; partial phases keep last confirmed timestamps.", "SYNC-RUNBOOK.md", r"^### Background connector degradation", ["checked_at"]),
+    ("INV-NO-FAKE-TIME", "Never fake checked_at/queue/ETA; partial phases keep last confirmed timestamps.", "ops/TOPVIEW-CANONICAL-STATE.md", r"^### Background connector degradation", ["checked_at"]),
     ("INV-OWNER-BOUNDARY", "Owner decides only creative/editorial choices, ambiguous task↔Scene mapping, approval, rerender, deletion/closing; deterministic work is done by the agent; never ask for info already in sources.",
      "AI-PROJECT-GUIDE.md", r"^## 14\. Поведение нового сменщика", ["пользовател"]),
     ("INV-PROMPT-AUTONOMY", "Every copyable prompt is self-contained: identity lock, reference roles/priority, camera/space, timeline, native audio, negatives, FRAME FILL.",
@@ -71,7 +72,8 @@ READ_SETS = {
     "new_scene": {"docs": {"PROMPT-STYLE-GUIDE.md": "full", "SYNC-RUNBOOK.md": [r"^## 4\. Routine: добавить новую scene", r"^## 18\. Topview task intake"]},
                   "master": "last_two_scenes_full + header", "extra": ["character-references.json"]},
     "story_edit": {"docs": {}, "master": "relevant_scenes_full", "extra": ["film-analysis.md", "film-backlog.md", "montage v2", "Notion «Кино»"]},
-    "topview_check": {"docs": {"SYNC-RUNBOOK.md": [r"^### Порядок фаз цикла монитора", r"^### Точное ТЗ — Topview slow slots", r"^### Publish gate"]},
+    "topview_check": {"docs": {"SYNC-RUNBOOK.md": [r"^### Порядок фаз цикла монитора"],
+                               "ops/TOPVIEW-CANONICAL-STATE.md": [r"^### Точное ТЗ — Topview slow slots", r"^### Publish gate"]},
                       "master": "none_unless_slow_change", "extra": ["topview-status.json", "topview-task-map.json", "topview-checkpoint.json"]},
     "instruction_change": {"docs": "ALL_FULL", "master": "none", "note": "material change: full current cycle"},
     "recovery": {"docs": "ALL_FULL", "master": "full", "note": "always full"},
@@ -125,6 +127,11 @@ def main(repo, out):
         b = (repo / name).read_bytes()
         texts[name] = b.decode("utf-8-sig").replace("\r\n", "\n")
         sources.append({"file": name, "drive_id": did, "sha256": sha(b), "bytes": len(b)})
+    # Invariants that moved out of SYNC-RUNBOOK.md stay in sources of truth, but are not
+    # part of the 7 certified instructions / 8 brief sources.
+    for name in EXTRA_INVARIANT_DOCS:
+        b = (repo / name).read_bytes()
+        texts[name] = b.decode("utf-8-sig").replace("\r\n", "\n")
     js = lambda f: json.loads((repo / f).read_text(encoding="utf-8-sig"))
     ps, tv, isc = js("project-status.json"), js("topview-status.json"), js("instruction-sync-status.json")
     try:
