@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T17:24:18Z",
+  "checked_at": "2026-11-30T18:17:37Z",
   "status": "warn",
   "warnings": 3,
   "info": 5,
@@ -21,7 +21,7 @@
     {
       "level": "info",
       "code": "instruction-size",
-      "text": "USER-GUIDE.md: 84 КБ, проверить на повторы.",
+      "text": "USER-GUIDE.md: 85 КБ, проверить на повторы.",
       "file": "USER-GUIDE.md"
     },
     {
