@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-11-30T17:57:41+00:00",
+ "generated_at": "2026-11-30T21:14:31+00:00",
  "valid_at_generation": false,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -52,8 +52,8 @@
   {
    "file": "video-prompts.md",
    "drive_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-   "sha256": "2b9481c30163c8d9bf6f34cdbed28d01492053a9b9dbbf123ccc8bae470acc5d",
-   "bytes": 2049614
+   "sha256": "8926ceb9b608dc90543dfa7235ddc2d3bc0c5de76eb68a4510b4362958913a82",
+   "bytes": 2049601
   }
  ],
  "invariants": [
@@ -981,8 +981,8 @@
     "@Image2"
    ],
    "offset": 1267783,
-   "chars": 127298,
-   "sha256_12": "ae0fe1d2ec8b"
+   "chars": 127288,
+   "sha256_12": "5c4ee4a41e23"
   },
   {
    "id": 75,
@@ -998,9 +998,9 @@
     "@Image1",
     "@Image2"
    ],
-   "offset": 1395081,
-   "chars": 20837,
-   "sha256_12": "fce35a509c26"
+   "offset": 1395071,
+   "chars": 20834,
+   "sha256_12": "d18604fe4e58"
   },
   {
    "id": 76,
@@ -1017,7 +1017,7 @@
     "@Image2",
     "@Image3"
    ],
-   "offset": 1415918,
+   "offset": 1415905,
    "chars": 29405,
    "sha256_12": "04fe044e7ca3"
   },
@@ -1037,7 +1037,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1445323,
+   "offset": 1445310,
    "chars": 21266,
    "sha256_12": "7a39ca78b911"
   },
@@ -1060,7 +1060,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 1466589,
+   "offset": 1466576,
    "chars": 21337,
    "sha256_12": "31de319bf584"
   },
@@ -1080,7 +1080,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1487926,
+   "offset": 1487913,
    "chars": 28564,
    "sha256_12": "d44e7edb985b"
   },
@@ -1100,7 +1100,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1516490,
+   "offset": 1516477,
    "chars": 26140,
    "sha256_12": "95546b2e1554"
   },
@@ -1122,7 +1122,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 1542630,
+   "offset": 1542617,
    "chars": 17268,
    "sha256_12": "914360c9f562"
   },
@@ -1143,7 +1143,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1559898,
+   "offset": 1559885,
    "chars": 15328,
    "sha256_12": "f3d2a27f6f88"
   },
@@ -1162,7 +1162,7 @@
     "@Image2",
     "@Image3"
    ],
-   "offset": 1575226,
+   "offset": 1575213,
    "chars": 10750,
    "sha256_12": "5802fd822db5"
   },
@@ -1182,7 +1182,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1585976,
+   "offset": 1585963,
    "chars": 26936,
    "sha256_12": "2f8b0ec5a8fe"
   },
@@ -1203,7 +1203,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1612912,
+   "offset": 1612899,
    "chars": 34002,
    "sha256_12": "b9f3f04afa3c"
   },
@@ -1224,7 +1224,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1646914,
+   "offset": 1646901,
    "chars": 33674,
    "sha256_12": "075fc29b7363"
   },
@@ -1244,7 +1244,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1680588,
+   "offset": 1680575,
    "chars": 15073,
    "sha256_12": "b6de9470cefb"
   },
@@ -1265,7 +1265,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1695661,
+   "offset": 1695648,
    "chars": 26834,
    "sha256_12": "a08e40c8a705"
   },
@@ -1286,7 +1286,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1722495,
+   "offset": 1722482,
    "chars": 107307,
    "sha256_12": "70a34ff76ce5"
   }
