@@ -3,14 +3,17 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-11-30T11:23:57+00:00",
-  "source_head": "424a70d01d2e59ec6de9b23d5f6d854b7267b480",
-  "source_fingerprint": "c4c9a9fe9892e4ad30d4efb65b43fe9bff9e16dd8f390ff545e09fd813af78f6",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-11-30T11:40:52+00:00",
+  "source_head": "63edb6aeabbdc5dd4358b4e676790037b9298de0",
+  "source_fingerprint": "17dbae58382b9219a74fc612912ea6389f7556d060119a13f13964f3b5c63c14",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch"
+  ],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -275,14 +278,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "57ff4d3d23833eb012bf40b476204f96067a8389572621e1164ba531be375cd9",
-      "bytes": 32409
+      "sha256": "5ed40d0766e2e6945f7e27ebb89eb95fc589b56603ffafb629fe009d948e2425",
+      "bytes": 32411
     },
     {
       "file": "video-prompts.md",
-      "sha256": "b6442b0833088eb3032e8b1bb909812049fc9dd5fa35458aaaf3736f3ffcfe17",
-      "bytes": 2006588
+      "sha256": "506310531a7fbb461f05050e8d1c654840c26c516b97db8c221c2157c756117f",
+      "bytes": 2026220
     }
   ],
-  "packet_bytes": 5923
+  "packet_bytes": 5891
 }
