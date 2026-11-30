@@ -2,13 +2,12 @@
   "schema_version": 1,
   "signature": [
     "canon:queue-scene-gone:ops/topview-launch-queue.json|В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 1. Их элементы очереди закрыть.",
-    "canon:resume-selected-stale:shadow/resume-packet.json|shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (14).",
-    "canon:status-health:project-status.json|project-status.json: health = error."
+    "canon:resume-selected-stale:shadow/resume-packet.json|shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (14)."
   ],
   "sequence": 0,
   "relay": {
     "status": "sent",
-    "detail": "message_id=253269284043214848",
-    "at": "2026-11-30T21:21:39Z"
+    "detail": "message_id=253269598973816832",
+    "at": "2026-11-30T21:22:55Z"
   }
 }
