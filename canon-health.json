@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T21:22:25Z",
+  "checked_at": "2026-12-01T04:36:54Z",
   "status": "warn",
   "warnings": 2,
-  "info": 5,
+  "info": 6,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -23,6 +23,12 @@
       "code": "instruction-size",
       "text": "USER-GUIDE.md: 85 КБ, проверить на повторы.",
       "file": "USER-GUIDE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SITE-ALERT-V2-RECEIVER.md: проверялся 17.11.2026, больше 14 дней назад.",
+      "file": "ops/SITE-ALERT-V2-RECEIVER.md"
     },
     {
       "level": "info",
