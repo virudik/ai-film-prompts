@@ -1,42 +1,42 @@
 {
-  "checked_at": "2026-11-30T13:43:14Z",
+  "checked_at": "2026-12-01T21:08:32Z",
   "mode": "sync",
   "summary": {
-    "written": 4,
-    "current": 6
+    "written": 7,
+    "current": 3
   },
   "files": [
     {
       "name": "video-prompts.md",
-      "github_sha256": "2b9481c30163c8d9bf6f34cdbed28d01492053a9b9dbbf123ccc8bae470acc5d",
+      "github_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
       "file_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-      "drive_sha256": "2b9481c30163c8d9bf6f34cdbed28d01492053a9b9dbbf123ccc8bae470acc5d",
+      "drive_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
       "status": "written",
-      "drive_modified": "2026-11-30T13:42:54.143Z"
+      "drive_modified": "2026-12-01T21:08:10.171Z"
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
-      "github_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+      "github_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_sha256": "fb028170645a94a9a24bfc675767a1c93afc2fa99fdd8571c3b433fb08f387ee",
+      "drive_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
       "status": "written",
-      "drive_modified": "2026-11-30T13:43:00.191Z"
+      "drive_modified": "2026-12-01T21:08:14.575Z"
     },
     {
       "name": "SYNC-RUNBOOK.md",
-      "github_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
+      "github_sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
       "file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-      "drive_sha256": "d0b6e6ba16d39de97f8ddaeacaa136ab6cf82c8ef55ce59251c2c442657c8bc1",
+      "drive_sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
       "status": "written",
-      "drive_modified": "2026-11-30T13:43:03.808Z"
+      "drive_modified": "2026-12-01T21:08:17.546Z"
     },
     {
       "name": "AI-PROJECT-GUIDE.md",
-      "github_sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
+      "github_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
       "file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-      "drive_sha256": "1d8dbbc6ffda3f267787276d94416a039779d79bdecc5590445a0d5a16efefd2",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:07.871Z"
+      "drive_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
+      "status": "written",
+      "drive_modified": "2026-12-01T21:08:20.790Z"
     },
     {
       "name": "PROMPT-STYLE-GUIDE.md",
@@ -48,27 +48,27 @@
     },
     {
       "name": "USER-GUIDE.md",
-      "github_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
+      "github_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
       "file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
-      "drive_sha256": "e819d2ce8ca94777d0c8a888c6913e6315912b186f3b8683a95311ac876962ea",
+      "drive_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
       "status": "written",
-      "drive_modified": "2026-11-30T13:43:09.199Z"
+      "drive_modified": "2026-12-01T21:08:24.483Z"
     },
     {
       "name": "README-AI-SYNC.md",
-      "github_sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
+      "github_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
       "file_id": "1hYMZ14esluB-kucasD6LjHWb_cBW_3wX",
-      "drive_sha256": "b072999f994bdbb0402d6bb98739417410359f884f9797c1352bd8551a596560",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:15.633Z"
+      "drive_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
+      "status": "written",
+      "drive_modified": "2026-12-01T21:08:27.247Z"
     },
     {
       "name": "BACKUP-AI-RUNBOOK.md",
-      "github_sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
+      "github_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
       "file_id": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
-      "drive_sha256": "56017d0dae803cbf790f5ad31b59d580e09c19409a7f033d7517424c1c2dd78d",
-      "status": "current",
-      "drive_modified": "2026-11-26T12:37:18.962Z"
+      "drive_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
+      "status": "written",
+      "drive_modified": "2026-12-01T21:08:29.799Z"
     },
     {
       "name": "film-backlog.md",
