@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T04:36:54Z",
+  "checked_at": "2026-12-01T22:49:26Z",
   "status": "warn",
   "warnings": 2,
   "info": 6,
@@ -51,7 +51,7 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (14).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (15).",
       "file": "shadow/resume-packet.json"
     }
   ]
