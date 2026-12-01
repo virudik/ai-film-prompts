@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-12-01T11:32:16Z, а в main уже 2026-12-01T12:40:34Z (отставание 68 мин).",
+      "since": "2026-12-01T12:49:14Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-01T12:49:14Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-11-30T21:49:43Z",
-      "kind": "resolved",
-      "key": "telemetry-stale",
-      "text": "Прошло: Робот сканирует, но статус Topview на сайте не обновлялся 599 мин. Последнее решение робота: «publish failed — ValueError: validator: declared_scene_count_matches_sections, scene_nu». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации."
-    },
     {
       "at": "2026-11-30T22:19:41Z",
       "kind": "fixed",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-01T09:10:42Z, а в main уже 2026-12-01T11:32:16Z (отставание 141 мин)."
+    },
+    {
+      "at": "2026-12-01T12:49:14Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-12-01T11:32:16Z, а в main уже 2026-12-01T12:40:34Z (отставание 68 мин). Сделал: пересобрал сайт на GitHub Pages."
     }
   ],
-  "changed_at": "2026-12-01T12:19:15Z"
+  "changed_at": "2026-12-01T12:49:14Z"
 }
