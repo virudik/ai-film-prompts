@@ -506,7 +506,6 @@
       "S28-A11-20261023",
       "S62-SEED20-P1-R2-20261108",
       "S49A-WAN30-20261118",
-      "1-W08-WAN30",
       "1-W09-WAN30",
       "1-W10-WAN30"
     ],
@@ -514,7 +513,8 @@
       "S28-A5-20261023",
       "S89D-WAN30-R2",
       "S89F-WAN30",
-      "S89F-WAN30-R2"
+      "S89F-WAN30-R2",
+      "1-W08-WAN30"
     ],
     "last_event_id": "result:26e587023f8d49d08a89631fdf4dcd3b",
     "receipt_present": true,
@@ -528,6 +528,6 @@
       "f28f3a77132d40349ba7f977c91ffa86"
     ],
     "escalation_attempted_episode": "7f8baad2",
-    "checked_at": "2026-12-01T14:40:35Z"
+    "checked_at": "2026-12-01T14:43:39Z"
   }
 }
