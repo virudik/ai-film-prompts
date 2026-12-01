@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "item_id": "1-W07-WAN30",
+  "outcome": "submitted",
+  "task_id": "3f7a552133cd44119198917d4283b907",
+  "submitted_at": "2026-12-01T06:26:16Z",
+  "create_clicked_at_approx": "2026-12-01T06:26:13Z",
+  "checked_at": "2026-12-01T06:27:59Z",
+  "create_click_count": 1,
+  "credits_spent": 0,
+  "credit_balance_before_after": [
+    11.05,
+    11.05
+  ],
+  "creditsCost": 0,
+  "useUnlimitMode": true,
+  "numeric_zero_displayed": false,
+  "ui_unlimited_label": "Безлимитный режим",
+  "credits_cost_evidence": "selected_free_unlimited_current_form",
+  "owner_free_label_rule": "owner t718s3708 19.11 03:30 MSK; ops/TOPVIEW-FREE-LAUNCH.md",
+  "browser": "parent-coordinated Grok computerUse helper; UI screenshot kept privately",
+  "board_id": "e4156a8c422a4904b88b7bce6018b796",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "topview_status_at_check": "init",
+  "canonical_prompt_sha256": "c5d29fbf07531a0ccfadd202f7e9ba636802e4821343dbb3734d36e73c522043",
+  "normalized_prompt_sha256": null,
+  "submitted_prompt_sha256_raw": "ffa4f3ef291723a51ffe09e972f3e17d43ea743896bea342c709eac6eb6e74ab",
+  "full_prompt_match": true,
+  "prompt_match_method": "provider positivePrompt with <<<ImageN>>> chips mapped to @ImageN equals canonical block ignoring whitespace",
+  "submitted_prompt_verbatim": "Stakhiy, scene 1, Wan 3.0 part 1-W07 (1-G12, 1-G13). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 20 s; join segments by one clear straight cut; after the last segment a calm hold.\n\nSTYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.\n\nRULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.\n\n[0–10 s · Больница: «Идём к папе»] REFERENCES: Hospital corridor <<<Image1>>>  and ward <<<Image2>>> , late 1980s, cool daylight, restrained medical everyday life. Nadezhda <<<Image3>>>  <<<Image4>>> , Arkady in hospital pyjamas <<<Image5>>>  <<<Image6>>> , Stakhiy almost two <<<Image7>>> .\nACTION: Nadezhda leads little Stakhiy by the hand along the corridor and into the ward where Arkady sits on the bed and smiles to them. Staff are only blurred backgrounds.\nSPEECH: At about 1 s Nadezhda to the boy: «Идём к папе.» From about 3 s the off-screen adult male narrator (adult Stakhiy): «Папа почти год боролся за жизнь. Врачи делали всё возможное.»\nNOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen. End with the family meeting in the ward.\n\n[10–20 s · Больница: лечение] REFERENCES: Hospital ward <<<Image2>>>  and corridor <<<Image1>>> . Arkady <<<Image5>>>  <<<Image6>>> , Nadezhda <<<Image3>>>  <<<Image4>>> , Stakhiy about two <<<Image7>>> .\nACTION: Calm montage by clear cuts: a nurse's blurred hands with a chart, closed doors of the operating block, a wall calendar, a short moment of relief with Arkady smiling weakly to his son; then the same ward later, Arkady weaker again, Nadezhda and the boy at his bed. No surgery shown, no diagnosis.\nSPEECH: Only the off-screen adult male narrator (adult Stakhiy), from about 0.5 s: «Ему удалили одно лёгкое. На какое-то время стало лучше.» A pause of about 2 seconds. Then: «Но болезнь не отступила.» Nobody on screen speaks.\nNOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.",
+  "references": [
+    {
+      "slot": "@Image1",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png",
+      "sha256": "00ac6be49fe7b8776bf3db188f1e678c0806eb5964b5bcee046bd61ec68d654f",
+      "provider_input": "Image1"
+    },
+    {
+      "slot": "@Image2",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png",
+      "sha256": "71e214b21d6d2f8e8e41613b4cd6b6faa92498a09780fbabcb6e7cc813c6ac63",
+      "provider_input": "Image2"
+    },
+    {
+      "slot": "@Image3",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp",
+      "sha256": "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+      "provider_input": "Image3"
+    },
+    {
+      "slot": "@Image4",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+      "sha256": "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+      "provider_input": "Image4"
+    },
+    {
+      "slot": "@Image5",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp",
+      "sha256": "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+      "provider_input": "Image5"
+    },
+    {
+      "slot": "@Image6",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+      "sha256": "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+      "provider_input": "Image6"
+    },
+    {
+      "slot": "@Image7",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp",
+      "sha256": "7ba78814eacf9914200c1de2da69920c4b0363cefb9e1a05a788eb5984b40722",
+      "provider_input": "Image7"
+    }
+  ],
+  "reference_count": 7,
+  "reference_sha_and_order_verified": "repo SHA verified before upload; provider stores re-encoded copies, order Image1..7 matches",
+  "claim_before_submission": {
+    "claim_id": "47453529-7be3-4966-97a3-01e791927239",
+    "intent_id": "33d4bcc4-ee26-45e0-be6b-780560fe379b",
+    "intent_at": "2026-12-01T06:25:29Z",
+    "intent_payload_sha256": "2ac94c85bc15b666903d8f94a9d80a39656e66cba66b3718719ba2e6512b9d1c",
+    "verify_main": "9868ae1c16f454241d698569acd413da7b4524a9",
+    "lease_holder": "grok:bded5b7a-4621-4a57-892e-1937d40ca28e"
+  },
+  "trigger": "standing t413u-20261109; queue order owner t980u 2026-11-26T22:27:00Z (commit 73f29ab5b); wake #1196",
+  "event_id": "result:24fb1b34b52b442aaef1a14b208bb419",
+  "issue_number": 1196,
+  "evidence": {
+    "detection": "topview_list_board_tasks newest on Стахий + topview_get_board_task",
+    "credits_balance_ui": "11.05 before/after"
+  },
+  "artistic_acceptance": "pending_owner_review",
+  "retry_forbidden": true
+}
