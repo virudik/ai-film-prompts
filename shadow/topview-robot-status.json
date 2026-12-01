@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-01T05:10:27Z",
+  "checked_at": "2026-12-01T05:20:28Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2024,
-      "wait_seconds": 66645,
+      "queue_count": 2011,
+      "wait_seconds": 66045,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1229,
-      "wait_seconds": 32085,
+      "queue_count": 1211,
+      "wait_seconds": 31484,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2349,
-      "wait_seconds": 83925,
+      "queue_count": 2337,
+      "wait_seconds": 83324,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1664,
-      "wait_seconds": 49365,
+      "queue_count": 1649,
+      "wait_seconds": 48764,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2647,
-      "wait_seconds": 101205,
+      "queue_count": 2637,
+      "wait_seconds": 100603,
       "process_seconds": null
     }
   ],
@@ -140,11 +140,11 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-01T04:30:27Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": false,
+    "monitor_may_lag": true,
     "differences": [
       {
         "type": "only_in_robot",
