@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-01T14:44:38+00:00",
-  "source_head": "7b6b88e04ffd8bda5d8100abe6915fa18754e9ce",
-  "source_fingerprint": "3bb73c2055ad43944fe1417f98a8922ec195338af0090c8f234d400de1ea53f8",
+  "checked_at": "2026-12-01T14:47:11+00:00",
+  "source_head": "13cbacb48630565bce9421d3e02e116571ee8a29",
+  "source_fingerprint": "d4e9999452bdd409a59223a65f8ce20227991ec308024f68abaccfff22a29c17",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -184,16 +184,9 @@
         "task_id": null,
         "recovery_action": "reconcile_without_resubmitting",
         "submit_authorized": false
-      },
-      {
-        "item_id": "1-W08-WAN30",
-        "state": "submitting",
-        "task_id": null,
-        "recovery_action": "reconcile_without_resubmitting",
-        "submit_authorized": false
       }
     ],
-    "existing_task_count": 115,
+    "existing_task_count": 116,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -262,6 +255,10 @@
       {
         "item_id": "1-W07-WAN30",
         "task_id": "3f7a552133cd44119198917d4283b907"
+      },
+      {
+        "item_id": "1-W08-WAN30",
+        "task_id": "ec1469a331f94970804cdfcd0ba1587f"
       },
       {
         "item_id": "S89H-WAN30",
@@ -734,8 +731,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "34eb435aaa6beddde43713afba0122cd8e8de7a025827a6d48d34087b455baf2",
-      "bytes": 299477
+      "sha256": "a242d98433647398b5ff3882a082a02df9b7a7895a199c020662d80934cc2d70",
+      "bytes": 299870
     },
     {
       "file": "project-status.json",
@@ -778,5 +775,5 @@
       "bytes": 95324
     }
   ],
-  "packet_bytes": 5317
+  "packet_bytes": 5271
 }
