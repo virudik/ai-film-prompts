@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-01T22:53:29+00:00",
-  "source_head": "91def52074c49b5eb019b8ca4c51e98c7be23fe2",
-  "source_fingerprint": "975d1889387c360db6be07159842958bbc99802c2f4f55a6231f3f9e33da775c",
+  "checked_at": "2026-12-01T23:03:27+00:00",
+  "source_head": "b8f47859e42638ca1e48b39b868368908c29c67f",
+  "source_fingerprint": "b5932bb007aaf94714030ff968df28077dbafb8d5daae8c0eb60bf1681c945a2",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -221,10 +221,6 @@
         "task_id": "be8cd77be15147d68e9ae4e1b8140472"
       },
       {
-        "item_id": "S89I-WAN30",
-        "task_id": "66dc44271e6f4336ad801102ca860e68"
-      },
-      {
         "item_id": "S89J-WAN30",
         "task_id": "45fb0ba125114ba48b48dd8a129f9015"
       },
@@ -259,6 +255,10 @@
       {
         "item_id": "1-W08-WAN30",
         "task_id": "ec1469a331f94970804cdfcd0ba1587f"
+      },
+      {
+        "item_id": "S89I-WAN30",
+        "task_id": "66dc44271e6f4336ad801102ca860e68"
       },
       {
         "item_id": "S89H-WAN30",
@@ -731,8 +731,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "a242d98433647398b5ff3882a082a02df9b7a7895a199c020662d80934cc2d70",
-      "bytes": 299870
+      "sha256": "9b26910e9feefe507f2778733eb3a9b330df1496545f29e9338621ddd1833e24",
+      "bytes": 292953
     },
     {
       "file": "project-status.json",
