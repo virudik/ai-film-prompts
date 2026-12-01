@@ -174,7 +174,8 @@
       "result:45fb0ba125114ba48b48dd8a129f9015",
       "publish_failed:ValueError: validator: declared_scene_count_matches_sections, scene_numbers_match_toc_and_sections, declared_prompt_coun",
       "result:be8cd77be15147d68e9ae4e1b8140472",
-      "result:24fb1b34b52b442aaef1a14b208bb419"
+      "result:24fb1b34b52b442aaef1a14b208bb419",
+      "result:26e587023f8d49d08a89631fdf4dcd3b"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -246,31 +247,32 @@
       "result:66dc44271e6f4336ad801102ca860e68",
       "result:45fb0ba125114ba48b48dd8a129f9015",
       "result:be8cd77be15147d68e9ae4e1b8140472",
-      "result:24fb1b34b52b442aaef1a14b208bb419"
+      "result:24fb1b34b52b442aaef1a14b208bb419",
+      "result:26e587023f8d49d08a89631fdf4dcd3b"
     ],
     "robot_rewake": {
-      "episode": "6281baf3",
-      "count": 2,
-      "last_at": "2026-12-01T06:10:43Z",
+      "episode": "7f8baad2",
+      "count": 0,
+      "last_at": "2026-12-01T14:20:35Z",
       "sequence": 114,
-      "first_at": "2026-12-01T04:30:31Z",
-      "last_event_id": "slots:6281baf3:114",
+      "first_at": "2026-12-01T14:20:35Z",
+      "last_event_id": "result:26e587023f8d49d08a89631fdf4dcd3b",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
-      "episode": "6281baf3",
-      "event_id": "slots:6281baf3:114",
-      "target": "backup",
-      "actor": "dot",
+      "episode": "7f8baad2",
+      "event_id": "result:26e587023f8d49d08a89631fdf4dcd3b",
+      "target": "primary",
+      "actor": "grok",
       "primary_actor": "grok",
       "backup_actor": "dot",
-      "reason": "backup_recovery_check",
-      "attempted_at": "2026-12-01T06:10:43Z"
+      "reason": "new_episode",
+      "attempted_at": "2026-12-01T14:20:35Z"
     }
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-01T14:10:31Z",
+      "checked_at": "2026-12-01T14:20:30Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -288,8 +290,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-01T14:10:37Z",
-    "completed_at": "2026-12-01T14:10:37Z",
+    "started_at": "2026-12-01T14:20:35Z",
+    "completed_at": "2026-12-01T14:20:35Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -360,8 +362,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-01T14:10:37Z",
-  "last_successful_cycle_at": "2026-12-01T14:10:37Z",
+  "last_completed_cycle_at": "2026-12-01T14:20:35Z",
+  "last_successful_cycle_at": "2026-12-01T14:20:35Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -376,13 +378,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-01T14:10:37Z"
+    "robot": "2026-12-01T14:20:35Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-01T14:10:37Z"
+    "robot": "2026-12-01T14:20:35Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -491,12 +493,12 @@
     }
   },
   "launcher_health": {
-    "state": "capacity_full",
-    "unresolved": false,
-    "episode": "cd14a2aa",
-    "unresolved_since": null,
-    "reason": "no_free_global_slot; launcher_health_not_proven",
-    "free_slots_global": 0,
+    "state": "reconciliation_required",
+    "unresolved": true,
+    "episode": "7f8baad2",
+    "unresolved_since": "2026-12-01T14:20:35Z",
+    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
+    "free_slots_global": 1,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -526,6 +528,6 @@
       "f28f3a77132d40349ba7f977c91ffa86"
     ],
     "escalation_attempted_episode": "6281baf3",
-    "checked_at": "2026-12-01T13:20:41Z"
+    "checked_at": "2026-12-01T14:20:35Z"
   }
 }
