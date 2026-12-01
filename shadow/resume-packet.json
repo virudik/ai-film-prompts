@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-01T14:23:18+00:00",
-  "source_head": "a79831c9c20a35f5a3ad267bd3c27eb93baa4392",
-  "source_fingerprint": "39223aa240beab660c5eaf5670bf7e3650f6e9f6ebbeabddf5f055d6550eb3f4",
+  "checked_at": "2026-12-01T14:42:50+00:00",
+  "source_head": "de9dffbd946ec3b8b34233e030c80de328f7812d",
+  "source_fingerprint": "0c61155e4cf5f8d3ec5f749301602ed00afb7afa669df1c48a00aad371c422fa",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -181,6 +181,13 @@
       {
         "item_id": "S89F-WAN30-R2",
         "state": "submitting",
+        "task_id": null,
+        "recovery_action": "reconcile_without_resubmitting",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "1-W08-WAN30",
+        "state": "claimed",
         "task_id": null,
         "recovery_action": "reconcile_without_resubmitting",
         "submit_authorized": false
@@ -651,13 +658,6 @@
     ],
     "next_candidates": [
       {
-        "item_id": "1-W08-WAN30",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "1-W09-WAN30",
         "state": "waiting_for_slot",
         "task_id": null,
@@ -666,6 +666,13 @@
       },
       {
         "item_id": "1-W10-WAN30",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "S28-A10-20261023",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -727,8 +734,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "7af6d95444fbbada7fba600079cd8953f792577b444ec1ea2236fd958590b9bb",
-      "bytes": 294458
+      "sha256": "6f92bfeb05a596ba6590de774831f659578431f2ac44b08a73033a03195f601f",
+      "bytes": 298081
     },
     {
       "file": "project-status.json",
@@ -771,5 +778,5 @@
       "bytes": 95324
     }
   ],
-  "packet_bytes": 5271
+  "packet_bytes": 5317
 }
