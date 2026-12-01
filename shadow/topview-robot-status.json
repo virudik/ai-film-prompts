@@ -3,11 +3,13 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-01T06:22:09Z",
+  "checked_at": "2026-12-01T06:24:26Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "forced"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 6,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 7,
+    "pages_scanned": 18,
+    "tasks_seen": 699,
+    "api_requests": 25,
     "detail_failed": []
   },
   "cursor": {
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-12-01T06:20:27Z"
+    "last_full_scan_at": "2026-12-01T06:24:26Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 5,
     "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -69,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1931,
-      "wait_seconds": 62344,
+      "queue_count": 1928,
+      "wait_seconds": 62197,
       "process_seconds": null
     },
     {
@@ -82,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1109,
-      "wait_seconds": 27783,
+      "queue_count": 1104,
+      "wait_seconds": 27636,
       "process_seconds": null
     },
     {
@@ -95,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2271,
-      "wait_seconds": 79623,
+      "queue_count": 2267,
+      "wait_seconds": 79476,
       "process_seconds": null
     },
     {
@@ -108,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1567,
-      "wait_seconds": 45063,
+      "queue_count": 1562,
+      "wait_seconds": 44916,
       "process_seconds": null
     },
     {
@@ -121,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2573,
-      "wait_seconds": 96903,
+      "queue_count": 2569,
+      "wait_seconds": 96755,
       "process_seconds": null
     }
   ],
@@ -130,6 +132,13 @@
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "24fb1b34b52b442aaef1a14b208bb419",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "final_status": "success",
+      "completed_at": "2026-12-01 04:29:14"
+    },
     {
       "task_id": "be8cd77be15147d68e9ae4e1b8140472",
       "scene_id": 28,
@@ -140,7 +149,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-01T06:10:37Z",
-    "monitor_age_minutes": 12,
+    "monitor_age_minutes": 14,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
