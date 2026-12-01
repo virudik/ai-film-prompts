@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-01T04:30:27Z",
+  "checked_at": "2026-12-01T04:40:28Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -28,7 +28,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 8,
+    "api_requests": 7,
     "detail_failed": []
   },
   "cursor": {
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2066,
-      "wait_seconds": 69045,
+      "queue_count": 2067,
+      "wait_seconds": 68445,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1291,
-      "wait_seconds": 34485,
+      "queue_count": 1285,
+      "wait_seconds": 33884,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2387,
-      "wait_seconds": 86325,
+      "queue_count": 2389,
+      "wait_seconds": 85724,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1709,
-      "wait_seconds": 51765,
+      "queue_count": 1708,
+      "wait_seconds": 51165,
       "process_seconds": null
     },
     {
@@ -121,21 +121,13 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2683,
-      "wait_seconds": 103604,
+      "queue_count": 2687,
+      "wait_seconds": 103004,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "24fb1b34b52b442aaef1a14b208bb419",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-01 04:29:14",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
     {
@@ -147,7 +139,7 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-01T04:20:31Z",
+    "monitor_checked_at": "2026-12-01T04:30:27Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 5,
