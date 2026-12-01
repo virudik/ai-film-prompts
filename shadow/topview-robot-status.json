@@ -3,16 +3,16 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-01T06:24:26Z",
+  "checked_at": "2026-12-01T06:31:24Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "forced"
+      "board e4156a8c422a4904b88b7bce6018b796 count 6 -> 7"
     ],
     "boards": 15,
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 6,
+      "e4156a8c422a4904b88b7bce6018b796": 7,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -29,13 +29,13 @@
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
     "pages_scanned": 18,
-    "tasks_seen": 699,
-    "api_requests": 25,
+    "tasks_seen": 700,
+    "api_requests": 26,
     "detail_failed": []
   },
   "cursor": {
     "board_task_counts": {
-      "e4156a8c422a4904b88b7bce6018b796": 6,
+      "e4156a8c422a4904b88b7bce6018b796": 7,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
       "c934cec563ea45e1b37d12657821ebd5": 0,
@@ -51,12 +51,12 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "last_full_scan_at": "2026-12-01T06:24:26Z"
+    "last_full_scan_at": "2026-12-01T06:31:24Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
@@ -71,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1928,
-      "wait_seconds": 62197,
+      "queue_count": 1915,
+      "wait_seconds": 61778,
       "process_seconds": null
     },
     {
@@ -84,8 +84,21 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1104,
-      "wait_seconds": 27636,
+      "queue_count": 1086,
+      "wait_seconds": 27218,
+      "process_seconds": null
+    },
+    {
+      "task_id": "3f7a552133cd44119198917d4283b907",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-01 06:26:16",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "queue_count": 2846,
+      "wait_seconds": 113618,
       "process_seconds": null
     },
     {
@@ -97,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2267,
-      "wait_seconds": 79476,
+      "queue_count": 2254,
+      "wait_seconds": 79058,
       "process_seconds": null
     },
     {
@@ -110,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1562,
-      "wait_seconds": 44916,
+      "queue_count": 1546,
+      "wait_seconds": 44497,
       "process_seconds": null
     },
     {
@@ -123,8 +136,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2569,
-      "wait_seconds": 96755,
+      "queue_count": 2556,
+      "wait_seconds": 96337,
       "process_seconds": null
     }
   ],
@@ -149,9 +162,9 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-01T06:10:37Z",
-    "monitor_age_minutes": 14,
+    "monitor_age_minutes": 21,
     "monitor_occupied": 0,
-    "robot_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
@@ -164,6 +177,12 @@
       {
         "type": "only_in_robot",
         "task_id": "26e587023f8d49d08a89631fdf4dcd3b",
+        "scene_id": null,
+        "mapping": "launch_queue"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "3f7a552133cd44119198917d4283b907",
         "scene_id": null,
         "mapping": "launch_queue"
       },
@@ -188,7 +207,7 @@
       {
         "type": "occupied_differs",
         "monitor": 0,
-        "robot": 5
+        "robot": 6
       }
     ]
   }
