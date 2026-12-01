@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-01T15:50:31Z",
+  "checked_at": "2026-12-01T16:01:42Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1623,
-      "wait_seconds": 46162,
+      "queue_count": 1606,
+      "wait_seconds": 45490,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2643,
-      "wait_seconds": 98002,
+      "queue_count": 2629,
+      "wait_seconds": 97330,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2004,
-      "wait_seconds": 63442,
+      "queue_count": 1987,
+      "wait_seconds": 62769,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1180,
-      "wait_seconds": 28881,
+      "queue_count": 1161,
+      "wait_seconds": 28209,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2933,
-      "wait_seconds": 115281,
+      "queue_count": 2919,
+      "wait_seconds": 114609,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2345,
-      "wait_seconds": 80721,
+      "queue_count": 2329,
+      "wait_seconds": 80048,
       "process_seconds": null
     }
   ],
@@ -153,7 +153,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-01T15:40:31Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 21,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
