@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T00:20:15Z",
+  "checked_at": "2026-12-02T20:11:37Z",
   "status": "warn",
-  "warnings": 2,
+  "warnings": 1,
   "info": 10,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -71,12 +71,6 @@
       "code": "queue-scene-gone",
       "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 1. Их элементы очереди закрыть.",
       "file": "ops/topview-launch-queue.json"
-    },
-    {
-      "level": "warn",
-      "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 16.11.2026, старше 7 дней (15).",
-      "file": "shadow/resume-packet.json"
     }
   ]
 }
