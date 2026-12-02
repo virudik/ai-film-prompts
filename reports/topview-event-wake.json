@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:32:14Z",
+  "updated_at": "2026-12-02T00:19:39Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2726,6 +2726,48 @@
       "claim_id": "1b973a47-8889-4f9b-9e93-c1b636cc39f0",
       "submission_intent_id": "c78e6393-ba96-479b-b5d8-4150b1f476a3",
       "create_click_count": 1
+    },
+    {
+      "event_id": "result:de5833911e9e4207ac5c8780dc6769ec",
+      "issue_number": 1220,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1220 (primary) + standing owner command t413u; queue order t980u (73f29ab5b)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "1-W09-WAN30",
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t413u-20261109",
+        "at": "2026-11-09T08:25:00Z",
+        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
+        "scope": "Стахий 1-W01…W10 next in shared queue; board Стахий; 9:16 Unlimited 0"
+      },
+      "order_basis": {
+        "source": "owner_policy_20261127_t980u",
+        "at": "2026-11-26T22:27:00Z",
+        "at_local": "2026-11-27T01:27 Europe/Moscow",
+        "commit": "73f29ab5b"
+      },
+      "checked_at": "2026-12-02T00:19:39Z",
+      "completed_result": {
+        "task_id": "de5833911e9e4207ac5c8780dc6769ec",
+        "item_id": "1-W03-WAN30",
+        "final_status": "success",
+        "completed_at": "2026-12-02T00:02:39Z"
+      },
+      "execution": {
+        "state": "started",
+        "stage": "intake",
+        "started_at": "2026-12-02T00:19:39Z",
+        "updated_at": "2026-12-02T00:19:39Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
