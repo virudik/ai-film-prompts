@@ -139,7 +139,7 @@
   ],
   "preferred_executor": "work",
   "applied_owner_request_id": "owner-20261031-ordinary-primary",
-  "updated_at": "2026-11-18T03:55:50.621Z",
+  "updated_at": "2026-12-02T14:48:03.628Z",
   "reserve_automation_ids": [
     "6afc8b674794819192ba0b1415c5a220",
     "topview-grok",
@@ -229,14 +229,14 @@
   },
   "foreground_owners": {
     "ordinary": {
-      "session_id": "dot-ai-film-a83fdec7-a0e2-48af-8314-a324d65998a3",
-      "epoch": 7,
+      "session_id": "chatgpt-ordinary-continue-20261202-c1b6d86f-ccf0-43fd-a4ff-5bd55077753b",
+      "epoch": 8,
       "conversation_id": null,
-      "conversation_id_unavailable_reason": "Current delegated executor does not expose its actual conversation ID; local session_id is not a chat ID.",
-      "accepted_at": "2026-11-15T12:15:31Z",
-      "source": "direct_owner_Прими смену",
+      "conversation_id_unavailable_reason": "Current ChatGPT conversation ID is not exposed by connected tools; session_id is a local executor identity, not a chat ID.",
+      "accepted_at": "2026-12-02T14:48:03.628Z",
+      "source": "direct_owner_Продолжай_20261202",
       "work_id": "TOPVIEW-SLOT-PRIORITY-20261024",
-      "first_verified_action": "reports/topview-queue-2026-10-16/dot-takeover-20261115-a83fdec7.json"
+      "first_verified_action": "reports/current-work-checkpoint.md"
     },
     "work": {
       "session_id": "chatgpt-work-continue-248a657f-036e-42a6-b600-6701db5845ba",
@@ -398,6 +398,18 @@
       "first_verified_action": "reports/current-work-checkpoint.md",
       "surface": "ordinary",
       "retired_at": "2026-11-15T12:15:31Z"
+    },
+    {
+      "session_id": "dot-ai-film-a83fdec7-a0e2-48af-8314-a324d65998a3",
+      "epoch": 7,
+      "conversation_id": null,
+      "conversation_id_unavailable_reason": "Current delegated executor does not expose its actual conversation ID; local session_id is not a chat ID.",
+      "accepted_at": "2026-11-15T12:15:31Z",
+      "source": "direct_owner_Прими смену",
+      "work_id": "TOPVIEW-SLOT-PRIORITY-20261024",
+      "first_verified_action": "reports/topview-queue-2026-10-16/dot-takeover-20261115-a83fdec7.json",
+      "surface": "ordinary",
+      "retired_at": "2026-12-02T14:48:03.628Z"
     }
   ],
   "schedule_change": {

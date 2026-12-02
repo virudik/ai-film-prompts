@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Live task checkpoint register for ChatGPT/Claude 'Продолжай' handoff. No task inferred from historical chats.",
-  "last_updated_at": "2026-11-18T16:01:10.667923+00:00",
+  "last_updated_at": "2026-12-02T14:48:03.628Z",
   "active_work": [
     {
       "work_id": "SEREGIUS-SHIFT-20261113-T611U",
@@ -9,17 +9,17 @@
       "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
       "status": "waiting_for_slot",
       "created_at": "2026-11-13T14:05:00Z",
-      "updated_at": "2026-11-16T15:59:55+00:00",
-      "next_action": "Wait for free slot then fresh queue/anti-duplicate preflight; never repeat S89C Create",
+      "updated_at": "2026-12-02T14:48:03.628Z",
+      "next_action": "В реальном авторизованном браузере выполнить полный all-board scan; сверить свежую main-очередь, launch_order, все claimed/submitting/unknown и task IDs; только затем разрешённый launcher_entry. Без originating browser context и доказанного Unlimited=true/creditsCost=0 никаких Create. S89C не повторять; SEREGIUS-SHIFT-20261113-T611U остаётся активным фокусом.",
       "recovery": {
         "schema_version": 1,
-        "verified_at": "2026-11-16T15:59:55+00:00",
-        "last_completed": "S89C submitted, task 5d1f4fc1b4e548a7828892c73b672990, Unlimited0; post-scan6/6",
-        "next_action": "Wait for free slot then fresh queue/anti-duplicate preflight; never repeat S89C Create",
+        "verified_at": "2026-12-02T14:48:03.628Z",
+        "last_completed": "02.12 D7: brief 15/15, all 8 source hashes and bytes verified against main; live robot 0/6 at 14:21:24Z; browser unavailable; no claims or Create.",
+        "next_action": "В реальном авторизованном браузере выполнить полный all-board scan; сверить свежую main-очередь, launch_order, все claimed/submitting/unknown и task IDs; только затем разрешённый launcher_entry. Без originating browser context и доказанного Unlimited=true/creditsCost=0 никаких Create. S89C не повторять; SEREGIUS-SHIFT-20261113-T611U остаётся активным фокусом.",
         "checkpoint": {
           "file": "reports/current-work-checkpoint.md",
-          "anchor": "# 16.11.2026 — dot: S89C отправлена через cloud browser, 6/6",
-          "sha256": "91cd9bc43c137c202b2cac3b8bd3fa2d0f6d23a365251320c612883cd1cf8ac6"
+          "anchor": "# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния",
+          "sha256": "6de90e642956af418e2b167df42854b763a253c86ef764a403ef98874ba1d921"
         },
         "evidence": [
           {
@@ -30,16 +30,19 @@
         "read_next": [
           "ops/LAUNCHER-ENTRY.md"
         ],
-        "blockers": []
+        "blockers": [
+          "Topview website UI requires originating browser context; complete all-board scan and Unlimited0/price0 cannot be verified in this chat.",
+          "Root launch queue has unresolved submitting/claimed entries without task IDs; reconcile before any new Create."
+        ]
       },
       "last_takeover": {
-        "at": "2026-11-15T11:26:05+00:00",
-        "receipt_id": "work-continue-20261115-248a657f",
-        "session_id": "chatgpt-work-continue-248a657f-036e-42a6-b600-6701db5845ba",
-        "surface": "work",
-        "source_head": "99f871e8472d63bd92f7fec01f214e6a12838bc0",
-        "full_intake": true,
-        "actual_action": "Verified existing S89A task in owner browser; exact S89B source preparation and hourly re-enable",
+        "at": "2026-12-02T14:48:03.628Z",
+        "receipt_id": "ordinary-continue-20261202-c1b6d86f",
+        "session_id": "chatgpt-ordinary-continue-20261202-c1b6d86f-ccf0-43fd-a4ff-5bd55077753b",
+        "surface": "ordinary",
+        "source_head": "635721fb788161c82bb0030510317b7a0b7729c2",
+        "full_intake": false,
+        "actual_action": "D7 source SHA/bytes preflight, live project/queue/status/inbox reconciliation, browser capability check; no Topview Create",
         "new_submissions": 0
       },
       "last_relay_event": {
@@ -58,11 +61,11 @@
         "new_submissions": 0,
         "task_ids": []
       },
-      "current_blocker": "Global capacity occupied: 6 active queued video tasks observed; fresh full account scan required before any new Create.",
+      "current_blocker": "Browser requires originating browser context; no complete current UI scan or Unlimited0 proof. Root queue stale since 2026-11-26 and has unresolved submitting/claimed entries without task IDs.",
       "last_authentication_check": {
-        "at": "2026-11-15T11:26:05+00:00",
-        "result": "signed_in_observed_in_current_interactive_turn",
-        "evidence": "reports/topview-queue-2026-10-16/continue-20261115-work-248a657f.json"
+        "at": "2026-12-02T14:48:03.628Z",
+        "result": "not_available_in_current_turn",
+        "evidence": "Browser.list_tabs returned originating_browser_context_required"
       }
     },
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
-  "holder": "chatgpt:ordinary:c1b6d86f-ccf0-43fd-a4ff-5bd55077753b",
-  "task": "D7 takeover ordinary surface: read-only reconciliation, checkpoint and receipt",
-  "acquired_at": "2026-12-02T14:46:17.681Z",
-  "expires_at": "2026-12-02T15:11:17.681Z",
-  "released_at": null,
+  "state": "free",
+  "holder": null,
+  "task": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-02T14:48:03.628Z",
   "rules": "ops/CANON-LOCK.md"
 }

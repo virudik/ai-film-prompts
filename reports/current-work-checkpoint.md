@@ -1,3 +1,18 @@
+# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния
+
+work_id: SEREGIUS-SHIFT-20261113-T611U
+
+- D7 short takeover: brief generated 30.11 valid=True; all 15/15 invariants present; SHA-256 and byte counts of all 8 canonical sources match current main exactly, including full 2,049,920-byte master. shadow/current-checkpoint read in full; resume-packet state ready; explicit resume_focus preserved. No full-fallback trigger.
+- Project Серёгиус health=ok; instruction-sync health=ok (last checked 01.12); root owner tasks open/taken/needs_owner=0. Supabase owner_decisions has one historical needs_owner record to Grok dated 01.11, no pending/in_progress items. Do not take over Grok's task.
+- Topview telemetry last healthy robot cycle 2026-12-02T14:21:31Z: 0/6 occupied at 2026-12-02T14:21:24Z, API scope all-owned boards + AI Film latest 100 + direct known active. This is a telemetry snapshot, not a current browser scan. Root launch queue last changed 2026-11-26T20:59:50Z; stale for launch decisions. S89C task 5d1f4fc1b4e548a7828892c73b672990 is already submitted; do not repeat. Root queue has unresolved submitting/claimed items without task IDs (including 1-W10, S89F and S89D-R2); preserve and reconcile, never reset/retry. Stikhiy items live in shared root queue; its project queue file is empty. launch_order retained from projects/projects.json.
+- Capability preflight: Browser.list_tabs refused with originating-browser-context-required. No current authenticated Topview UI, complete all-board scan, native input-upload verification or Unlimited0/price0 proof. Therefore no claim, intent or Create; no credits spent. The API snapshot does not authorize a launch.
+- Monitor role: robot remains primary; last verified scheduled cycle health=ok at 2026-12-02T14:21:31Z. Equivalent monitor_role dry-run for ChatGPT is skip (healthy primary inside 180-minute failover), so telemetry is not written and no fake heartbeat is created.
+- Ordinary foreground ownership advanced epoch 7→8 under own root lock; Work foreground and route_generation unchanged. Next safe step: in a real authorized browser context perform full account scan, reconcile every claimed/submitting/unknown task, re-read current root queue and project launch_order; only then follow launcher_entry gates for one already-authorized ready item with verified Unlimited=true and creditsCost=0. Keep this work focused on the existing SEREGIUS-SHIFT-20261113-T611U; no new scene or schedule.
+
+checked_at: 2026-12-02T14:48:03.628Z
+
+---
+
 # Relay802 · 18.11.2026 · A1 submitted, 6/6
 
 2026-11-18T16:01:10.667923+00:00 · S28-A1-R2-20261025 task `02fd85ac5fde408285bc439f15ba8239`; one Create at15:56:42Z, Seedance2.0 15s720p16:9, three verified refs, Unlimited=true creditsCost=0. Full postscan16:00:09Z:14boards21pages1064tasks,6init. Wait capacity and review result when ready; never repeat this A1. D claim retained; F/G QC blockers remain pending reviewed repair. Receipt: reports/topview-queue-2026-10-16/relay802-S28-A1-R2.json.
