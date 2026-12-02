@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:11:41Z",
+  "updated_at": "2026-12-02T20:13:40Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2823,6 +2823,48 @@
       "create_click_count": 0,
       "blocker": "verify refused: intent stale (132 s > 120 s); no Create. Reconciled by owner decision t1073s6128; item returned to waiting_for_slot.",
       "evidence": "reports/preclaim-aborts/relay1231-1-W10-WAN30-no-create-owner-reset-t1073s6128-20261202.json"
+    },
+    {
+      "event_id": "result:44e670ecdf894a30a69ae1db52ee95e6",
+      "issue_number": 1250,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1250 (primary) + standing owner command t413u; queue order t980u (73f29ab5b)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "9bec8ee6-d2da-45aa-8207-25996efebb43",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "1-W10-WAN30",
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t413u-20261109",
+        "at": "2026-11-09T08:25:00Z",
+        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
+        "scope": "Стахий 1-W01…W10 next in shared queue; board Стахий; 9:16 Unlimited 0"
+      },
+      "order_basis": {
+        "source": "owner_policy_20261127_t980u",
+        "at": "2026-11-26T22:27:00Z",
+        "at_local": "2026-11-27T01:27 Europe/Moscow",
+        "commit": "73f29ab5b"
+      },
+      "checked_at": "2026-12-02T20:13:40Z",
+      "completed_result": {
+        "task_id": "44e670ecdf894a30a69ae1db52ee95e6",
+        "item_id": "1-W05-WAN30",
+        "final_status": "success",
+        "completed_at": "2026-12-02T19:37:59Z"
+      },
+      "execution": {
+        "state": "started",
+        "stage": "intake",
+        "started_at": "2026-12-02T20:13:40Z",
+        "updated_at": "2026-12-02T20:13:40Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
