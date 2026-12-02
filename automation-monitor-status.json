@@ -509,14 +509,14 @@
       "S28-A10-20261023",
       "S28-A11-20261023",
       "S62-SEED20-P1-R2-20261108",
-      "S49A-WAN30-20261118",
-      "1-W10-WAN30"
+      "S49A-WAN30-20261118"
     ],
     "reconciliation_items": [
       "S28-A5-20261023",
       "S89D-WAN30-R2",
       "S89F-WAN30",
-      "S89F-WAN30-R2"
+      "S89F-WAN30-R2",
+      "1-W10-WAN30"
     ],
     "last_event_id": "result:06a0422c32ce49bab35a590a3e71d018",
     "receipt_present": true,
@@ -530,6 +530,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "3d9ac650",
-    "checked_at": "2026-12-02T10:13:36Z"
+    "checked_at": "2026-12-02T10:15:30Z"
   }
 }
