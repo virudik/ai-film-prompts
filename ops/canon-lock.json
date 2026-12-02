@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:bfcba471-44b2-4013-8248-fb1d2c859c24",
-  "task": "Grok wake #1209 standing t413u (order t980u): 1-W08-WAN30 lease/claim/intent/verify",
-  "acquired_at": "2026-12-01T14:40:21Z",
-  "expires_at": null,
-  "released_at": "2026-12-01T14:46:53Z",
+  "state": "held",
+  "holder": "grok:e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+  "task": "Grok 1220: short editor lease for started ACK (1-W09-WAN30, no Create)",
+  "acquired_at": "2026-12-02T00:19:29Z",
+  "expires_at": "2026-12-02T00:34:29Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
