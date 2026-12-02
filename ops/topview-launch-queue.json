@@ -4127,7 +4127,7 @@
       "canonical_block_label": "1 · Wan 3.0 1-W09",
       "canonical_prompt_sha256": "17ab258a997affee14a5de6f0fe3e5fdb39b5380ff8f19054e184f6c7719c71b",
       "priority": 0.009,
-      "state": "waiting_for_slot",
+      "state": "claimed",
       "model": "Wan 3.0",
       "mode": "omni_reference",
       "duration_seconds": 30,
@@ -4186,7 +4186,88 @@
         }
       ],
       "task_id": null,
-      "claim": null,
+      "claim": {
+        "claim_id": "e52d4901-84df-4a2a-af99-714f20a80fe4",
+        "execution_instance_id": "e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+        "route_generation": 7,
+        "source_sha": "5f4132ccf5e61f72fe3eb33f0ec6a9ab826d2f95",
+        "claimed_at": "2026-12-02T00:27:18Z",
+        "lease_holder": "grok:e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+        "lease_acquired_at": "2026-12-02T00:25:19Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "ui_prompt_exact": true,
+          "numeric_zero_displayed": false,
+          "paid_credit_mode_selected": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "ui_unlimited_label": "Безлимитный режим",
+          "ui_create_button_text": "Создать (корона, без цены кредитов)",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "9:16",
+          "model": "Wan 3.0",
+          "model_id": "qwen-wan3.0-video",
+          "duration_seconds": 30,
+          "prompt_sha256": "17ab258a997affee14a5de6f0fe3e5fdb39b5380ff8f19054e184f6c7719c71b",
+          "reference_sha256": [
+            "71e214b21d6d2f8e8e41613b4cd6b6faa92498a09780fbabcb6e7cc813c6ac63",
+            "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+            "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+            "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+            "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+            "551b02331509554ba23e0d0c0c60742d44bb7f6a2e5cbc62473e3853fb3e5fd5",
+            "1845c13ab4da5f1bf0f8df9979c361877f22b7e5499b0b024946c6f45da72eb7"
+          ],
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          },
+          "form_evidence": {
+            "checked_at_msk": "2026-12-02T03:40+03:00",
+            "url": "https://www.topview.ai/board/e4156a8c422a4904b88b7bce6018b796?tool-type=video-edit",
+            "mode": "Омни-референс (multiImage)",
+            "payment": "Unlimited mode selected, 0 credits; Create button shows crown without price",
+            "refs_order": [
+              "1-S6-LOC09-hospital-room.png",
+              "2-S6-Arkady.webp",
+              "3-S6-Arkady-Head-V2.webp",
+              "4-S6-Nadezhda.webp",
+              "5-S6-Nadezhda-Head-V2.webp",
+              "6-S6-Stakhiy-age-3-Head-V2.webp",
+              "7-S6-LOC10-cemetery.png"
+            ],
+            "prompt_dom_check": {
+              "chips_in_order": [
+                "@Image1",
+                "@Image2",
+                "@Image3",
+                "@Image4",
+                "@Image5",
+                "@Image6",
+                "@Image7",
+                "@Image4",
+                "@Image5",
+                "@Image6"
+              ],
+              "chip_count": 10,
+              "chips_note": "editor kept @ImageN as plain text (no chip widgets); 7 ref thumbnails labeled Image1..7 in order",
+              "readback_length_chars": 3531,
+              "readback_sha256": "17ab258a997affee14a5de6f0fe3e5fdb39b5380ff8f19054e184f6c7719c71b",
+              "matches_prompt_txt": true
+            }
+          }
+        },
+        "coordination_version": 2
+      },
       "blocker": null,
       "launch_readiness": "authorized_inputs_available",
       "authorization": "Owner t980u 27.11.2026 01:27 MSK: «Да, генерируй…», «в Ван3 запускай через топвюв их следующими в очереди». Unlimited 0 only.",
