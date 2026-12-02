@@ -2755,7 +2755,7 @@
         "at_local": "2026-11-27T01:27 Europe/Moscow",
         "commit": "73f29ab5b"
       },
-      "checked_at": "2026-12-02T00:19:39Z",
+      "checked_at": "2026-12-02T00:25:19Z",
       "completed_result": {
         "task_id": "de5833911e9e4207ac5c8780dc6769ec",
         "item_id": "1-W03-WAN30",
@@ -2764,9 +2764,9 @@
       },
       "execution": {
         "state": "started",
-        "stage": "intake",
+        "stage": "lease",
         "started_at": "2026-12-02T00:19:39Z",
-        "updated_at": "2026-12-02T00:19:39Z"
+        "updated_at": "2026-12-02T00:25:19Z"
       }
     }
   ],
