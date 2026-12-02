@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T20:11:37Z",
-  "status": "warn",
-  "warnings": 1,
+  "checked_at": "2026-12-02T20:34:03Z",
+  "status": "ok",
+  "warnings": 0,
   "info": 10,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -65,12 +65,6 @@
       "code": "ops-stale",
       "text": "ops/dance-model-comparison.md: проверялся 18.11.2026, больше 14 дней назад.",
       "file": "ops/dance-model-comparison.md"
-    },
-    {
-      "level": "warn",
-      "code": "queue-scene-gone",
-      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 1. Их элементы очереди закрыть.",
-      "file": "ops/topview-launch-queue.json"
     }
   ]
 }
