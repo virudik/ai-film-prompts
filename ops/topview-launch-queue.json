@@ -4324,7 +4324,7 @@
       "canonical_block_label": "1 · Wan 3.0 1-W10",
       "canonical_prompt_sha256": "75be84dcb6f195411818273fed0d2c3b3d9724b8e8e47195930dcb513e3ce965",
       "priority": 0.01,
-      "state": "submitting",
+      "state": "waiting_for_slot",
       "model": "Wan 3.0",
       "mode": "omni_reference",
       "duration_seconds": 30,
@@ -4365,102 +4365,7 @@
         }
       ],
       "task_id": null,
-      "claim": {
-        "claim_id": "c7125041-b4d0-4694-9e7f-db78891767c5",
-        "execution_instance_id": "393fd185-3c93-42f3-beb1-c1cf3aceb298",
-        "route_generation": 7,
-        "source_sha": "1f4519832506713a5dd1adf7005c7e52f04b6977",
-        "claimed_at": "2026-12-02T10:14:29Z",
-        "lease_holder": "grok:393fd185-3c93-42f3-beb1-c1cf3aceb298",
-        "lease_acquired_at": "2026-12-02T10:12:35Z",
-        "preflight": {
-          "owner_authorized": true,
-          "prompt_match": true,
-          "input_sha_match": true,
-          "input_order_match": true,
-          "qc_passed": true,
-          "website_unlimited": true,
-          "unlimited_mode_selected": true,
-          "ui_prompt_exact": true,
-          "numeric_zero_displayed": false,
-          "paid_credit_mode_selected": false,
-          "credits_cost": 0,
-          "credits_cost_evidence": "selected_free_unlimited_current_form",
-          "ui_unlimited_label": "Безлимитный режим",
-          "ui_create_button_text": "Создать (корона, без цены кредитов)",
-          "quantity": 1,
-          "resolution": 720,
-          "aspect_ratio": "9:16",
-          "model": "Wan 3.0",
-          "model_id": "qwen-wan3.0-video",
-          "duration_seconds": 30,
-          "prompt_sha256": "75be84dcb6f195411818273fed0d2c3b3d9724b8e8e47195930dcb513e3ce965",
-          "reference_sha256": [
-            "2d9c9f55bf640e7532c2f1f9b8676f137de22b8c3cf193174310089c9464cedc",
-            "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
-            "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
-            "551b02331509554ba23e0d0c0c60742d44bb7f6a2e5cbc62473e3853fb3e5fd5"
-          ],
-          "owner_free_label_decision": {
-            "host_address": "t718s3708 answer",
-            "at": "2026-11-19T00:30:00Z",
-            "role": "user",
-            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
-          },
-          "form_evidence": {
-            "checked_at_msk": "2026-12-02T13:10+03:00",
-            "url": "https://www.topview.ai/board/e4156a8c422a4904b88b7bce6018b796?tool-type=video-edit",
-            "mode": "Омни-референс (multiImage)",
-            "payment": "Unlimited mode selected, 0 credits; Create button shows crown without price",
-            "refs_order": [
-              "1-S6-LOC02-apartment.png",
-              "2-S6-Nadezhda.webp",
-              "3-S6-Nadezhda-Head-V2.webp",
-              "4-S6-Stakhiy-age-3-Head-V2.webp"
-            ],
-            "prompt_dom_check": {
-              "chips_in_order": [
-                "@Image1",
-                "@Image2",
-                "@Image3",
-                "@Image4"
-              ],
-              "chip_count": 4,
-              "chips_note": "@ImageN kept as plain text in editor",
-              "readback_length_chars": 3117,
-              "readback_sha256": "75be84dcb6f195411818273fed0d2c3b3d9724b8e8e47195930dcb513e3ce965",
-              "matches_prompt_txt": true
-            }
-          }
-        },
-        "coordination_version": 2,
-        "submission_intent_id": "e733df46-2d02-4933-9586-041d9d550989",
-        "submission_intent_at": "2026-12-02T10:24:26Z",
-        "replay_forbidden": true,
-        "host_run": {
-          "namespace": "cursor_host",
-          "observation_source": "parent_shell_os_environ",
-          "field": "CURSOR_REQUEST_ID",
-          "value": "ef6f327a-b504-400b-aac8-bc9e3958eb55",
-          "conversation_field": "CURSOR_CONVERSATION_ID",
-          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
-          "standing_command_id": "t413u-20261109"
-        },
-        "provider_run_key": "ac35be54d2957a9152b0eecab78a063682be13f026395056fed4e7e236b562cf",
-        "owner_event_keys": [
-          "d4fb311817f4872e8291a61bbb24ce5ca197893462e5996df970112c626c0e1b"
-        ],
-        "ledger_path": "ops/launcher-run-ledger.json",
-        "trigger": "owner_command",
-        "owner_command": {
-          "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
-          "source": "cursor_host",
-          "at": "2026-11-09T08:25:00Z",
-          "standing_command_id": "t413u-20261109",
-          "standing_host_address": "t413u"
-        },
-        "intent_payload_sha256": "5975c229d156f7cb749d9fc699dca1f7405ba7170c97b5d1b9d4bbd9799ada44"
-      },
+      "claim": null,
       "blocker": null,
       "launch_readiness": "authorized_inputs_available",
       "authorization": "Owner t980u 27.11.2026 01:27 MSK: «Да, генерируй…», «в Ван3 запускай через топвюв их следующими в очереди». Unlimited 0 only.",

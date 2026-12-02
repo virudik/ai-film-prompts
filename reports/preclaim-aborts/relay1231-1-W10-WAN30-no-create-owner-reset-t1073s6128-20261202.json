@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "kind": "terminal_no_create_after_published_intent_owner_reset",
+  "event_id": "result:06a0422c32ce49bab35a590a3e71d018",
+  "issue_number": 1231,
+  "item_id": "1-W10-WAN30",
+  "actor": "grok",
+  "execution_instance_id": "393fd185-3c93-42f3-beb1-c1cf3aceb298",
+  "route_generation": 7,
+  "trigger": "standing t413u-20261109 + queue order t980u; ACK commit 7d09235d6d8f7521dfd880626f0dc669e68f1471",
+  "claim_commit": "e1e2651e257df0c5f44180a02dd339c5d378cbeb",
+  "intent_commit": "ceb1f800ba1585f0c2f9b2b2b5f5e1d3fa373c6b",
+  "claim_id": "c7125041-b4d0-4694-9e7f-db78891767c5",
+  "intent_id": "e733df46-2d02-4933-9586-041d9d550989",
+  "intent_at": "2026-12-02T10:24:26Z",
+  "intent_payload_sha256": "5975c229d156f7cb749d9fc699dca1f7405ba7170c97b5d1b9d4bbd9799ada44",
+  "verify": {
+    "checks_passed": false,
+    "reason": "intent_interrupted_or_stale; reconcile_without_Create",
+    "at_msk": "2026-12-02T13:26:38+03:00",
+    "note": "intent was 132 s old at verify; limit 120 s"
+  },
+  "create_click_count": 0,
+  "new_submissions": 0,
+  "credits_spent": 0,
+  "no_create_evidence": {
+    "observed": "Parent reported that the browser Create button was never pressed; form stayed open. Source: parent-coordinated report, not a provider receipt.",
+    "board_check_after_stale_intent": {
+      "checked_at_msk": "2026-12-02T13:29",
+      "tool": "topview_list_board_tasks Стахий",
+      "total": 9,
+      "new_task": null,
+      "balance": 11.05
+    },
+    "board_check_before_reset": {
+      "checked_at": "2026-12-02T20:11:41Z",
+      "tool": "topview_list_board_tasks Стахий mediaType=video",
+      "total": 9,
+      "previous_total_at_stale_intent": 9,
+      "new_task": null,
+      "balance": 11.05
+    },
+    "full_scans": [
+      {
+        "checked_at": "2026-12-02T10:25:27Z",
+        "mode": "full",
+        "complete": true,
+        "occupied": 5,
+        "free": 1,
+        "unknown_new": []
+      },
+      {
+        "checked_at": "2026-12-02T19:45:08Z",
+        "mode": "full",
+        "complete": true,
+        "occupied": 4,
+        "free": 2,
+        "unknown_new": [],
+        "note": "no 1-W10 task among active; init tasks 3f7a5521, 8da59f2a, ec1469a3, f28f3a77"
+      }
+    ],
+    "W10_matched_task_ids": [],
+    "ambiguous": false
+  },
+  "session_phase": "verify_consumed",
+  "worker_stopped_for_this_intent": true,
+  "old_intent_preserved": true,
+  "ledger_entry_preserved": "ops/launcher-run-ledger.json run for CURSOR_REQUEST_ID ef6f327a… stays consumed and is not reopened",
+  "process_deviations_recorded": [
+    "session.json.busy marker (phase intent, then phase verify) was deleted manually twice by the executor in the 13:18-13:26 MSK attempts (canon: marker not to be removed).",
+    "intent for 1-W10-WAN30 was published by a manual CAS outside go.sh after the executor hand-updated the scan block in request.json from a genuine full robot scan (checked_at 10:22:47Z).",
+    "verify was then re-run; it failed with intent_interrupted_or_stale. No Create followed.",
+    "Old kit /workspace/topview-next-1-W10 with its session.json/.busy/claim-transaction.json is preserved unchanged and must not be reused."
+  ],
+  "owner_decision": {
+    "widget": "t1073s6128",
+    "at_msk": "2026-12-02T23:09:00+03:00",
+    "text": "Да, сбрось протухший статус без Create и запусти только 1-W10-WAN30",
+    "scope": "reset stale no-Create intent for 1-W10-WAN30 only; S28-A10 and S28-A11 not touched; no submission_history entry (attempt not counted)"
+  },
+  "queue_change": "1-W10-WAN30: state submitting -> waiting_for_slot, claim -> null, task_id null, restored byte-for-field equal to the pre-claim item (git e1e2651e2^). No submission_history, retry_control or counter changed. Other items untouched.",
+  "lease": {
+    "editor_lease_commit": "fee0a805cb18a8dd49030c04aad84d659c9e5597",
+    "holder": "grok:a76f0281-3fe9-449f-84db-37834f195851",
+    "released_in_same_cas": true
+  },
+  "create_allowed": false,
+  "new_session_allowed_by_this_report": false,
+  "next": "A new attempt starts with a new initial claim, new local session and new lease via go.sh (new kit), wake #1250 result:44e670ecdf894a30a69ae1db52ee95e6, with fresh full scan, form evidence and own intent/verify. This report is reconciliation, not a runtime permit.",
+  "recorded_at": "2026-12-02T20:11:41Z"
+}
