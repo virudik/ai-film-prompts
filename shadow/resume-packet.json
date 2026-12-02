@@ -3,58 +3,39 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-02T14:23:42+00:00",
-  "source_head": "1726a9a8738d8ede146211eed169864c43809891",
-  "source_fingerprint": "153fa96f6f5d6bc4fda9038a0c10e2b21dee708699d99efef30f17ebf97df3b8",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-02T14:48:40+00:00",
+  "source_head": "fde45183fe2733e79dcc1ee38cd0c25c5f00b8cc",
+  "source_fingerprint": "1c30e9d0dcbd0db00988cf7438c4f47dd5f6585a8349a0584ba3265ebf92912d",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": {
-    "receipt_id": "dot-takeover-20261115-a83fdec7",
+    "receipt_id": "ordinary-continue-20261202-c1b6d86f",
     "project": "seregius",
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "chat": {
-      "agent": "chatgpt:ordinary:a83fdec7-a0e2-48af-8314-a324d65998a3",
-      "label": "dot — приём AI Film",
-      "session_id": "dot-ai-film-a83fdec7-a0e2-48af-8314-a324d65998a3",
+      "agent": "chatgpt:ordinary:c1b6d86f-ccf0-43fd-a4ff-5bd55077753b",
+      "label": "ChatGPT ordinary — Продолжай / AI Film Серёгиус",
+      "session_id": "chatgpt-ordinary-continue-20261202-c1b6d86f-ccf0-43fd-a4ff-5bd55077753b",
       "chat_id": null,
-      "identity_status": "unavailable"
+      "identity_status": "unavailable",
+      "identity_note": "Current chat conversation ID is not exposed; session_id identifies only this local executor."
     },
-    "accepted_at": "2026-11-15T12:15:31+00:00",
-    "outcome": "accepted",
+    "accepted_at": "2026-12-02T14:48:03.628Z",
+    "outcome": "accepted_with_browser_blocker",
     "first_action": {
-      "at": "2026-11-15T11:38:28Z",
-      "description": "Full read-only Topview scan and reconciliation with canonical queue; preserved six existing tasks, next candidate S89B",
+      "at": "2026-12-02T14:48:03.628Z",
       "state": "completed",
-      "evidence": "reports/topview-queue-2026-10-16/dot-takeover-20261115-a83fdec7.json"
+      "description": "Read-only D7 preflight and live state reconciliation; preserved active work and all unresolved submissions; no Topview action.",
+      "evidence": "shadow/takeover-brief.json; shadow/resume-packet.md; shadow/current-checkpoint.md; work-resume-register.json; project/status JSON; Supabase owner_decisions; Browser capability check"
     },
-    "source_head": "91e36aa5b674ee66df422bfa9873fcfc7241e012"
+    "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [],
-  "selected_work": {
-    "work_id": "SEREGIUS-SHIFT-20261113-T611U",
-    "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
-    "status": "waiting_for_slot",
-    "last_completed": "S89C submitted, task 5d1f4fc1b4e548a7828892c73b672990, Unlimited0; post-scan6/6",
-    "next_action": "Wait for free slot then fresh queue/anti-duplicate preflight; never repeat S89C Create",
-    "verified_at": "2026-11-16T15:59:55+00:00",
-    "blockers": [],
-    "evidence": [
-      {
-        "file": "reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json",
-        "sha256": "39b4e2ae5cc99e23b9673aae21ad3d0aa312ceeb8fca0ca8a453be1dbb2916b0"
-      }
-    ],
-    "read_next": [
-      "ops/LAUNCHER-ENTRY.md"
-    ],
-    "checkpoint": {
-      "file": "reports/current-work-checkpoint.md",
-      "anchor": "# 16.11.2026 — dot: S89C отправлена через cloud browser, 6/6",
-      "sha256": "91cd9bc43c137c202b2cac3b8bd3fa2d0f6d23a365251320c612883cd1cf8ac6"
-    }
-  },
-  "checkpoint_text": "# 16.11.2026 — dot: S89C отправлена через cloud browser, 6/6\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- S89C-WAN30 отправлена одним Create 15:58:20Z; task `5d1f4fc1b4e548a7828892c73b672990`, init, Wan 3.0 / 30s / 720p / 16:9 / 1, пять проверенных референсов, Unlimited=true, creditsCost=0.\n- Полный скан 14 досок после отправки: 678 задач, 6/6 занято. Следующий безопасный шаг: ждать свободного слота, сверить свежую разрешённую очередь и антидубли. S89C не повторять, художественная приёмка не заявлена.\n- Доказательство: `reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json`. Чужая lease соблюдена; TinyFish не запускался.\n\nchecked_at: 2026-11-16T15:59:03.424Z\n",
+  "reasons": [
+    "selected checkpoint hash mismatch"
+  ],
+  "selected_work": null,
+  "checkpoint_text": "# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- D7 short takeover: brief generated 30.11 valid=True; all 15/15 invariants present; SHA-256 and byte counts of all 8 canonical sources match current main exactly, including full 2,049,920-byte master. shadow/current-checkpoint read in full; resume-packet state ready; explicit resume_focus preserved. No full-fallback trigger.\n- Project Серёгиус health=ok; instruction-sync health=ok (last checked 01.12); root owner tasks open/taken/needs_owner=0. Supabase owner_decisions has one historical needs_owner record to Grok dated 01.11, no pending/in_progress items. Do not take over Grok's task.\n- Topview telemetry last healthy robot cycle 2026-12-02T14:21:31Z: 0/6 occupied at 2026-12-02T14:21:24Z, API scope all-owned boards + AI Film latest 100 + direct known active. This is a telemetry snapshot, not a current browser scan. Root launch queue last changed 2026-11-26T20:59:50Z; stale for launch decisions. S89C task 5d1f4fc1b4e548a7828892c73b672990 is already submitted; do not repeat. Root queue has unresolved submitting/claimed items without task IDs (including 1-W10, S89F and S89D-R2); preserve and reconcile, never reset/retry. Stikhiy items live in shared root queue; its project queue file is empty. launch_order retained from projects/projects.json.\n- Capability preflight: Browser.list_tabs refused with originating-browser-context-required. No current authenticated Topview UI, complete all-board scan, native input-upload verification or Unlimited0/price0 proof. Therefore no claim, intent or Create; no credits spent. The API snapshot does not authorize a launch.\n- Monitor role: robot remains primary; last verified scheduled cycle health=ok at 2026-12-02T14:21:31Z. Equivalent monitor_role dry-run for ChatGPT is skip (healthy primary inside 180-minute failover), so telemetry is not written and no fake heartbeat is created.\n- Ordinary foreground ownership advanced epoch 7→8 under own root lock; Work foreground and route_generation unchanged. Next safe step: in a real authorized browser context perform full account scan, reconcile every claimed/submitting/unknown task, re-read current root queue and project launch_order; only then follow launcher_entry gates for one already-authorized ready item with verified Unlimited=true and creditsCost=0. Keep this work focused on the existing SEREGIUS-SHIFT-20261113-T611U; no new scene or schedule.\n\nchecked_at: 2026-12-02T14:48:03.628Z\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -147,9 +128,7 @@
       "anchor": "^## 14\\. Verification before final answer"
     }
   ],
-  "read_next": [
-    "ops/LAUNCHER-ENTRY.md"
-  ],
+  "read_next": [],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
     "Open owner_decisions and agent inbox; do not infer approval from this packet",
@@ -752,18 +731,13 @@
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "31cbb851067b0bfadd06afe601810be5988d903b5a869361ae05c607b5ec5a0b",
-      "bytes": 13565
+      "sha256": "f8343cd3bd7ce45f9c48204cf4757d6cbff26afe2f47df06f84bfe81188c8f40",
+      "bytes": 16126
     },
     {
       "file": "reports/handoff-receipts.json",
-      "sha256": "bf028fd46b22a0fd670ab9e26c77da5f68adbfc3fc8d2e0d57f23d056294ddd4",
-      "bytes": 97430
-    },
-    {
-      "file": "reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json",
-      "sha256": "39b4e2ae5cc99e23b9673aae21ad3d0aa312ceeb8fca0ca8a453be1dbb2916b0",
-      "bytes": 11756
+      "sha256": "58551c5b43d201a72f0e6a3d0357952cd029f9cc8fa175af6a35b828834c7f36",
+      "bytes": 101271
     },
     {
       "file": "shadow/current-checkpoint.md",
@@ -782,9 +756,9 @@
     },
     {
       "file": "work-resume-register.json",
-      "sha256": "b4c49690f7c3c5d0c8fa49ea7993b19c2dd521f84622599d1bc64e0990ae4865",
-      "bytes": 95324
+      "sha256": "89d613a6b30493d368d9b4ffbdd1c90fc9ad879810ea80918db13128c6d1eb92",
+      "bytes": 96626
     }
   ],
-  "packet_bytes": 5317
+  "packet_bytes": 6671
 }
