@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "aed46875c0bc15b2a9456a5451ba562151f1f3b6155cd280df7145cf9de28280",
+  "source_queue_sha256": "f361a43e346b282139f37a4f537805d12acc40d07910289baa00dbe84d61ee65",
   "source_task_map_sha256": "f2ca72f093e451dd92deec2e8185cb3c41b4c9df8cec040098f4c3902db44340",
   "topview_checked_at": "2026-12-02T20:30:39Z",
   "items": [
@@ -129,17 +129,8 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "submitting"
-    },
-    {
-      "id": "1-W10-WAN30",
-      "scene_id": 1,
-      "part_label": "1 · Wan 3.0 1-W10",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "claimed"
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-02T20:31:02.570330Z"
+  "checked_at": "2026-12-02T20:33:54.019971Z"
 }
