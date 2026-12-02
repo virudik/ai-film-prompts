@@ -495,11 +495,11 @@
     }
   },
   "launcher_health": {
-    "state": "capacity_full",
+    "state": "launch_confirmed",
     "unresolved": false,
     "episode": "f7ebf608",
     "unresolved_since": null,
-    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "reason": "submitted_receipt_task_ids_match_queue_and_live_scan",
     "free_slots_global": 0,
     "actionable_items": [
       "S49B",
@@ -514,21 +514,22 @@
       "S28-A5-20261023",
       "S89D-WAN30-R2",
       "S89F-WAN30",
-      "S89F-WAN30-R2",
-      "1-W09-WAN30"
+      "S89F-WAN30-R2"
     ],
     "last_event_id": "result:de5833911e9e4207ac5c8780dc6769ec",
     "receipt_present": true,
-    "handler_outcome": "started",
-    "execution_stage": "lease",
-    "execution_updated_at": "2026-12-02T00:25:19Z",
+    "handler_outcome": "submitted",
+    "execution_stage": "submitted",
+    "execution_updated_at": "2026-12-02T00:32:17Z",
     "runtime_run_id": null,
-    "confirmed_launch_task_ids": [],
-    "last_confirmed_event_id": "result:26e587023f8d49d08a89631fdf4dcd3b",
+    "confirmed_launch_task_ids": [
+      "8da59f2a7b704287b7dd1e0c7b9d00f9"
+    ],
+    "last_confirmed_event_id": "result:de5833911e9e4207ac5c8780dc6769ec",
     "last_confirmed_launch_task_ids": [
-      "ec1469a331f94970804cdfcd0ba1587f"
+      "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": null,
-    "checked_at": "2026-12-02T00:30:38Z"
+    "checked_at": "2026-12-02T00:40:49Z"
   }
 }
