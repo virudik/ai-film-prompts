@@ -2737,11 +2737,13 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "submitted",
+      "retryable": false,
       "item_id": "1-W09-WAN30",
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "8da59f2a7b704287b7dd1e0c7b9d00f9"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
       "owner_command": {
         "standing_command_id": "t413u-20261109",
@@ -2755,7 +2757,7 @@
         "at_local": "2026-11-27T01:27 Europe/Moscow",
         "commit": "73f29ab5b"
       },
-      "checked_at": "2026-12-02T00:25:19Z",
+      "checked_at": "2026-12-02T00:32:17Z",
       "completed_result": {
         "task_id": "de5833911e9e4207ac5c8780dc6769ec",
         "item_id": "1-W03-WAN30",
@@ -2763,11 +2765,16 @@
         "completed_at": "2026-12-02T00:02:39Z"
       },
       "execution": {
-        "state": "started",
-        "stage": "lease",
+        "state": "completed",
+        "stage": "submitted",
         "started_at": "2026-12-02T00:19:39Z",
-        "updated_at": "2026-12-02T00:25:19Z"
-      }
+        "updated_at": "2026-12-02T00:32:17Z",
+        "completed_at": "2026-12-02T00:32:17Z"
+      },
+      "receipt": "reports/topview-queue-2026-10-16/1-W09-WAN30-20261202T003005Z.json",
+      "claim_id": "e52d4901-84df-4a2a-af99-714f20a80fe4",
+      "submission_intent_id": "4f5fdf8c-259e-4f15-af6b-942ef37929b1",
+      "create_click_count": 1
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",

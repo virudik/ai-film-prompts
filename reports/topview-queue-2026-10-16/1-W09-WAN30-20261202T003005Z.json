@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "item_id": "1-W09-WAN30",
+  "outcome": "submitted",
+  "task_id": "8da59f2a7b704287b7dd1e0c7b9d00f9",
+  "submitted_at": "2026-12-02T00:30:05Z",
+  "create_clicked_at_approx": "2026-12-02T00:30:05Z",
+  "checked_at": "2026-12-02T00:32:17Z",
+  "create_click_count": 1,
+  "credits_spent": 0,
+  "credit_balance_before_after": [
+    11.05,
+    11.05
+  ],
+  "creditsCost": 0,
+  "useUnlimitMode": true,
+  "numeric_zero_displayed": false,
+  "ui_unlimited_label": "Безлимитный режим",
+  "credits_cost_evidence": "selected_free_unlimited_current_form",
+  "owner_free_label_rule": "owner t718s3708 19.11 03:30 MSK; ops/TOPVIEW-FREE-LAUNCH.md",
+  "browser": "parent-coordinated Grok computerUse helper; UI screenshot kept privately",
+  "board_id": "e4156a8c422a4904b88b7bce6018b796",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "topview_status_at_check": "init",
+  "canonical_prompt_sha256": "17ab258a997affee14a5de6f0fe3e5fdb39b5380ff8f19054e184f6c7719c71b",
+  "normalized_prompt_sha256": null,
+  "submitted_prompt_sha256_raw": "8b32c1ec525745af94a3fad1554decb7b1670df16022e835ff83f51b0fae1bfa",
+  "full_prompt_match": true,
+  "prompt_match_method": "provider positivePrompt with <<<ImageN>>> chips mapped to @ImageN equals canonical block ignoring whitespace",
+  "submitted_prompt_verbatim": "Stakhiy, scene 1, Wan 3.0 part 1-W09 (1-G16, 1-G17). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 19 s; join segments by one clear straight cut; after the last segment a calm hold.\n\nSTYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.\n\nRULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.\n\n[0–10 s · 08c · «Ради такого фотоаппарата»] REFERENCES: Same ward <<<Image1>>> , same people and the same single camera. Arkady <<<Image2>>>  <<<Image3>>> , Nadezhda <<<Image4>>>  <<<Image5>>> , Stakhiy about three <<<Image6>>> .\nACTION: Arkady takes the camera from Nadezhda with both hands, looks at it and then at his wife and son, smiles weakly. The camera is a Soviet 35mm film SLR in the style of a Zenit-12sd: black leatherette body, satin-chrome top plate, silver standard lens, thin black neck strap; no readable lettering, logos or model markings anywhere (markings turned away or soft), the same single camera every time. He raises it slightly and presses the shutter once.\nSPEECH: At about 1 s Arkady, quietly: «Да… Ради такого фотоаппарата можно дальше жить.» Then one single shutter click at about 6 s and abrupt silence.\nNOTES: No second click, no other camera, no music.\n\n[10–19 s · Тишина: похороны] REFERENCES: Cemetery in late autumn, overcast neutral light <<<Image7>>> . Nadezhda in dark clothes and a dark headscarf <<<Image4>>>  <<<Image5>>> , Stakhiy about three in a dark coat <<<Image6>>> .\nACTION: Restrained wide shot: Nadezhda and little Stakhiy stand still side by side among mourners, who are only backs and out-of-focus figures. Quiet breathing, wind in bare branches, no hysteria, no readable faces of the crowd, no readable inscriptions.\nSPEECH: Silence, then from about 2 s the off-screen adult male narrator (adult Stakhiy): «Папе было тридцать. Мне — три.» Then silence again. Nobody on screen speaks.\nNOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.",
+  "references": [
+    {
+      "slot": "@Image1",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png",
+      "sha256": "71e214b21d6d2f8e8e41613b4cd6b6faa92498a09780fbabcb6e7cc813c6ac63",
+      "provider_input": "Image1"
+    },
+    {
+      "slot": "@Image2",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp",
+      "sha256": "2b46c27705531e51535878b15437f54f13743dd7ab293a916079987c1213ee97",
+      "provider_input": "Image2"
+    },
+    {
+      "slot": "@Image3",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+      "sha256": "751092a5f51e3c8343a6aee125b0328300b35e3d8bb6d5e718b5bd65c295fe2d",
+      "provider_input": "Image3"
+    },
+    {
+      "slot": "@Image4",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp",
+      "sha256": "ecb8e3889da18219df7cff1a257745d72fcee325bd72e78221aff01d353661f4",
+      "provider_input": "Image4"
+    },
+    {
+      "slot": "@Image5",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+      "sha256": "605e99dcd85c39f16b48bb0907cfaba69ddd9aa2a1fe471fa707cbd43f81debd",
+      "provider_input": "Image5"
+    },
+    {
+      "slot": "@Image6",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp",
+      "sha256": "551b02331509554ba23e0d0c0c60742d44bb7f6a2e5cbc62473e3853fb3e5fd5",
+      "provider_input": "Image6"
+    },
+    {
+      "slot": "@Image7",
+      "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png",
+      "sha256": "1845c13ab4da5f1bf0f8df9979c361877f22b7e5499b0b024946c6f45da72eb7",
+      "provider_input": "Image7"
+    }
+  ],
+  "reference_count": 7,
+  "reference_sha_and_order_verified": "repo SHA verified before upload; provider stores re-encoded copies, order Image1..7 matches",
+  "claim_before_submission": {
+    "claim_id": "e52d4901-84df-4a2a-af99-714f20a80fe4",
+    "intent_id": "4f5fdf8c-259e-4f15-af6b-942ef37929b1",
+    "intent_at": "2026-12-02T00:29:13Z",
+    "intent_payload_sha256": "9f6807432a67653b26c60cd6a283ee91bf4d3ad1511fa28adb0b2fddf82f98bf",
+    "verify_main": "e8b3e3e2e8f56a8084c22483d3dd5e4896d13c4c",
+    "lease_holder": "grok:e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d"
+  },
+  "trigger": "standing t413u-20261109; queue order owner t980u 2026-11-26T22:27:00Z (commit 73f29ab5b); wake #1220",
+  "event_id": "result:de5833911e9e4207ac5c8780dc6769ec",
+  "issue_number": 1220,
+  "evidence": {
+    "detection": "topview_list_board_tasks newest on Стахий + topview_get_board_task",
+    "credits_balance_ui": "11.05 before/after"
+  },
+  "artistic_acceptance": "pending_owner_review",
+  "retry_forbidden": true
+}
