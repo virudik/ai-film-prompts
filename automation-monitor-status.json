@@ -495,11 +495,11 @@
     }
   },
   "launcher_health": {
-    "state": "launch_confirmed",
+    "state": "capacity_full",
     "unresolved": false,
     "episode": "f7ebf608",
     "unresolved_since": null,
-    "reason": "submitted_receipt_task_ids_match_queue_and_live_scan",
+    "reason": "no_free_global_slot; launcher_health_not_proven",
     "free_slots_global": 0,
     "actionable_items": [
       "S49B",
@@ -530,6 +530,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": null,
-    "checked_at": "2026-12-02T00:40:49Z"
+    "checked_at": "2026-12-02T00:50:30Z"
   }
 }
