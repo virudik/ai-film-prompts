@@ -1984,6 +1984,51 @@
         }
       },
       "note": "Bounded wake batch: one distinct Create per ready item, at most account slot capacity, before each click. Failed, unknown, expiry and substantive refusal never reopen that item or raise the cap."
+    },
+    "9555d05f6bd09626880aaf46f63782a3a95da4a84a444149b6d4fc9d682dc9ce": {
+      "surface": "grok",
+      "provider_run_id": null,
+      "host_run": {
+        "namespace": "cursor_host",
+        "observation_source": "parent_shell_os_environ",
+        "field": "CURSOR_REQUEST_ID",
+        "value": "636b2ce9-3edc-46c7-8421-9257c9979f23",
+        "conversation_field": "CURSOR_CONVERSATION_ID",
+        "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+        "standing_command_id": "t413u-20261109"
+      },
+      "automation_id": null,
+      "execution_instance_id": "e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+      "item_id": "1-W09-WAN30",
+      "submission_intent_id": "4f5fdf8c-259e-4f15-af6b-942ef37929b1",
+      "intent_at": "2026-12-02T00:29:13Z",
+      "consumed": true,
+      "submission_cap": 6,
+      "submissions": [
+        {
+          "item_id": "1-W09-WAN30",
+          "submission_intent_id": "4f5fdf8c-259e-4f15-af6b-942ef37929b1",
+          "intent_at": "2026-12-02T00:29:13Z",
+          "execution_instance_id": "e30fca57-a6f1-4ff6-b6f5-e1d65b5ccd0d",
+          "consumed": true
+        }
+      ],
+      "event_keys": [
+        "990319465ec9ccc0ed7d78bf6b593eacfe49e6eef91d747063bc636e820df5eb"
+      ],
+      "owner_event": {
+        "source": "cursor_host",
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "636b2ce9-3edc-46c7-8421-9257c9979f23",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "standing_command_id": "t413u-20261109"
+        }
+      },
+      "note": "Bounded wake batch: one distinct Create per ready item, at most account slot capacity, before each click. Failed, unknown, expiry and substantive refusal never reopen that item or raise the cap."
     }
   },
   "events": {
@@ -2024,6 +2069,7 @@
     "9a1c77b5eb46691eb6887b5e8d986168f7989dd387f0a0fc672162a6a0bbb459": "4ef63be9d46d93ee8431bcd061a6d87dcc909cacdfa1db7f5e50cc7ff992ddcb",
     "5fed48c53e21cca68c5b5feb6ce947c7ad80ee089d7b62466e9b6d301796e4be": "52e0776be62b5ff4b3b44eb5ccec4c3f821df30e45b4f2dff55221472c835d96",
     "4d95dc77b3d185296bb7a292d88ec84ac75d96f97da50e74ddb11a6e6b1d541c": "d3d393600ccc885b6eeafd65000ef6307980f85a05fd55184b04bbd4f866320f",
-    "c4ce9367591f2c4f78c98853af929f6d262fa14e0eb0095ab8d5d9019633cc98": "e5de1e5339978d53ef457162cab4d984b1838384a469af039ec5c876a09238da"
+    "c4ce9367591f2c4f78c98853af929f6d262fa14e0eb0095ab8d5d9019633cc98": "e5de1e5339978d53ef457162cab4d984b1838384a469af039ec5c876a09238da",
+    "990319465ec9ccc0ed7d78bf6b593eacfe49e6eef91d747063bc636e820df5eb": "9555d05f6bd09626880aaf46f63782a3a95da4a84a444149b6d4fc9d682dc9ce"
   }
 }

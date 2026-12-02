@@ -4127,7 +4127,7 @@
       "canonical_block_label": "1 · Wan 3.0 1-W09",
       "canonical_prompt_sha256": "17ab258a997affee14a5de6f0fe3e5fdb39b5380ff8f19054e184f6c7719c71b",
       "priority": 0.009,
-      "state": "claimed",
+      "state": "submitting",
       "model": "Wan 3.0",
       "mode": "omni_reference",
       "duration_seconds": 30,
@@ -4266,7 +4266,33 @@
             }
           }
         },
-        "coordination_version": 2
+        "coordination_version": 2,
+        "submission_intent_id": "4f5fdf8c-259e-4f15-af6b-942ef37929b1",
+        "submission_intent_at": "2026-12-02T00:29:13Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "636b2ce9-3edc-46c7-8421-9257c9979f23",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "standing_command_id": "t413u-20261109"
+        },
+        "provider_run_key": "9555d05f6bd09626880aaf46f63782a3a95da4a84a444149b6d4fc9d682dc9ce",
+        "owner_event_keys": [
+          "990319465ec9ccc0ed7d78bf6b593eacfe49e6eef91d747063bc636e820df5eb"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
+          "source": "cursor_host",
+          "at": "2026-11-09T08:25:00Z",
+          "standing_command_id": "t413u-20261109",
+          "standing_host_address": "t413u"
+        },
+        "intent_payload_sha256": "9f6807432a67653b26c60cd6a283ee91bf4d3ad1511fa28adb0b2fddf82f98bf"
       },
       "blocker": null,
       "launch_readiness": "authorized_inputs_available",
