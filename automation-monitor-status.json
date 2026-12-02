@@ -274,7 +274,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-02T00:10:28Z",
+      "checked_at": "2026-12-02T00:30:29Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -292,8 +292,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-02T00:10:32Z",
-    "completed_at": "2026-12-02T00:10:32Z",
+    "started_at": "2026-12-02T00:30:38Z",
+    "completed_at": "2026-12-02T00:30:38Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -364,8 +364,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-02T00:10:32Z",
-  "last_successful_cycle_at": "2026-12-02T00:10:32Z",
+  "last_completed_cycle_at": "2026-12-02T00:30:38Z",
+  "last_successful_cycle_at": "2026-12-02T00:30:38Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -380,13 +380,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-02T00:10:32Z"
+    "robot": "2026-12-02T00:30:38Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-02T00:10:32Z"
+    "robot": "2026-12-02T00:30:38Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -495,12 +495,12 @@
     }
   },
   "launcher_health": {
-    "state": "reconciliation_required",
-    "unresolved": true,
-    "episode": "c0bc72b9",
-    "unresolved_since": "2026-12-02T00:10:32Z",
-    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "state": "capacity_full",
+    "unresolved": false,
+    "episode": "f7ebf608",
+    "unresolved_since": null,
+    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "free_slots_global": 0,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -529,6 +529,6 @@
       "ec1469a331f94970804cdfcd0ba1587f"
     ],
     "escalation_attempted_episode": null,
-    "checked_at": "2026-12-02T00:28:19Z"
+    "checked_at": "2026-12-02T00:30:38Z"
   }
 }
