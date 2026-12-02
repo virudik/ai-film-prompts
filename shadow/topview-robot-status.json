@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-02T20:30:39Z",
+  "checked_at": "2026-12-02T20:40:33Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "board e4156a8c422a4904b88b7bce6018b796 count 9 -> 10"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -28,9 +26,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "pages_scanned": 18,
-    "tasks_seen": 703,
-    "api_requests": 25,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 7,
     "detail_failed": []
   },
   "cursor": {
@@ -58,7 +56,7 @@
     "occupied": 5,
     "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -71,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1631,
-      "wait_seconds": 48666,
+      "queue_count": 1622,
+      "wait_seconds": 48083,
       "process_seconds": null
     },
     {
@@ -84,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2329,
-      "wait_seconds": 83226,
+      "queue_count": 2324,
+      "wait_seconds": 82643,
       "process_seconds": null
     },
     {
@@ -96,9 +94,9 @@
       "created_at": "2026-12-02 20:29:44",
       "model": "Wan 3.0",
       "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2624,
-      "wait_seconds": 100505,
+      "mapping": "launch_queue",
+      "queue_count": 2619,
+      "wait_seconds": 99922,
       "process_seconds": null
     },
     {
@@ -110,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2002,
-      "wait_seconds": 65945,
+      "queue_count": 1994,
+      "wait_seconds": 65363,
       "process_seconds": null
     },
     {
@@ -123,54 +121,22 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1216,
-      "wait_seconds": 31384,
+      "queue_count": 1202,
+      "wait_seconds": 30802,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "d5b05cb8477c41b08471b9472550e0a6",
-      "board_id": "e4156a8c422a4904b88b7bce6018b796",
-      "status": "init",
-      "created_at": "2026-12-02 20:29:44",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Stakhiy, scene 1, Wan 3.0 part 1-W10 (1-G18). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 15 s; join segments by one clear straight cut; after the last segment a calm "
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [
-    {
-      "task_id": "44e670ecdf894a30a69ae1db52ee95e6",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-02 19:37:59"
-    },
-    {
-      "task_id": "06a0422c32ce49bab35a590a3e71d018",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-02 09:49:45"
-    },
-    {
-      "task_id": "de5833911e9e4207ac5c8780dc6769ec",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-02 00:02:39"
-    }
-  ],
+  "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-02T19:40:41Z",
-    "monitor_age_minutes": 50,
+    "monitor_checked_at": "2026-12-02T20:30:39Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
@@ -188,7 +154,7 @@
         "type": "only_in_robot",
         "task_id": "d5b05cb8477c41b08471b9472550e0a6",
         "scene_id": null,
-        "mapping": "unknown_new"
+        "mapping": "launch_queue"
       },
       {
         "type": "only_in_robot",
