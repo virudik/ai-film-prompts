@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project seregius`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-12-02T19:43:53+00:00
+Проверено: 2026-12-02T20:12:07+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -59,7 +59,6 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 - S89D-WAN30-R2: reconcile_without_resubmitting
 - S89F-WAN30: reconcile_without_resubmitting
 - S89F-WAN30-R2: reconcile_without_resubmitting
-- 1-W10-WAN30: reconcile_without_resubmitting
 
 ## Пробелы
 
