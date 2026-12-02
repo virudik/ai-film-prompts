@@ -257,23 +257,23 @@
       "result:44e670ecdf894a30a69ae1db52ee95e6"
     ],
     "robot_rewake": {
-      "episode": "c4c17b9e",
+      "episode": "83ec211e",
       "count": 1,
-      "last_at": "2026-12-02T20:10:41Z",
-      "sequence": 123,
-      "first_at": "2026-12-02T19:40:47Z",
-      "last_event_id": "slots:c4c17b9e:123",
+      "last_at": "2026-12-02T20:40:39Z",
+      "sequence": 124,
+      "first_at": "2026-12-02T20:40:39Z",
+      "last_event_id": "slots:83ec211e:124",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
-      "episode": "c4c17b9e",
-      "event_id": "slots:c4c17b9e:123",
-      "target": "backup",
-      "actor": "dot",
+      "episode": "83ec211e",
+      "event_id": "slots:83ec211e:124",
+      "target": "primary",
+      "actor": "grok",
       "primary_actor": "grok",
       "backup_actor": "dot",
-      "reason": "no_ack_after_20_minutes",
-      "attempted_at": "2026-12-02T20:10:41Z"
+      "reason": "new_episode",
+      "attempted_at": "2026-12-02T20:40:39Z"
     }
   },
   "phases": {
@@ -517,8 +517,7 @@
       "S28-A5-20261023",
       "S89D-WAN30-R2",
       "S89F-WAN30",
-      "S89F-WAN30-R2",
-      "1-W10-WAN30"
+      "S89F-WAN30-R2"
     ],
     "last_event_id": "slots:c4c17b9e:123",
     "receipt_present": false,
@@ -532,6 +531,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "c4c17b9e",
-    "checked_at": "2026-12-02T20:30:56Z"
+    "checked_at": "2026-12-02T20:40:39Z"
   }
 }
