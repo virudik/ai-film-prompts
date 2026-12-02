@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-02T00:27:41+00:00",
-  "source_head": "a2b3021ee67e271333f2ae3e7c8b4a9ff3401f7c",
-  "source_fingerprint": "e104daa41e9caf8a75f7ed6bf487de96bfc73231c6b0b2f141a3e1571edaf102",
+  "checked_at": "2026-12-02T00:29:29+00:00",
+  "source_head": "e8b3e3e2e8f56a8084c22483d3dd5e4896d13c4c",
+  "source_fingerprint": "f27b773241b219597d4935722a5267e6e4392d4027879e65bedf62e2893c04a3",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -187,7 +187,7 @@
       },
       {
         "item_id": "1-W09-WAN30",
-        "state": "claimed",
+        "state": "submitting",
         "task_id": null,
         "recovery_action": "reconcile_without_resubmitting",
         "submit_authorized": false
@@ -738,8 +738,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "c7ce387c8b12a6995073bbb0f15043f4a4e3337ac2029465f6bacf5f5197165c",
-      "bytes": 296678
+      "sha256": "2f846b8886d4143e57a7d25e1f5bce3b349c9a4f28283ca6da9e9f4ec80a7afd",
+      "bytes": 298074
     },
     {
       "file": "project-status.json",
