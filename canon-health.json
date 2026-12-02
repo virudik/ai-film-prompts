@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T22:49:26Z",
+  "checked_at": "2026-12-02T00:20:15Z",
   "status": "warn",
   "warnings": 2,
-  "info": 6,
+  "info": 10,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -27,6 +27,24 @@
     {
       "level": "info",
       "code": "ops-stale",
+      "text": "ops/CONTINUE-PROTOCOL.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/CONTINUE-PROTOCOL.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/FUTURE-PLANS.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/FUTURE-PLANS.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-COORDINATION.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-COORDINATION.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
       "text": "ops/SITE-ALERT-V2-RECEIVER.md: проверялся 17.11.2026, больше 14 дней назад.",
       "file": "ops/SITE-ALERT-V2-RECEIVER.md"
     },
@@ -41,6 +59,12 @@
       "code": "ops-stale",
       "text": "ops/TOPVIEW-RETRY.md: проверялся 16.11.2026, больше 14 дней назад.",
       "file": "ops/TOPVIEW-RETRY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/dance-model-comparison.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/dance-model-comparison.md"
     },
     {
       "level": "warn",
