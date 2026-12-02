@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "run-failed-sync-from-drive": {
+      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46863803430",
+      "since": "2026-12-02T10:49:14Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-02T10:49:14Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-12-01T23:19:18Z",
-      "kind": "fixed",
-      "key": "run-failed-canon-health",
-      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46763641019 Сделал: повторил упавший запуск «здоровье канона»."
-    },
     {
       "at": "2026-12-01T23:19:18Z",
       "kind": "resolved",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-02T07:30:48Z, а в main уже 2026-12-02T09:10:53Z (отставание 100 мин)."
+    },
+    {
+      "at": "2026-12-02T10:49:14Z",
+      "kind": "fixed",
+      "key": "run-failed-sync-from-drive",
+      "text": "Нашёл: Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/46863803430 Сделал: повторил упавший запуск «проверка канона и кнопок»."
     }
   ],
-  "changed_at": "2026-12-02T09:49:14Z"
+  "changed_at": "2026-12-02T10:49:14Z"
 }
