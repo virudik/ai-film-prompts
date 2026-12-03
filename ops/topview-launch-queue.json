@@ -2219,163 +2219,6 @@
       }
     },
     {
-      "id": "S89J-WAN30",
-      "scene_id": 89,
-      "part": "89J",
-      "prompt_id": "S89J-WAN30",
-      "canonical_block_label": "89J · Wan 3.0",
-      "canonical_prompt_sha256": "c1d585532c0b8e4bbe05d2125c138159c5891609826fb5c9bef95a024c788454",
-      "normalized_prompt_sha256": "d4fa2bccbfd08779ddda220d2fe51b8e068292c478533993ea550a9cebc7ec9a",
-      "priority": 0.323,
-      "state": "submitted",
-      "launch_readiness": "authorized_inputs_available",
-      "model": "Wan 3.0",
-      "model_id": "qwen-wan3.0-video",
-      "duration_seconds": 30,
-      "actual_resolution": 720,
-      "prompt_text_resolution": 720,
-      "aspect_ratio": "16:9",
-      "quantity": 1,
-      "mode": "omni_reference",
-      "max_new_submissions": 1,
-      "max_credits": 0,
-      "credits_cost": 0,
-      "unlimited_mode_required": true,
-      "paid_fallback_forbidden": true,
-      "automatic_retry": false,
-      "depends_on_submitted": [],
-      "depends_on_completed": [],
-      "references": [
-        {
-          "slot": "@Image1",
-          "path": "references/scenes/scene-89/shared/jedi1-ilyusha-scene.png",
-          "required": true,
-          "input_status": "available",
-          "sha256": "f308cb384704d43eb6f4db5bb9425d4ade6be930710e90d3fc4277d9995f07c4"
-        },
-        {
-          "slot": "@Image2",
-          "path": "references/scenes/scene-89/shared/jedi2-artem-scene.png",
-          "required": true,
-          "input_status": "available",
-          "sha256": "bf99a0d68b6bf1f8795dc13b4662d5ce72c61a2d4e24490bfd4ddfc8c53760e4"
-        },
-        {
-          "slot": "@Image3",
-          "path": "references/full/ilyusha.jpg",
-          "required": true,
-          "input_status": "available",
-          "sha256": "8d4d4bf282b5dd0ca88a060f7e48646ba41dab7692c393400ab928a39c0ec00b"
-        },
-        {
-          "slot": "@Image4",
-          "path": "references/full/artem.jpg",
-          "required": true,
-          "input_status": "available",
-          "sha256": "281f15155855869e27b8e5b8838a93451fbaa7cb382decacd89cfad11c4be8ba"
-        }
-      ],
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "board_name": "My First Board",
-      "authorization": "Owner t591u/t592u/t593u 12.11.2026: queue scene 89 dialogues. Wan 3.0 30s only, website Unlimited, 0 credits. One Create per part. No auto-retry: automatic_retry is false and retry_control is omitted, because Grok prepare_intent treats any retry_control as a retry Create and would reject the first Unlimited Create. Not a paid 12-credit Wan path.",
-      "owner_source": "t593u",
-      "story_not_music": true,
-      "created_at": "2026-11-12T13:14:25Z",
-      "claim": {
-        "claim_id": "106b5b11-81a1-416f-b010-9bdfa3f4c346",
-        "execution_instance_id": "f5b3132d-f8b6-46e1-9289-0fa7893be2fd",
-        "route_generation": 7,
-        "source_sha": "1e7351091d09e873285da4f75974172751375758",
-        "claimed_at": "2026-11-25T13:14:11Z",
-        "lease_holder": "grok:f5b3132d-f8b6-46e1-9289-0fa7893be2fd",
-        "lease_acquired_at": "2026-11-25T13:12:24Z",
-        "preflight": {
-          "owner_authorized": true,
-          "prompt_match": true,
-          "input_sha_match": true,
-          "input_order_match": true,
-          "qc_passed": true,
-          "website_unlimited": true,
-          "unlimited_mode_selected": true,
-          "ui_prompt_exact": true,
-          "numeric_zero_displayed": false,
-          "paid_credit_mode_selected": false,
-          "credits_cost": 0,
-          "credits_cost_evidence": "selected_free_unlimited_current_form",
-          "ui_unlimited_label": "Безлимитный режим — бесплатно",
-          "ui_create_button_text": "Создать",
-          "quantity": 1,
-          "resolution": 720,
-          "aspect_ratio": "16:9",
-          "model_id": "qwen-wan3.0-video",
-          "duration_seconds": 30,
-          "prompt_sha256": "c1d585532c0b8e4bbe05d2125c138159c5891609826fb5c9bef95a024c788454",
-          "reference_sha256": [
-            "f308cb384704d43eb6f4db5bb9425d4ade6be930710e90d3fc4277d9995f07c4",
-            "bf99a0d68b6bf1f8795dc13b4662d5ce72c61a2d4e24490bfd4ddfc8c53760e4",
-            "8d4d4bf282b5dd0ca88a060f7e48646ba41dab7692c393400ab928a39c0ec00b",
-            "281f15155855869e27b8e5b8838a93451fbaa7cb382decacd89cfad11c4be8ba"
-          ],
-          "owner_free_label_decision": {
-            "host_address": "t718s3708 answer",
-            "at": "2026-11-19T00:30:00Z",
-            "role": "user",
-            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
-          },
-          "form_evidence": {
-            "checked_at_msk": "2026-11-25T16:11:14+03:00",
-            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
-            "mode": "Омни-референс (reference/omni)",
-            "payment": "∞ Безлимитный режим выбран (кнопка «Безлимитный режим — бесплатно»), «Кредитный режим · 12 кредитов» не выбран; payment-dropdown.png",
-            "refs_order": [
-              "1-jedi1-ilyusha-scene.png",
-              "2-jedi2-artem-scene.png",
-              "3-ilyusha.jpg",
-              "4-artem.jpg"
-            ],
-            "prompt_dom_check": "DOM редактора прочитан и сверен визуально с prompt.txt (3625 байт, 45 абзацев); form-readback.txt = копия prompt.txt; чипы @Image удалены, рефы Image1..4 в порядке 1-jedi1-ilyusha-scene.png, 2-jedi2-artem-scene.png, 3-ilyusha.jpg, 4-artem.jpg"
-          }
-        },
-        "coordination_version": 2,
-        "submission_intent_id": "b12e3fe5-8490-48be-aaa2-1d2800026fb9",
-        "submission_intent_at": "2026-11-25T13:16:03Z",
-        "replay_forbidden": true,
-        "host_run": {
-          "namespace": "cursor_host",
-          "observation_source": "parent_shell_os_environ",
-          "field": "CURSOR_REQUEST_ID",
-          "value": "055c28d2-4009-42c3-ac4a-08240275b5ed",
-          "conversation_field": "CURSOR_CONVERSATION_ID",
-          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
-          "standing_command_id": "t413u-20261109"
-        },
-        "provider_run_key": "74f837d2f1b0c71f85f8b9ddab73a416dcd3fbf75f5539d4fc50144fade7b77f",
-        "owner_event_keys": [
-          "17fe77358835c7dbc013543d132c5d27621568fdf45d878dcf30309493824152"
-        ],
-        "ledger_path": "ops/launcher-run-ledger.json",
-        "trigger": "owner_command",
-        "owner_command": {
-          "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
-          "source": "cursor_host",
-          "at": "2026-11-09T08:25:00Z",
-          "standing_command_id": "t413u-20261109",
-          "standing_host_address": "t413u"
-        },
-        "intent_payload_sha256": "2efb1ff19800bae7810828642c20c8a43175ddcee836a2d668a1f2b5caad9343"
-      },
-      "task_id": "45fb0ba125114ba48b48dd8a129f9015",
-      "submitted_at": "2026-11-25T13:16:58Z",
-      "topview_status": "init",
-      "create_click_count": 1,
-      "max_new_submissions_consumed": 1,
-      "creditsCost": 0,
-      "receipt": "reports/topview-queue-2026-10-16/S89J-WAN30-20261125T131658Z.json",
-      "replay_forbidden": true,
-      "no_second_create": true,
-      "normalized_prompt_match": true
-    },
-    {
       "id": "S49A-WAN30-20261118",
       "scene_id": 49,
       "prompt_id": "S49A-WAN30",
@@ -4818,6 +4661,17 @@
     "recorded_by": "claude:chatgpt-review"
   },
   "archived_items": [
+    {
+      "id": "S89J-WAN30",
+      "scene_id": 89,
+      "prompt_id": "S89J-WAN30",
+      "canonical_block_label": "89J · Wan 3.0",
+      "state": "submitted",
+      "task_id": "45fb0ba125114ba48b48dd8a129f9015",
+      "submitted_at": "2026-11-25T13:16:58Z",
+      "canonical_prompt_sha256": "c1d585532c0b8e4bbe05d2125c138159c5891609826fb5c9bef95a024c788454",
+      "normalized_prompt_sha256": "d4fa2bccbfd08779ddda220d2fe51b8e068292c478533993ea550a9cebc7ec9a"
+    },
     {
       "id": "S89I-WAN30",
       "scene_id": 89,
