@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T05:20:28Z",
+  "checked_at": "2026-12-03T05:30:36Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-01T06:26:16Z",
-      "queue_count": 745,
-      "wait_seconds": 17280,
+      "queue_count": 1306,
+      "wait_seconds": 34168,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -25,8 +25,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-02T00:30:07Z",
-      "queue_count": 1728,
-      "wait_seconds": 51840,
+      "queue_count": 2081,
+      "wait_seconds": 68728,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -38,8 +38,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-02T20:29:44Z",
-      "queue_count": 2082,
-      "wait_seconds": 69120,
+      "queue_count": 2395,
+      "wait_seconds": 86008,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -51,27 +51,26 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-01T14:45:21Z",
-      "queue_count": 1312,
-      "wait_seconds": 34560,
-      "label": "1 · Wan 3.0",
-      "part": "Wan 3.0",
-      "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
-    },
-    {
-      "project": "stikhiy",
-      "scene_id": 1,
-      "task_id": "f28f3a77132d40349ba7f977c91ffa86",
-      "model": "Wan 3.0",
-      "status": "running",
-      "started_at": "2026-11-30T21:45:53Z",
-      "queue_count": null,
-      "wait_seconds": null,
+      "queue_count": 1725,
+      "wait_seconds": 51447,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
     }
   ],
   "recent": [
+    {
+      "project": "stikhiy",
+      "scene_id": 1,
+      "task_id": "f28f3a77132d40349ba7f977c91ffa86",
+      "model": "Wan 3.0",
+      "final_status": "success",
+      "finished_at": "2026-12-03T05:24:12Z",
+      "started_at": "2026-11-30T21:45:53Z",
+      "label": "1 · Wan 3.0",
+      "part": "Wan 3.0",
+      "recorded_at": "2026-12-03T05:30:46Z"
+    },
     {
       "project": "stikhiy",
       "scene_id": 1,
