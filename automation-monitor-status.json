@@ -282,7 +282,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-03T17:00:42Z",
+      "checked_at": "2026-12-03T18:00:44Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -300,8 +300,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-03T17:00:49Z",
-    "completed_at": "2026-12-03T17:00:49Z",
+    "started_at": "2026-12-03T18:00:50Z",
+    "completed_at": "2026-12-03T18:00:50Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -372,8 +372,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-03T17:00:49Z",
-  "last_successful_cycle_at": "2026-12-03T17:00:49Z",
+  "last_completed_cycle_at": "2026-12-03T18:00:50Z",
+  "last_successful_cycle_at": "2026-12-03T18:00:50Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -388,13 +388,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-03T17:00:49Z"
+    "robot": "2026-12-03T18:00:50Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-03T17:00:49Z"
+    "robot": "2026-12-03T18:00:50Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -535,6 +535,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "6242bea6",
-    "checked_at": "2026-12-03T17:00:49Z"
+    "checked_at": "2026-12-03T18:00:50Z"
   }
 }
