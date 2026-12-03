@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:18:00Z",
+  "updated_at": "2026-12-03T18:30:37Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2883,8 +2883,8 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "7bcdaec9-87d1-4991-a520-47773abffcde",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "no_update",
+      "retryable": false,
       "item_id": "1-W07-WAN30",
       "task_ids": [
         "3f7a552133cd44119198917d4283b907"
@@ -2903,7 +2903,7 @@
         "at_local": "2026-11-27T01:27 Europe/Moscow",
         "commit": "73f29ab5b"
       },
-      "checked_at": "2026-12-03T15:18:00Z",
+      "checked_at": "2026-12-03T18:30:37Z",
       "completed_result": {
         "task_id": "3f7a552133cd44119198917d4283b907",
         "item_id": "1-W07-WAN30",
@@ -2911,10 +2911,16 @@
         "completed_at": "2026-12-03T15:10:27Z"
       },
       "execution": {
-        "state": "started",
-        "stage": "intake",
+        "state": "finished",
+        "stage": "finalized",
         "started_at": "2026-12-03T15:18:00Z",
-        "updated_at": "2026-12-03T15:18:00Z"
+        "updated_at": "2026-12-03T18:30:37Z",
+        "finished_at": "2026-12-03T18:30:37Z"
+      },
+      "reason": "1-W07 (task 3f7a552133cd44119198917d4283b907, success 2026-12-03T15:10:27Z) archived: Yandex Disk Нейровидео/Стахий/. Topview/2026-12-03 via REST API (md5/sha256/size verified, public link yadi.sk/i/lgE8rRqcFkcRQg) + videos.html on промты.рудик.рф. No Create: 1-W08..1-W10 stay in Topview queue (status init, one attempt each); no other ready non-music approved free scene (S28-A10/A11, S49A/B, S62 hold, S89* claimed/submitting need reconciliation and browser flow).",
+      "archive": {
+        "yandex_public_url": "https://yadi.sk/i/lgE8rRqcFkcRQg",
+        "site": "https://промты.рудик.рф/videos.html?project=stikhiy&task=3f7a552133cd44119198917d4283b907"
       }
     }
   ],
