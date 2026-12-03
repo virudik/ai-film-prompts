@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-03T15:10:41Z",
+  "checked_at": "2026-12-03T15:20:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -28,7 +28,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 6,
+    "api_requests": 5,
     "detail_failed": []
   },
   "cursor": {
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1726,
-      "wait_seconds": 51823,
+      "queue_count": 1710,
+      "wait_seconds": 51237,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2097,
-      "wait_seconds": 69103,
+      "queue_count": 2083,
+      "wait_seconds": 68517,
       "process_seconds": null
     },
     {
@@ -95,25 +95,17 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1333,
-      "wait_seconds": 34543,
+      "queue_count": 1315,
+      "wait_seconds": 33957,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "3f7a552133cd44119198917d4283b907",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-03 15:10:27",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-03T15:00:33Z",
+    "monitor_checked_at": "2026-12-03T15:10:41Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 3,
