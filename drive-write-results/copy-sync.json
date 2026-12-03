@@ -1,9 +1,8 @@
 {
-  "checked_at": "2026-12-01T21:08:32Z",
+  "checked_at": "2026-12-03T02:20:12Z",
   "mode": "sync",
   "summary": {
-    "written": 7,
-    "current": 3
+    "current": 10
   },
   "files": [
     {
@@ -11,7 +10,7 @@
       "github_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
       "file_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
       "drive_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:10.171Z"
     },
     {
@@ -19,7 +18,7 @@
       "github_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
       "drive_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:14.575Z"
     },
     {
@@ -27,7 +26,7 @@
       "github_sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
       "file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
       "drive_sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:17.546Z"
     },
     {
@@ -35,7 +34,7 @@
       "github_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
       "file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
       "drive_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:20.790Z"
     },
     {
@@ -51,7 +50,7 @@
       "github_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
       "file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
       "drive_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:24.483Z"
     },
     {
@@ -59,7 +58,7 @@
       "github_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
       "file_id": "1hYMZ14esluB-kucasD6LjHWb_cBW_3wX",
       "drive_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:27.247Z"
     },
     {
@@ -67,7 +66,7 @@
       "github_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
       "file_id": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
       "drive_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-01T21:08:29.799Z"
     },
     {
