@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-03T03:43:14+00:00",
-  "source_head": "ccc3739336d41501194822529e646586ece32b66",
-  "source_fingerprint": "b478356a6af57281b96d3f3df0a700d803660b49412fc5252ee34e488c4ffc09",
+  "checked_at": "2026-12-03T04:13:26+00:00",
+  "source_head": "df97cfd1eef3a4e74c394340b95551d6eb6f6bcb",
+  "source_fingerprint": "115b468672890bfb9751f889f2d0bf7409f358dbd362bcc0548038a39997bcd6",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -200,10 +200,6 @@
         "task_id": "be8cd77be15147d68e9ae4e1b8140472"
       },
       {
-        "item_id": "S89J-WAN30",
-        "task_id": "45fb0ba125114ba48b48dd8a129f9015"
-      },
-      {
         "item_id": "1-W01-WAN30",
         "task_id": "24fb1b34b52b442aaef1a14b208bb419"
       },
@@ -242,6 +238,10 @@
       {
         "item_id": "1-W10-WAN30",
         "task_id": "d5b05cb8477c41b08471b9472550e0a6"
+      },
+      {
+        "item_id": "S89J-WAN30",
+        "task_id": "45fb0ba125114ba48b48dd8a129f9015"
       },
       {
         "item_id": "S89I-WAN30",
@@ -718,18 +718,18 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "f361a43e346b282139f37a4f537805d12acc40d07910289baa00dbe84d61ee65",
-      "bytes": 301939
+      "sha256": "406fd6748f13b1738d20b0f2d72091371bd1f873da94d4156335758d2773f304",
+      "bytes": 294848
     },
     {
       "file": "project-status.json",
-      "sha256": "b832e7bf88074abc31cccf1130331fb493fed1c0343a74ad7470f74efb3e4b73",
+      "sha256": "51459fe711c16c4669bed7855a881b1c6c3eb82597b600ca812cb5aa2bf031f8",
       "bytes": 29586
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "f8343cd3bd7ce45f9c48204cf4757d6cbff26afe2f47df06f84bfe81188c8f40",
-      "bytes": 16126
+      "sha256": "6ed0695776ace588de1f472a4da5f62bbb83948837d0eb59b77b701728d76c23",
+      "bytes": 12688
     },
     {
       "file": "reports/handoff-receipts.json",
