@@ -521,7 +521,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:83ec211e:132",
+    "last_event_id": "result:f28f3a77132d40349ba7f977c91ffa86",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -533,6 +533,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "83ec211e",
-    "checked_at": "2026-12-03T05:30:46Z"
+    "checked_at": "2026-12-03T05:40:35Z"
   }
 }
