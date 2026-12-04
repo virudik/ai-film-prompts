@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:e06662d5-699f-4048-9974-55f4aac9a504",
-  "task": "scene 90 previews",
-  "acquired_at": "2026-12-04T22:12:08Z",
-  "expires_at": null,
-  "released_at": "2026-12-04T22:12:55Z",
+  "state": "held",
+  "holder": "grok:8ccc2a38-c37b-4db9-a3bb-be4eb7983c51",
+  "task": "scene-90 t1087u/t1088u: readable brands, Han/Boba/Greedo, Serega replaces Palpatine",
+  "acquired_at": "2026-12-04T22:49:23Z",
+  "expires_at": "2026-12-04T23:34:23Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
