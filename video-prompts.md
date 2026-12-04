@@ -18884,12 +18884,12 @@ PRODUCT HANDLING:
 The product is the real branded pack (a gold-wrapped chocolate bar with two caramel-biscuit sticks, the wrapper clearly reading TWIX). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.
 
 START STATE:
-Night throne room: Han frozen in the carbonite slab on the wall; Leia in a dark hooded cloak beside the panel, hand on the release lever.
+Night throne room: Han frozen in the carbonite slab on the wall; Leia in her classic white gown with the silver belt and side buns beside the panel, hand on the release lever.
 
 STORY FLOW:
-0–7s — SETUP. Night in Jabba's dim throne room, guards snoring in the shadows. Leia, in a dark hooded cloak, pulls the release lever beside the carbonite slab of Han.
+0–7s — SETUP. Night in Jabba's dim throne room, guards snoring in the shadows. Leia, in her classic white gown with the silver belt and side buns, pulls the release lever beside the carbonite slab of Han.
 7–14s — The carbonite glows and melts away; Han slumps out into her arms, shaking and blinded, and rasps: «Сколько я был на паузе?» Leia, quietly: «Год».
-14–21s — DEVELOPMENT. Han's stomach growls loudly. Leia pulls a gold-wrapped two-stick chocolate bar from her cloak and presses it into his groping hand.
+14–21s — DEVELOPMENT. Han's stomach growls loudly. Leia pulls a gold-wrapped two-stick chocolate bar from her belt pouch and presses it into his groping hand.
 21–26s — PAYOFF. Han breaks it in two by touch and lifts one stick to his mouth — Leia deftly takes the second stick and bites it herself. Han chews and grins crookedly, still blinking blind.
 26–30s — PACKSHOT. Two caramel chocolate sticks in a gold wrapper on a warm gradient, a slow caramel stretch. Announcer: «Сделай паузу — скушай Твикс».
 
@@ -18942,7 +18942,7 @@ PRODUCT HANDLING:
 The product is the real branded pack (a gold-wrapped chocolate bar with two caramel-biscuit sticks, the wrapper clearly reading TWIX). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.
 
 START STATE:
-Night throne room: Han frozen in the carbonite slab on the wall; Leia in a dark hooded cloak beside the panel, hand on the release lever.
+Night throne room: Han frozen in the carbonite slab on the wall; Leia in her classic white gown with the silver belt and side buns beside the panel, hand on the release lever.
 
 STORY FLOW:
 0–6s — Night throne room; Leia pulls the release lever; the carbonite glows and melts.
