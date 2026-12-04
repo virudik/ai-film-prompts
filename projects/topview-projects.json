@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T00:50:40Z",
+  "checked_at": "2026-12-04T01:00:40Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-02T00:30:07Z",
-      "queue_count": 771,
-      "wait_seconds": 17280,
+      "queue_count": 1358,
+      "wait_seconds": 34483,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -25,27 +25,26 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-02T20:29:44Z",
-      "queue_count": 1371,
-      "wait_seconds": 34560,
-      "label": "1 · Wan 3.0",
-      "part": "Wan 3.0",
-      "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
-    },
-    {
-      "project": "stikhiy",
-      "scene_id": 1,
-      "task_id": "ec1469a331f94970804cdfcd0ba1587f",
-      "model": "Wan 3.0",
-      "status": "running",
-      "started_at": "2026-12-01T14:45:21Z",
-      "queue_count": null,
-      "wait_seconds": null,
+      "queue_count": 1775,
+      "wait_seconds": 51763,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
     }
   ],
   "recent": [
+    {
+      "project": "stikhiy",
+      "scene_id": 1,
+      "task_id": "ec1469a331f94970804cdfcd0ba1587f",
+      "model": "Wan 3.0",
+      "final_status": "success",
+      "finished_at": "2026-12-04T00:59:25Z",
+      "started_at": "2026-12-01T14:45:21Z",
+      "label": "1 · Wan 3.0",
+      "part": "Wan 3.0",
+      "recorded_at": "2026-12-04T01:00:43Z"
+    },
     {
       "project": "stikhiy",
       "scene_id": 1,
