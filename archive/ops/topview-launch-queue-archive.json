@@ -3,6 +3,193 @@
   "description": "Finished launch-queue items moved verbatim at the weekly cleanup; newest first. History only: never relaunch from here.",
   "items": [
     {
+      "id": "S28-A13-20261030",
+      "scene_id": 28,
+      "prompt_id": "S28-A13-20261030",
+      "canonical_block_label": "28 A13",
+      "canonical_prompt_sha256": "16c7e16535f36792c8ceaf4687f735e8d5726fc07412b1e3aa421968f67c765a",
+      "normalized_prompt_sha256": "2399d902f98f3365fbe3a4e6097b1d4226376b98d3516aff49b6466851513dae",
+      "priority": 0.316,
+      "state": "submitted",
+      "model": "Seedance 2.0",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "task_id": "be8cd77be15147d68e9ae4e1b8140472",
+      "claim": {
+        "claim_id": "86122844-dd6c-47af-ad50-6d3c9617f6c7",
+        "execution_instance_id": "1cbc555c-9d69-492a-8522-3875106b51cf",
+        "route_generation": 7,
+        "source_sha": "f7771474076668353a2d45ca52cbc01682d74bd4",
+        "claimed_at": "2026-11-26T21:07:46Z",
+        "lease_holder": "grok:1cbc555c-9d69-492a-8522-3875106b51cf",
+        "lease_acquired_at": "2026-11-26T21:05:56Z",
+        "preflight": {
+          "owner_authorized": true,
+          "prompt_match": true,
+          "input_sha_match": true,
+          "input_order_match": true,
+          "qc_passed": true,
+          "website_unlimited": true,
+          "unlimited_mode_selected": true,
+          "ui_prompt_exact": true,
+          "numeric_zero_displayed": false,
+          "paid_credit_mode_selected": false,
+          "credits_cost": 0,
+          "credits_cost_evidence": "selected_free_unlimited_current_form",
+          "ui_unlimited_label": "Безлимитный режим — бесплатно",
+          "ui_create_button_text": "Создать",
+          "quantity": 1,
+          "resolution": 720,
+          "aspect_ratio": "16:9",
+          "model": "Seedance 2.0",
+          "model_id": "seedance-2.0-style",
+          "duration_seconds": 15,
+          "prompt_sha256": "16c7e16535f36792c8ceaf4687f735e8d5726fc07412b1e3aa421968f67c765a",
+          "reference_sha256": [
+            "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+            "37cace0dea2e6d3714057bd728d7a6423bc048b84ef28627c4291c5a83c142c9",
+            "a74fc8386a1dc56e7c81d56186654d9346d2a4dc34fe06d517bf6cec83ddf862",
+            "57702dcfdbeebab790ca243040844dd46b6daa2526547c4085c7c46a6091d241",
+            "f6499c3ca6b546daac6066754823348306bf8248f4979a708db16047f4be2c9c"
+          ],
+          "owner_free_label_decision": {
+            "host_address": "t718s3708 answer",
+            "at": "2026-11-19T00:30:00Z",
+            "role": "user",
+            "text": "Да, «Безлимитный режим» без цены считай бесплатным, запускай"
+          },
+          "form_evidence": {
+            "checked_at_msk": "2026-11-27T00:05:56+03:00",
+            "url": "https://www.topview.ai/board/1a6244cf1ae747ef847d949a80d6133c?tool-type=video-edit",
+            "mode": "Omni-reference (Омни-референс)",
+            "payment": "Безлимитный режим — бесплатно (Кредитный режим 15 кредитов не выбран; кнопка «Создать» без цены)",
+            "refs_order": [
+              "Image1=1-H28B-disco.png",
+              "Image2=2-S67-Masha-R-tatooine-sheet.png",
+              "Image3=3-S66-Alina-tatooine-sheet.png",
+              "Image4=4-S66-Dasha-tatooine-sheet.png",
+              "Image5=5-S28-trio-masha-alina-dasha-dance.png"
+            ],
+            "prompt_dom_check": "5 чипов @Image1..5 на 1-H28B-disco.png, 2-S67-Masha-R-tatooine-sheet.png, 3-S66-Alina-tatooine-sheet.png, 4-S66-Dasha-tatooine-sheet.png, 5-S28-trio-masha-alina-dasha-dance.png; readback /workspace/topview-1058/form-readback.txt matches prompt.txt sha256 16c7e165…765a"
+          }
+        },
+        "coordination_version": 2,
+        "submission_intent_id": "e8179f3c-f040-4bb5-a64b-9cb0535f5d47",
+        "submission_intent_at": "2026-11-26T21:09:28Z",
+        "replay_forbidden": true,
+        "host_run": {
+          "namespace": "cursor_host",
+          "observation_source": "parent_shell_os_environ",
+          "field": "CURSOR_REQUEST_ID",
+          "value": "713ba3b5-0c56-4e77-a79f-2574babff8ad",
+          "conversation_field": "CURSOR_CONVERSATION_ID",
+          "conversation_id": "1c1bf697-3c93-4068-b457-e90efdd5ef8f",
+          "owner_response_kind": "answered_card",
+          "owner_response_to_card_address": "t961s5455",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "provider_run_key": "ab7c3abac3d35d0ec18498b6ded36cce7e3b89a5fbe74715b5c38262ed8f1550",
+        "owner_event_keys": [
+          "13782423befb4c1e21dfe0569c33b64b07bc9d29f2d46c67981040bb521a004d"
+        ],
+        "ledger_path": "ops/launcher-run-ledger.json",
+        "trigger": "owner_command",
+        "owner_command": {
+          "quote": "Да, и дальше A10 и A11 без вопросов",
+          "source": "cursor_host",
+          "at": "2026-11-26T20:53:00Z",
+          "owner_response_to_card_address": "t961s5455",
+          "owner_response_role": "user",
+          "current_owner_response_message_address": null
+        },
+        "intent_payload_sha256": "898819bd545d3bac78414d8710604ecf5bfae5d20b261fff799aad58a48e11d8"
+      },
+      "owner_review_required_after_item": null,
+      "blocker": null,
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-28/H28B-disco.png",
+          "sha256": "773c640e68e23f2e129f10012ec34d4a02cb49f85a2759d2cbe1b82a9a15153b",
+          "required": true,
+          "input_status": "available",
+          "role": "location"
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+          "sha256": "37cace0dea2e6d3714057bd728d7a6423bc048b84ef28627c4291c5a83c142c9",
+          "required": true,
+          "input_status": "available",
+          "role": "identity:Masha R"
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/scenes/scene-66/S66-Alina-tatooine-sheet.png",
+          "sha256": "a74fc8386a1dc56e7c81d56186654d9346d2a4dc34fe06d517bf6cec83ddf862",
+          "required": true,
+          "input_status": "available",
+          "role": "identity:Alina"
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-66/S66-Dasha-tatooine-sheet.png",
+          "sha256": "57702dcfdbeebab790ca243040844dd46b6daa2526547c4085c7c46a6091d241",
+          "required": true,
+          "input_status": "available",
+          "role": "identity:Dasha"
+        },
+        {
+          "slot": "@Image5",
+          "path": "references/scenes/scene-28/S28-trio-masha-alina-dasha-dance.png",
+          "sha256": "f6499c3ca6b546daac6066754823348306bf8248f4979a708db16047f4be2c9c",
+          "required": true,
+          "input_status": "available",
+          "role": "composition_only"
+        }
+      ],
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "launch_readiness": "authorized_inputs_available",
+      "authorization": "Owner30Oct adds this trio subscene to the already authorized final musical number; existing Unlimited0 one-attempt queue scope continues. No paid run, no duplicate or artistic rerender.",
+      "owner_launch_authorized_at": "2026-10-30T01:35:23+00:00",
+      "authorization_recorded_at_note": "Recorded now from current owner request and existing final-number queue authorization, not a claimed message timestamp.",
+      "owner_music_consent": true,
+      "owner_music_consent_record": {
+        "id": "owner-20261126-t961s5455",
+        "widget": "t961s5455",
+        "at": "2026-11-26T20:53:00Z",
+        "at_local": "2026-11-26T23:53 Europe/Moscow",
+        "quote": "Да, и дальше A10 и A11 без вопросов",
+        "scope": "S28-A13-20261030 now; then S28-A10-20261023 and S28-A11-20261023 on later free slots without a new question",
+        "not_consent_for_other_music": true,
+        "supersedes_as_launch_basis": "owner-20261113-t601u",
+        "does_not_cover": [
+          "S28-A3-20261023",
+          "S28-A12-20261023",
+          "scene 49",
+          "scene 50",
+          "scene 51"
+        ]
+      },
+      "max_credits": 0,
+      "submitted_at": "2026-11-26T21:10:29Z",
+      "topview_status": "init",
+      "create_click_count": 1,
+      "max_new_submissions_consumed": 1,
+      "creditsCost": 0,
+      "receipt": "reports/topview-queue-2026-10-16/S28-A13-20261030-20261126T211029Z.json",
+      "replay_forbidden": true,
+      "no_second_create": true,
+      "normalized_prompt_match": true
+    },
+    {
       "id": "S89J-WAN30",
       "scene_id": 89,
       "part": "89J",
