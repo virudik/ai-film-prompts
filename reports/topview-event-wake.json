@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T01:22:20Z",
+  "updated_at": "2026-12-04T11:02:40Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2878,6 +2878,56 @@
       "archive": {
         "yandex_public_url": "https://yadi.sk/i/ckUs4x9nPR9SQg",
         "site": "https://промты.рудик.рф/videos.html?project=stikhiy&task=ec1469a331f94970804cdfcd0ba1587f"
+      }
+    },
+    {
+      "event_id": "result:8da59f2a7b704287b7dd1e0c7b9d00f9",
+      "issue_number": 1334,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1334 (primary) + standing owner command t413u; queue order t980u (73f29ab5b)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "b14e6c90-1334-4a1f-9d09-w09archive",
+      "route_generation": 7,
+      "outcome": "no_update",
+      "retryable": false,
+      "item_id": "1-W09-WAN30",
+      "task_ids": [
+        "8da59f2a7b704287b7dd1e0c7b9d00f9"
+      ],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t413u-20261109",
+        "at": "2026-11-09T08:25:00Z",
+        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
+        "scope": "ready story parts, free unlimited, one attempt; music_dance false; excluded 28/49/50/51; hold 62"
+      },
+      "order_basis": {
+        "source": "owner_policy_20261127_t980u",
+        "at": "2026-11-26T22:27:00Z",
+        "at_local": "2026-11-27T01:27 Europe/Moscow",
+        "commit": "73f29ab5b"
+      },
+      "checked_at": "2026-12-04T11:02:40Z",
+      "completed_result": {
+        "task_id": "8da59f2a7b704287b7dd1e0c7b9d00f9",
+        "item_id": "1-W09-WAN30",
+        "final_status": "success",
+        "completed_at": "2026-12-04T10:46:04Z"
+      },
+      "reason": "1-W09 (task 8da59f2a7b704287b7dd1e0c7b9d00f9, success 2026-12-04T10:46:04Z) archived: Yandex Disk Нейровидео/Стахий/. Topview/2026-12-04 via REST API (md5/sha256/size verified, public link yadi.sk/i/dkcnSa6tSFeiLA) + videos.html on промты.рудик.рф. No Create: 1-W10 stays in Topview queue (status init, one attempt); no other ready non-music approved free scene (S28-A10/A11, S49A/B music without fresh consent; S62 hold; S89D-R2/S89F/S89F-R2 claimed/submitting need reconciliation and browser flow). Free slots left open.",
+      "execution": {
+        "state": "finished",
+        "stage": "finalized",
+        "started_at": "2026-12-04T11:02:27Z",
+        "updated_at": "2026-12-04T11:02:40Z",
+        "finished_at": "2026-12-04T11:02:40Z"
+      },
+      "archive": {
+        "yandex_public_url": "https://yadi.sk/i/dkcnSa6tSFeiLA",
+        "site": "https://промты.рудик.рф/videos.html?project=stikhiy&task=8da59f2a7b704287b7dd1e0c7b9d00f9"
       }
     }
   ],
