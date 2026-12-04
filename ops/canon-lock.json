@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:89f1b03f-31db-47f8-9532-3b8b469f74a0",
   "task": "Merge PR #1356 scene 90 into main (no Create, no queue)",
   "acquired_at": "2026-12-04T21:20:18Z",
-  "expires_at": "2026-12-04T22:05:18Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-04T21:21:30Z",
   "rules": "ops/CANON-LOCK.md"
 }
