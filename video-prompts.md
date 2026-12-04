@@ -6,11 +6,11 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**46 сцен к генерации/доработке · 292 полных текстов промта**
+**47 сцен к генерации/доработке · 346 полных текстов промта**
 
 - **🛠️ 11** рабочих направлений в блоке **«Сцены в работе»**: W5–W15. Из них W14–W15 — «обдумать», а не отдельные сцены для автоматической генерации.
 - **⏳ 25** сцен сейчас в медленной генерации: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89** — **0 активных Topview-задач / 0 занятых слотов из 6**. Редакционная приёмка будущих результатов отдельно. Новые генерации автоматически не запускать.
-- **Последняя оформленная активная сцена:** 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
+- **Последняя оформленная активная сцена:** 90 — Реклама 2000-х со звёздными войнами: 18 подсцен 90A–90R, у каждой 30 с Wan 3.0 (главная) и 2 × 15 с Seedance 2.0; листы персонажей и кадры ждут картинки. DRAFT, очередь не менялась, видео не запускать. Ранее: 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
 - **История предыдущего оформления:** 73 — Виталик на троне перед титрами; титры — на существующем блоке 28; 71 после титров и перед трейлерами. Новых запусков нет. Прежде: 72 — пролог: Виталик на том же троне из кальянов в кантине Татуина: «Всем привет… Всем приятного просмотра. История-то понятная, житейская»; 71 — его финальное слово и объявление трейлеров. Обе в двух версиях: с заигрывающими инопланетянками по бокам (главная) и без (владелец 30.10; Wan3.0, 30 с; ждут три картинки от открытого чата ChatGPT Work). Прежняя запись: 70 — Татуин: непрерывный пролёт с улицы к столику Серёги в кантине. Связка 52 ч.7 → 66 → 67 → 68 → 69 → 70 → 65 использует настоящие последние3с предыдущего звена; вся уличная цепь и65/70 выбраны Wan3.0,30с,52P1–P6 остаются Seedance2.0. В67–69 одна и та же дыня и сумка;69 убирает оставленную Стичем кучу в лазерный совок. Новые сцены остаются DRAFT, видеостыки ожидаются; приоритет до49→50→51→28, ready-skip сохраняется. Никаких видео этой правкой не запущено.
 - **Ревизия Control Center:** дата определяется автоматически по содержательному изменению canonical master; чистая техническая пересинхронизация без изменения содержимого дату ревизии не меняет.
 - **Последняя полная синхронизация:** **01.12.2026 · текущая по live Topview/Drive сверке**. Точное техническое время свежей telemetry берётся из `topview-status.json.checked_at`.
@@ -161,6 +161,7 @@
 | 87 | [Реклама: Саша, лучший фотограф](#scene-87) | Саша; три кадра одного ролика | Черновик рекламы лучшего фотографа. DRAFT; видео не запускать. |
 | 88 | [Саша. Даже слишком красиво](#scene-88) | Саша; четыре постановки одного ролика | Отдельная пафосно-комедийная реклама. Семья-династия, дождь, фото на пропуск. DRAFT; видео не запускать. |
 | 89 | [Диалоги на переделку](#scene-89) | исходные ролики на Диске; Image1…N ещё не в git | Десять подсцен 89A–89J, у каждой 30 с и 15 с на одни и те же картинки. NEEDS_RERENDER; видео не запускать.<br>**⏳ В МЕДЛЕННОЙ ГЕНЕРАЦИИ** |
+| 90 | [Реклама 2000-х со звёздными войнами](#scene-90) | персонажи «Звёздных войн»; Маша Р, Серёга, Юля, Виталик — «покупатели»; подсцены 90A–90R | 18 пародий на рекламу 1990-х — 2000-х: Tide, Fairy, «А я томат», МММ, Rondo, Stimorol, «Домик в деревне», Twix, Мистер Пропер, Bounty, Мезим, Whiskas, Ace, Tefal, Snickers, Sprite, «Моя семья» ×2. DRAFT; картинки ждут; видео не запускать. |
 
 ### 🎬 Татуинская связка — единый порядок сцепления и запуска
 
@@ -17381,6 +17382,3632 @@ Clear native Russian, no accent. Cantina room tone under the voices. No music wi
 
 NEGATIVE:
 no extra people, no swapped faces, no child, no subtitles, no logos, no watermark, no gibberish, no two mouths talking at once, no cartoon.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90"></a>
+
+## Сцена 90 — Реклама 2000-х со звёздными войнами
+
+<!-- scene-meta: {"target_engine":"Wan 3.0","production_state":"DRAFT","duration_s":30,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["parody","comedy","draft","copyright_characters","references_pending","not_a_video_launch"]} -->
+
+**Статус:** черновик (DRAFT), оформлено 04.12.2026 ~23:55 МСК по команде владельца (t1082u, t1083u и дополнение про «Моя семья»). Не READY и не запуск видео; в `ops/topview-launch-queue.json` не добавлялась. Все картинки — **ждут картинки** (рисует Dot); пока их нет, ни одна подсцена не готова к генерации.
+
+**Идея:** блок пародий на узнаваемые русские телерекламы конца 1990-х — 2000-х, где роли играют персонажи «Звёздных войн». Каждая реклама — своя подсцена 90A–90R (18 штук) длиной 30 с: узнаваемый слоган, завязка → развитие → удар, предмет шутки в кадре, короткий пэкшот в стиле эпохи. Герои «Серёгиуса» — «покупатели» в четырёх роликах: Маша Р (90A), Серёга (90D), Юля (90I), Виталик (90N).
+
+**Общее:** вид — реклама 2000-х на Betacam (SD-мягкость, лёгкое VHS-зерно, яркий студийный свет, пэкшот на градиенте) плюс живые костюмы и аниматроника «Звёздных войн». Упаковки — пародийные, без читаемых логотипов; бренд звучит только в закадровом слогане. Лица героев «Серёгиуса» — только с их листов, одежда — по подсцене. У каждого персонажа «Звёздных войн» — свой лист внешности (`references/scenes/scene-90/characters/`), групповой кадр постановки — только расстановка. 16:9, 720p, 24 fps, родной звук, русская речь.
+
+**Движок:** главная версия каждой подсцены — Wan 3.0, 30 с (русская речь и риск отказа Seedance на персонажей «Звёздных войн»). Вкладка Seedance 2.0 · 2 × 15 с написана по правилу §7А, P2 продолжает P1 через @Video1, но запускать её — только по решению владельца.
+
+**Слоганы:** проверены веб-поиском 04.12.2026, источники — у каждой подсцены и в `reports/scene-90-sw-ads-2026-12-04.json`. Исправления: «Тётя Ася» — отбеливатель Ace (не «Белизна»); у Мезима настоящий слоган «Мезим — для желудка незаменим» («желудок не железный» не подтвердился и оставлен репликой джавы); «А ты не лопнешь, деточка?» и «А ты налей и отойди» — вопрос и ответ из одного ролика соков «Моя семья». МММ (1994), Ace (1996–2000), Fairy и Rondo — по сути 1990-е.
+
+**Блокеры (общие):** 29 листов внешности персонажей и 18 кадров постановки ждут картинки; промпты картинок — `*.image-prompt.txt` рядом с путями. Длительности сверены: в каждом 30-секундном тексте 4–5 бит с таймкодами, реплики целиком внутри своей части. Зависимостей от других сцен нет.
+
+<p><strong>Подсцены:</strong> <a href="#scene-90A">90A</a> · <a href="#scene-90B">90B</a> · <a href="#scene-90C">90C</a> · <a href="#scene-90D">90D</a> · <a href="#scene-90E">90E</a> · <a href="#scene-90F">90F</a> · <a href="#scene-90G">90G</a> · <a href="#scene-90H">90H</a> · <a href="#scene-90I">90I</a> · <a href="#scene-90J">90J</a> · <a href="#scene-90K">90K</a> · <a href="#scene-90L">90L</a> · <a href="#scene-90M">90M</a> · <a href="#scene-90N">90N</a> · <a href="#scene-90O">90O</a> · <a href="#scene-90P">90P</a> · <a href="#scene-90Q">90Q</a> · <a href="#scene-90R">90R</a>.</p>
+
+<a id="scene-90A"></a>
+
+### 90A · Tide: «Вы всё ещё кипятите?» — Вейдер идёт к вам
+
+**Реклама-оригинал:** Tide (стиральный порошок), ролики 2002–2007 с Владимиром Тишко. **Слоган:** «Вы всё ещё кипятите? Тогда мы идём к вам!». **Проверка:** проверено: слоган и бренд подтверждены (Афиша Daily, Sostav ММФР-20 №28) ([источник 1](https://daily.afisha.ru/news/76074-malahov-ne-govoril-togda-my-idem-k-vam-s-poroshkom-tide-v-rukah-v-seti-obnaruzhili-effekt-mandely/) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Маша Р, Дарт Вейдер, штурмовик (один дизайн на весь отряд).
+
+**Что происходит:** Пародия на «эксперимент в квартире»: вместо ведущего с микрофоном по подъезду панельки идёт Дарт Вейдер со взводом штурмовиков. Маша Р в халате кипятит серое бельё в эмалированном баке. Белоснежная броня штурмовиков — живое сравнение «до/после».
+
+**Шутка:** Броня штурмовиков — лучшая реклама отбеливания; Вейдер грозно спрашивает «Вы всё ещё кипятите?», и отряд буквально «идёт к вам» — колонной в тесную кухню, последний бьётся шлемом о косяк.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Подъезд хрущёвки, зелёные стены, тусклая лампочка. Вейдер в чёрном плаще шагает по лестнице, за ним колонна штурмовиков. Он звонит в дверь «дзынь», дыхание шипит.
+- 7–14 с — Дверь открывает Маша Р в халате и резиновых перчатках; за её спиной на плите в огромном баке бурлит серое бельё, пар клубами. Вейдер двумя пальцами снимает с сушилки серую наволочку.
+- 14–21 с — Штурмовик прикладывает наволочку к своему сияющему нагруднику: серое против ослепительно-белого. Маша виновато прячет щипцы за спину. Вейдер: «Вы всё ещё кипятите?» Маша кивает.
+- 21–26 с — Вейдер поворачивается в камеру: «Тогда мы идём к вам!» Отряд строем вваливается в крошечную кухню; последний штурмовик гулко стукается шлемом о косяк.
+- 26–30 с — Пэкшот: оранжево-белая коробка порошка без читаемого логотипа на градиенте, искорка блика. Голос диктора: «Тайд».
+
+**Стык 15+15:** P1 заканчивается так: _Doorway: Masha guilty with the tongs behind her back, the trooper holding the grey pillowcase against his white chest plate, Vader facing her. No line has been said yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-trooper.png`, `references/scenes/scene-90/S90A-tide-vader.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png — MASHA R identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPERS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90A-tide-vader.png — staging still of subscene 90A ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+MASHA R: the same adult woman as her face reference — exact face and age, long wavy copper-red hair with bangs, fair skin. Scene wardrobe (not from the sheet): a faded floral 2000s cotton house robe, hair in a scrunchie, rubber gloves, house slippers. Not Masha F, not Masha Laguna. One woman only, no beautifying, no face blending.
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+STORMTROOPERS: classic glossy white-and-black plastic armour, rounded helmets with black eye lenses and grille, white utility belts, black body glove at the joints. Identical squad, helmets always on, faces never shown. Slightly clumsy.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A narrow 2000s Soviet panel-block stairwell with chipped green-painted walls, a bare bulb, mailboxes, then Masha's tiny kitchen: gas stove, a huge white enamel laundry tub boiling greyish sheets, steam, wooden laundry tongs, floral oilcloth on the table.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic orange-and-white detergent box with a bright concentric spiral, label text blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Stairwell, Vader one step below Masha's padded brown door, finger raised to the doorbell, the trooper column behind him on the stairs. Door still closed.
+
+STORY FLOW:
+0–7s — SETUP. Vader climbs the last steps of the narrow stairwell with slow regal strides, cape brushing peeling paint; six stormtroopers follow in a tight column, helmets bumping the low ceiling pipe. He presses the doorbell: a cheap two-tone «ding-dong», his breathing hisses.
+7–14s — Masha R opens the padded door in a floral house robe and yellow rubber gloves; behind her the kitchen is fogged with steam from a huge enamel tub of boiling greyish sheets. Vader slowly lifts one greyish pillowcase off the drying rack between two gloved fingers.
+14–21s — DEVELOPMENT. The nearest trooper holds the pillowcase against his own gleaming white chest plate: dull grey against dazzling white, a tiny sparkle pings on the armour. Masha hides the wooden tongs behind her back, guilty. Vader, deep and calm: «Вы всё ещё кипятите?» Masha nods slowly.
+21–26s — PAYOFF. Vader turns his helmet straight to the lens: «Тогда мы идём к вам!» The whole squad marches in single file into the tiny kitchen; the last trooper bonks his helmet on the door frame with a hollow plastic «tok», freezes, straightens and follows.
+26–30s — PACKSHOT. Hard cut to a clean blue-to-white studio gradient: the generic orange-and-white detergent box turns slowly with a sparkle; one white trooper glove gives a thumbs-up into frame. Announcer: «Тайд».
+
+END STATE:
+Packshot: the generic detergent box on the gradient with one trooper glove thumbs-up. Nobody speaks after «Тайд».
+
+CAMERA / LIGHT / PERFORMANCE:
+Handheld «reportage» camera like the original 2000s ad, slightly fish-eye in the stairwell, then a clean locked studio packshot. Warm tungsten stairwell, cool steamy kitchen window light, armour highlights blooming in the VHS look. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Vader: «Вы всё ещё кипятите?» … «Тогда мы идём к вам!» — deep, calm, clear Russian through the mask, mechanical breathing between lines. Masha does not speak. Announcer: «Тайд». Doorbell, boiling bubbles, armour clatter, the helmet «tok». Light upbeat 2000s ad jingle bed, no lyrics.
+
+NEGATIVE:
+no lightsaber, no blasters fired, no violence, no Masha F, no extra women, no readable real logos or brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png — MASHA R identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPERS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90A-tide-vader.png — staging still of subscene 90A ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+MASHA R: the same adult woman as her face reference — exact face and age, long wavy copper-red hair with bangs, fair skin. Scene wardrobe (not from the sheet): a faded floral 2000s cotton house robe, hair in a scrunchie, rubber gloves, house slippers. Not Masha F, not Masha Laguna. One woman only, no beautifying, no face blending.
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+STORMTROOPERS: classic glossy white-and-black plastic armour, rounded helmets with black eye lenses and grille, white utility belts, black body glove at the joints. Identical squad, helmets always on, faces never shown. Slightly clumsy.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A narrow 2000s Soviet panel-block stairwell with chipped green-painted walls, a bare bulb, mailboxes, then Masha's tiny kitchen: gas stove, a huge white enamel laundry tub boiling greyish sheets, steam, wooden laundry tongs, floral oilcloth on the table.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic orange-and-white detergent box with a bright concentric spiral, label text blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Stairwell, Vader one step below Masha's padded brown door, finger raised to the doorbell, the trooper column behind him on the stairs. Door still closed.
+
+STORY FLOW:
+0–5s — Vader climbs to the door with the trooper column, presses the cheap doorbell, breath hissing.
+5–11s — Masha R opens in the floral robe and rubber gloves; steam from the boiling enamel tub behind her. Vader lifts a greyish pillowcase.
+11–15s — A trooper holds it against his gleaming chest plate: grey against white, a sparkle pings. Masha hides the tongs behind her back. Nobody speaks yet.
+
+END STATE:
+Doorway: Masha guilty with the tongs behind her back, the trooper holding the grey pillowcase against his white chest plate, Vader facing her. No line has been said yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Handheld «reportage» camera like the original 2000s ad, slightly fish-eye in the stairwell, then a clean locked studio packshot. Warm tungsten stairwell, cool steamy kitchen window light, armour highlights blooming in the VHS look. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Вы всё ещё кипятите?» … «Тогда мы идём к вам!» — deep, calm, clear Russian through the mask, mechanical breathing between lines. Masha does not speak. Announcer: «Тайд». Doorbell, boiling bubbles, armour clatter, the helmet «tok». Light upbeat 2000s ad jingle bed, no lyrics.
+
+NEGATIVE:
+no lightsaber, no blasters fired, no violence, no Masha F, no extra women, no readable real logos or brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90A.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png — MASHA R identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPERS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90A-tide-vader.png — staging still of subscene 90A ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90A Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+MASHA R: the same adult woman as her face reference — exact face and age, long wavy copper-red hair with bangs, fair skin. Scene wardrobe (not from the sheet): a faded floral 2000s cotton house robe, hair in a scrunchie, rubber gloves, house slippers. Not Masha F, not Masha Laguna. One woman only, no beautifying, no face blending.
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+STORMTROOPERS: classic glossy white-and-black plastic armour, rounded helmets with black eye lenses and grille, white utility belts, black body glove at the joints. Identical squad, helmets always on, faces never shown. Slightly clumsy.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A narrow 2000s Soviet panel-block stairwell with chipped green-painted walls, a bare bulb, mailboxes, then Masha's tiny kitchen: gas stove, a huge white enamel laundry tub boiling greyish sheets, steam, wooden laundry tongs, floral oilcloth on the table.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic orange-and-white detergent box with a bright concentric spiral, label text blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Doorway: Masha guilty with the tongs behind her back, the trooper holding the grey pillowcase against his white chest plate, Vader facing her. No line has been said yet.
+
+STORY FLOW:
+0–5s — Vader, deep and calm: «Вы всё ещё кипятите?» Masha nods slowly.
+5–10s — Vader turns to the lens: «Тогда мы идём к вам!» The squad marches into the tiny kitchen; the last trooper bonks his helmet on the frame and follows.
+10–15s — Packshot on the blue-white gradient: generic orange-and-white detergent box, sparkle, trooper thumbs-up. Announcer: «Тайд».
+
+END STATE:
+Packshot: the generic detergent box on the gradient with one trooper glove thumbs-up. Nobody speaks after «Тайд».
+
+CAMERA / LIGHT / PERFORMANCE:
+Handheld «reportage» camera like the original 2000s ad, slightly fish-eye in the stairwell, then a clean locked studio packshot. Warm tungsten stairwell, cool steamy kitchen window light, armour highlights blooming in the VHS look. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Вы всё ещё кипятите?» … «Тогда мы идём к вам!» — deep, calm, clear Russian through the mask, mechanical breathing between lines. Masha does not speak. Announcer: «Тайд». Doorbell, boiling bubbles, armour clatter, the helmet «tok». Light upbeat 2000s ad jingle bed, no lyrics.
+
+NEGATIVE:
+no lightsaber, no blasters fired, no violence, no Masha F, no extra women, no readable real logos or brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90B"></a>
+
+### 90B · Fairy: Вилларибо и Виллабаджо — джавы гуляют, у Джаббы всё ещё моют
+
+**Реклама-оригинал:** Fairy (средство для посуды), ролики 1990-х — начала 2000-х. **Слоган:** «В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду». **Проверка:** проверено: фраза и бренд подтверждены (Нож, тест о рекламе 90-х); ролик 90-х, крутился и в 2000-х ([источник 1](https://knife.media/90s-ad/)).
+
+**Кто в кадре:** джава, Джабба Хатт, гаморреанский стражник.
+
+**Что происходит:** Классическое сравнение двух деревень после праздника с огромными сковородами. «Вилларибо» — стойбище джав у песчаного краулера: сковороды уже сияют, джавы пляшут у костра. «Виллабаджо» — кухня дворца Джаббы: гаморреанцы скребут гигантскую пригоревшую сковороду, Джабба нетерпеливо ждёт.
+
+**Шутка:** Джава заглядывает к Джаббе с зелёной бутылочкой: одна капля — и сковорода так сияет, что Джабба пугается собственного отражения.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Закат на Татуине. «Вилларибо»: у краулера джавы весело пляшут у костра, натёртые до блеска сковороды висят как гонги. Диктор: «В Вилларибо давно продолжается праздник…»
+- 7–15 с — «Виллабаджо»: душная каменная кухня дворца Джаббы. Два гаморреанца скребут гигантскую пригоревшую сковороду, пот градом. Диктор: «…а в Виллабаджо всё ещё моют посуду». Джабба на помосте барабанит пальцами и рычит.
+- 15–23 с — В дверь просовывается джава с зелёной бутылочкой без логотипа. Одна капля — жир расходится кругом, губка проходит одним движением, металл вспыхивает.
+- 23–27 с — Сковорода сияет как зеркало; Джабба видит в ней своё огромное отражение, вздрагивает и отшатывается. Гаморреанец плачет от счастья и обнимает джаву.
+- 27–30 с — Пэкшот: зелёная бутылочка и сияющая сковорода на градиенте. Диктор: «Фейри».
+
+**Стык 15+15:** P1 заканчивается так: _Jabba's kitchen: Gamorreans still scrubbing the black pan, Jabba impatient on the dais. The announcer line is complete._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/characters/S90-char-jabba.png`, `references/scenes/scene-90/characters/S90-char-gamorrean.png`, `references/scenes/scene-90/S90B-fairy-jabba.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90B-fairy-jabba.png — staging still of subscene 90B ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Two contrasting Tatooine locations: a Jawa camp beside a rusty sandcrawler at golden sunset with a bonfire and gleaming pans hung like gongs; and Jabba's hot stone palace kitchen with torchlight, a giant burnt cauldron-sized frying pan crusted with black grease, buckets of grey water.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small generic green dish-soap bottle with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Golden sunset at the Jawa camp: Jawas mid-dance around the bonfire, clean pans swinging. Jabba's kitchen not yet shown.
+
+STORY FLOW:
+0–7s — SETUP. Golden Tatooine sunset at a Jawa camp beside a rusty sandcrawler: a dozen Jawas dance in a ring around a bonfire, banging spotless shining frying pans like gongs, eyes glowing yellow. Announcer: «В Вилларибо давно продолжается праздник…»
+7–15s — DEVELOPMENT. Hard cut to Jabba's stuffy torchlit palace kitchen: two sweating Gamorrean guards scrub a gigantic burnt frying pan crusted with black grease; their brushes squeak and slip. Announcer: «…а в Виллабаджо всё ещё моют посуду». Jabba on his dais drums his stubby fingers and rumbles impatiently.
+15–23s — A single Jawa peeks around the doorway, waddles in and squeezes ONE drop from a small generic green bottle onto the grease. The grease ring flees outward, one sponge stroke clears a glowing streak, then the whole pan flashes clean.
+23–27s — PAYOFF. The pan now shines like a mirror; Jabba leans in, sees his own huge face reflected, flinches back with a startled gurgle. One Gamorrean bursts into happy tears and hugs the little Jawa, lifting it off the floor.
+27–30s — PACKSHOT. Clean green-to-white studio gradient: the generic green bottle beside the mirror-bright pan, a sparkle. Announcer: «Фейри».
+
+END STATE:
+Packshot: the generic green bottle and the shining pan on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Classic 1990s/2000s split-world ad cutting: warm orange sunset vs. greasy green-brown torchlight; slow push-in on the drop, glossy macro on the grease ring, locked packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Announcer only, warm and amused Russian: «В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду.» … «Фейри». Jawa chatter («Утини!»), pan gongs, scrubbing squeaks, Gamorrean grunts, Jabba rumble. Festive Spanish-guitar-like bed, no lyrics.
+
+NEGATIVE:
+no readable real logos, no subtitles, no human cooks, no violence, no extra Hutts. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90B-fairy-jabba.png — staging still of subscene 90B ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Two contrasting Tatooine locations: a Jawa camp beside a rusty sandcrawler at golden sunset with a bonfire and gleaming pans hung like gongs; and Jabba's hot stone palace kitchen with torchlight, a giant burnt cauldron-sized frying pan crusted with black grease, buckets of grey water.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small generic green dish-soap bottle with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Golden sunset at the Jawa camp: Jawas mid-dance around the bonfire, clean pans swinging. Jabba's kitchen not yet shown.
+
+STORY FLOW:
+0–6s — Jawa camp at sunset: Jawas dance around the bonfire banging spotless pans. Announcer: «В Вилларибо давно продолжается праздник…»
+6–15s — Jabba's kitchen: two Gamorreans scrub the gigantic burnt pan, Jabba drums his fingers. Announcer: «…а в Виллабаджо всё ещё моют посуду».
+
+END STATE:
+Jabba's kitchen: Gamorreans still scrubbing the black pan, Jabba impatient on the dais. The announcer line is complete.
+
+CAMERA / LIGHT / PERFORMANCE:
+Classic 1990s/2000s split-world ad cutting: warm orange sunset vs. greasy green-brown torchlight; slow push-in on the drop, glossy macro on the grease ring, locked packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Announcer only, warm and amused Russian: «В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду.» … «Фейри». Jawa chatter («Утини!»), pan gongs, scrubbing squeaks, Gamorrean grunts, Jabba rumble. Festive Spanish-guitar-like bed, no lyrics.
+
+NEGATIVE:
+no readable real logos, no subtitles, no human cooks, no violence, no extra Hutts. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90B.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90B-fairy-jabba.png — staging still of subscene 90B ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90B Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Two contrasting Tatooine locations: a Jawa camp beside a rusty sandcrawler at golden sunset with a bonfire and gleaming pans hung like gongs; and Jabba's hot stone palace kitchen with torchlight, a giant burnt cauldron-sized frying pan crusted with black grease, buckets of grey water.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small generic green dish-soap bottle with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Jabba's kitchen: Gamorreans still scrubbing the black pan, Jabba impatient on the dais. The announcer line is complete.
+
+STORY FLOW:
+0–6s — A Jawa peeks in and squeezes one drop from the generic green bottle; the grease flees and the pan flashes clean.
+6–11s — Jabba sees his reflection in the mirror-bright pan and flinches; a Gamorrean hugs the Jawa in happy tears.
+11–15s — Packshot: green bottle and shining pan on the gradient. Announcer: «Фейри».
+
+END STATE:
+Packshot: the generic green bottle and the shining pan on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Classic 1990s/2000s split-world ad cutting: warm orange sunset vs. greasy green-brown torchlight; slow push-in on the drop, glossy macro on the grease ring, locked packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Announcer only, warm and amused Russian: «В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду.» … «Фейри». Jawa chatter («Утини!»), pan gongs, scrubbing squeaks, Gamorrean grunts, Jabba rumble. Festive Spanish-guitar-like bed, no lyrics.
+
+NEGATIVE:
+no readable real logos, no subtitles, no human cooks, no violence, no extra Hutts. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90C"></a>
+
+### 90C · «Фруктовый сад»: «А я томат!» — Гридо в костюме помидора
+
+**Реклама-оригинал:** сок «Фруктовый сад», ролик 2002 года. **Слоган:** «Я слива лиловая, спелая, садовая» — «А я абрикос, на юге рос» — «А я томат!». **Проверка:** проверено: «А я томат» — финальная фраза мальчика-помидора из рекламы сока «Фруктовый сад» (2002); строка «Вместе мы — Фруктовый сад» — по описанию ролика на YouTube ([источник 1](https://click-or-die.ru/2024/07/kak-sejchas-vyglyadit-apelsin-iz-reklamy-soka-2000-h-malchik-stal-odnoklassnikom-zvezdy-tvittera/) · [источник 2](https://www.youtube.com/watch?v=0VxHIT0_yMM)).
+
+**Кто в кадре:** эвок, джава, Гридо.
+
+**Что происходит:** Детский ряд ростовых костюмов фруктов, только играют его маленькие существа Галактики: эвок — слива, джава — абрикос. Последним из-за ящика поднимается Гридо — зелёная голова в круглом красном костюме помидора.
+
+**Шутка:** Гридо — зелёный, а заявляет «А я томат!» с каменным лицом; все оборачиваются, а он гордо стоит: неспелый, но томат.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–6 с — Яркая студия-сад с картонными деревьями на фоне песков Татуина. Эвок в лиловом костюме сливы выходит вперёд: «Я слива лиловая, спелая, садовая!»
+- 6–12 с — Джава в оранжевом пушистом костюме абрикоса, глаза светятся из-под капюшона: «А я абрикос, на юге рос!» (за спиной — два солнца).
+- 12–20 с — Пауза. Из-за ящика с фруктами медленно поднимается Гридо в огромном круглом красном костюме помидора с зелёной звёздочкой-хвостиком на голове. Каменное лицо: «А я томат!»
+- 20–26 с — Эвок и джава медленно поворачиваются к нему: он же зелёный. Гридо невозмутимо поправляет хвостик, в кадр выкатывается настоящий помидор.
+- 26–30 с — Пэкшот: пакет сока с нарисованными фруктами без логотипа, все трое вместе. Хор: «Вместе мы — Фруктовый сад!»
+
+**Стык 15+15:** P1 заканчивается так: _Ewok and Jawa in costume at the front; Greedo half risen behind the crate, red tomato costume and green head just appearing. He has not spoken yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-ewok.png`, `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/characters/S90-char-greedo.png`, `references/scenes/scene-90/S90C-fruit-garden-greedo.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-ewok.png — EWOK individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-greedo.png — GREEDO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90C-fruit-garden-greedo.png — staging still of subscene 90C ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EWOK: small furry forest creature about child height, warm brown fur, big glossy dark eyes, short snout, a little leather hood. Real fur costume, not cartoon.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+GREEDO: green-skinned Rodian bounty hunter, large glossy black faceted eyes, short tapir-like snout, ridge of small head spines, thin green fingers with suction tips. Deadpan.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A bright 2002-style children's TV ad set: painted cardboard fruit trees and a picket fence in front of a painted Tatooine dune backdrop with two suns, wooden fruit crates, soft high-key studio light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic juice carton printed with painted fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The painted garden set, the Ewok in a purple plum costume stepping to the front mark; the Jawa waiting at the side; Greedo hidden behind a fruit crate.
+
+STORY FLOW:
+0–6s — SETUP. A bright high-key children's-ad garden set with cardboard trees and a painted two-sun Tatooine backdrop. An Ewok in a round shiny purple plum costume waddles to the front mark and proudly declares: «Я слива лиловая, спелая, садовая!»
+6–12s — A Jawa in a fluffy orange apricot costume, yellow eyes glowing from the hood that pokes out of the top, hops forward: «А я абрикос, на юге рос!» and points behind at the two painted suns.
+12–20s — DEVELOPMENT. A beat of silence. Behind a wooden fruit crate Greedo slowly rises in a huge perfectly round glossy red tomato costume with a green leafy star on top of his green head. Totally deadpan: «А я томат!»
+20–26s — PAYOFF. The Ewok and the Jawa slowly turn and stare at him — his head is bright green. Greedo calmly straightens the leafy star and blinks his big black eyes. One real red tomato rolls into frame and bumps his foot.
+26–30s — PACKSHOT. All three stand together beside a generic painted-fruit juice carton on a sunny gradient. Children-like chorus: «Вместе мы — Фруктовый сад!»
+
+END STATE:
+All three costumed characters together with the generic juice carton.
+
+CAMERA / LIGHT / PERFORMANCE:
+Locked 2002 children's-ad camera at the eye level of the small characters, slight push-in on each speaker; bright soft studio light, saturated fruit colours, gentle SD softness. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Ewok: «Я слива лиловая, спелая, садовая!» — Jawa: «А я абрикос, на юге рос!» — Greedo: «А я томат!» Each line once, clear Russian, small-creature voices; Greedo flat and serious. Final chorus: «Вместе мы — Фруктовый сад!» Light bouncy jingle, no other lyrics.
+
+NEGATIVE:
+no human children, no blasters, no violence, no readable real logos, no subtitles, no extra fruits speaking. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-ewok.png — EWOK individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-greedo.png — GREEDO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90C-fruit-garden-greedo.png — staging still of subscene 90C ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EWOK: small furry forest creature about child height, warm brown fur, big glossy dark eyes, short snout, a little leather hood. Real fur costume, not cartoon.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+GREEDO: green-skinned Rodian bounty hunter, large glossy black faceted eyes, short tapir-like snout, ridge of small head spines, thin green fingers with suction tips. Deadpan.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A bright 2002-style children's TV ad set: painted cardboard fruit trees and a picket fence in front of a painted Tatooine dune backdrop with two suns, wooden fruit crates, soft high-key studio light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic juice carton printed with painted fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The painted garden set, the Ewok in a purple plum costume stepping to the front mark; the Jawa waiting at the side; Greedo hidden behind a fruit crate.
+
+STORY FLOW:
+0–6s — The Ewok in the purple plum costume: «Я слива лиловая, спелая, садовая!»
+6–12s — The Jawa in the orange apricot costume: «А я абрикос, на юге рос!» and points at the two painted suns.
+12–15s — Behind the fruit crate a round red tomato costume begins to rise; only the green leafy star and the top of Greedo's green head are visible yet.
+
+END STATE:
+Ewok and Jawa in costume at the front; Greedo half risen behind the crate, red tomato costume and green head just appearing. He has not spoken yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Locked 2002 children's-ad camera at the eye level of the small characters, slight push-in on each speaker; bright soft studio light, saturated fruit colours, gentle SD softness. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Ewok: «Я слива лиловая, спелая, садовая!» — Jawa: «А я абрикос, на юге рос!» — Greedo: «А я томат!» Each line once, clear Russian, small-creature voices; Greedo flat and serious. Final chorus: «Вместе мы — Фруктовый сад!» Light bouncy jingle, no other lyrics.
+
+NEGATIVE:
+no human children, no blasters, no violence, no readable real logos, no subtitles, no extra fruits speaking. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90C.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-ewok.png — EWOK individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-greedo.png — GREEDO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90C-fruit-garden-greedo.png — staging still of subscene 90C ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90C Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EWOK: small furry forest creature about child height, warm brown fur, big glossy dark eyes, short snout, a little leather hood. Real fur costume, not cartoon.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+GREEDO: green-skinned Rodian bounty hunter, large glossy black faceted eyes, short tapir-like snout, ridge of small head spines, thin green fingers with suction tips. Deadpan.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A bright 2002-style children's TV ad set: painted cardboard fruit trees and a picket fence in front of a painted Tatooine dune backdrop with two suns, wooden fruit crates, soft high-key studio light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic juice carton printed with painted fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Ewok and Jawa in costume at the front; Greedo half risen behind the crate, red tomato costume and green head just appearing. He has not spoken yet.
+
+STORY FLOW:
+0–5s — Greedo rises fully in the tomato costume, deadpan: «А я томат!»
+5–10s — Ewok and Jawa turn and stare at his green head; he straightens the leafy star; a real tomato rolls to his foot.
+10–15s — Packshot with the generic juice carton. Chorus: «Вместе мы — Фруктовый сад!»
+
+END STATE:
+All three costumed characters together with the generic juice carton.
+
+CAMERA / LIGHT / PERFORMANCE:
+Locked 2002 children's-ad camera at the eye level of the small characters, slight push-in on each speaker; bright soft studio light, saturated fruit colours, gentle SD softness. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Ewok: «Я слива лиловая, спелая, садовая!» — Jawa: «А я абрикос, на юге рос!» — Greedo: «А я томат!» Each line once, clear Russian, small-creature voices; Greedo flat and serious. Final chorus: «Вместе мы — Фруктовый сад!» Light bouncy jingle, no other lyrics.
+
+NEGATIVE:
+no human children, no blasters, no violence, no readable real logos, no subtitles, no extra fruits speaking. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90D"></a>
+
+### 90D · МММ: «Я не халявщик, я партнёр!» — Лэндо и акции Облачного города
+
+**Реклама-оригинал:** АО «МММ», ролики с Лёней Голубковым, 1994. **Слоган:** «Я не халявщик, я партнёр!». **Проверка:** проверено: МММ, Лёня Голубков (Sostav ММФР-20 №20; ролик 1994). Это 1990-е, не 2000-е ([источник 1](https://www.youtube.com/watch?v=uT3zSKMnKJw) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Серёга, Лэндо Калриссиан.
+
+**Что происходит:** Кухонный разговор братьев из сериала про Лёню Голубкова, перенесённый в Облачный город: Лэндо хвастается брату (Серёга в роли скептичного Ивана), что купил акции Облачного города.
+
+**Шутка:** На словах «Я не халявщик, я партнёр!» за окном Облачного города садится имперский шаттл — улыбка Лэндо застывает: сделка, кажется, изменится.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Белая гостиная Облачного города, закат в облаках. Лэндо в синем плаще с жёлтой подкладкой разливает чай. Напротив Серёга в фиолетовой мантии канцлера, руки скрещены.
+- 7–14 с — Лэндо, сияя, показывает акцию: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» Серёга с подозрением: «Лёня… А ты не халявщик?»
+- 14–22 с — Лэндо встаёт, взмах плаща, рука на сердце: «Я не халявщик. Я партнёр!» Серёга медленно кивает — впечатлён — и отпивает чай.
+- 22–27 с — За огромным круглым окном бесшумно садится имперский шаттл, на площадку выходят силуэты штурмовиков. Улыбка Лэндо застывает, чашка звякает о блюдце.
+- 27–30 с — Пэкшот: глянцевая «акция» Облачного города на золотом градиенте, без настоящих логотипов. Диктор с эхом: «МММ».
+
+**Стык 15+15:** P1 заканчивается так: _Serega has just asked his question; Lando, certificate in hand, is drawing a breath to answer. Empty platform outside._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-lando.png`, `references/scenes/scene-90/S90D-mmm-lando.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/serega.jpg — SEREGA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-lando.png — LANDO CALRISSIAN individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90D-mmm-lando.png — staging still of subscene 90D ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SEREGA: exactly the man of his model sheet — mature pale face with its real proportions, balding crown with sparse light-brown hair at the sides, faint short stubble, broad familiar build; his long deep-plum Chancellor robe with folded collar and broad sash. One Serega only, no age shift, no added beard, no face blending.
+LANDO CALRISSIAN: charming smooth-talking man of about 45, thin neat moustache, short wavy dark hair, warm confident smile; light-blue high-collared shirt, dark trousers and a sweeping blue cape with a golden-yellow lining.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sleek white curved lounge in Cloud City with a huge round window onto sunset-pink clouds and a landing platform, a low white table with a cheap 1990s Soviet tea set and a box of chocolates.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a glossy printed Cloud City share certificate with an ornate border and a portrait of Lando, no real company logo) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Cloud City lounge, Lando pouring tea into Serega's cup at the low white table; Serega seated, arms folded. The window shows an empty platform and pink clouds.
+
+STORY FLOW:
+0–7s — SETUP. A curved white Cloud City lounge glowing with sunset through a giant round window. Lando, cape swept back, pours tea from a cheap Soviet teapot into Serega's cup; Serega sits in his deep-plum Chancellor robe, arms folded, sceptical.
+7–14s — Lando, beaming, holds up a glossy share certificate: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» Serega squints: «Лёня… А ты не халявщик?»
+14–22s — DEVELOPMENT. Lando rises, flourishes his blue-and-gold cape, hand on heart, chin up: «Я не халявщик. Я партнёр!» Serega slowly nods, impressed, and sips his tea.
+22–27s — PAYOFF. Behind Lando, through the round window, a white Imperial shuttle silently folds its wings and lands on the platform; a row of stormtrooper silhouettes marches out. Lando's smile freezes, his teacup rattles on the saucer.
+27–30s — PACKSHOT. The glossy Cloud City share certificate on a warm gold gradient, a sparkle. Announcer with reverb: «МММ».
+
+END STATE:
+Packshot: the share certificate on the gold gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+1994-style kitchen-sitcom framing: two-shot over the table, simple shot/reverse shot, warm sunset key from the window, slightly soft VHS image; the shuttle reveal racks focus from Lando to the window. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Lando: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» … «Я не халявщик. Я партнёр!» Serega: «Лёня… А ты не халявщик?» Clear Russian, each line once. Announcer: «МММ». Teacup clinks, distant shuttle hum. Soft optimistic synth bed.
+
+NEGATIVE:
+no Vader, no shooting, no extra speakers, no readable real logos, no subtitles, no face blending between Lando and Serega. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/serega.jpg — SEREGA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-lando.png — LANDO CALRISSIAN individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90D-mmm-lando.png — staging still of subscene 90D ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SEREGA: exactly the man of his model sheet — mature pale face with its real proportions, balding crown with sparse light-brown hair at the sides, faint short stubble, broad familiar build; his long deep-plum Chancellor robe with folded collar and broad sash. One Serega only, no age shift, no added beard, no face blending.
+LANDO CALRISSIAN: charming smooth-talking man of about 45, thin neat moustache, short wavy dark hair, warm confident smile; light-blue high-collared shirt, dark trousers and a sweeping blue cape with a golden-yellow lining.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sleek white curved lounge in Cloud City with a huge round window onto sunset-pink clouds and a landing platform, a low white table with a cheap 1990s Soviet tea set and a box of chocolates.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a glossy printed Cloud City share certificate with an ornate border and a portrait of Lando, no real company logo) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Cloud City lounge, Lando pouring tea into Serega's cup at the low white table; Serega seated, arms folded. The window shows an empty platform and pink clouds.
+
+STORY FLOW:
+0–5s — Cloud City lounge: Lando pours tea for sceptical Serega.
+5–15s — Lando shows the certificate: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» Serega: «Лёня… А ты не халявщик?»
+
+END STATE:
+Serega has just asked his question; Lando, certificate in hand, is drawing a breath to answer. Empty platform outside.
+
+CAMERA / LIGHT / PERFORMANCE:
+1994-style kitchen-sitcom framing: two-shot over the table, simple shot/reverse shot, warm sunset key from the window, slightly soft VHS image; the shuttle reveal racks focus from Lando to the window. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Lando: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» … «Я не халявщик. Я партнёр!» Serega: «Лёня… А ты не халявщик?» Clear Russian, each line once. Announcer: «МММ». Teacup clinks, distant shuttle hum. Soft optimistic synth bed.
+
+NEGATIVE:
+no Vader, no shooting, no extra speakers, no readable real logos, no subtitles, no face blending between Lando and Serega. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90D.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/serega.jpg — SEREGA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-lando.png — LANDO CALRISSIAN individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90D-mmm-lando.png — staging still of subscene 90D ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90D Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SEREGA: exactly the man of his model sheet — mature pale face with its real proportions, balding crown with sparse light-brown hair at the sides, faint short stubble, broad familiar build; his long deep-plum Chancellor robe with folded collar and broad sash. One Serega only, no age shift, no added beard, no face blending.
+LANDO CALRISSIAN: charming smooth-talking man of about 45, thin neat moustache, short wavy dark hair, warm confident smile; light-blue high-collared shirt, dark trousers and a sweeping blue cape with a golden-yellow lining.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sleek white curved lounge in Cloud City with a huge round window onto sunset-pink clouds and a landing platform, a low white table with a cheap 1990s Soviet tea set and a box of chocolates.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a glossy printed Cloud City share certificate with an ornate border and a portrait of Lando, no real company logo) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Serega has just asked his question; Lando, certificate in hand, is drawing a breath to answer. Empty platform outside.
+
+STORY FLOW:
+0–6s — Lando rises, cape flourish, hand on heart: «Я не халявщик. Я партнёр!» Serega nods.
+6–11s — Outside an Imperial shuttle lands, stormtrooper silhouettes march out; Lando's smile freezes, the teacup rattles.
+11–15s — Packshot: certificate on the gold gradient. Announcer: «МММ».
+
+END STATE:
+Packshot: the share certificate on the gold gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+1994-style kitchen-sitcom framing: two-shot over the table, simple shot/reverse shot, warm sunset key from the window, slightly soft VHS image; the shuttle reveal racks focus from Lando to the window. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Lando: «Я честно заработал на газовых шахтах. Купил акции Облачного города. Теперь у меня есть доля!» … «Я не халявщик. Я партнёр!» Serega: «Лёня… А ты не халявщик?» Clear Russian, each line once. Announcer: «МММ». Teacup clinks, distant shuttle hum. Soft optimistic synth bed.
+
+NEGATIVE:
+no Vader, no shooting, no extra speakers, no readable real logos, no subtitles, no face blending between Lando and Serega. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90E"></a>
+
+### 90E · Rondo: «Свежее дыхание облегчает понимание» — пластинка в маску Вейдера
+
+**Реклама-оригинал:** мятные леденцы Rondo, серия роликов 1997–2003. **Слоган:** «Свежее дыхание облегчает понимание». **Проверка:** проверено: Rondo (Sostav ММФР-20 №22; блог «Рекламомания») ([источник 1](http://lovereklama.blogspot.com/2018/10/90-2000.html) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Дарт Вейдер, имперский адмирал.
+
+**Что происходит:** Мостик звёздного разрушителя. Вейдер отдаёт приказ, но из-за тяжёлого дыхания адмирал ничего не разбирает. Адмирал решается: протягивает леденец и опускает его в крошечный лючок под решёткой маски.
+
+**Шутка:** После мятной пластинки дыхание Вейдера превращается в свежий свист, а грозный приказ оказывается простым: «Адмирал… сделайте мне чаю».
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Мостик разрушителя, звёзды за окнами. Вейдер нависает над адмиралом и говорит — но слышно лишь «Адмирал… кх-х-х… ш-ш-ш… немедленно… кх-х».
+- 7–14 с — Адмирал потеет: «Простите, милорд?» Вейдер повторяет громче — волна шипения сдувает адмиралу фуражку набок.
+- 14–21 с — Адмирал дрожащей рукой достаёт жестяную коробочку, щёлкает крышкой. Вейдер откидывает крошечный лючок под решёткой маски, адмирал опускает туда белую пластинку.
+- 21–26 с — Дыхание Вейдера становится свежим мятным свистом, на стекле окна — облачко инея. Ясно и чётко: «Адмирал… сделайте мне чаю». Адмирал выдыхает с облегчением.
+- 26–30 с — Пэкшот: круглая жестяная коробочка с мятными пластинками на синем градиенте с морозным бликом. Диктор: «Рондо. Свежее дыхание облегчает понимание».
+
+**Стык 15+15:** P1 заканчивается так: _Bridge: the admiral holding the open silver tin up toward Vader, cap askew; Vader still, looking down at the tin._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-admiral.png`, `references/scenes/scene-90/S90E-rondo-vader.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-admiral.png — IMPERIAL ADMIRAL individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90E-rondo-vader.png — staging still of subscene 90E ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+IMPERIAL ADMIRAL: thin nervous officer of about 50, receding grey hair, olive-grey Imperial officer tunic with a rank plaque of coloured tiles and a cap, white-gloved hands that tremble slightly.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The grey-and-black bridge of an Imperial Star Destroyer: crew pits with blinking consoles, a wide angled viewport onto the starfield, cool blue-white ceiling light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small round silver tin of white mint tablets with a frosty blue band, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The bridge, Vader looming over the admiral by the viewport, mid-breath; the admiral at attention with his cap straight.
+
+STORY FLOW:
+0–7s — SETUP. On the cool grey bridge of a Star Destroyer, Vader looms over the thin admiral and gives an order, but his words drown in heavy mechanical breathing: «Адмирал… кх-х-х… ш-ш-ш… немедленно… кх-х-х…» Crew heads in the pits turn.
+7–14s — The admiral sweats: «Простите, милорд?» Vader leans closer and repeats louder; a gust of hissing breath knocks the admiral's cap sideways.
+14–21s — DEVELOPMENT. With trembling white gloves the admiral produces a small round silver tin and clicks it open. Vader flips open a tiny service flap under his mouth grille; the admiral drops one white mint tablet inside and snaps back to attention.
+21–26s — PAYOFF. Vader's breath turns into a crisp minty whistle; a puff of frost blooms on the viewport glass. Clear and calm: «Адмирал… сделайте мне чаю.» The admiral exhales with huge relief and straightens his cap.
+26–30s — PACKSHOT. The silver tin of mints on a frosty blue gradient with an icy sparkle. Announcer: «Рондо. Свежее дыхание облегчает понимание».
+
+END STATE:
+Packshot: the generic silver mint tin on the frosty blue gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s comedy-ad framing: low heroic angle on Vader, tight close-ups on the sweating admiral, macro on the mint dropping; cool blue key, warm console accents, frost glints. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Vader: garbled first order, then clearly «Адмирал… сделайте мне чаю.» Admiral: «Простите, милорд?» Announcer: «Рондо. Свежее дыхание облегчает понимание». Heavy breathing turning into a minty whistle, tin click, bridge hum. Light mischievous jingle.
+
+NEGATIVE:
+no Force choke, no violence, no lightsaber, no other speakers, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-admiral.png — IMPERIAL ADMIRAL individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90E-rondo-vader.png — staging still of subscene 90E ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+IMPERIAL ADMIRAL: thin nervous officer of about 50, receding grey hair, olive-grey Imperial officer tunic with a rank plaque of coloured tiles and a cap, white-gloved hands that tremble slightly.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The grey-and-black bridge of an Imperial Star Destroyer: crew pits with blinking consoles, a wide angled viewport onto the starfield, cool blue-white ceiling light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small round silver tin of white mint tablets with a frosty blue band, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The bridge, Vader looming over the admiral by the viewport, mid-breath; the admiral at attention with his cap straight.
+
+STORY FLOW:
+0–6s — Vader gives an order drowned in breathing: «Адмирал… кх-х-х… ш-ш-ш… немедленно… кх-х-х…»
+6–11s — Admiral: «Простите, милорд?» Vader repeats louder; the hiss knocks the admiral's cap sideways.
+11–15s — The admiral, trembling, takes out the small silver mint tin and clicks it open.
+
+END STATE:
+Bridge: the admiral holding the open silver tin up toward Vader, cap askew; Vader still, looking down at the tin.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s comedy-ad framing: low heroic angle on Vader, tight close-ups on the sweating admiral, macro on the mint dropping; cool blue key, warm console accents, frost glints. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: garbled first order, then clearly «Адмирал… сделайте мне чаю.» Admiral: «Простите, милорд?» Announcer: «Рондо. Свежее дыхание облегчает понимание». Heavy breathing turning into a minty whistle, tin click, bridge hum. Light mischievous jingle.
+
+NEGATIVE:
+no Force choke, no violence, no lightsaber, no other speakers, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90E.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-admiral.png — IMPERIAL ADMIRAL individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90E-rondo-vader.png — staging still of subscene 90E ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90E Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+IMPERIAL ADMIRAL: thin nervous officer of about 50, receding grey hair, olive-grey Imperial officer tunic with a rank plaque of coloured tiles and a cap, white-gloved hands that tremble slightly.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The grey-and-black bridge of an Imperial Star Destroyer: crew pits with blinking consoles, a wide angled viewport onto the starfield, cool blue-white ceiling light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a small round silver tin of white mint tablets with a frosty blue band, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Bridge: the admiral holding the open silver tin up toward Vader, cap askew; Vader still, looking down at the tin.
+
+STORY FLOW:
+0–5s — Vader flips open the tiny flap under his grille; the admiral drops one mint inside.
+5–11s — Minty whistle, frost on the glass. Vader, clearly: «Адмирал… сделайте мне чаю.» The admiral exhales.
+11–15s — Packshot: silver tin on frosty blue gradient. Announcer: «Рондо. Свежее дыхание облегчает понимание».
+
+END STATE:
+Packshot: the generic silver mint tin on the frosty blue gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s comedy-ad framing: low heroic angle on Vader, tight close-ups on the sweating admiral, macro on the mint dropping; cool blue key, warm console accents, frost glints. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: garbled first order, then clearly «Адмирал… сделайте мне чаю.» Admiral: «Простите, милорд?» Announcer: «Рондо. Свежее дыхание облегчает понимание». Heavy breathing turning into a minty whistle, tin click, bridge hum. Light mischievous jingle.
+
+NEGATIVE:
+no Force choke, no violence, no lightsaber, no other speakers, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90F"></a>
+
+### 90F · Stimorol: «Иногда лучше жевать, чем говорить» — Джа-Джа в сенате
+
+**Реклама-оригинал:** жевательная резинка Stimorol, 1990-е — 2000-е. **Слоган:** «Иногда лучше жевать, чем говорить». **Проверка:** проверено: Stimorol (Sostav ММФР-20 №16) ([источник 1](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Джа-Джа Бинкс, Палпатин.
+
+**Что происходит:** Галактический сенат. Джа-Джа Бинкс поднимается в ложе с бесконечной путаной речью. Канцлер Палпатин мягко протягивает ему пластинку жвачки.
+
+**Шутка:** Джа-Джа жуёт с блаженным лицом и замолкает — весь сенат одновременно выдыхает, а ложи облегчённо уплывают на места.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Огромный купол сената, сотни лож. Джа-Джа поднимается в своей ложе: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…» Уши хлопают.
+- 7–14 с — Он сбивается, тараторит; сенаторы роняют головы на руки, кто-то зевает, кто-то затыкает уши.
+- 14–21 с — К его ложе подплывает ложа канцлера. Палпатин с отеческой улыбкой протягивает пластинку жвачки.
+- 21–26 с — Джа-Джа жуёт, блаженно закатывает глаза — тишина. Весь сенат синхронно выдыхает «Фу-ух», ложи плавно уплывают.
+- 26–30 с — Пэкшот: пачка жвачки без логотипа на градиенте. Диктор: «Иногда лучше жевать, чем говорить. Стиморол».
+
+**Стык 15+15:** P1 заканчивается так: _Jar Jar still mid-ramble at the rail with arms raised; Palpatine's pod arriving beside him, the Chancellor's hand rising._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jarjar.png`, `references/scenes/scene-90/characters/S90-char-palpatine.png`, `references/scenes/scene-90/S90F-stimorol-jarjar.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jarjar.png — JAR JAR BINKS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90F-stimorol-jarjar.png — staging still of subscene 90F ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAR JAR BINKS: tall lanky Gungan, orange-brown amphibian skin, long floppy ear-flaps hanging from his head, duck-bill-like snout, eyes on short stalks, loose brown vest and trousers; flappy gestures and a squeaky clumsy voice.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The vast Galactic Senate dome: hundreds of floating disc-shaped senator pods in tiers, warm amber light from the centre, dust in the light beams.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a slim generic chewing-gum pack in deep blue and silver, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The Senate dome, Jar Jar's pod rising from its tier, Jar Jar at its rail with ears flapping; Palpatine's pod at the centre.
+
+STORY FLOW:
+0–7s — SETUP. The vast Senate dome. Jar Jar's pod floats up; he grips the rail, ears flapping: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…»
+7–14s — He stumbles, rambles faster, arms windmilling; across the tiers senators drop their heads into their hands, one yawns, one alien plugs its ear-holes.
+14–21s — DEVELOPMENT. The Chancellor's pod glides alongside. Palpatine, with a fatherly smile, holds out one stick of gum between two bony fingers.
+21–26s — PAYOFF. Jar Jar pops it in, chews, eyes roll up in bliss — silence. The whole Senate exhales in unison «фу-ух», and dozens of pods glide calmly back to their places.
+26–30s — PACKSHOT. A slim blue-and-silver gum pack on a cool gradient, a sparkle. Announcer: «Иногда лучше жевать, чем говорить. Стиморол».
+
+END STATE:
+Packshot: the generic gum pack on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Grand sweeping crane shots of the dome cut with tight comic close-ups; warm amber key, haze beams, crisp packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Jar Jar: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…» in squeaky clumsy Russian, then only chewing. Palpatine silent. The Senate: one collective «фу-ух». Announcer: «Иногда лучше жевать, чем говорить. Стиморол». Pod hum, murmurs.
+
+NEGATIVE:
+no Force lightning here, no violence, no readable real logos, no subtitles, no extra speeches. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jarjar.png — JAR JAR BINKS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90F-stimorol-jarjar.png — staging still of subscene 90F ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAR JAR BINKS: tall lanky Gungan, orange-brown amphibian skin, long floppy ear-flaps hanging from his head, duck-bill-like snout, eyes on short stalks, loose brown vest and trousers; flappy gestures and a squeaky clumsy voice.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The vast Galactic Senate dome: hundreds of floating disc-shaped senator pods in tiers, warm amber light from the centre, dust in the light beams.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a slim generic chewing-gum pack in deep blue and silver, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The Senate dome, Jar Jar's pod rising from its tier, Jar Jar at its rail with ears flapping; Palpatine's pod at the centre.
+
+STORY FLOW:
+0–7s — Jar Jar's pod rises: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…»
+7–15s — He rambles faster; senators bury their faces, yawn, plug ears. Palpatine's pod starts gliding toward him.
+
+END STATE:
+Jar Jar still mid-ramble at the rail with arms raised; Palpatine's pod arriving beside him, the Chancellor's hand rising.
+
+CAMERA / LIGHT / PERFORMANCE:
+Grand sweeping crane shots of the dome cut with tight comic close-ups; warm amber key, haze beams, crisp packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jar Jar: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…» in squeaky clumsy Russian, then only chewing. Palpatine silent. The Senate: one collective «фу-ух». Announcer: «Иногда лучше жевать, чем говорить. Стиморол». Pod hum, murmurs.
+
+NEGATIVE:
+no Force lightning here, no violence, no readable real logos, no subtitles, no extra speeches. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90F.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jarjar.png — JAR JAR BINKS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90F-stimorol-jarjar.png — staging still of subscene 90F ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90F Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JAR JAR BINKS: tall lanky Gungan, orange-brown amphibian skin, long floppy ear-flaps hanging from his head, duck-bill-like snout, eyes on short stalks, loose brown vest and trousers; flappy gestures and a squeaky clumsy voice.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The vast Galactic Senate dome: hundreds of floating disc-shaped senator pods in tiers, warm amber light from the centre, dust in the light beams.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a slim generic chewing-gum pack in deep blue and silver, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Jar Jar still mid-ramble at the rail with arms raised; Palpatine's pod arriving beside him, the Chancellor's hand rising.
+
+STORY FLOW:
+0–5s — Palpatine holds out a stick of gum with a fatherly smile; Jar Jar takes it.
+5–10s — He chews in bliss, silence; the Senate exhales «фу-ух» and the pods glide back.
+10–15s — Packshot. Announcer: «Иногда лучше жевать, чем говорить. Стиморол».
+
+END STATE:
+Packshot: the generic gum pack on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Grand sweeping crane shots of the dome cut with tight comic close-ups; warm amber key, haze beams, crisp packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jar Jar: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…» in squeaky clumsy Russian, then only chewing. Palpatine silent. The Senate: one collective «фу-ух». Announcer: «Иногда лучше жевать, чем говорить. Стиморол». Pod hum, murmurs.
+
+NEGATIVE:
+no Force lightning here, no violence, no readable real logos, no subtitles, no extra speeches. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90G"></a>
+
+### 90G · «Домик в деревне»: тётя Беру наливает Люку синее молоко
+
+**Реклама-оригинал:** молочная продукция «Домик в деревне», ролики 2000-х. **Слоган:** «Хорошо иметь домик в деревне». **Проверка:** проверено частично: бренд и ролики 2000-х подтверждены (Sostav, 2009); точная формулировка слогана — по сводке поиска, сверить с роликом ([источник 1](https://www.sostav.ru/news/2009/01/16/rol2/)).
+
+**Кто в кадре:** тётя Беру, Люк Скайуокер (юный фермер), банта.
+
+**Что происходит:** Уютная деревенская реклама молока, только «деревня» — влагоферма Ларсов посреди пустыни Татуина: тётя Беру наливает Люку высокий стакан синего молока.
+
+**Шутка:** Люк с синими «усами» блаженно жмурится, а в круглое окно заглядывает огромная банта и жуёт — та самая «корова». Люк поперхнулся.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Рассвет, два солнца над дюнами, белый купол фермы и влагоуловитель. Тётя Беру в кухне-пещере наливает из глиняного кувшина густое синее молоко.
+- 7–14 с — Люк вбегает с улицы в пыли, Беру протягивает стакан; он пьёт залпом, на губе синие «усы».
+- 14–21 с — Люк блаженно жмурится: «Тётя Беру… как в детстве!» Беру ерошит ему вихры.
+- 21–26 с — В круглое окно медленно заглядывает огромная лохматая банта и смачно жуёт у самого уха Люка. Люк поперхнулся, брызги молока; Беру невозмутимо отгоняет банту полотенцем.
+- 26–30 с — Пэкшот: кувшин синего молока и стакан на деревянном столе, за окном два солнца. Диктор: «Хорошо иметь домик в деревне».
+
+**Стык 15+15:** P1 заканчивается так: _Luke with the empty glass and a blue moustache, eyes closed in bliss; Beru's hand on his hair. The round window is still empty._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-beru.png`, `references/scenes/scene-90/characters/S90-char-luke.png`, `references/scenes/scene-90/characters/S90-char-bantha.png`, `references/scenes/scene-90/S90G-domik-beru.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-bantha.png — BANTHA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90G-domik-beru.png — staging still of subscene 90G ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+BANTHA: huge shaggy Tatooine beast, long dark-brown fur, large curled ram-like horns, gentle sleepy eyes, slow chewing.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Lars homestead on Tatooine: white dome above the sunken courtyard, a moisture vaporator, and a cosy cave-like kitchen with rounded adobe walls, a wooden table, a clay jug of thick pastel-blue milk, golden morning twin-sun light through a round window.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a rustic clay jug and a tall glass of pastel-blue milk, no packaging, no brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Golden dawn, Beru in the kitchen pouring blue milk from the clay jug into a tall glass. Luke not yet inside; the round window empty.
+
+STORY FLOW:
+0–7s — SETUP. Golden twin-sun dawn over the dunes, the white dome and the moisture vaporator; inside the rounded adobe kitchen Aunt Beru pours thick pastel-blue milk from a clay jug in slow motion, a rich creamy stream.
+7–14s — Luke runs in from outside, dusty, and Beru hands him the tall glass; he gulps it down and lowers it with a big pastel-blue milk moustache.
+14–21s — DEVELOPMENT. Luke closes his eyes in bliss: «Тётя Беру… как в детстве!» Beru tenderly ruffles his hair.
+21–26s — PAYOFF. A huge shaggy bantha slowly pushes its horned head into the round window and chews loudly right beside Luke's ear. Luke chokes, a spray of blue milk; Beru, unbothered, shoos the bantha with a kitchen towel.
+26–30s — PACKSHOT. The clay jug and the full glass of blue milk on the wooden table, the twin suns glowing in the window. Announcer: «Хорошо иметь домик в деревне».
+
+END STATE:
+Packshot: jug and glass of blue milk on the table, two suns in the window.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm nostalgic dairy-ad look: golden backlight, slow-motion pour macro, soft halation, gentle dolly-in; then a comic snap zoom to the bantha. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Luke: «Тётя Беру… как в детстве!» Beru does not speak. Announcer: «Хорошо иметь домик в деревне». Milk pour, gulping, bantha chewing and snort, desert wind. Gentle acoustic-guitar folk bed.
+
+NEGATIVE:
+no droids, no stormtroopers, no burning homestead, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-bantha.png — BANTHA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90G-domik-beru.png — staging still of subscene 90G ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+BANTHA: huge shaggy Tatooine beast, long dark-brown fur, large curled ram-like horns, gentle sleepy eyes, slow chewing.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Lars homestead on Tatooine: white dome above the sunken courtyard, a moisture vaporator, and a cosy cave-like kitchen with rounded adobe walls, a wooden table, a clay jug of thick pastel-blue milk, golden morning twin-sun light through a round window.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a rustic clay jug and a tall glass of pastel-blue milk, no packaging, no brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Golden dawn, Beru in the kitchen pouring blue milk from the clay jug into a tall glass. Luke not yet inside; the round window empty.
+
+STORY FLOW:
+0–7s — Twin-sun dawn, the homestead; Beru pours thick blue milk in slow motion.
+7–15s — Luke runs in, gulps the glass, blue milk moustache, closes his eyes: «Тётя Беру… как в детстве!»
+
+END STATE:
+Luke with the empty glass and a blue moustache, eyes closed in bliss; Beru's hand on his hair. The round window is still empty.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm nostalgic dairy-ad look: golden backlight, slow-motion pour macro, soft halation, gentle dolly-in; then a comic snap zoom to the bantha. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Luke: «Тётя Беру… как в детстве!» Beru does not speak. Announcer: «Хорошо иметь домик в деревне». Milk pour, gulping, bantha chewing and snort, desert wind. Gentle acoustic-guitar folk bed.
+
+NEGATIVE:
+no droids, no stormtroopers, no burning homestead, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90G.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-bantha.png — BANTHA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90G-domik-beru.png — staging still of subscene 90G ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90G Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+BANTHA: huge shaggy Tatooine beast, long dark-brown fur, large curled ram-like horns, gentle sleepy eyes, slow chewing.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Lars homestead on Tatooine: white dome above the sunken courtyard, a moisture vaporator, and a cosy cave-like kitchen with rounded adobe walls, a wooden table, a clay jug of thick pastel-blue milk, golden morning twin-sun light through a round window.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a rustic clay jug and a tall glass of pastel-blue milk, no packaging, no brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Luke with the empty glass and a blue moustache, eyes closed in bliss; Beru's hand on his hair. The round window is still empty.
+
+STORY FLOW:
+0–7s — A shaggy bantha pushes its head into the window and chews by Luke's ear; Luke chokes, blue milk sprays; Beru shoos it with a towel.
+7–15s — Packshot: jug and glass on the table, two suns. Announcer: «Хорошо иметь домик в деревне».
+
+END STATE:
+Packshot: jug and glass of blue milk on the table, two suns in the window.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm nostalgic dairy-ad look: golden backlight, slow-motion pour macro, soft halation, gentle dolly-in; then a comic snap zoom to the bantha. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Luke: «Тётя Беру… как в детстве!» Beru does not speak. Announcer: «Хорошо иметь домик в деревне». Milk pour, gulping, bantha chewing and snort, desert wind. Gentle acoustic-guitar folk bed.
+
+NEGATIVE:
+no droids, no stormtroopers, no burning homestead, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90H"></a>
+
+### 90H · Twix: «Сделай паузу — скушай Twix» — Хан Соло после карбонита
+
+**Реклама-оригинал:** шоколадный батончик Twix, конец 1990-х — 2000-е. **Слоган:** «Сделай паузу — скушай Twix». **Проверка:** проверено: Twix (Sostav ММФР-20 №77) ([источник 1](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Хан Соло, принцесса Лея.
+
+**Что происходит:** Ночной тронный зал Джаббы. Лея размораживает Хана из карбонита. Его «пауза» длилась год.
+
+**Шутка:** Слепой и голодный Хан хрипит «Сколько я был на паузе?» — Лея даёт батончик из двух палочек, он ломает пополам… и вторую палочку Лея съедает сама.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Ночь, тронный зал Джаббы в полумраке, стража храпит. На стене — плита карбонита с застывшим Ханом. Лея в тёмном плаще с капюшоном поворачивает рычаг разморозки.
+- 7–14 с — Карбонит светится и стекает, Хан мешком падает ей на руки, ослеплённый, дрожащий: «Сколько я был на паузе?» Лея: «Год».
+- 14–21 с — У Хана громко урчит живот. Лея достаёт золотистый батончик из двух палочек, вкладывает ему в руку.
+- 21–26 с — Хан на ощупь ломает пополам, тянет одну палочку в рот — вторую Лея ловко забирает и откусывает сама. Хан жуёт и криво улыбается.
+- 26–30 с — Пэкшот: две шоколадные палочки в золотой обёртке без логотипа на градиенте, тянется карамель. Диктор: «Сделай паузу — скушай Твикс».
+
+**Стык 15+15:** P1 заканчивается так: _Han, freed and blind, held by Leia on the floor below the empty slab; Leia has just answered. His stomach has not growled yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-han.png`, `references/scenes/scene-90/characters/S90-char-leia.png`, `references/scenes/scene-90/S90H-twix-han.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-han.png — HAN SOLO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90H-twix-han.png — staging still of subscene 90H ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+HAN SOLO: roguish man in his mid-30s, short brown hair, crooked grin; white collarless shirt, dark vest, dark trousers with red side stripes, holster. In carbonite he is a dark metallic slab with his face and hands raised in relief.
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room at night: sandstone arches, dim orange torchlight, sleeping guards in the shadows, the dark metallic carbonite slab of Han mounted on the wall with its control panel.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic gold-wrapped chocolate bar with two caramel-biscuit sticks, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Night throne room: Han frozen in the carbonite slab on the wall; Leia in a dark hooded cloak beside the panel, hand on the release lever.
+
+STORY FLOW:
+0–7s — SETUP. Night in Jabba's dim throne room, guards snoring in the shadows. Leia, in a dark hooded cloak, pulls the release lever beside the carbonite slab of Han.
+7–14s — The carbonite glows and melts away; Han slumps out into her arms, shaking and blinded, and rasps: «Сколько я был на паузе?» Leia, quietly: «Год».
+14–21s — DEVELOPMENT. Han's stomach growls loudly. Leia pulls a gold-wrapped two-stick chocolate bar from her cloak and presses it into his groping hand.
+21–26s — PAYOFF. Han breaks it in two by touch and lifts one stick to his mouth — Leia deftly takes the second stick and bites it herself. Han chews and grins crookedly, still blinking blind.
+26–30s — PACKSHOT. Two caramel chocolate sticks in a generic gold wrapper on a warm gradient, a slow caramel stretch. Announcer: «Сделай паузу — скушай Твикс».
+
+END STATE:
+Packshot: two chocolate sticks in gold wrapper on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Moody chocolate-ad cinematography: warm torchlight, rim light on the melting carbonite steam, macro on the break and the caramel stretch. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Han: «Сколько я был на паузе?» Leia: «Год». Clear Russian, each line once. Announcer: «Сделай паузу — скушай Твикс». Carbonite hiss, stomach growl, the crisp snap of the bar, distant snoring. Smooth sultry ad jingle.
+
+NEGATIVE:
+no Jabba awake, no shooting, no violence, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-han.png — HAN SOLO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90H-twix-han.png — staging still of subscene 90H ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+HAN SOLO: roguish man in his mid-30s, short brown hair, crooked grin; white collarless shirt, dark vest, dark trousers with red side stripes, holster. In carbonite he is a dark metallic slab with his face and hands raised in relief.
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room at night: sandstone arches, dim orange torchlight, sleeping guards in the shadows, the dark metallic carbonite slab of Han mounted on the wall with its control panel.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic gold-wrapped chocolate bar with two caramel-biscuit sticks, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Night throne room: Han frozen in the carbonite slab on the wall; Leia in a dark hooded cloak beside the panel, hand on the release lever.
+
+STORY FLOW:
+0–6s — Night throne room; Leia pulls the release lever; the carbonite glows and melts.
+6–15s — Han slumps into her arms, blind: «Сколько я был на паузе?» Leia: «Год».
+
+END STATE:
+Han, freed and blind, held by Leia on the floor below the empty slab; Leia has just answered. His stomach has not growled yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Moody chocolate-ad cinematography: warm torchlight, rim light on the melting carbonite steam, macro on the break and the caramel stretch. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Han: «Сколько я был на паузе?» Leia: «Год». Clear Russian, each line once. Announcer: «Сделай паузу — скушай Твикс». Carbonite hiss, stomach growl, the crisp snap of the bar, distant snoring. Smooth sultry ad jingle.
+
+NEGATIVE:
+no Jabba awake, no shooting, no violence, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90H.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-han.png — HAN SOLO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90H-twix-han.png — staging still of subscene 90H ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90H Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+HAN SOLO: roguish man in his mid-30s, short brown hair, crooked grin; white collarless shirt, dark vest, dark trousers with red side stripes, holster. In carbonite he is a dark metallic slab with his face and hands raised in relief.
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room at night: sandstone arches, dim orange torchlight, sleeping guards in the shadows, the dark metallic carbonite slab of Han mounted on the wall with its control panel.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic gold-wrapped chocolate bar with two caramel-biscuit sticks, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Han, freed and blind, held by Leia on the floor below the empty slab; Leia has just answered. His stomach has not growled yet.
+
+STORY FLOW:
+0–5s — Han's stomach growls; Leia presses the two-stick gold bar into his hand.
+5–10s — He breaks it; Leia takes the second stick and bites it; Han grins crookedly.
+10–15s — Packshot. Announcer: «Сделай паузу — скушай Твикс».
+
+END STATE:
+Packshot: two chocolate sticks in gold wrapper on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Moody chocolate-ad cinematography: warm torchlight, rim light on the melting carbonite steam, macro on the break and the caramel stretch. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Han: «Сколько я был на паузе?» Leia: «Год». Clear Russian, each line once. Announcer: «Сделай паузу — скушай Твикс». Carbonite hiss, stomach growl, the crisp snap of the bar, distant snoring. Smooth sultry ad jingle.
+
+NEGATIVE:
+no Jabba awake, no shooting, no violence, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90I"></a>
+
+### 90I · Мистер Пропер: Мейс Винду — «в доме чисто в два раза быстрей»
+
+**Реклама-оригинал:** чистящее средство Mr. Proper, ролики 1990-х — 2000-х. **Слоган:** «С Мистер Пропер веселей — в доме чисто в два раза быстрей!». **Проверка:** проверено: слоган подтверждён (отзывы и обзоры бренда; джингл известен с 1990-х) ([источник 1](https://irecommend.ru/content/s-mister-proper-veselei-v-dome-chisto-v-dva-raza-bystrei-1)).
+
+**Кто в кадре:** Юля, Мейс Винду.
+
+**Что происходит:** Юля-хозяйка в отчаянии над грязным кафелем. Встряхивает бутылку — в фиолетовой вспышке появляется лысый могучий Мейс Винду, скрестив руки, как маскот бренда.
+
+**Шутка:** Одним взмахом фиолетового меча он оттирает всю кухню до зеркального блеска… и заодно ровно разрезает кухонный стол пополам. Пожимает плечами, скрещивает руки, подмигивает.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Кухня 2000-х: жирная плитка, пятна на полу. Юля в фартуке и перчатках трёт и вздыхает.
+- 7–13 с — Встряхивает бутылку без логотипа — фиолетовая вспышка, и посреди кухни стоит Мейс Винду, руки скрещены, сияющая улыбка.
+- 13–21 с — Он зажигает фиолетовый меч, широкий взмах — по кафелю и полу проходит волна чистоты, всё сияет. Джингл: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!»
+- 21–26 с — Юля видит своё отражение в полу… и тут кухонный стол медленно разъезжается на две ровные половинки. Винду гасит меч, пожимает плечами, снова скрещивает руки и подмигивает.
+- 26–30 с — Пэкшот: бутылка с жёлто-зелёной жидкостью без логотипа на градиенте. Диктор: «Мистер Пропер».
+
+**Стык 15+15:** P1 заканчивается так: _Windu with the lit purple saber raised at the start of his sweep, Yulya kneeling and staring up. The kitchen is still dirty. The jingle has not started._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-windu.png`, `references/scenes/scene-90/S90I-proper-windu.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
+MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A cramped 2000s Russian kitchen: beige tiles with greasy smears, a stained linoleum floor, a small wooden table with a teapot, a window with a lace curtain.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic transparent bottle of pale yellow-green cleaner with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Grimy kitchen, Yulya on her knees scrubbing the floor with a sponge, sighing; the bottle on the table.
+
+STORY FLOW:
+0–7s — SETUP. A cramped 2000s kitchen with greasy tiles and a stained floor. Yulya in an apron and yellow gloves scrubs, blows a strand of hair off her face and sighs.
+7–13s — She grabs the generic bottle and shakes it — a burst of purple light — and Mace Windu stands in the middle of the kitchen, arms crossed, flashing a gleaming confident smile.
+13–21s — DEVELOPMENT. He ignites his purple lightsaber and makes one wide sweep: a shimmering wave of clean races across tiles and floor, everything gleams. A cheerful male jingle sings: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!»
+21–26s — PAYOFF. Yulya sees her reflection in the mirror-bright floor and smiles — then the little kitchen table slowly separates into two neat halves; the teapot slides gently onto one half. Windu switches off the saber, shrugs, crosses his arms again and winks.
+26–30s — PACKSHOT. The generic yellow-green cleaner bottle on a fresh green gradient with a sparkle. Announcer: «Мистер Пропер».
+
+END STATE:
+Packshot: the generic cleaner bottle on the green gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright over-lit 2000s cleaning-ad look: wide kitchen, the genie entrance with a lens-flare burst, a sparkling sweep pass, close-up wink. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Jingle sung once: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!» Announcer: «Мистер Пропер». Yulya does not speak, only a sigh. Windu silent. Saber hum, cleaning whoosh, squeaky-clean chime, the soft clunk of the table halves.
+
+NEGATIVE:
+no fighting, no injuries, no other Jedi, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
+MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A cramped 2000s Russian kitchen: beige tiles with greasy smears, a stained linoleum floor, a small wooden table with a teapot, a window with a lace curtain.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic transparent bottle of pale yellow-green cleaner with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Grimy kitchen, Yulya on her knees scrubbing the floor with a sponge, sighing; the bottle on the table.
+
+STORY FLOW:
+0–6s — Yulya scrubs the grimy kitchen and sighs.
+6–15s — She shakes the bottle; purple flash; Mace Windu appears, arms crossed, smiling, and ignites the purple saber.
+
+END STATE:
+Windu with the lit purple saber raised at the start of his sweep, Yulya kneeling and staring up. The kitchen is still dirty. The jingle has not started.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright over-lit 2000s cleaning-ad look: wide kitchen, the genie entrance with a lens-flare burst, a sparkling sweep pass, close-up wink. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jingle sung once: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!» Announcer: «Мистер Пропер». Yulya does not speak, only a sigh. Windu silent. Saber hum, cleaning whoosh, squeaky-clean chime, the soft clunk of the table halves.
+
+NEGATIVE:
+no fighting, no injuries, no other Jedi, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90I.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90I Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
+MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A cramped 2000s Russian kitchen: beige tiles with greasy smears, a stained linoleum floor, a small wooden table with a teapot, a window with a lace curtain.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic transparent bottle of pale yellow-green cleaner with a white cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Windu with the lit purple saber raised at the start of his sweep, Yulya kneeling and staring up. The kitchen is still dirty. The jingle has not started.
+
+STORY FLOW:
+0–6s — One wide sweep: a wave of clean, everything gleams. Jingle: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!»
+6–11s — Yulya sees her reflection; the table splits into two halves; Windu shrugs, crosses arms, winks.
+11–15s — Packshot. Announcer: «Мистер Пропер».
+
+END STATE:
+Packshot: the generic cleaner bottle on the green gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright over-lit 2000s cleaning-ad look: wide kitchen, the genie entrance with a lens-flare burst, a sparkling sweep pass, close-up wink. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jingle sung once: «С Мистер Пропер веселей — в доме чисто в два раза быстрей!» Announcer: «Мистер Пропер». Yulya does not speak, only a sigh. Windu silent. Saber hum, cleaning whoosh, squeaky-clean chime, the soft clunk of the table halves.
+
+NEGATIVE:
+no fighting, no injuries, no other Jedi, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90J"></a>
+
+### 90J · Bounty: «Райское наслаждение» — Лея на пляже Скарифа
+
+**Реклама-оригинал:** шоколадный батончик Bounty, 1990-е — 2000-е. **Слоган:** «Райское наслаждение». **Проверка:** проверено: Bounty (Sostav ММФР-20 №66) ([источник 1](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** принцесса Лея, береговой штурмовик Скарифа.
+
+**Что происходит:** Тропическая реклама с кокосом на белом пляже — только это пляж Скарифа. Лея в белом платье ждёт кокос, береговой штурмовик лезет за ним на пальму.
+
+**Шутка:** Штурмовик падает с пальмы шлемом в песок, кокос мягко ложится Лее в руки; она блаженно откусывает — а над горизонтом поднимается Звезда Смерти и закрывает солнце. Лее всё равно.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Бирюзовая лагуна Скарифа, белый песок, пальмы. Лея босиком в белом платье лениво потягивается на солнце.
+- 7–14 с — Береговой штурмовик карабкается по пальме за кокосом, броня скрипит, он соскальзывает.
+- 14–20 с — Кокос срывается, мягко падает Лее в ладони и раскалывается: замедленные брызги кокосового молока. Штурмовик срывается следом и втыкается шлемом в песок.
+- 20–26 с — Лея откусывает белую мякоть в шоколаде, закрывает глаза. Над горизонтом медленно встаёт Звезда Смерти и заслоняет солнце — Лея даже не открывает глаз.
+- 26–30 с — Пэкшот: батончик в синей обёртке без логотипа на половинке кокоса. Диктор, томно: «Баунти. Райское наслаждение».
+
+**Стык 15+15:** P1 заканчивается так: _Leia holding the split coconut in slow-motion milk spray; the trooper's legs sticking out of the sand behind her. The Death Star is not yet visible._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-leia.png`, `references/scenes/scene-90/characters/S90-char-shoretrooper.png`, `references/scenes/scene-90/S90J-bounty-leia.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-shoretrooper.png — SHORETROOPER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90J-bounty-leia.png — staging still of subscene 90J ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+SHORETROOPER: Scarif beach stormtrooper in sand-white armour with light-grey-blue chest and helmet panels, black lenses, helmet always on, face never shown.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Scarif beach: turquoise lagoon, white sand, leaning palm trees, warm tropical sun, a distant Imperial landing pad on a palm-lined islet.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic blue-wrapped coconut chocolate bar with the wrapper text blurred, resting on a coconut half) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Bright Scarif beach, Leia barefoot in the white gown stretching lazily; the shoretrooper at the foot of a leaning palm.
+
+STORY FLOW:
+0–7s — SETUP. A turquoise Scarif lagoon and white sand. Leia, barefoot in her long white gown, stretches lazily in the warm sun; palm fronds sway.
+7–14s — A shoretrooper climbs a leaning palm toward a coconut, armour creaking, slipping, hugging the trunk.
+14–20s — DEVELOPMENT. The coconut drops and lands softly in Leia's open hands, splitting open — a slow-motion splash of coconut milk glittering in the sun. The trooper loses grip and plants helmet-first into the sand, legs sticking up.
+20–26s — PAYOFF. Leia bites into white coconut filling in chocolate and closes her eyes in bliss. Behind her the Death Star slowly rises over the horizon and eclipses the sun; the beach dims; Leia does not even open her eyes.
+26–30s — PACKSHOT. A generic blue-wrapped coconut bar on a coconut half on white sand, turquoise water. Announcer, languid: «Баунти. Райское наслаждение».
+
+END STATE:
+Packshot: generic blue bar on a coconut half.
+
+CAMERA / LIGHT / PERFORMANCE:
+Lush tropical-ad cinematography: slow motion, sun flares, glistening coconut, saturated turquoise, then a slow light dip as the Death Star eclipses the sun. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+No character speech. Announcer, languid: «Баунти. Райское наслаждение». Waves, palm rustle, coconut crack, the trooper's muffled «уф» into the sand. Dreamy exotic jingle.
+
+NEGATIVE:
+no battle, no explosions, no blaster fire, no readable real logos, no subtitles, no swimsuit — Leia stays in the white gown. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-shoretrooper.png — SHORETROOPER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90J-bounty-leia.png — staging still of subscene 90J ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+SHORETROOPER: Scarif beach stormtrooper in sand-white armour with light-grey-blue chest and helmet panels, black lenses, helmet always on, face never shown.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Scarif beach: turquoise lagoon, white sand, leaning palm trees, warm tropical sun, a distant Imperial landing pad on a palm-lined islet.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic blue-wrapped coconut chocolate bar with the wrapper text blurred, resting on a coconut half) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Bright Scarif beach, Leia barefoot in the white gown stretching lazily; the shoretrooper at the foot of a leaning palm.
+
+STORY FLOW:
+0–6s — Scarif beach; Leia stretches in the sun.
+6–15s — The shoretrooper climbs the palm; the coconut drops into Leia's hands and splits in slow motion; the trooper falls helmet-first into the sand.
+
+END STATE:
+Leia holding the split coconut in slow-motion milk spray; the trooper's legs sticking out of the sand behind her. The Death Star is not yet visible.
+
+CAMERA / LIGHT / PERFORMANCE:
+Lush tropical-ad cinematography: slow motion, sun flares, glistening coconut, saturated turquoise, then a slow light dip as the Death Star eclipses the sun. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. No character speech. Announcer, languid: «Баунти. Райское наслаждение». Waves, palm rustle, coconut crack, the trooper's muffled «уф» into the sand. Dreamy exotic jingle.
+
+NEGATIVE:
+no battle, no explosions, no blaster fire, no readable real logos, no subtitles, no swimsuit — Leia stays in the white gown. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90J.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-shoretrooper.png — SHORETROOPER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90J-bounty-leia.png — staging still of subscene 90J ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90J Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+PRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).
+SHORETROOPER: Scarif beach stormtrooper in sand-white armour with light-grey-blue chest and helmet panels, black lenses, helmet always on, face never shown.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Scarif beach: turquoise lagoon, white sand, leaning palm trees, warm tropical sun, a distant Imperial landing pad on a palm-lined islet.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic blue-wrapped coconut chocolate bar with the wrapper text blurred, resting on a coconut half) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Leia holding the split coconut in slow-motion milk spray; the trooper's legs sticking out of the sand behind her. The Death Star is not yet visible.
+
+STORY FLOW:
+0–8s — Leia bites the coconut chocolate, eyes closed; the Death Star rises and eclipses the sun; she does not react.
+8–15s — Packshot. Announcer: «Баунти. Райское наслаждение».
+
+END STATE:
+Packshot: generic blue bar on a coconut half.
+
+CAMERA / LIGHT / PERFORMANCE:
+Lush tropical-ad cinematography: slow motion, sun flares, glistening coconut, saturated turquoise, then a slow light dip as the Death Star eclipses the sun. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. No character speech. Announcer, languid: «Баунти. Райское наслаждение». Waves, palm rustle, coconut crack, the trooper's muffled «уф» into the sand. Dreamy exotic jingle.
+
+NEGATIVE:
+no battle, no explosions, no blaster fire, no readable real logos, no subtitles, no swimsuit — Leia stays in the white gown. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90K"></a>
+
+### 90K · Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта
+
+**Реклама-оригинал:** ферменты «Мезим форте», ролики 2000-х. **Слоган:** «Мезим — для желудка незаменим». **Проверка:** исправлено: «Желудок не железный» как слоган Мезима НЕ подтвердился; настоящий слоган — «Мезим — для желудка незаменим» (Advertology). «Желудок-то не железный» оставлено только репликой джавы ([источник 1](https://www.advertology.ru/article34011.html)).
+
+**Кто в кадре:** сарлакк, Боба Фетт, джава.
+
+**Что происходит:** Застолье в духе ролика «после праздника — таблетка, и праздник продолжается», только объелся сарлакк: он только что проглотил Бобу Фетта и мучается животом в своей яме.
+
+**Шутка:** Джава бросает в яму огромную розовую таблетку — сарлакк звонко икает, Боба Фетт вылетает из пасти, шлёпается в слизи и показывает большой палец; сарлакк облизывается, готовый к добавке.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Яма Карконы среди дюн, над ней парусная баржа Джаббы. Сарлакк стонет и булькает — объелся: из клюва торчит антенна шлема Бобы Фетта.
+- 7–13 с — Щупальца держатся за край, как за больной живот, песок ходит волнами. Джава на краю сочувственно качает капюшоном: «Желудок-то не железный…»
+- 13–20 с — Джава обеими руками швыряет в пасть огромную розовую таблетку. Сарлакк глотает и замирает…
+- 20–26 с — …и звонко икает: Боба Фетт вылетает из ямы, кувыркается, шлёпается в песок в слизи, садится и показывает большой палец. Сарлакк довольно облизывает клюв.
+- 26–30 с — Пэкшот: розово-белая упаковка таблеток без логотипа на градиенте. Диктор: «Мезим — для желудка незаменим».
+
+**Стык 15+15:** P1 заканчивается так: _The Jawa at the rim holding the huge pink tablet above its head over the pit; the Sarlacc groaning. The tablet not yet thrown._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-sarlacc.png`, `references/scenes/scene-90/characters/S90-char-boba.png`, `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/S90K-mezim-sarlacc.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-sarlacc.png — SARLACC individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-boba.png — BOBA FETT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90K-mezim-sarlacc.png — staging still of subscene 90K ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SARLACC: a huge creature buried in a sand pit — a round pink-ringed maw with a hooked central beak, rows of inward teeth and several thick slimy tentacles. Practical creature effect, never cartoon.
+BOBA FETT: Mandalorian bounty hunter in dented green-grey armour, T-visor helmet with a rangefinder antenna, jetpack, short worn cape; helmet always on, face never shown.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Great Pit of Carkoon in the Tatooine Dune Sea: a funnel of sand with the Sarlacc maw at the bottom, Jabba's sail barge hovering above, blazing midday light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic pink-and-white blister pack of large pink tablets, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The pit at midday: the Sarlacc groaning, Boba Fett's rangefinder antenna sticking out of its beak; a Jawa at the rim.
+
+STORY FLOW:
+0–7s — SETUP. The Great Pit of Carkoon at blazing midday, the sail barge hovering above. The Sarlacc groans and gurgles, overfed: Boba Fett's helmet antenna sticks out between the beak and the teeth.
+7–13s — Its tentacles clutch the rim like a sore belly, sand ripples in waves. A Jawa at the edge shakes its hood sympathetically: «Желудок-то не железный…»
+13–20s — DEVELOPMENT. The Jawa heaves a huge pink tablet into the maw with both arms. The Sarlacc swallows, freezes, tentacles go still…
+20–26s — PAYOFF. …a loud ringing hiccup: Boba Fett shoots out of the pit, tumbles through the air, lands in the sand covered in slime, sits up and gives a slow thumbs-up. The Sarlacc licks its beak, ready for more.
+26–30s — PACKSHOT. A generic pink-and-white tablet pack on a calm pastel gradient. Announcer: «Мезим — для желудка незаменим».
+
+END STATE:
+Packshot: generic tablet pack on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright medical-ad meets desert epic: high wide on the pit, comic close-ups, a whip-pan following Boba's flight, soft clean packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Jawa: «Желудок-то не железный…» (small chattering voice, clear Russian). Announcer: «Мезим — для желудка незаменим». Sarlacc gurgles, groan, the big hiccup, slimy thud, wind. Gentle reassuring jingle.
+
+NEGATIVE:
+no gore, no digested remains, no violence, no readable real logos, no subtitles; Boba Fett never removes his helmet. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-sarlacc.png — SARLACC individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-boba.png — BOBA FETT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90K-mezim-sarlacc.png — staging still of subscene 90K ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SARLACC: a huge creature buried in a sand pit — a round pink-ringed maw with a hooked central beak, rows of inward teeth and several thick slimy tentacles. Practical creature effect, never cartoon.
+BOBA FETT: Mandalorian bounty hunter in dented green-grey armour, T-visor helmet with a rangefinder antenna, jetpack, short worn cape; helmet always on, face never shown.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Great Pit of Carkoon in the Tatooine Dune Sea: a funnel of sand with the Sarlacc maw at the bottom, Jabba's sail barge hovering above, blazing midday light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic pink-and-white blister pack of large pink tablets, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The pit at midday: the Sarlacc groaning, Boba Fett's rangefinder antenna sticking out of its beak; a Jawa at the rim.
+
+STORY FLOW:
+0–7s — The overfed Sarlacc groans; Boba Fett's antenna sticks out of its beak.
+7–15s — Tentacles clutch the rim; the Jawa: «Желудок-то не железный…» and lifts a huge pink tablet.
+
+END STATE:
+The Jawa at the rim holding the huge pink tablet above its head over the pit; the Sarlacc groaning. The tablet not yet thrown.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright medical-ad meets desert epic: high wide on the pit, comic close-ups, a whip-pan following Boba's flight, soft clean packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jawa: «Желудок-то не железный…» (small chattering voice, clear Russian). Announcer: «Мезим — для желудка незаменим». Sarlacc gurgles, groan, the big hiccup, slimy thud, wind. Gentle reassuring jingle.
+
+NEGATIVE:
+no gore, no digested remains, no violence, no readable real logos, no subtitles; Boba Fett never removes his helmet. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90K.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-sarlacc.png — SARLACC individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-boba.png — BOBA FETT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90K-mezim-sarlacc.png — staging still of subscene 90K ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90K Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+SARLACC: a huge creature buried in a sand pit — a round pink-ringed maw with a hooked central beak, rows of inward teeth and several thick slimy tentacles. Practical creature effect, never cartoon.
+BOBA FETT: Mandalorian bounty hunter in dented green-grey armour, T-visor helmet with a rangefinder antenna, jetpack, short worn cape; helmet always on, face never shown.
+JAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The Great Pit of Carkoon in the Tatooine Dune Sea: a funnel of sand with the Sarlacc maw at the bottom, Jabba's sail barge hovering above, blazing midday light.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic pink-and-white blister pack of large pink tablets, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: The Jawa at the rim holding the huge pink tablet above its head over the pit; the Sarlacc groaning. The tablet not yet thrown.
+
+STORY FLOW:
+0–5s — The Jawa throws the tablet in; the Sarlacc swallows and freezes.
+5–11s — Ringing hiccup: Boba Fett flies out, lands in slime, thumbs-up; the Sarlacc licks its beak.
+11–15s — Packshot. Announcer: «Мезим — для желудка незаменим».
+
+END STATE:
+Packshot: generic tablet pack on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright medical-ad meets desert epic: high wide on the pit, comic close-ups, a whip-pan following Boba's flight, soft clean packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Jawa: «Желудок-то не железный…» (small chattering voice, clear Russian). Announcer: «Мезим — для желудка незаменим». Sarlacc gurgles, groan, the big hiccup, slimy thud, wind. Gentle reassuring jingle.
+
+NEGATIVE:
+no gore, no digested remains, no violence, no readable real logos, no subtitles; Boba Fett never removes his helmet. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90L"></a>
+
+### 90L · Whiskas: «Ваша киска купила бы Вискас» — ранкор воротит нос
+
+**Реклама-оригинал:** корм Whiskas, кампания 2007 года (BBDO Moscow). **Слоган:** «Ваша киска купила бы Вискас». **Проверка:** проверено: Whiskas (Sostav ММФР-20 №7; AdsSpot — запуск июль 2007) ([источник 1](https://adsspot.me/media/tv-commercials/whiskas-cat-food-vasha-kiska-kupila-by-viskas-4c6ab19156be) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** ранкор, гаморреанский стражник, смотритель ранкора Малакили.
+
+**Что происходит:** Яма ранкора под тронным залом. Через люк падает гаморреанский стражник — но ранкор обнюхивает его и брезгливо отворачивается, как привередливый кот.
+
+**Шутка:** Смотритель Малакили гремит гигантской миской сухого корма — ранкор радостно хрумкает и трётся головой о решётку, урча, как кот; стражник падает в обморок от облегчения.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Сырая каменная яма, решётка сверху. Люк распахивается, гаморреанский стражник с визгом шлёпается вниз.
+- 7–14 с — Из темноты выходит ранкор, наклоняется, шумно обнюхивает стражника… морщит нос и отворачивается, дёрнув лапой, как кот от невкусного.
+- 14–21 с — Смотритель Малакили со слезами нежности гремит огромной миской хрустящего корма: «Кис-кис-кис…»
+- 21–26 с — Ранкор радостно хрумкает, потом трётся огромной головой о решётку и урчит. Стражник тихо падает в обморок.
+- 26–30 с — Пэкшот: пакет корма в фиолетовых тонах без логотипа и миска на градиенте. Диктор: «Ваша киска купила бы Вискас».
+
+**Стык 15+15:** P1 заканчивается так: _The rancor turned away from the cowering guard, flicking one claw; the keeper's door still closed._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-rancor.png`, `references/scenes/scene-90/characters/S90-char-gamorrean.png`, `references/scenes/scene-90/characters/S90-char-malakili.png`, `references/scenes/scene-90/S90L-whiskas-rancor.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-rancor.png — RANCOR individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-malakili.png — MALAKILI individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90L-whiskas-rancor.png — staging still of subscene 90L ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+RANCOR: a giant reptilian beast, three times human height, rough brown-grey hide, huge long-armed claws, a wide fanged mouth and small deep-set eyes; here it behaves like a fussy house cat.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+MALAKILI: big bald bare-chested rancor keeper with a round belly, a leather apron and cloth headband, kind soft eyes, tears of tenderness for his pet.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The rancor pit beneath Jabba's throne room: damp stone walls, straw, an iron grate overhead with light falling through, a barred keeper's door.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic purple pet-food bag and a giant metal bowl of crunchy brown kibble, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The empty pit under the grate; the trapdoor opening above, the Gamorrean beginning to fall.
+
+STORY FLOW:
+0–7s — SETUP. The damp rancor pit under a shaft of grate light. The trapdoor bangs open and a squealing Gamorrean guard drops onto the straw, scrambling back against the wall.
+7–14s — The rancor emerges from the dark, lowers its huge head and sniffs the guard loudly from head to toe… wrinkles its nose, turns away and flicks one claw like a picky cat refusing food.
+14–21s — DEVELOPMENT. Keeper Malakili, tears of tenderness in his eyes, rattles a giant metal bowl of crunchy kibble at the barred door: «Кис-кис-кис…»
+21–26s — PAYOFF. The rancor happily crunches the kibble, then rubs its enormous head against the bars and purrs with a deep rumble while Malakili scratches its chin. The guard quietly faints with relief.
+26–30s — PACKSHOT. A generic purple pet-food bag and the bowl on a soft purple gradient. Announcer: «Ваша киска купила бы Вискас».
+
+END STATE:
+Packshot: generic purple bag and bowl on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+2007 pet-food-ad framing applied to a monster: low wide on the rancor, tender close-ups on Malakili, warm shaft of grate light, soft purple packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Malakili: «Кис-кис-кис…» Announcer: «Ваша киска купила бы Вискас». Gamorrean squeal, huge sniffing, kibble crunch, deep purr rumble, the soft thud of the faint. Warm cosy jingle.
+
+NEGATIVE:
+no eating of the guard, no gore, no bones, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-rancor.png — RANCOR individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-malakili.png — MALAKILI individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90L-whiskas-rancor.png — staging still of subscene 90L ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+RANCOR: a giant reptilian beast, three times human height, rough brown-grey hide, huge long-armed claws, a wide fanged mouth and small deep-set eyes; here it behaves like a fussy house cat.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+MALAKILI: big bald bare-chested rancor keeper with a round belly, a leather apron and cloth headband, kind soft eyes, tears of tenderness for his pet.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The rancor pit beneath Jabba's throne room: damp stone walls, straw, an iron grate overhead with light falling through, a barred keeper's door.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic purple pet-food bag and a giant metal bowl of crunchy brown kibble, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The empty pit under the grate; the trapdoor opening above, the Gamorrean beginning to fall.
+
+STORY FLOW:
+0–6s — The trapdoor opens; the Gamorrean falls into the pit.
+6–15s — The rancor sniffs him head to toe, wrinkles its nose and turns away like a picky cat.
+
+END STATE:
+The rancor turned away from the cowering guard, flicking one claw; the keeper's door still closed.
+
+CAMERA / LIGHT / PERFORMANCE:
+2007 pet-food-ad framing applied to a monster: low wide on the rancor, tender close-ups on Malakili, warm shaft of grate light, soft purple packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Malakili: «Кис-кис-кис…» Announcer: «Ваша киска купила бы Вискас». Gamorrean squeal, huge sniffing, kibble crunch, deep purr rumble, the soft thud of the faint. Warm cosy jingle.
+
+NEGATIVE:
+no eating of the guard, no gore, no bones, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90L.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-rancor.png — RANCOR individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-malakili.png — MALAKILI individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90L-whiskas-rancor.png — staging still of subscene 90L ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90L Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+RANCOR: a giant reptilian beast, three times human height, rough brown-grey hide, huge long-armed claws, a wide fanged mouth and small deep-set eyes; here it behaves like a fussy house cat.
+GAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.
+MALAKILI: big bald bare-chested rancor keeper with a round belly, a leather apron and cloth headband, kind soft eyes, tears of tenderness for his pet.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The rancor pit beneath Jabba's throne room: damp stone walls, straw, an iron grate overhead with light falling through, a barred keeper's door.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic purple pet-food bag and a giant metal bowl of crunchy brown kibble, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: The rancor turned away from the cowering guard, flicking one claw; the keeper's door still closed.
+
+STORY FLOW:
+0–5s — Malakili rattles the giant kibble bowl: «Кис-кис-кис…»
+5–11s — The rancor crunches, rubs its head on the bars and purrs; the guard faints.
+11–15s — Packshot. Announcer: «Ваша киска купила бы Вискас».
+
+END STATE:
+Packshot: generic purple bag and bowl on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+2007 pet-food-ad framing applied to a monster: low wide on the rancor, tender close-ups on Malakili, warm shaft of grate light, soft purple packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Malakili: «Кис-кис-кис…» Announcer: «Ваша киска купила бы Вискас». Gamorrean squeal, huge sniffing, kibble crunch, deep purr rumble, the soft thud of the faint. Warm cosy jingle.
+
+NEGATIVE:
+no eating of the guard, no gore, no bones, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90M"></a>
+
+### 90M · Ace: «Тётя Ася приехала!» — Оби-Ван в платке на Татуине
+
+**Реклама-оригинал:** отбеливатель Ace (Procter & Gamble), рекламный сериал 1996–2000. **Слоган:** «Тётя Ася приехала!». **Проверка:** исправлено: «Тётя Ася» — реклама отбеливателя Ace, не «Белизны» (reklama.school, Sostav ММФР-20 №30); сериал 1996–2000 ([источник 1](https://reklama.school/90s/7-7) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Оби-Ван Кеноби (старый Бен), тётя Беру, Люк Скайуокер (юный фермер).
+
+**Что происходит:** Во дворике фермы тётя Беру кипятит серые робы в котле. Люк кричит со ступенек: «Ура! Тётя Ася приехала!» — по лестнице спускается старый Бен Кеноби в цветастом платке поверх капюшона, с бутылкой отбеливателя.
+
+**Шутка:** «Кипятить не нужно», — Оби-Ван льёт отбеливатель, и робы вместе с его собственным плащом становятся такими белыми, что все щурятся.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Утопленный двор фермы Ларсов. Беру помешивает палкой серые робы в бурлящем котле, вздыхает.
+- 7–12 с — Люк сбегает по ступеням: «Ура! Тётя Ася приехала!» — по лестнице спускается Оби-Ван в цветастом платке, завязанном под бородой, с белой бутылкой без логотипа.
+- 12–20 с — Оби-Ван мягко кладёт руку Беру на плечо: «Кипятить не нужно». Наливает отбеливатель в таз, робы опускаются в воду.
+- 20–26 с — Робы на верёвке вспыхивают ослепительной белизной, заодно белеет и его плащ; Люк и Беру щурятся и прикрывают глаза.
+- 26–30 с — Пэкшот: белая бутылка отбеливателя без логотипа на голубом градиенте. Диктор: «Эйс. Тётя Ася приехала!»
+
+**Стык 15+15:** P1 заканчивается так: _Obi-Wan at the bottom of the staircase in the headscarf with the bottle, Luke beside him, Beru by the cauldron. Obi-Wan has not spoken yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-obiwan.png`, `references/scenes/scene-90/characters/S90-char-beru.png`, `references/scenes/scene-90/characters/S90-char-luke.png`, `references/scenes/scene-90/S90M-ace-obiwan.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-obiwan.png — OBI-WAN KENOBI (old Ben) individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90M-ace-obiwan.png — staging still of subscene 90M ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+OBI-WAN KENOBI (old Ben): wise man of about 60, short white hair and neat white beard, kind twinkling eyes; rough brown hooded desert robe over cream tunics. In this parody he wears a flowery Russian headscarf tied under his chin over the hood.
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The sunken courtyard of the Lars homestead: round sandy adobe walls, doorways, a stone staircase down from the surface, a cauldron of boiling greyish robes over a fire, a washtub, a clothes line, twin suns overhead.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic white bleach bottle with a blue cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Sunken courtyard, Beru stirring greyish robes in the boiling cauldron with a stick; the staircase empty.
+
+STORY FLOW:
+0–7s — SETUP. The sunken Lars courtyard under two suns. Aunt Beru stirs greyish robes in a boiling cauldron with a long stick, wipes her brow and sighs.
+7–12s — Luke bounds down the steps shouting joyfully: «Ура! Тётя Ася приехала!» Down the stone staircase comes old Ben Kenobi in a flowery Russian headscarf tied under his beard over his hood, carrying a white bottle.
+12–20s — DEVELOPMENT. Obi-Wan lays a gentle hand on Beru's shoulder: «Кипятить не нужно.» He pours the bleach into a washtub; the robes sink into the water.
+20–26s — PAYOFF. The robes on the line flash dazzling white — and so does his own brown robe; Luke and Beru squint and shield their eyes; the light is so bright the frame blooms.
+26–30s — PACKSHOT. The generic white bleach bottle on a sky-blue gradient with a sparkle. Announcer: «Эйс. Тётя Ася приехала!»
+
+END STATE:
+Packshot: generic white bottle on the sky-blue gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s soap-opera-ad look: soft warm diffusion, simple domestic framing, a dramatic glow-bloom on the whitening. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Luke: «Ура! Тётя Ася приехала!» Obi-Wan: «Кипятить не нужно.» Each once, clear Russian. Announcer: «Эйс. Тётя Ася приехала!» Bubbling cauldron, splash, a magical chime. Soft soap-opera strings.
+
+NEGATIVE:
+no lightsaber, no Force tricks, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-obiwan.png — OBI-WAN KENOBI (old Ben) individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90M-ace-obiwan.png — staging still of subscene 90M ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+OBI-WAN KENOBI (old Ben): wise man of about 60, short white hair and neat white beard, kind twinkling eyes; rough brown hooded desert robe over cream tunics. In this parody he wears a flowery Russian headscarf tied under his chin over the hood.
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The sunken courtyard of the Lars homestead: round sandy adobe walls, doorways, a stone staircase down from the surface, a cauldron of boiling greyish robes over a fire, a washtub, a clothes line, twin suns overhead.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic white bleach bottle with a blue cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Sunken courtyard, Beru stirring greyish robes in the boiling cauldron with a stick; the staircase empty.
+
+STORY FLOW:
+0–6s — Beru stirs grey robes in the boiling cauldron and sighs.
+6–15s — Luke: «Ура! Тётя Ася приехала!» Obi-Wan descends the staircase in the flowery headscarf with the bottle.
+
+END STATE:
+Obi-Wan at the bottom of the staircase in the headscarf with the bottle, Luke beside him, Beru by the cauldron. Obi-Wan has not spoken yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s soap-opera-ad look: soft warm diffusion, simple domestic framing, a dramatic glow-bloom on the whitening. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Luke: «Ура! Тётя Ася приехала!» Obi-Wan: «Кипятить не нужно.» Each once, clear Russian. Announcer: «Эйс. Тётя Ася приехала!» Bubbling cauldron, splash, a magical chime. Soft soap-opera strings.
+
+NEGATIVE:
+no lightsaber, no Force tricks, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90M.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-obiwan.png — OBI-WAN KENOBI (old Ben) individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image4 = references/scenes/scene-90/S90M-ace-obiwan.png — staging still of subscene 90M ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90M Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+OBI-WAN KENOBI (old Ben): wise man of about 60, short white hair and neat white beard, kind twinkling eyes; rough brown hooded desert robe over cream tunics. In this parody he wears a flowery Russian headscarf tied under his chin over the hood.
+AUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.
+LUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The sunken courtyard of the Lars homestead: round sandy adobe walls, doorways, a stone staircase down from the surface, a cauldron of boiling greyish robes over a fire, a washtub, a clothes line, twin suns overhead.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic white bleach bottle with a blue cap, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Obi-Wan at the bottom of the staircase in the headscarf with the bottle, Luke beside him, Beru by the cauldron. Obi-Wan has not spoken yet.
+
+STORY FLOW:
+0–6s — Obi-Wan: «Кипятить не нужно.» He pours the bleach into the washtub.
+6–11s — The robes and his own robe flash dazzling white; everyone squints.
+11–15s — Packshot. Announcer: «Эйс. Тётя Ася приехала!»
+
+END STATE:
+Packshot: generic white bottle on the sky-blue gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Late-1990s soap-opera-ad look: soft warm diffusion, simple domestic framing, a dramatic glow-bloom on the whitening. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Luke: «Ура! Тётя Ася приехала!» Obi-Wan: «Кипятить не нужно.» Each once, clear Russian. Announcer: «Эйс. Тётя Ася приехала!» Bubbling cauldron, splash, a magical chime. Soft soap-opera strings.
+
+NEGATIVE:
+no lightsaber, no Force tricks, no readable real logos, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90N"></a>
+
+### 90N · Tefal: «Ты всегда думаешь о нас» — Палпатин жарит блины молниями
+
+**Реклама-оригинал:** посуда Tefal. **Слоган:** «Tefal. Ты всегда думаешь о нас». **Проверка:** проверено: слоган Tefal (Sostav ММФР-20 №88; Викицитатник); годы кампании в источниках расходятся (1990-е — начало 2010-х) ([источник 1](https://ru.wikiquote.org/wiki/Tefal) · [источник 2](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Виталик, Палпатин.
+
+**Что происходит:** Уютная кухня-реклама: Палпатин в чёрном балахоне печёт блины для «семьи», а сковороду разогревает молниями из пальцев. Красный индикатор в центре — «готово».
+
+**Шутка:** Виталик с салфеткой за воротом получает стопку блинов; Палпатин ласково-зловеще: «Ешь… ешь, мой юный ученик». Последний блин — с выжженным узором молнии, пищит пожарный датчик.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Солнечная кухня 2000-х. Палпатин в чёрном капюшоне у плиты, из пальцев с треском бьют голубые молнии в сковороду.
+- 7–13 с — В центре сковороды загорается красный кружок-индикатор — «готово». Палпатин ловко подкидывает блин.
+- 13–21 с — За столом Виталик с салфеткой за воротом; перед ним растёт стопка блинов. Палпатин ласково-зловеще: «Ешь… ешь, мой юный ученик».
+- 21–26 с — Последний блин шлёпается сверху — с чёрным узором молнии, дымок; пищит пожарный датчик. Виталик и Палпатин одновременно смотрят на потолок.
+- 26–30 с — Пэкшот: сковорода с красным индикатором без логотипа на тёплом градиенте. Диктор: «Тефаль. Ты всегда думаешь о нас».
+
+**Стык 15+15:** P1 заканчивается так: _Vitalik seated before a growing stack of pancakes; Palpatine at the stove holding the pan, turning toward him. No line yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-palpatine.png`, `references/scenes/scene-90/S90N-tefal-palpatine.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/vitalik.jpg — VITALIK identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90N-tefal-palpatine.png — staging still of subscene 90N ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+VITALIK: exact adult stocky fair-skinned man of his reference — round face, short light-brown hair, light stubble, grey-green eyes. Scene wardrobe: a checked home shirt and a paper napkin tucked into the collar like a bib. Not a Jedi outfit. One Vitalik only, no face blending.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sunny cosy 2000s kitchen: yellow walls, gingham curtains, a gas stove, a wooden table with a jar of sour cream and a jam bowl, steam over pancakes.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic dark non-stick frying pan with a red heat-indicator circle in the centre, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The kitchen, Palpatine at the stove holding the pan, fingers raised; Vitalik already seated at the table with a napkin in his collar.
+
+STORY FLOW:
+0–7s — SETUP. A sunny cosy 2000s kitchen. Palpatine in his black hooded robe stands at the stove and zaps the frying pan with crackling blue-white Force lightning from his fingertips; the curtains flutter.
+7–13s — The red indicator circle in the centre of the pan lights up — ready. With a flick Palpatine tosses a golden pancake high and catches it perfectly.
+13–21s — DEVELOPMENT. At the table Vitalik, napkin tucked into his collar, watches a tall stack of pancakes grow in front of him. Palpatine leans in, sinisterly tender: «Ешь… ешь, мой юный ученик.»
+21–26s — PAYOFF. The last pancake flops onto the stack scorched with a black lightning pattern and a wisp of smoke; the smoke detector starts beeping. Vitalik and Palpatine slowly look up at the ceiling together.
+26–30s — PACKSHOT. The generic dark pan with its glowing red indicator on a warm gradient, a pancake sizzling. Announcer: «Тефаль. Ты всегда думаешь о нас».
+
+END STATE:
+Packshot: the generic pan with red indicator on the warm gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm family cookware-ad look with a sinister twist: bright window light, blue lightning rim on Palpatine's face, macro on the indicator, cosy two-shot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Palpatine: «Ешь… ешь, мой юный ученик.» Vitalik silent, chewing. Announcer: «Тефаль. Ты всегда думаешь о нас». Lightning crackle, sizzling, smoke-detector beeps. Warm family jingle.
+
+NEGATIVE:
+no lightning at Vitalik, no fire, no injuries, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/vitalik.jpg — VITALIK identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90N-tefal-palpatine.png — staging still of subscene 90N ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+VITALIK: exact adult stocky fair-skinned man of his reference — round face, short light-brown hair, light stubble, grey-green eyes. Scene wardrobe: a checked home shirt and a paper napkin tucked into the collar like a bib. Not a Jedi outfit. One Vitalik only, no face blending.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sunny cosy 2000s kitchen: yellow walls, gingham curtains, a gas stove, a wooden table with a jar of sour cream and a jam bowl, steam over pancakes.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic dark non-stick frying pan with a red heat-indicator circle in the centre, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+The kitchen, Palpatine at the stove holding the pan, fingers raised; Vitalik already seated at the table with a napkin in his collar.
+
+STORY FLOW:
+0–7s — Palpatine heats the pan with Force lightning in the sunny kitchen.
+7–15s — The red indicator lights; he tosses a pancake and catches it; the stack in front of Vitalik grows.
+
+END STATE:
+Vitalik seated before a growing stack of pancakes; Palpatine at the stove holding the pan, turning toward him. No line yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm family cookware-ad look with a sinister twist: bright window light, blue lightning rim on Palpatine's face, macro on the indicator, cosy two-shot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Palpatine: «Ешь… ешь, мой юный ученик.» Vitalik silent, chewing. Announcer: «Тефаль. Ты всегда думаешь о нас». Lightning crackle, sizzling, smoke-detector beeps. Warm family jingle.
+
+NEGATIVE:
+no lightning at Vitalik, no fire, no injuries, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90N.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/full/vitalik.jpg — VITALIK identity reference — exact face and age only; scene wardrobe from the lock below.
+@Image2 = references/scenes/scene-90/characters/S90-char-palpatine.png — PALPATINE individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90N-tefal-palpatine.png — staging still of subscene 90N ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90N Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+VITALIK: exact adult stocky fair-skinned man of his reference — round face, short light-brown hair, light stubble, grey-green eyes. Scene wardrobe: a checked home shirt and a paper napkin tucked into the collar like a bib. Not a Jedi outfit. One Vitalik only, no face blending.
+PALPATINE: old pale wrinkled man with a sinister knowing smile and yellow-tinted eyes under a deep black hooded robe; long bony fingers that can crackle with blue-white Force lightning. Soft creaky voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A sunny cosy 2000s kitchen: yellow walls, gingham curtains, a gas stove, a wooden table with a jar of sour cream and a jam bowl, steam over pancakes.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic dark non-stick frying pan with a red heat-indicator circle in the centre, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Vitalik seated before a growing stack of pancakes; Palpatine at the stove holding the pan, turning toward him. No line yet.
+
+STORY FLOW:
+0–5s — Palpatine leans in: «Ешь… ешь, мой юный ученик.»
+5–10s — The scorched lightning-pattern pancake lands; the smoke detector beeps; both look up.
+10–15s — Packshot. Announcer: «Тефаль. Ты всегда думаешь о нас».
+
+END STATE:
+Packshot: the generic pan with red indicator on the warm gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Warm family cookware-ad look with a sinister twist: bright window light, blue lightning rim on Palpatine's face, macro on the indicator, cosy two-shot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Palpatine: «Ешь… ешь, мой юный ученик.» Vitalik silent, chewing. Announcer: «Тефаль. Ты всегда думаешь о нас». Lightning crackle, sizzling, smoke-detector beeps. Warm family jingle.
+
+NEGATIVE:
+no lightning at Vitalik, no fire, no injuries, no readable real logos, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90O"></a>
+
+### 90O · Snickers: «Не тормози — сникерсни!» — голодный Чубакка
+
+**Реклама-оригинал:** шоколадный батончик Snickers, слоган с 1998 года (BBDO Moscow). **Слоган:** «Не тормози — сникерсни!». **Проверка:** проверено: Snickers (Sostav ММФР-20 №3, слоган 1998 года). Подсцена добавлена исполнителем ([источник 1](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Чубакка, C-3PO.
+
+**Что происходит:** Кабина «Тысячелетнего сокола», погоня. Чубакка голодный и вялый: промахивается мимо рычага гиперпрыжка, зевает. C-3PO суёт ему шоколадный батончик.
+
+**Шутка:** Чуи заглатывает батончик целиком, глаза загораются — он рвёт рычаг, звёзды растягиваются в линии, а C-3PO улетает в конец кабины.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Кабина «Сокола», за стеклом погоня, мигают тревожные лампы. Чубакка вяло тянется к рычагу гиперпрыжка, промахивается, протяжно зевает.
+- 7–13 с — C-3PO в панике: «Мы же погибнем!» Чуи тормозит, моргает, громко урчит животом.
+- 13–20 с — C-3PO выхватывает батончик в коричневой обёртке: «Не тормози!» — Чуи заглатывает его в один укус.
+- 20–26 с — Глаза Чуи вспыхивают, он рычит и рвёт рычаг — звёзды растягиваются в линии, C-3PO с лязгом улетает в конец кабины.
+- 26–30 с — Пэкшот: батончик в коричневой обёртке без логотипа, орехи и карамель на градиенте. Диктор: «Не тормози — сникерсни!»
+
+**Стык 15+15:** P1 заканчивается так: _C-3PO holding the brown-wrapped bar out toward sleepy Chewie; alarms flashing; the lever not yet pulled._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-chewbacca.png`, `references/scenes/scene-90/characters/S90-char-c3po.png`, `references/scenes/scene-90/S90O-snickers-chewbacca.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-chewbacca.png — CHEWBACCA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-c3po.png — C-3PO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90O-snickers-chewbacca.png — staging still of subscene 90O ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+CHEWBACCA: two-and-a-half-metre Wookiee covered in long brown fur, blue eyes, a leather bandolier across his chest; communicates with Wookiee roars and grumbles, never words.
+C-3PO: humanoid protocol droid with polished golden plating, round yellow eyes, stiff fussy gestures and a prim, worried voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The cramped cockpit of the Millennium Falcon: worn panels, toggles, the hyperspace lever, a curved window with a starfield and flashing warning lights.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic brown-wrapped peanut-caramel chocolate bar, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Falcon cockpit, alarms flashing; Chewbacca slumped in the pilot seat reaching lazily toward the lever; C-3PO behind him.
+
+STORY FLOW:
+0–7s — SETUP. The Falcon cockpit, alarms flashing red, laser glints outside the window. Chewbacca, slumped and sleepy, reaches lazily for the hyperspace lever, misses it and lets out a long yawn.
+7–13s — C-3PO flails: «Мы же погибнем!» Chewie blinks slowly; his stomach growls loudly.
+13–20s — DEVELOPMENT. C-3PO whips out a brown-wrapped chocolate bar: «Не тормози!» Chewie swallows it in one bite, wrapper rustling.
+20–26s — PAYOFF. Chewie's eyes flash, he roars and yanks the lever — the stars stretch into hyperspace streaks; C-3PO is flung clattering to the back of the cockpit, legs in the air.
+26–30s — PACKSHOT. The generic brown bar split to show peanuts and caramel on an energetic orange gradient. Announcer: «Не тормози — сникерсни!»
+
+END STATE:
+Packshot: generic brown bar with peanuts and caramel on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Energetic late-1990s youth-ad cutting: Dutch angles, snap zooms, the hyperspace stretch as a whoosh, punchy orange packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+C-3PO: «Мы же погибнем!» … «Не тормози!» (prim worried Russian). Chewie: yawn, stomach growl, roar — no words. Announcer: «Не тормози — сникерсни!» Alarms, hyperspace whoosh, metallic clatter. Punchy rock jingle.
+
+NEGATIVE:
+no Han Solo, no blood, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-chewbacca.png — CHEWBACCA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-c3po.png — C-3PO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90O-snickers-chewbacca.png — staging still of subscene 90O ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+CHEWBACCA: two-and-a-half-metre Wookiee covered in long brown fur, blue eyes, a leather bandolier across his chest; communicates with Wookiee roars and grumbles, never words.
+C-3PO: humanoid protocol droid with polished golden plating, round yellow eyes, stiff fussy gestures and a prim, worried voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The cramped cockpit of the Millennium Falcon: worn panels, toggles, the hyperspace lever, a curved window with a starfield and flashing warning lights.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic brown-wrapped peanut-caramel chocolate bar, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Falcon cockpit, alarms flashing; Chewbacca slumped in the pilot seat reaching lazily toward the lever; C-3PO behind him.
+
+STORY FLOW:
+0–7s — Falcon cockpit, alarms; Chewie misses the lever and yawns.
+7–15s — C-3PO: «Мы же погибнем!» Chewie's stomach growls; C-3PO pulls out the brown bar.
+
+END STATE:
+C-3PO holding the brown-wrapped bar out toward sleepy Chewie; alarms flashing; the lever not yet pulled.
+
+CAMERA / LIGHT / PERFORMANCE:
+Energetic late-1990s youth-ad cutting: Dutch angles, snap zooms, the hyperspace stretch as a whoosh, punchy orange packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. C-3PO: «Мы же погибнем!» … «Не тормози!» (prim worried Russian). Chewie: yawn, stomach growl, roar — no words. Announcer: «Не тормози — сникерсни!» Alarms, hyperspace whoosh, metallic clatter. Punchy rock jingle.
+
+NEGATIVE:
+no Han Solo, no blood, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90O.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-chewbacca.png — CHEWBACCA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-c3po.png — C-3PO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90O-snickers-chewbacca.png — staging still of subscene 90O ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90O Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+CHEWBACCA: two-and-a-half-metre Wookiee covered in long brown fur, blue eyes, a leather bandolier across his chest; communicates with Wookiee roars and grumbles, never words.
+C-3PO: humanoid protocol droid with polished golden plating, round yellow eyes, stiff fussy gestures and a prim, worried voice.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+The cramped cockpit of the Millennium Falcon: worn panels, toggles, the hyperspace lever, a curved window with a starfield and flashing warning lights.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic brown-wrapped peanut-caramel chocolate bar, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: C-3PO holding the brown-wrapped bar out toward sleepy Chewie; alarms flashing; the lever not yet pulled.
+
+STORY FLOW:
+0–5s — C-3PO: «Не тормози!» Chewie swallows the bar in one bite.
+5–10s — Chewie roars and yanks the lever; hyperspace streaks; C-3PO flies to the back.
+10–15s — Packshot. Announcer: «Не тормози — сникерсни!»
+
+END STATE:
+Packshot: generic brown bar with peanuts and caramel on the gradient.
+
+CAMERA / LIGHT / PERFORMANCE:
+Energetic late-1990s youth-ad cutting: Dutch angles, snap zooms, the hyperspace stretch as a whoosh, punchy orange packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. C-3PO: «Мы же погибнем!» … «Не тормози!» (prim worried Russian). Chewie: yawn, stomach growl, roar — no words. Announcer: «Не тормози — сникерсни!» Alarms, hyperspace whoosh, metallic clatter. Punchy rock jingle.
+
+NEGATIVE:
+no Han Solo, no blood, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90P"></a>
+
+### 90P · Sprite: «Имидж — ничто, жажда — всё» — Энакин и песок
+
+**Реклама-оригинал:** напиток Sprite, 1990-е — 2000-е. **Слоган:** «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!». **Проверка:** проверено: Sprite (Sostav ММФР-20 №15). Подсцена добавлена исполнителем ([источник 1](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** юный Энакин Скайуокер, Уотто.
+
+**Что происходит:** Пародия на «пафосную рекламу», которую высмеивал Sprite: юный Энакин в замедленной съёмке позирует на дюне в развевающемся плаще. Но ветер несёт песок.
+
+**Шутка:** «Я не люблю песок. Он грубый и… везде». Плащ-«имидж» улетает, Энакин иссох; Уотто подлетает с зелёной бутылкой — Энакин отдаёт ему меч за глоток и блаженствует.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Дюны Татуина, закат. Энакин в замедленной съёмке позирует с плащом и рукоятью меча, как в пафосной рекламе одеколона.
+- 7–13 с — Нормальная скорость: порыв ветра — песок в лицо. Энакин отплёвывается, мрачно: «Я не люблю песок. Он грубый и… везде». Плащ улетает за дюну.
+- 13–20 с — Иссохший, он падает на колени. Рядом зависает Уотто, жужжа крыльями, с запотевшей зелёной бутылкой: «Пить хочешь? Плати!»
+- 20–26 с — Энакин, не глядя, отдаёт ему рукоять меча, жадно пьёт — пузырьки, свежесть, блаженство. Уотто довольно рассматривает меч.
+- 26–30 с — Пэкшот: запотевшая зелёная бутылка без логотипа во льду. Диктор: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!»
+
+**Стык 15+15:** P1 заканчивается так: _Anakin kneeling on the dune without his cape, sand on his face, saber hilt in hand. Watto not yet arrived._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-anakin.png`, `references/scenes/scene-90/characters/S90-char-watto.png`, `references/scenes/scene-90/S90P-sprite-anakin.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-anakin.png — YOUNG ANAKIN SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-watto.png — WATTO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90P-sprite-anakin.png — staging still of subscene 90P ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YOUNG ANAKIN SKYWALKER: Padawan of about 20, shoulder-length tousled brown hair, a thin Padawan braid behind one ear, intense brooding eyes; dark-brown layered Jedi tunic and a long dark cape.
+WATTO: small blue-grey winged Toydarian junk dealer, fast-buzzing wings, long trunk-like snout, short tusks, pot belly, grubby vest, greedy grin.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Tatooine dunes at golden late afternoon, twin suns low, gusts of sand blowing across the crest.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic frosted green glass bottle of clear lemon-lime soda, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Dune crest in golden light, Anakin in a heroic pose, cape billowing, saber hilt in hand; Watto not yet in frame.
+
+STORY FLOW:
+0–7s — SETUP. A golden Tatooine dune crest under two low suns. In slow motion Anakin strikes a brooding heroic pose like a perfume ad, cape billowing, saber hilt at his side, hair in the wind.
+7–13s — Real speed: a gust blasts sand into his face; he spits and mutters darkly: «Я не люблю песок. Он грубый и… везде.» His cape tears loose and flies away over the dune.
+13–20s — DEVELOPMENT. Parched, he drops to his knees. Watto buzzes into frame holding a frosted green bottle: «Пить хочешь? Плати!»
+20–26s — PAYOFF. Without looking, Anakin hands over his lightsaber hilt, grabs the bottle and gulps — bubbles, freshness, pure bliss; Watto happily inspects the saber hilt, wings humming.
+26–30s — PACKSHOT. A frosted generic green bottle in ice on a cool green gradient, fizzing. Announcer: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!»
+
+END STATE:
+Packshot: frosted green bottle in ice.
+
+CAMERA / LIGHT / PERFORMANCE:
+First a mock-luxury slow-motion golden-hour shot, then a hard switch to grainy real-speed handheld; condensation macro on the bottle, crisp fizzy packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Anakin: «Я не люблю песок. Он грубый и… везде.» Watto: «Пить хочешь? Плати!» Each once, clear Russian. Announcer: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!» Wind, sand hiss, wing buzz, fizz, gulps. A mock-epic choir cut off by a record scratch.
+
+NEGATIVE:
+no lightsaber ignition, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-anakin.png — YOUNG ANAKIN SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-watto.png — WATTO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90P-sprite-anakin.png — staging still of subscene 90P ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YOUNG ANAKIN SKYWALKER: Padawan of about 20, shoulder-length tousled brown hair, a thin Padawan braid behind one ear, intense brooding eyes; dark-brown layered Jedi tunic and a long dark cape.
+WATTO: small blue-grey winged Toydarian junk dealer, fast-buzzing wings, long trunk-like snout, short tusks, pot belly, grubby vest, greedy grin.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Tatooine dunes at golden late afternoon, twin suns low, gusts of sand blowing across the crest.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic frosted green glass bottle of clear lemon-lime soda, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Dune crest in golden light, Anakin in a heroic pose, cape billowing, saber hilt in hand; Watto not yet in frame.
+
+STORY FLOW:
+0–7s — Slow-motion heroic pose on the dune, cape billowing.
+7–15s — Sand gust; Anakin: «Я не люблю песок. Он грубый и… везде.» The cape flies away; he sinks to his knees, parched.
+
+END STATE:
+Anakin kneeling on the dune without his cape, sand on his face, saber hilt in hand. Watto not yet arrived.
+
+CAMERA / LIGHT / PERFORMANCE:
+First a mock-luxury slow-motion golden-hour shot, then a hard switch to grainy real-speed handheld; condensation macro on the bottle, crisp fizzy packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Anakin: «Я не люблю песок. Он грубый и… везде.» Watto: «Пить хочешь? Плати!» Each once, clear Russian. Announcer: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!» Wind, sand hiss, wing buzz, fizz, gulps. A mock-epic choir cut off by a record scratch.
+
+NEGATIVE:
+no lightsaber ignition, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90P.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-anakin.png — YOUNG ANAKIN SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-watto.png — WATTO individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90P-sprite-anakin.png — staging still of subscene 90P ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90P Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+YOUNG ANAKIN SKYWALKER: Padawan of about 20, shoulder-length tousled brown hair, a thin Padawan braid behind one ear, intense brooding eyes; dark-brown layered Jedi tunic and a long dark cape.
+WATTO: small blue-grey winged Toydarian junk dealer, fast-buzzing wings, long trunk-like snout, short tusks, pot belly, grubby vest, greedy grin.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Tatooine dunes at golden late afternoon, twin suns low, gusts of sand blowing across the crest.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic frosted green glass bottle of clear lemon-lime soda, label blurred and unreadable) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Anakin kneeling on the dune without his cape, sand on his face, saber hilt in hand. Watto not yet arrived.
+
+STORY FLOW:
+0–5s — Watto buzzes in with the frosted bottle: «Пить хочешь? Плати!»
+5–10s — Anakin hands over the saber hilt and gulps in bliss; Watto inspects the hilt.
+10–15s — Packshot. Announcer: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!»
+
+END STATE:
+Packshot: frosted green bottle in ice.
+
+CAMERA / LIGHT / PERFORMANCE:
+First a mock-luxury slow-motion golden-hour shot, then a hard switch to grainy real-speed handheld; condensation macro on the bottle, crisp fizzy packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Anakin: «Я не люблю песок. Он грубый и… везде.» Watto: «Пить хочешь? Плати!» Each once, clear Russian. Announcer: «Имидж — ничто. Жажда — всё. Не дай себе засохнуть!» Wind, sand hiss, wing buzz, fizz, gulps. A mock-epic choir cut off by a record scratch.
+
+NEGATIVE:
+no lightsaber ignition, no violence, no readable real logos, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90Q"></a>
+
+### 90Q · «Моя семья»: «А ты не лопнешь, деточка?» — Биб Фортуна и Джабба
+
+**Реклама-оригинал:** соки «Моя семья» («Нидан соки»), рекламный сериал с 2003 года. **Слоган:** «А ты не лопнешь, деточка?» (в оригинале звучит и как «Ты же лопнешь, деточка!»). **Проверка:** проверено: фраза из ролика соков «Моя семья» (Коммерсантъ, Лента.ру); отец (Александр Половцев) спрашивает дочку, её ответ — «А ты налей и отойди» (подсцена R). Обе фразы из ОДНОГО ролика; источники приводят вопрос в двух формах ([источник 1](https://www.kommersant.ru/doc/1870022) · [источник 2](https://lenta.ru/news/2011/09/09/juice/)).
+
+**Кто в кадре:** Джабба Хатт, Биб Фортуна.
+
+**Что происходит:** Тронный зал Джаббы как «семейная кухня»: Биб Фортуна подливает Джаббе сок из большого пакета стакан за стаканом. Хатт пьёт и раздувается ещё сильнее.
+
+**Шутка:** Биб робко: «А ты не лопнешь, деточка?» — Джабба долго смотрит, издаёт чудовищную отрыжку, от которой у Биба взлетают головные хвосты, и молча протягивает стакан снова.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Тронный зал Джаббы по-домашнему: на помосте клетчатая скатерть, большой пакет сока. Биб Фортуна наливает Джаббе огромный стакан, Джабба выпивает залпом.
+- 7–13 с — Ещё стакан, и ещё. Джабба раздувается, кожа натягивается и блестит.
+- 13–20 с — Биб с опаской смотрит на него, держа пакет: «А ты не лопнешь, деточка?»
+- 20–26 с — Пауза. Джабба медленно переводит на него огромные глаза… и издаёт громовую отрыжку — головные хвосты Биба взлетают назад, лампы качаются. Джабба молча протягивает пустой стакан.
+- 26–30 с — Пэкшот: пакет сока с фруктами без логотипа и полный стакан на градиенте. Диктор: «Моя семья».
+
+**Стык 15+15:** P1 заканчивается так: _Bib holding the carton, looking warily at the swollen Jabba; the glass empty in Jabba's hand. Bib has not spoken yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jabba.png`, `references/scenes/scene-90/characters/S90-char-bib.png`, `references/scenes/scene-90/S90Q-moya-semya-jabba.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-bib.png — BIB FORTUNA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90Q-moya-semya-jabba.png — staging still of subscene 90Q ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+BIB FORTUNA: pale Twi'lek majordomo with two long head-tails wrapped over his shoulders, sickly pale skin, sharp pointed teeth, dark-red robe; fussy servile manner.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room dressed like a cosy family kitchen: a checkered tablecloth on the dais, a big juice carton, a giant glass, warm afternoon light through high openings, curious alien guests in the background.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Throne room, Bib Fortuna pouring juice from the carton into Jabba's giant glass at the dais; Jabba reaching for it.
+
+STORY FLOW:
+0–7s — SETUP. Jabba's throne room in warm homely light, a checkered cloth on the dais. Bib Fortuna pours juice from a big carton into a giant glass; Jabba drains it in one long gulp.
+7–13s — Another glass, and another. Jabba swells visibly, his skin stretching and glistening, a contented rumble.
+13–20s — DEVELOPMENT. Bib, carton in hand, eyes him nervously: «А ты не лопнешь, деточка?»
+20–26s — PAYOFF. A pause. Jabba slowly rolls his huge amber eyes toward Bib… and releases a thunderous burp: Bib's head-tails fly back, hanging lamps swing. Jabba silently holds out the empty glass again.
+26–30s — PACKSHOT. A generic fruit-printed juice carton and a full glass on a sunny gradient. Announcer: «Моя семья».
+
+END STATE:
+Packshot: generic juice carton and full glass.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: simple two-shot, warm domestic light, a slight comic push-in on Jabba's eyes before the burp. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Bib Fortuna: «А ты не лопнешь, деточка?» — the only line, clear Russian. Jabba: gulps, rumble, huge burp, no words. Announcer: «Моя семья». Pouring, swallowing, swinging lamps. Light family jingle.
+
+NEGATIVE:
+no bursting, no gore, no violence, no readable real logos, no subtitles, no reply line from Jabba. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-bib.png — BIB FORTUNA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90Q-moya-semya-jabba.png — staging still of subscene 90Q ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+BIB FORTUNA: pale Twi'lek majordomo with two long head-tails wrapped over his shoulders, sickly pale skin, sharp pointed teeth, dark-red robe; fussy servile manner.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room dressed like a cosy family kitchen: a checkered tablecloth on the dais, a big juice carton, a giant glass, warm afternoon light through high openings, curious alien guests in the background.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Throne room, Bib Fortuna pouring juice from the carton into Jabba's giant glass at the dais; Jabba reaching for it.
+
+STORY FLOW:
+0–7s — Bib pours juice; Jabba drains the giant glass.
+7–15s — Again and again; Jabba swells and glistens. Bib looks at him nervously, carton in hand.
+
+END STATE:
+Bib holding the carton, looking warily at the swollen Jabba; the glass empty in Jabba's hand. Bib has not spoken yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: simple two-shot, warm domestic light, a slight comic push-in on Jabba's eyes before the burp. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Bib Fortuna: «А ты не лопнешь, деточка?» — the only line, clear Russian. Jabba: gulps, rumble, huge burp, no words. Announcer: «Моя семья». Pouring, swallowing, swinging lamps. Light family jingle.
+
+NEGATIVE:
+no bursting, no gore, no violence, no readable real logos, no subtitles, no reply line from Jabba. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90Q.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-bib.png — BIB FORTUNA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90Q-moya-semya-jabba.png — staging still of subscene 90Q ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90Q Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+JABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.
+BIB FORTUNA: pale Twi'lek majordomo with two long head-tails wrapped over his shoulders, sickly pale skin, sharp pointed teeth, dark-red robe; fussy servile manner.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+Jabba's throne room dressed like a cosy family kitchen: a checkered tablecloth on the dais, a big juice carton, a giant glass, warm afternoon light through high openings, curious alien guests in the background.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Bib holding the carton, looking warily at the swollen Jabba; the glass empty in Jabba's hand. Bib has not spoken yet.
+
+STORY FLOW:
+0–5s — Bib: «А ты не лопнешь, деточка?»
+5–11s — Jabba rolls his eyes to him and burps thunderously; Bib's head-tails fly back; Jabba holds out the glass again.
+11–15s — Packshot. Announcer: «Моя семья».
+
+END STATE:
+Packshot: generic juice carton and full glass.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: simple two-shot, warm domestic light, a slight comic push-in on Jabba's eyes before the burp. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Bib Fortuna: «А ты не лопнешь, деточка?» — the only line, clear Russian. Jabba: gulps, rumble, huge burp, no words. Announcer: «Моя семья». Pouring, swallowing, swinging lamps. Light family jingle.
+
+NEGATIVE:
+no bursting, no gore, no violence, no readable real logos, no subtitles, no reply line from Jabba. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90R"></a>
+
+### 90R · «Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея
+
+**Реклама-оригинал:** соки «Моя семья» («Нидан соки»), рекламный сериал с 2003 года. **Слоган:** «Ты же лопнешь, деточка!» — «Пап, а ты налей и отойди!». **Проверка:** проверено: «А ты налей и отойди» — ответ дочки из того же ролика соков «Моя семья» (Коммерсантъ, Лента.ру; Sostav ММФР-20 №25) ([источник 1](https://www.kommersant.ru/doc/1870022) · [источник 2](https://lenta.ru/news/2011/09/09/juice/) · [источник 3](https://www.sostav.ru/columns/mmfr20/parts/6/2/)).
+
+**Кто в кадре:** Дарт Вейдер, маленькая Лея (девочка ~6 лет).
+
+**Что происходит:** Семейный завтрак: папа — Дарт Вейдер, дочка — маленькая Лея с двумя пучками. Она требует ещё сока.
+
+**Шутка:** «Ты же лопнешь, деточка», — гудит Вейдер. «Пап, а ты налей и отойди». Вейдер послушно наливает и отходит на шаг… а следующий стакан доливает, не сходя с места, — Силой.
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–7 с — Кухня в чёрно-сером имперском стиле, но с клетчатыми занавесками. Маленькая Лея за столом допивает сок и протягивает пустой стакан.
+- 7–13 с — Вейдер с пакетом сока нависает над ней, дыхание шипит: «Ты же лопнешь, деточка».
+- 13–20 с — Лея, не моргнув: «Пап, а ты налей и отойди». Вейдер замирает.
+- 20–26 с — Он послушно наливает и делает ровно шаг назад, руки за спиной. Лея выпивает и снова протягивает стакан — Вейдер не двигается, лишь поднимает ладонь: пакет сам взлетает и доливает.
+- 26–30 с — Пэкшот: пакет сока с фруктами без логотипа и стакан на градиенте. Диктор: «Моя семья».
+
+**Стык 15+15:** P1 заканчивается так: _Vader frozen with the carton beside the table; Leia holding out her empty glass, unimpressed. Both lines are complete._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-leia-child.png`, `references/scenes/scene-90/S90R-moya-semya-vader-leia.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+LITTLE LEIA: a cheeky girl of about six, dark-brown hair in two little side buns, a small white dress, a juice moustache, utterly unimpressed eyes. A child — wholesome family-comedy staging only.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A family kitchen in Imperial style — black-and-grey panels and a round porthole with stars — softened with gingham curtains, a fruit bowl and a child's booster chair.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Kitchen, little Leia at the table finishing her glass of juice; Vader standing beside her holding the juice carton.
+
+STORY FLOW:
+0–7s — SETUP. A black-and-grey Imperial-style kitchen softened by gingham curtains. Little Leia, two side buns, drains her glass of juice and holds out the empty glass with a juice moustache.
+7–13s — Vader towers beside her with the juice carton, breathing heavily: «Ты же лопнешь, деточка.»
+13–20s — DEVELOPMENT. Leia, unimpressed, without blinking: «Пап, а ты налей и отойди.» Vader freezes mid-breath.
+20–26s — PAYOFF. He obediently pours and takes exactly one step back, hands clasped behind his back. Leia drinks and holds out the glass again — Vader does not move, only lifts one gloved hand: the carton floats up by itself and refills the glass with the Force.
+26–30s — PACKSHOT. A generic fruit-printed juice carton and a full glass on a sunny gradient. Announcer: «Моя семья».
+
+END STATE:
+Packshot: generic juice carton and full glass.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+
+NEGATIVE:
+no lightsaber, no Force choke, no menace toward the child, no readable real logos, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки).
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+LITTLE LEIA: a cheeky girl of about six, dark-brown hair in two little side buns, a small white dress, a juice moustache, utterly unimpressed eyes. A child — wholesome family-comedy staging only.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A family kitchen in Imperial style — black-and-grey panels and a round porthole with stars — softened with gingham curtains, a fruit bowl and a child's booster chair.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Kitchen, little Leia at the table finishing her glass of juice; Vader standing beside her holding the juice carton.
+
+STORY FLOW:
+0–7s — Little Leia drains her juice and holds out the empty glass.
+7–15s — Vader with the carton: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Vader freezes.
+
+END STATE:
+Vader frozen with the carton beside the table; Leia holding out her empty glass, unimpressed. Both lines are complete.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+
+NEGATIVE:
+no lightsaber, no Force choke, no menace toward the child, no readable real logos, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90R.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90R Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.
+LITTLE LEIA: a cheeky girl of about six, dark-brown hair in two little side buns, a small white dress, a juice moustache, utterly unimpressed eyes. A child — wholesome family-comedy staging only.
+Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
+
+SCENE / SPACE:
+A family kitchen in Imperial style — black-and-grey panels and a round porthole with stars — softened with gingham curtains, a fruit bowl and a child's booster chair.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is a generic parody pack (a generic big juice carton printed with fruit, no readable brand lettering) — label text blurred and unreadable, no real logo or trademark lettering on screen. The brand is named only by the voice-over, as the parody slogan.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Vader frozen with the carton beside the table; Leia holding out her empty glass, unimpressed. Both lines are complete.
+
+STORY FLOW:
+0–8s — Vader pours and steps back one step; Leia drinks and holds out the glass again; the carton floats up and refills it by the Force.
+8–15s — Packshot. Announcer: «Моя семья».
+
+END STATE:
+Packshot: generic juice carton and full glass.
+
+CAMERA / LIGHT / PERFORMANCE:
+2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+
+NEGATIVE:
+no lightsaber, no Force choke, no menace toward the child, no readable real logos, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
 
 FRAME FILL / NO BARS:
 Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.

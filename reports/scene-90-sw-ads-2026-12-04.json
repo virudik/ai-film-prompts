@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "scene_id": 90,
+  "title": "Реклама 2000-х со звёздными войнами",
+  "created_msk": "04.12.2026 ~23:55 МСК",
+  "owner_commands": [
+    "t1082u",
+    "t1083u",
+    "дополнение владельца: «А ты не лопнешь, деточка?» и «А ты налей и отойди»"
+  ],
+  "video_launch": false,
+  "queue_changed": false,
+  "images_generated": false,
+  "subscenes": [
+    {
+      "code": "90A",
+      "title": "Tide: «Вы всё ещё кипятите?» — Вейдер идёт к вам",
+      "brand": "Tide (стиральный порошок), ролики 2002–2007 с Владимиром Тишко",
+      "slogan": "«Вы всё ещё кипятите? Тогда мы идём к вам!»",
+      "verification": "проверено: слоган и бренд подтверждены (Афиша Daily, Sostav ММФР-20 №28)",
+      "sources": [
+        "https://daily.afisha.ru/news/76074-malahov-ne-govoril-togda-my-idem-k-vam-s-poroshkom-tide-v-rukah-v-seti-obnaruzhili-effekt-mandely/",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [
+        "masha_r"
+      ],
+      "star_wars": [
+        "vader",
+        "trooper"
+      ],
+      "joke": "Броня штурмовиков — лучшая реклама отбеливания; Вейдер грозно спрашивает «Вы всё ещё кипятите?», и отряд буквально «идёт к вам» — колонной в тесную кухню, последний бьётся шлемом о косяк.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-vader.png",
+        "references/scenes/scene-90/characters/S90-char-trooper.png",
+        "references/scenes/scene-90/S90A-tide-vader.png"
+      ]
+    },
+    {
+      "code": "90B",
+      "title": "Fairy: Вилларибо и Виллабаджо — джавы гуляют, у Джаббы всё ещё моют",
+      "brand": "Fairy (средство для посуды), ролики 1990-х — начала 2000-х",
+      "slogan": "«В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду»",
+      "verification": "проверено: фраза и бренд подтверждены (Нож, тест о рекламе 90-х); ролик 90-х, крутился и в 2000-х",
+      "sources": [
+        "https://knife.media/90s-ad/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "jawa",
+        "jabba",
+        "gamorrean"
+      ],
+      "joke": "Джава заглядывает к Джаббе с зелёной бутылочкой: одна капля — и сковорода так сияет, что Джабба пугается собственного отражения.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "references/scenes/scene-90/characters/S90-char-jabba.png",
+        "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+        "references/scenes/scene-90/S90B-fairy-jabba.png"
+      ]
+    },
+    {
+      "code": "90C",
+      "title": "«Фруктовый сад»: «А я томат!» — Гридо в костюме помидора",
+      "brand": "сок «Фруктовый сад», ролик 2002 года",
+      "slogan": "«Я слива лиловая, спелая, садовая» — «А я абрикос, на юге рос» — «А я томат!»",
+      "verification": "проверено: «А я томат» — финальная фраза мальчика-помидора из рекламы сока «Фруктовый сад» (2002); строка «Вместе мы — Фруктовый сад» — по описанию ролика на YouTube",
+      "sources": [
+        "https://click-or-die.ru/2024/07/kak-sejchas-vyglyadit-apelsin-iz-reklamy-soka-2000-h-malchik-stal-odnoklassnikom-zvezdy-tvittera/",
+        "https://www.youtube.com/watch?v=0VxHIT0_yMM"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "ewok",
+        "jawa",
+        "greedo"
+      ],
+      "joke": "Гридо — зелёный, а заявляет «А я томат!» с каменным лицом; все оборачиваются, а он гордо стоит: неспелый, но томат.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-ewok.png",
+        "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "references/scenes/scene-90/characters/S90-char-greedo.png",
+        "references/scenes/scene-90/S90C-fruit-garden-greedo.png"
+      ]
+    },
+    {
+      "code": "90D",
+      "title": "МММ: «Я не халявщик, я партнёр!» — Лэндо и акции Облачного города",
+      "brand": "АО «МММ», ролики с Лёней Голубковым, 1994",
+      "slogan": "«Я не халявщик, я партнёр!»",
+      "verification": "проверено: МММ, Лёня Голубков (Sostav ММФР-20 №20; ролик 1994). Это 1990-е, не 2000-е",
+      "sources": [
+        "https://www.youtube.com/watch?v=uT3zSKMnKJw",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [
+        "serega"
+      ],
+      "star_wars": [
+        "lando"
+      ],
+      "joke": "На словах «Я не халявщик, я партнёр!» за окном Облачного города садится имперский шаттл — улыбка Лэндо застывает: сделка, кажется, изменится.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-lando.png",
+        "references/scenes/scene-90/S90D-mmm-lando.png"
+      ]
+    },
+    {
+      "code": "90E",
+      "title": "Rondo: «Свежее дыхание облегчает понимание» — пластинка в маску Вейдера",
+      "brand": "мятные леденцы Rondo, серия роликов 1997–2003",
+      "slogan": "«Свежее дыхание облегчает понимание»",
+      "verification": "проверено: Rondo (Sostav ММФР-20 №22; блог «Рекламомания»)",
+      "sources": [
+        "http://lovereklama.blogspot.com/2018/10/90-2000.html",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "vader",
+        "admiral"
+      ],
+      "joke": "После мятной пластинки дыхание Вейдера превращается в свежий свист, а грозный приказ оказывается простым: «Адмирал… сделайте мне чаю».",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-vader.png",
+        "references/scenes/scene-90/characters/S90-char-admiral.png",
+        "references/scenes/scene-90/S90E-rondo-vader.png"
+      ]
+    },
+    {
+      "code": "90F",
+      "title": "Stimorol: «Иногда лучше жевать, чем говорить» — Джа-Джа в сенате",
+      "brand": "жевательная резинка Stimorol, 1990-е — 2000-е",
+      "slogan": "«Иногда лучше жевать, чем говорить»",
+      "verification": "проверено: Stimorol (Sostav ММФР-20 №16)",
+      "sources": [
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "jarjar",
+        "palpatine"
+      ],
+      "joke": "Джа-Джа жуёт с блаженным лицом и замолкает — весь сенат одновременно выдыхает, а ложи облегчённо уплывают на места.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-jarjar.png",
+        "references/scenes/scene-90/characters/S90-char-palpatine.png",
+        "references/scenes/scene-90/S90F-stimorol-jarjar.png"
+      ]
+    },
+    {
+      "code": "90G",
+      "title": "«Домик в деревне»: тётя Беру наливает Люку синее молоко",
+      "brand": "молочная продукция «Домик в деревне», ролики 2000-х",
+      "slogan": "«Хорошо иметь домик в деревне»",
+      "verification": "проверено частично: бренд и ролики 2000-х подтверждены (Sostav, 2009); точная формулировка слогана — по сводке поиска, сверить с роликом",
+      "sources": [
+        "https://www.sostav.ru/news/2009/01/16/rol2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "beru",
+        "luke",
+        "bantha"
+      ],
+      "joke": "Люк с синими «усами» блаженно жмурится, а в круглое окно заглядывает огромная банта и жуёт — та самая «корова». Люк поперхнулся.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-beru.png",
+        "references/scenes/scene-90/characters/S90-char-luke.png",
+        "references/scenes/scene-90/characters/S90-char-bantha.png",
+        "references/scenes/scene-90/S90G-domik-beru.png"
+      ]
+    },
+    {
+      "code": "90H",
+      "title": "Twix: «Сделай паузу — скушай Twix» — Хан Соло после карбонита",
+      "brand": "шоколадный батончик Twix, конец 1990-х — 2000-е",
+      "slogan": "«Сделай паузу — скушай Twix»",
+      "verification": "проверено: Twix (Sostav ММФР-20 №77)",
+      "sources": [
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "han",
+        "leia"
+      ],
+      "joke": "Слепой и голодный Хан хрипит «Сколько я был на паузе?» — Лея даёт батончик из двух палочек, он ломает пополам… и вторую палочку Лея съедает сама.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-han.png",
+        "references/scenes/scene-90/characters/S90-char-leia.png",
+        "references/scenes/scene-90/S90H-twix-han.png"
+      ]
+    },
+    {
+      "code": "90I",
+      "title": "Мистер Пропер: Мейс Винду — «в доме чисто в два раза быстрей»",
+      "brand": "чистящее средство Mr. Proper, ролики 1990-х — 2000-х",
+      "slogan": "«С Мистер Пропер веселей — в доме чисто в два раза быстрей!»",
+      "verification": "проверено: слоган подтверждён (отзывы и обзоры бренда; джингл известен с 1990-х)",
+      "sources": [
+        "https://irecommend.ru/content/s-mister-proper-veselei-v-dome-chisto-v-dva-raza-bystrei-1"
+      ],
+      "heroes": [
+        "yulya"
+      ],
+      "star_wars": [
+        "windu"
+      ],
+      "joke": "Одним взмахом фиолетового меча он оттирает всю кухню до зеркального блеска… и заодно ровно разрезает кухонный стол пополам. Пожимает плечами, скрещивает руки, подмигивает.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-windu.png",
+        "references/scenes/scene-90/S90I-proper-windu.png"
+      ]
+    },
+    {
+      "code": "90J",
+      "title": "Bounty: «Райское наслаждение» — Лея на пляже Скарифа",
+      "brand": "шоколадный батончик Bounty, 1990-е — 2000-е",
+      "slogan": "«Райское наслаждение»",
+      "verification": "проверено: Bounty (Sostav ММФР-20 №66)",
+      "sources": [
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "leia",
+        "shoretrooper"
+      ],
+      "joke": "Штурмовик падает с пальмы шлемом в песок, кокос мягко ложится Лее в руки; она блаженно откусывает — а над горизонтом поднимается Звезда Смерти и закрывает солнце. Лее всё равно.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-leia.png",
+        "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
+        "references/scenes/scene-90/S90J-bounty-leia.png"
+      ]
+    },
+    {
+      "code": "90K",
+      "title": "Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта",
+      "brand": "ферменты «Мезим форте», ролики 2000-х",
+      "slogan": "«Мезим — для желудка незаменим»",
+      "verification": "исправлено: «Желудок не железный» как слоган Мезима НЕ подтвердился; настоящий слоган — «Мезим — для желудка незаменим» (Advertology). «Желудок-то не железный» оставлено только репликой джавы",
+      "sources": [
+        "https://www.advertology.ru/article34011.html"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "sarlacc",
+        "boba",
+        "jawa"
+      ],
+      "joke": "Джава бросает в яму огромную розовую таблетку — сарлакк звонко икает, Боба Фетт вылетает из пасти, шлёпается в слизи и показывает большой палец; сарлакк облизывается, готовый к добавке.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-sarlacc.png",
+        "references/scenes/scene-90/characters/S90-char-boba.png",
+        "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "references/scenes/scene-90/S90K-mezim-sarlacc.png"
+      ]
+    },
+    {
+      "code": "90L",
+      "title": "Whiskas: «Ваша киска купила бы Вискас» — ранкор воротит нос",
+      "brand": "корм Whiskas, кампания 2007 года (BBDO Moscow)",
+      "slogan": "«Ваша киска купила бы Вискас»",
+      "verification": "проверено: Whiskas (Sostav ММФР-20 №7; AdsSpot — запуск июль 2007)",
+      "sources": [
+        "https://adsspot.me/media/tv-commercials/whiskas-cat-food-vasha-kiska-kupila-by-viskas-4c6ab19156be",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "rancor",
+        "gamorrean",
+        "malakili"
+      ],
+      "joke": "Смотритель Малакили гремит гигантской миской сухого корма — ранкор радостно хрумкает и трётся головой о решётку, урча, как кот; стражник падает в обморок от облегчения.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-rancor.png",
+        "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+        "references/scenes/scene-90/characters/S90-char-malakili.png",
+        "references/scenes/scene-90/S90L-whiskas-rancor.png"
+      ]
+    },
+    {
+      "code": "90M",
+      "title": "Ace: «Тётя Ася приехала!» — Оби-Ван в платке на Татуине",
+      "brand": "отбеливатель Ace (Procter & Gamble), рекламный сериал 1996–2000",
+      "slogan": "«Тётя Ася приехала!»",
+      "verification": "исправлено: «Тётя Ася» — реклама отбеливателя Ace, не «Белизны» (reklama.school, Sostav ММФР-20 №30); сериал 1996–2000",
+      "sources": [
+        "https://reklama.school/90s/7-7",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "obiwan",
+        "beru",
+        "luke"
+      ],
+      "joke": "«Кипятить не нужно», — Оби-Ван льёт отбеливатель, и робы вместе с его собственным плащом становятся такими белыми, что все щурятся.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-obiwan.png",
+        "references/scenes/scene-90/characters/S90-char-beru.png",
+        "references/scenes/scene-90/characters/S90-char-luke.png",
+        "references/scenes/scene-90/S90M-ace-obiwan.png"
+      ]
+    },
+    {
+      "code": "90N",
+      "title": "Tefal: «Ты всегда думаешь о нас» — Палпатин жарит блины молниями",
+      "brand": "посуда Tefal",
+      "slogan": "«Tefal. Ты всегда думаешь о нас»",
+      "verification": "проверено: слоган Tefal (Sostav ММФР-20 №88; Викицитатник); годы кампании в источниках расходятся (1990-е — начало 2010-х)",
+      "sources": [
+        "https://ru.wikiquote.org/wiki/Tefal",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [
+        "vitalik"
+      ],
+      "star_wars": [
+        "palpatine"
+      ],
+      "joke": "Виталик с салфеткой за воротом получает стопку блинов; Палпатин ласково-зловеще: «Ешь… ешь, мой юный ученик». Последний блин — с выжженным узором молнии, пищит пожарный датчик.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-palpatine.png",
+        "references/scenes/scene-90/S90N-tefal-palpatine.png"
+      ]
+    },
+    {
+      "code": "90O",
+      "title": "Snickers: «Не тормози — сникерсни!» — голодный Чубакка",
+      "brand": "шоколадный батончик Snickers, слоган с 1998 года (BBDO Moscow)",
+      "slogan": "«Не тормози — сникерсни!»",
+      "verification": "проверено: Snickers (Sostav ММФР-20 №3, слоган 1998 года). Подсцена добавлена исполнителем",
+      "sources": [
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "chewbacca",
+        "c3po"
+      ],
+      "joke": "Чуи заглатывает батончик целиком, глаза загораются — он рвёт рычаг, звёзды растягиваются в линии, а C-3PO улетает в конец кабины.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-chewbacca.png",
+        "references/scenes/scene-90/characters/S90-char-c3po.png",
+        "references/scenes/scene-90/S90O-snickers-chewbacca.png"
+      ]
+    },
+    {
+      "code": "90P",
+      "title": "Sprite: «Имидж — ничто, жажда — всё» — Энакин и песок",
+      "brand": "напиток Sprite, 1990-е — 2000-е",
+      "slogan": "«Имидж — ничто. Жажда — всё. Не дай себе засохнуть!»",
+      "verification": "проверено: Sprite (Sostav ММФР-20 №15). Подсцена добавлена исполнителем",
+      "sources": [
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "anakin",
+        "watto"
+      ],
+      "joke": "«Я не люблю песок. Он грубый и… везде». Плащ-«имидж» улетает, Энакин иссох; Уотто подлетает с зелёной бутылкой — Энакин отдаёт ему меч за глоток и блаженствует.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-anakin.png",
+        "references/scenes/scene-90/characters/S90-char-watto.png",
+        "references/scenes/scene-90/S90P-sprite-anakin.png"
+      ]
+    },
+    {
+      "code": "90Q",
+      "title": "«Моя семья»: «А ты не лопнешь, деточка?» — Биб Фортуна и Джабба",
+      "brand": "соки «Моя семья» («Нидан соки»), рекламный сериал с 2003 года",
+      "slogan": "«А ты не лопнешь, деточка?» (в оригинале звучит и как «Ты же лопнешь, деточка!»)",
+      "verification": "проверено: фраза из ролика соков «Моя семья» (Коммерсантъ, Лента.ру); отец (Александр Половцев) спрашивает дочку, её ответ — «А ты налей и отойди» (подсцена R). Обе фразы из ОДНОГО ролика; источники приводят вопрос в двух формах",
+      "sources": [
+        "https://www.kommersant.ru/doc/1870022",
+        "https://lenta.ru/news/2011/09/09/juice/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "jabba",
+        "bib"
+      ],
+      "joke": "Биб робко: «А ты не лопнешь, деточка?» — Джабба долго смотрит, издаёт чудовищную отрыжку, от которой у Биба взлетают головные хвосты, и молча протягивает стакан снова.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-jabba.png",
+        "references/scenes/scene-90/characters/S90-char-bib.png",
+        "references/scenes/scene-90/S90Q-moya-semya-jabba.png"
+      ]
+    },
+    {
+      "code": "90R",
+      "title": "«Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея",
+      "brand": "соки «Моя семья» («Нидан соки»), рекламный сериал с 2003 года",
+      "slogan": "«Ты же лопнешь, деточка!» — «Пап, а ты налей и отойди!»",
+      "verification": "проверено: «А ты налей и отойди» — ответ дочки из того же ролика соков «Моя семья» (Коммерсантъ, Лента.ру; Sostav ММФР-20 №25)",
+      "sources": [
+        "https://www.kommersant.ru/doc/1870022",
+        "https://lenta.ru/news/2011/09/09/juice/",
+        "https://www.sostav.ru/columns/mmfr20/parts/6/2/"
+      ],
+      "heroes": [],
+      "star_wars": [
+        "vader",
+        "leia_child"
+      ],
+      "joke": "«Ты же лопнешь, деточка», — гудит Вейдер. «Пап, а ты налей и отойди». Вейдер послушно наливает и отходит на шаг… а следующий стакан доливает, не сходя с места, — Силой.",
+      "seedance_risk": "high",
+      "primary": "Wan 3.0 · 30 s",
+      "pending_images": [
+        "references/scenes/scene-90/characters/S90-char-vader.png",
+        "references/scenes/scene-90/characters/S90-char-leia-child.png",
+        "references/scenes/scene-90/S90R-moya-semya-vader-leia.png"
+      ]
+    }
+  ],
+  "added_by_executor": [
+    "90O Snickers",
+    "90P Sprite"
+  ],
+  "corrections": [
+    "Тётя Ася — Ace, не Белизна",
+    "Мезим: «для желудка незаменим»; «желудок не железный» не подтверждён",
+    "«А ты не лопнешь, деточка?» и «А ты налей и отойди» — один ролик «Моя семья»"
+  ],
+  "blockers": {
+    "character_sheets": [
+      "references/scenes/scene-90/characters/S90-char-vader.png",
+      "references/scenes/scene-90/characters/S90-char-trooper.png",
+      "references/scenes/scene-90/characters/S90-char-jawa.png",
+      "references/scenes/scene-90/characters/S90-char-jabba.png",
+      "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+      "references/scenes/scene-90/characters/S90-char-ewok.png",
+      "references/scenes/scene-90/characters/S90-char-greedo.png",
+      "references/scenes/scene-90/characters/S90-char-lando.png",
+      "references/scenes/scene-90/characters/S90-char-admiral.png",
+      "references/scenes/scene-90/characters/S90-char-jarjar.png",
+      "references/scenes/scene-90/characters/S90-char-palpatine.png",
+      "references/scenes/scene-90/characters/S90-char-beru.png",
+      "references/scenes/scene-90/characters/S90-char-luke.png",
+      "references/scenes/scene-90/characters/S90-char-bantha.png",
+      "references/scenes/scene-90/characters/S90-char-han.png",
+      "references/scenes/scene-90/characters/S90-char-leia.png",
+      "references/scenes/scene-90/characters/S90-char-windu.png",
+      "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
+      "references/scenes/scene-90/characters/S90-char-sarlacc.png",
+      "references/scenes/scene-90/characters/S90-char-boba.png",
+      "references/scenes/scene-90/characters/S90-char-rancor.png",
+      "references/scenes/scene-90/characters/S90-char-malakili.png",
+      "references/scenes/scene-90/characters/S90-char-obiwan.png",
+      "references/scenes/scene-90/characters/S90-char-chewbacca.png",
+      "references/scenes/scene-90/characters/S90-char-c3po.png",
+      "references/scenes/scene-90/characters/S90-char-anakin.png",
+      "references/scenes/scene-90/characters/S90-char-watto.png",
+      "references/scenes/scene-90/characters/S90-char-bib.png",
+      "references/scenes/scene-90/characters/S90-char-leia-child.png"
+    ],
+    "staging_stills": [
+      "references/scenes/scene-90/S90A-tide-vader.png",
+      "references/scenes/scene-90/S90B-fairy-jabba.png",
+      "references/scenes/scene-90/S90C-fruit-garden-greedo.png",
+      "references/scenes/scene-90/S90D-mmm-lando.png",
+      "references/scenes/scene-90/S90E-rondo-vader.png",
+      "references/scenes/scene-90/S90F-stimorol-jarjar.png",
+      "references/scenes/scene-90/S90G-domik-beru.png",
+      "references/scenes/scene-90/S90H-twix-han.png",
+      "references/scenes/scene-90/S90I-proper-windu.png",
+      "references/scenes/scene-90/S90J-bounty-leia.png",
+      "references/scenes/scene-90/S90K-mezim-sarlacc.png",
+      "references/scenes/scene-90/S90L-whiskas-rancor.png",
+      "references/scenes/scene-90/S90M-ace-obiwan.png",
+      "references/scenes/scene-90/S90N-tefal-palpatine.png",
+      "references/scenes/scene-90/S90O-snickers-chewbacca.png",
+      "references/scenes/scene-90/S90P-sprite-anakin.png",
+      "references/scenes/scene-90/S90Q-moya-semya-jabba.png",
+      "references/scenes/scene-90/S90R-moya-semya-vader-leia.png"
+    ],
+    "seedance_copyright": "Seedance ранее отказывал на референсы «Звёздных войн» (сцена 50); Nano Banana Pro отказывал на штурмовиков (7000). Главная версия — Wan 3.0, 30 с.",
+    "partially_verified": [
+      "90G «Хорошо иметь домик в деревне» — точная формулировка по сводке поиска",
+      "90N Tefal — годы кампании расходятся"
+    ]
+  }
+}

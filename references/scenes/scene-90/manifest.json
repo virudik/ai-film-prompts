@@ -1,0 +1,571 @@
+{
+  "schema_version": 2,
+  "project_id": "seregius",
+  "scene_id": 90,
+  "production_state": "DRAFT",
+  "video_launch_approval": false,
+  "technical_success_is_editorial_approval": false,
+  "references": [
+    {
+      "path": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+      "asset_id": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+      "caption": "Маша Р — рыжие волосы, только лицо с листа; это не Маша Ф",
+      "role": "identity",
+      "sha256": "fe06ccb38f1d57bbccc5a654d2f6741e769c4d832c8cd642068958c325003a7d",
+      "bytes": 137460,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "user_supplied_identity",
+      "technical_success_is_editorial_approval": false,
+      "reused_from_existing_pack": true,
+      "used_in": [
+        "90A"
+      ]
+    },
+    {
+      "path": "references/full/serega.jpg",
+      "asset_id": "references/full/serega.jpg",
+      "caption": "Серёга — точный лист: лицо и фигура",
+      "role": "identity",
+      "sha256": "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+      "bytes": 155182,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "user_supplied_identity",
+      "technical_success_is_editorial_approval": false,
+      "reused_from_existing_pack": true,
+      "used_in": [
+        "90D"
+      ]
+    },
+    {
+      "path": "references/full/yulya.jpg",
+      "asset_id": "references/full/yulya.jpg",
+      "caption": "Юля — только лицо и возраст с листа; одежда по сцене",
+      "role": "identity",
+      "sha256": "c1f4cbda2c7733131f5309e1397938c951e8b957274bf3da83fc66efd277694a",
+      "bytes": 161368,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "user_supplied_identity",
+      "technical_success_is_editorial_approval": false,
+      "reused_from_existing_pack": true,
+      "used_in": [
+        "90I"
+      ]
+    },
+    {
+      "path": "references/full/vitalik.jpg",
+      "asset_id": "references/full/vitalik.jpg",
+      "caption": "Виталик — только лицо и возраст с листа; одежда по сцене",
+      "role": "identity",
+      "sha256": "69a25930e321ebf8a37a8d2e48ad4eba95854b2bc06d9a34859899df10f5c00d",
+      "bytes": 277558,
+      "media_type": "image",
+      "status": "available",
+      "owner_approval": "user_supplied_identity",
+      "technical_success_is_editorial_approval": false,
+      "reused_from_existing_pack": true,
+      "used_in": [
+        "90N"
+      ]
+    }
+  ],
+  "pending_references": [
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+      "kind": "character_sheet",
+      "character": "vader",
+      "caption": "Дарт Вейдер",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-vader.image-prompt.txt",
+      "used_in": [
+        "90A",
+        "90E",
+        "90R"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-trooper.png",
+      "kind": "character_sheet",
+      "character": "trooper",
+      "caption": "штурмовик (один дизайн на весь отряд)",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-trooper.image-prompt.txt",
+      "used_in": [
+        "90A"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
+      "kind": "character_sheet",
+      "character": "jawa",
+      "caption": "джава",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-jawa.image-prompt.txt",
+      "used_in": [
+        "90B",
+        "90C",
+        "90K"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-jabba.png",
+      "kind": "character_sheet",
+      "character": "jabba",
+      "caption": "Джабба Хатт",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-jabba.image-prompt.txt",
+      "used_in": [
+        "90B",
+        "90Q"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+      "kind": "character_sheet",
+      "character": "gamorrean",
+      "caption": "гаморреанский стражник",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-gamorrean.image-prompt.txt",
+      "used_in": [
+        "90B",
+        "90L"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-ewok.png",
+      "kind": "character_sheet",
+      "character": "ewok",
+      "caption": "эвок",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-ewok.image-prompt.txt",
+      "used_in": [
+        "90C"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-greedo.png",
+      "kind": "character_sheet",
+      "character": "greedo",
+      "caption": "Гридо",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-greedo.image-prompt.txt",
+      "used_in": [
+        "90C"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-lando.png",
+      "kind": "character_sheet",
+      "character": "lando",
+      "caption": "Лэндо Калриссиан",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-lando.image-prompt.txt",
+      "used_in": [
+        "90D"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-admiral.png",
+      "kind": "character_sheet",
+      "character": "admiral",
+      "caption": "имперский адмирал",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-admiral.image-prompt.txt",
+      "used_in": [
+        "90E"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-jarjar.png",
+      "kind": "character_sheet",
+      "character": "jarjar",
+      "caption": "Джа-Джа Бинкс",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-jarjar.image-prompt.txt",
+      "used_in": [
+        "90F"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-palpatine.png",
+      "kind": "character_sheet",
+      "character": "palpatine",
+      "caption": "Палпатин",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-palpatine.image-prompt.txt",
+      "used_in": [
+        "90F",
+        "90N"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-beru.png",
+      "kind": "character_sheet",
+      "character": "beru",
+      "caption": "тётя Беру",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-beru.image-prompt.txt",
+      "used_in": [
+        "90G",
+        "90M"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-luke.png",
+      "kind": "character_sheet",
+      "character": "luke",
+      "caption": "Люк Скайуокер (юный фермер)",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-luke.image-prompt.txt",
+      "used_in": [
+        "90G",
+        "90M"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-bantha.png",
+      "kind": "character_sheet",
+      "character": "bantha",
+      "caption": "банта",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-bantha.image-prompt.txt",
+      "used_in": [
+        "90G"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-han.png",
+      "kind": "character_sheet",
+      "character": "han",
+      "caption": "Хан Соло",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-han.image-prompt.txt",
+      "used_in": [
+        "90H"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-leia.png",
+      "kind": "character_sheet",
+      "character": "leia",
+      "caption": "принцесса Лея",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-leia.image-prompt.txt",
+      "used_in": [
+        "90H",
+        "90J"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-windu.png",
+      "kind": "character_sheet",
+      "character": "windu",
+      "caption": "Мейс Винду",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-windu.image-prompt.txt",
+      "used_in": [
+        "90I"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
+      "kind": "character_sheet",
+      "character": "shoretrooper",
+      "caption": "береговой штурмовик Скарифа",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-shoretrooper.image-prompt.txt",
+      "used_in": [
+        "90J"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-sarlacc.png",
+      "kind": "character_sheet",
+      "character": "sarlacc",
+      "caption": "сарлакк",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-sarlacc.image-prompt.txt",
+      "used_in": [
+        "90K"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-boba.png",
+      "kind": "character_sheet",
+      "character": "boba",
+      "caption": "Боба Фетт",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-boba.image-prompt.txt",
+      "used_in": [
+        "90K"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-rancor.png",
+      "kind": "character_sheet",
+      "character": "rancor",
+      "caption": "ранкор",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-rancor.image-prompt.txt",
+      "used_in": [
+        "90L"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-malakili.png",
+      "kind": "character_sheet",
+      "character": "malakili",
+      "caption": "смотритель ранкора Малакили",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-malakili.image-prompt.txt",
+      "used_in": [
+        "90L"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-obiwan.png",
+      "kind": "character_sheet",
+      "character": "obiwan",
+      "caption": "Оби-Ван Кеноби (старый Бен)",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-obiwan.image-prompt.txt",
+      "used_in": [
+        "90M"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-chewbacca.png",
+      "kind": "character_sheet",
+      "character": "chewbacca",
+      "caption": "Чубакка",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-chewbacca.image-prompt.txt",
+      "used_in": [
+        "90O"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-c3po.png",
+      "kind": "character_sheet",
+      "character": "c3po",
+      "caption": "C-3PO",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-c3po.image-prompt.txt",
+      "used_in": [
+        "90O"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-anakin.png",
+      "kind": "character_sheet",
+      "character": "anakin",
+      "caption": "юный Энакин Скайуокер",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-anakin.image-prompt.txt",
+      "used_in": [
+        "90P"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-watto.png",
+      "kind": "character_sheet",
+      "character": "watto",
+      "caption": "Уотто",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-watto.image-prompt.txt",
+      "used_in": [
+        "90P"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-bib.png",
+      "kind": "character_sheet",
+      "character": "bib",
+      "caption": "Биб Фортуна",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-bib.image-prompt.txt",
+      "used_in": [
+        "90Q"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/characters/S90-char-leia-child.png",
+      "kind": "character_sheet",
+      "character": "leia_child",
+      "caption": "маленькая Лея (девочка ~6 лет)",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/characters/S90-char-leia-child.image-prompt.txt",
+      "used_in": [
+        "90R"
+      ]
+    },
+    {
+      "path": "references/scenes/scene-90/S90A-tide-vader.png",
+      "kind": "scene_staging",
+      "clip": "90A",
+      "slot": "@Image4",
+      "caption": "90A — Tide: «Вы всё ещё кипятите?» — Вейдер идёт к вам",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90A-tide-vader.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90B-fairy-jabba.png",
+      "kind": "scene_staging",
+      "clip": "90B",
+      "slot": "@Image4",
+      "caption": "90B — Fairy: Вилларибо и Виллабаджо — джавы гуляют, у Джаббы всё ещё моют",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90B-fairy-jabba.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90C-fruit-garden-greedo.png",
+      "kind": "scene_staging",
+      "clip": "90C",
+      "slot": "@Image4",
+      "caption": "90C — «Фруктовый сад»: «А я томат!» — Гридо в костюме помидора",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90C-fruit-garden-greedo.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90D-mmm-lando.png",
+      "kind": "scene_staging",
+      "clip": "90D",
+      "slot": "@Image3",
+      "caption": "90D — МММ: «Я не халявщик, я партнёр!» — Лэндо и акции Облачного города",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90D-mmm-lando.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90E-rondo-vader.png",
+      "kind": "scene_staging",
+      "clip": "90E",
+      "slot": "@Image3",
+      "caption": "90E — Rondo: «Свежее дыхание облегчает понимание» — пластинка в маску Вейдера",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90E-rondo-vader.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90F-stimorol-jarjar.png",
+      "kind": "scene_staging",
+      "clip": "90F",
+      "slot": "@Image3",
+      "caption": "90F — Stimorol: «Иногда лучше жевать, чем говорить» — Джа-Джа в сенате",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90F-stimorol-jarjar.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90G-domik-beru.png",
+      "kind": "scene_staging",
+      "clip": "90G",
+      "slot": "@Image4",
+      "caption": "90G — «Домик в деревне»: тётя Беру наливает Люку синее молоко",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90G-domik-beru.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90H-twix-han.png",
+      "kind": "scene_staging",
+      "clip": "90H",
+      "slot": "@Image3",
+      "caption": "90H — Twix: «Сделай паузу — скушай Twix» — Хан Соло после карбонита",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90H-twix-han.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90I-proper-windu.png",
+      "kind": "scene_staging",
+      "clip": "90I",
+      "slot": "@Image3",
+      "caption": "90I — Мистер Пропер: Мейс Винду — «в доме чисто в два раза быстрей»",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90I-proper-windu.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90J-bounty-leia.png",
+      "kind": "scene_staging",
+      "clip": "90J",
+      "slot": "@Image3",
+      "caption": "90J — Bounty: «Райское наслаждение» — Лея на пляже Скарифа",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90J-bounty-leia.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90K-mezim-sarlacc.png",
+      "kind": "scene_staging",
+      "clip": "90K",
+      "slot": "@Image4",
+      "caption": "90K — Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90K-mezim-sarlacc.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90L-whiskas-rancor.png",
+      "kind": "scene_staging",
+      "clip": "90L",
+      "slot": "@Image4",
+      "caption": "90L — Whiskas: «Ваша киска купила бы Вискас» — ранкор воротит нос",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90L-whiskas-rancor.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90M-ace-obiwan.png",
+      "kind": "scene_staging",
+      "clip": "90M",
+      "slot": "@Image4",
+      "caption": "90M — Ace: «Тётя Ася приехала!» — Оби-Ван в платке на Татуине",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90M-ace-obiwan.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90N-tefal-palpatine.png",
+      "kind": "scene_staging",
+      "clip": "90N",
+      "slot": "@Image3",
+      "caption": "90N — Tefal: «Ты всегда думаешь о нас» — Палпатин жарит блины молниями",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90N-tefal-palpatine.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90O-snickers-chewbacca.png",
+      "kind": "scene_staging",
+      "clip": "90O",
+      "slot": "@Image3",
+      "caption": "90O — Snickers: «Не тормози — сникерсни!» — голодный Чубакка",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90O-snickers-chewbacca.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90P-sprite-anakin.png",
+      "kind": "scene_staging",
+      "clip": "90P",
+      "slot": "@Image3",
+      "caption": "90P — Sprite: «Имидж — ничто, жажда — всё» — Энакин и песок",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90P-sprite-anakin.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90Q-moya-semya-jabba.png",
+      "kind": "scene_staging",
+      "clip": "90Q",
+      "slot": "@Image3",
+      "caption": "90Q — «Моя семья»: «А ты не лопнешь, деточка?» — Биб Фортуна и Джабба",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90Q-moya-semya-jabba.image-prompt.txt"
+    },
+    {
+      "path": "references/scenes/scene-90/S90R-moya-semya-vader-leia.png",
+      "kind": "scene_staging",
+      "clip": "90R",
+      "slot": "@Image3",
+      "caption": "90R — «Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея",
+      "status": "needs_generation",
+      "prompt_file": "references/scenes/scene-90/S90R-moya-semya-vader-leia.image-prompt.txt"
+    }
+  ],
+  "approved": [],
+  "rejected": [],
+  "note": "Все картинки рисует Dot по промптам *.image-prompt.txt; до их появления сцена не готова к генерации. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с.",
+  "updated_at": "2026-12-04T20:55:00Z"
+}
