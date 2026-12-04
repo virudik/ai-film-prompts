@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "state": "free",
-  "holder": "grok:relay-404-fix-1333",
-  "task": "Grok #1333: fix stale Relay address in relay_wake (no Create)",
-  "acquired_at": "2026-12-04T13:16:52Z",
+  "holder": "grok:e5a21c04-1355-4b8d-9e10-w10archive",
+  "task": "Grok 1355: short editor lease for 1-W10 archive + final ACK (no Create)",
+  "acquired_at": "2026-12-04T20:52:31Z",
   "expires_at": null,
-  "released_at": "2026-12-04T13:18:23Z",
+  "released_at": "2026-12-04T20:52:46Z",
   "rules": "ops/CANON-LOCK.md"
 }
