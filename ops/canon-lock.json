@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:8ccc2a38-c37b-4db9-a3bb-be4eb7983c51",
-  "task": "scene-90 t1087u/t1088u: readable brands, Han/Boba/Greedo, Serega replaces Palpatine",
-  "acquired_at": "2026-12-04T22:49:23Z",
-  "expires_at": null,
-  "released_at": "2026-12-04T22:49:51Z",
+  "state": "held",
+  "holder": "grok:da6bc944-5553-4dbf-b1c6-6e192c6a5c44",
+  "task": "scene-90 t1089u: 90H Leia white",
+  "acquired_at": "2026-12-04T22:52:09Z",
+  "expires_at": "2026-12-04T23:12:09Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
