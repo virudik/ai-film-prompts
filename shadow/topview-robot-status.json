@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-04T20:30:52Z",
+  "checked_at": "2026-12-04T20:40:36Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -53,50 +53,32 @@
   },
   "slots": {
     "capacity": 6,
-    "occupied": 1,
-    "free": 5,
+    "occupied": 0,
+    "free": 6,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": false,
     "active_not_unlimited": 0
   },
-  "active_tasks": [
+  "active_tasks": [],
+  "unknown_new": [],
+  "finished_known": [
     {
       "task_id": "d5b05cb8477c41b08471b9472550e0a6",
-      "board_id": "e4156a8c422a4904b88b7bce6018b796",
-      "status": "running",
-      "unlimited": true,
-      "created_at": "2026-12-02 20:29:44",
-      "model": "Wan 3.0",
       "scene_id": null,
-      "mapping": "launch_queue",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 5400
+      "final_status": "success",
+      "completed_at": "2026-12-04 20:36:36",
+      "error_code": null
     }
   ],
-  "unknown_new": [],
-  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-04T20:10:34Z",
-    "monitor_age_minutes": 20,
+    "monitor_checked_at": "2026-12-04T20:30:52Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
-    "robot_occupied": 1,
-    "consistent": false,
+    "robot_occupied": 0,
+    "consistent": true,
     "monitor_may_lag": false,
-    "differences": [
-      {
-        "type": "only_in_robot",
-        "task_id": "d5b05cb8477c41b08471b9472550e0a6",
-        "scene_id": null,
-        "mapping": "launch_queue"
-      },
-      {
-        "type": "occupied_differs",
-        "monitor": 0,
-        "robot": 1
-      }
-    ]
+    "differences": []
   }
 }
