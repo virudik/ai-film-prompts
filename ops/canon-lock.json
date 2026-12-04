@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:e06662d5-699f-4048-9974-55f4aac9a504",
   "task": "scene 90 previews",
   "acquired_at": "2026-12-04T22:12:08Z",
-  "expires_at": "2026-12-04T22:27:08Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-04T22:12:55Z",
   "rules": "ops/CANON-LOCK.md"
 }
