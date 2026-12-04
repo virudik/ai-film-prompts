@@ -69,337 +69,538 @@
       "used_in": [
         "90N"
       ]
-    }
-  ],
-  "pending_references": [
+    },
     {
       "path": "references/scenes/scene-90/characters/S90-char-vader.png",
       "kind": "character_sheet",
       "character": "vader",
       "caption": "Дарт Вейдер",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-vader.image-prompt.txt",
       "used_in": [
         "90A",
         "90E",
         "90R"
-      ]
+      ],
+      "sha256": "a0ede1bbe05a8257f42345a7f2ebb1a96fd22af612a9ba504a5de389d6b017b0",
+      "bytes": 255746,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-trooper.png",
       "kind": "character_sheet",
       "character": "trooper",
       "caption": "штурмовик (один дизайн на весь отряд)",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-trooper.image-prompt.txt",
       "used_in": [
         "90A"
-      ]
+      ],
+      "sha256": "f75acb6ae13d476baf782c6cb0be4eb9ea8d49ec977453d322dd4e4afc028f93",
+      "bytes": 210349,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
       "kind": "character_sheet",
       "character": "jawa",
       "caption": "джава",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-jawa.image-prompt.txt",
       "used_in": [
         "90B",
         "90C",
         "90K"
-      ]
+      ],
+      "sha256": "2b74bb4c46ad0e940e5e3696471f10cd46d278443927accada1171fc3d0b47fc",
+      "bytes": 352365,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-jabba.png",
       "kind": "character_sheet",
       "character": "jabba",
       "caption": "Джабба Хатт",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-jabba.image-prompt.txt",
       "used_in": [
         "90B",
         "90Q"
-      ]
+      ],
+      "sha256": "73c6d6aa6549efcccd1de85a5a7347b82081fa0154829230ac04e5f37e0e309f",
+      "bytes": 331159,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-gamorrean.png",
       "kind": "character_sheet",
       "character": "gamorrean",
       "caption": "гаморреанский стражник",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-gamorrean.image-prompt.txt",
       "used_in": [
         "90B",
         "90L"
-      ]
+      ],
+      "sha256": "40fc191c863a549fe9efda04cb6cc67cd13a5ad2d407c6cd0fc912ff4b5192ab",
+      "bytes": 367848,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-ewok.png",
       "kind": "character_sheet",
       "character": "ewok",
       "caption": "эвок",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-ewok.image-prompt.txt",
       "used_in": [
         "90C"
-      ]
+      ],
+      "sha256": "5f3b8811671bb9fd661a378c721a22b89dbcbe1533366818d2da88dd1d90867c",
+      "bytes": 386012,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-greedo.png",
       "kind": "character_sheet",
       "character": "greedo",
       "caption": "Гридо",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-greedo.image-prompt.txt",
       "used_in": [
         "90C"
-      ]
+      ],
+      "sha256": "0e4e58479759dba86012b8b542fb0380ff6be0512992e5220bbd932cb26ed5d5",
+      "bytes": 318014,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-lando.png",
       "kind": "character_sheet",
       "character": "lando",
       "caption": "Лэндо Калриссиан",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-lando.image-prompt.txt",
       "used_in": [
         "90D"
-      ]
+      ],
+      "sha256": "b448e9adee223cdf00bf10328a01557d7f0f8225907404ca761fc69e75d1a5d4",
+      "bytes": 271874,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-admiral.png",
       "kind": "character_sheet",
       "character": "admiral",
       "caption": "имперский адмирал",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-admiral.image-prompt.txt",
       "used_in": [
         "90E"
-      ]
+      ],
+      "sha256": "0bfcb5f3e886f59f7f753cf2b237b907c3e6af41729e5761272ec510b0da5aa6",
+      "bytes": 220636,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-jarjar.png",
       "kind": "character_sheet",
       "character": "jarjar",
       "caption": "Джа-Джа Бинкс",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-jarjar.image-prompt.txt",
       "used_in": [
         "90F"
-      ]
+      ],
+      "sha256": "dcdb14c28be0994f84a258db61347edffcc3bd4a671cecee7bcc077570e0ae47",
+      "bytes": 302418,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-palpatine.png",
       "kind": "character_sheet",
       "character": "palpatine",
       "caption": "Палпатин",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-palpatine.image-prompt.txt",
       "used_in": [
         "90F",
         "90N"
-      ]
+      ],
+      "sha256": "2fd14e24497d59d618b936ac2c4ab9fff85e1f0e788ddaeaabf70fc00afa9398",
+      "bytes": 252093,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-beru.png",
       "kind": "character_sheet",
       "character": "beru",
       "caption": "тётя Беру",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-beru.image-prompt.txt",
       "used_in": [
         "90G",
         "90M"
-      ]
+      ],
+      "sha256": "8fa6992387de6750e52ec520445ce62020485b60bcabf19e7597f609f0823a99",
+      "bytes": 282514,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-luke.png",
       "kind": "character_sheet",
       "character": "luke",
       "caption": "Люк Скайуокер (юный фермер)",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-luke.image-prompt.txt",
       "used_in": [
         "90G",
         "90M"
-      ]
+      ],
+      "sha256": "c7ae400985f78f637e4d693c265afaa1238eec15a371e686daca64811eb415a5",
+      "bytes": 234209,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-bantha.png",
       "kind": "character_sheet",
       "character": "bantha",
       "caption": "банта",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-bantha.image-prompt.txt",
       "used_in": [
         "90G"
-      ]
+      ],
+      "sha256": "38631c980dbe9a0160209756f0fb4fff70e92958e7e6312643b7ca5958f52b56",
+      "bytes": 344229,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-han.png",
       "kind": "character_sheet",
       "character": "han",
       "caption": "Хан Соло",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-han.image-prompt.txt",
       "used_in": [
         "90H"
-      ]
+      ],
+      "sha256": "debce3474b83cbf0da2c95e84322ffa83f98e1308d73a0eaa2f783e9f686c81b",
+      "bytes": 256814,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-leia.png",
       "kind": "character_sheet",
       "character": "leia",
       "caption": "принцесса Лея",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-leia.image-prompt.txt",
       "used_in": [
         "90H",
         "90J"
-      ]
+      ],
+      "sha256": "f482170f6127421a8ebeee87ef711dcc655372c6b380186e05e8298f779f143c",
+      "bytes": 210331,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-windu.png",
       "kind": "character_sheet",
       "character": "windu",
       "caption": "Мейс Винду",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-windu.image-prompt.txt",
       "used_in": [
         "90I"
-      ]
+      ],
+      "sha256": "a817278b9f2ed25523d707dd6188025b8f3d4e0fc0383a3d6acb2170f4b0f4ad",
+      "bytes": 268383,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
       "kind": "character_sheet",
       "character": "shoretrooper",
       "caption": "береговой штурмовик Скарифа",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-shoretrooper.image-prompt.txt",
       "used_in": [
         "90J"
-      ]
+      ],
+      "sha256": "e6538aa53c3abd267d1166ba38a6921e420f4e38bda6e9028c2ae7c5780a6b24",
+      "bytes": 272540,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-sarlacc.png",
       "kind": "character_sheet",
       "character": "sarlacc",
       "caption": "сарлакк",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-sarlacc.image-prompt.txt",
       "used_in": [
         "90K"
-      ]
+      ],
+      "sha256": "53c63fb82099d156d983b77ea0768cff4ccd7dc7e4f712ecb2e9f81dc6663d7b",
+      "bytes": 311790,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-boba.png",
       "kind": "character_sheet",
       "character": "boba",
       "caption": "Боба Фетт",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-boba.image-prompt.txt",
       "used_in": [
         "90K"
-      ]
+      ],
+      "sha256": "db3b9f8b6f9f182081a5723276d18f5dd7262d768eea87c4b8e4c43a36872f78",
+      "bytes": 331163,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-rancor.png",
       "kind": "character_sheet",
       "character": "rancor",
       "caption": "ранкор",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-rancor.image-prompt.txt",
       "used_in": [
         "90L"
-      ]
+      ],
+      "sha256": "923888ed67a477cd4e2741a60e5c2ecd13940ecd8187f7060af28e2c5a2e6ff0",
+      "bytes": 415709,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-malakili.png",
       "kind": "character_sheet",
       "character": "malakili",
       "caption": "смотритель ранкора Малакили",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-malakili.image-prompt.txt",
       "used_in": [
         "90L"
-      ]
+      ],
+      "sha256": "8b8e92e6ac39d9c5112f6961dcaedb43d6cbb63c8156b7f1fc9f13eebbd0274e",
+      "bytes": 289188,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-obiwan.png",
       "kind": "character_sheet",
       "character": "obiwan",
       "caption": "Оби-Ван Кеноби (старый Бен)",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-obiwan.image-prompt.txt",
       "used_in": [
         "90M"
-      ]
+      ],
+      "sha256": "0825f98089dc0a973ff3b409bc479b765e5fc94999bd819eaf622098fe93eb73",
+      "bytes": 319494,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-chewbacca.png",
       "kind": "character_sheet",
       "character": "chewbacca",
       "caption": "Чубакка",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-chewbacca.image-prompt.txt",
       "used_in": [
         "90O"
-      ]
+      ],
+      "sha256": "89383f8358d23009cd1693e468f6252242439d0e512a605bfbff0c7cd7c912c2",
+      "bytes": 391626,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-c3po.png",
       "kind": "character_sheet",
       "character": "c3po",
       "caption": "C-3PO",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-c3po.image-prompt.txt",
       "used_in": [
         "90O"
-      ]
+      ],
+      "sha256": "386ced3b1a513dd7607d8e7bcd1954220a997664024005a5565d40a2d319f105",
+      "bytes": 313258,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-anakin.png",
       "kind": "character_sheet",
       "character": "anakin",
       "caption": "юный Энакин Скайуокер",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-anakin.image-prompt.txt",
       "used_in": [
         "90P"
-      ]
+      ],
+      "sha256": "92b20a5413f53c1defa22a4e8f1da56fb5201a2df11574ae1f2e61f58bef5cc4",
+      "bytes": 261107,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-watto.png",
       "kind": "character_sheet",
       "character": "watto",
       "caption": "Уотто",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-watto.image-prompt.txt",
       "used_in": [
         "90P"
-      ]
+      ],
+      "sha256": "851e186255a36257e5cd979bfa45d6ee59e140089a79b74c77307a20369aab4c",
+      "bytes": 279251,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-bib.png",
       "kind": "character_sheet",
       "character": "bib",
       "caption": "Биб Фортуна",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-bib.image-prompt.txt",
       "used_in": [
         "90Q"
-      ]
+      ],
+      "sha256": "edefa412cef27ee6f7c34e9a68a3c92899da57493028c2b165fd7f7dce3a1f3d",
+      "bytes": 301649,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-leia-child.png",
       "kind": "character_sheet",
       "character": "leia_child",
       "caption": "маленькая Лея (девочка ~6 лет)",
-      "status": "needs_generation",
+      "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-leia-child.image-prompt.txt",
       "used_in": [
         "90R"
-      ]
+      ],
+      "sha256": "cd61585d9b17ef23cfdbe111d4ed36f327c6821b5a9f08a016d8fbb78ccc7b1c",
+      "bytes": 198418,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90A-tide-vader.png",
@@ -407,8 +608,15 @@
       "clip": "90A",
       "slot": "@Image4",
       "caption": "90A — Tide: «Вы всё ещё кипятите?» — Вейдер идёт к вам",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90A-tide-vader.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90A-tide-vader.image-prompt.txt",
+      "sha256": "a79f823636d3da2e1f7dc9a4cb0391277c9681d8e090bcb0bf6b924d4a5dcdd2",
+      "bytes": 326676,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90B-fairy-jabba.png",
@@ -416,8 +624,15 @@
       "clip": "90B",
       "slot": "@Image4",
       "caption": "90B — Fairy: Вилларибо и Виллабаджо — джавы гуляют, у Джаббы всё ещё моют",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90B-fairy-jabba.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90B-fairy-jabba.image-prompt.txt",
+      "sha256": "b10a8c5e7e62f806c1087c097f321e2f49246a04c71ad43db290e0288e457604",
+      "bytes": 408488,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90C-fruit-garden-greedo.png",
@@ -425,8 +640,15 @@
       "clip": "90C",
       "slot": "@Image4",
       "caption": "90C — «Фруктовый сад»: «А я томат!» — Гридо в костюме помидора",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90C-fruit-garden-greedo.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90C-fruit-garden-greedo.image-prompt.txt",
+      "sha256": "ad0edfb4191d30917483b12cb47a1a28e66e58dcef223119c0bdbb7e38132cb7",
+      "bytes": 342430,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90D-mmm-lando.png",
@@ -434,8 +656,15 @@
       "clip": "90D",
       "slot": "@Image3",
       "caption": "90D — МММ: «Я не халявщик, я партнёр!» — Лэндо и акции Облачного города",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90D-mmm-lando.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90D-mmm-lando.image-prompt.txt",
+      "sha256": "d405d8b14d28141c4d67e3ed32c89ba652c7c436e3695c7d7248c7ea61187532",
+      "bytes": 302405,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90E-rondo-vader.png",
@@ -443,8 +672,15 @@
       "clip": "90E",
       "slot": "@Image3",
       "caption": "90E — Rondo: «Свежее дыхание облегчает понимание» — пластинка в маску Вейдера",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90E-rondo-vader.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90E-rondo-vader.image-prompt.txt",
+      "sha256": "06b95cb1203440be706a3964682cb777c1aef1cc29244a1c4597f2843c6325c7",
+      "bytes": 286879,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90F-stimorol-jarjar.png",
@@ -452,8 +688,15 @@
       "clip": "90F",
       "slot": "@Image3",
       "caption": "90F — Stimorol: «Иногда лучше жевать, чем говорить» — Джа-Джа в сенате",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90F-stimorol-jarjar.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90F-stimorol-jarjar.image-prompt.txt",
+      "sha256": "61404944b4de5ed019d211ecb576a93732ab2c1c73e09ec8b492c6d572bc54dc",
+      "bytes": 405939,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90G-domik-beru.png",
@@ -461,8 +704,15 @@
       "clip": "90G",
       "slot": "@Image4",
       "caption": "90G — «Домик в деревне»: тётя Беру наливает Люку синее молоко",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90G-domik-beru.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90G-domik-beru.image-prompt.txt",
+      "sha256": "07a5150e7e9ba1eb53138c859e12f73835e77013b082884f82c4f7b1f8b3e7b3",
+      "bytes": 321061,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90H-twix-han.png",
@@ -470,8 +720,15 @@
       "clip": "90H",
       "slot": "@Image3",
       "caption": "90H — Twix: «Сделай паузу — скушай Twix» — Хан Соло после карбонита",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90H-twix-han.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90H-twix-han.image-prompt.txt",
+      "sha256": "8fafafa56390122aaafc08d9c1810f78ad273ace772518bcc7a92fa5963a160c",
+      "bytes": 281010,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90I-proper-windu.png",
@@ -479,8 +736,15 @@
       "clip": "90I",
       "slot": "@Image3",
       "caption": "90I — Мистер Пропер: Мейс Винду — «в доме чисто в два раза быстрей»",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90I-proper-windu.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90I-proper-windu.image-prompt.txt",
+      "sha256": "d63d91b896cf096c6c3a19a8f5274af3755da4511d928203fbd34648d7ef2559",
+      "bytes": 217334,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90J-bounty-leia.png",
@@ -488,8 +752,15 @@
       "clip": "90J",
       "slot": "@Image3",
       "caption": "90J — Bounty: «Райское наслаждение» — Лея на пляже Скарифа",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90J-bounty-leia.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90J-bounty-leia.image-prompt.txt",
+      "sha256": "e3e45aa6103da48050fa0def82b5e52d8711d8bf9f1ff87d3f96e13337ef5773",
+      "bytes": 295044,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90K-mezim-sarlacc.png",
@@ -497,8 +768,15 @@
       "clip": "90K",
       "slot": "@Image4",
       "caption": "90K — Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90K-mezim-sarlacc.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90K-mezim-sarlacc.image-prompt.txt",
+      "sha256": "3ab3f1fa776151353a23a53c73fca523b514fa9a0fa9350801c25c73acb2e264",
+      "bytes": 341553,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90L-whiskas-rancor.png",
@@ -506,8 +784,15 @@
       "clip": "90L",
       "slot": "@Image4",
       "caption": "90L — Whiskas: «Ваша киска купила бы Вискас» — ранкор воротит нос",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90L-whiskas-rancor.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90L-whiskas-rancor.image-prompt.txt",
+      "sha256": "f004c89c5ed4f94be45a112db1c47f1d98c8d79328fbbf5c122f29fbd3d3c826",
+      "bytes": 376023,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90M-ace-obiwan.png",
@@ -515,8 +800,15 @@
       "clip": "90M",
       "slot": "@Image4",
       "caption": "90M — Ace: «Тётя Ася приехала!» — Оби-Ван в платке на Татуине",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90M-ace-obiwan.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90M-ace-obiwan.image-prompt.txt",
+      "sha256": "ff6956c2ec7ef7de21da3e5578ee5bbdf311037818110fbd739ad4fbe87c7ea9",
+      "bytes": 323448,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90N-tefal-palpatine.png",
@@ -524,8 +816,15 @@
       "clip": "90N",
       "slot": "@Image3",
       "caption": "90N — Tefal: «Ты всегда думаешь о нас» — Палпатин жарит блины молниями",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90N-tefal-palpatine.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90N-tefal-palpatine.image-prompt.txt",
+      "sha256": "d785c072d8689d5b5df16de40a6d42afafef93e1754f5f04bb39f38b0ed5ae42",
+      "bytes": 314640,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90O-snickers-chewbacca.png",
@@ -533,8 +832,15 @@
       "clip": "90O",
       "slot": "@Image3",
       "caption": "90O — Snickers: «Не тормози — сникерсни!» — голодный Чубакка",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90O-snickers-chewbacca.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90O-snickers-chewbacca.image-prompt.txt",
+      "sha256": "efee6bed05986ce8519c0f2f154f3a35118104acfc69ac410c8293c39c010b26",
+      "bytes": 415035,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90P-sprite-anakin.png",
@@ -542,8 +848,15 @@
       "clip": "90P",
       "slot": "@Image3",
       "caption": "90P — Sprite: «Имидж — ничто, жажда — всё» — Энакин и песок",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90P-sprite-anakin.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90P-sprite-anakin.image-prompt.txt",
+      "sha256": "f88bb5291272bccf95c1689970a8237ea5a1330b4a184510feb4e8403a57ef86",
+      "bytes": 321431,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90Q-moya-semya-jabba.png",
@@ -551,8 +864,15 @@
       "clip": "90Q",
       "slot": "@Image3",
       "caption": "90Q — «Моя семья»: «А ты не лопнешь, деточка?» — Биб Фортуна и Джабба",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90Q-moya-semya-jabba.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90Q-moya-semya-jabba.image-prompt.txt",
+      "sha256": "73f75acc18ce3baae130752c18bc98724839bbc5ca2e8b9404793b6c9c5e734a",
+      "bytes": 374137,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     },
     {
       "path": "references/scenes/scene-90/S90R-moya-semya-vader-leia.png",
@@ -560,12 +880,20 @@
       "clip": "90R",
       "slot": "@Image3",
       "caption": "90R — «Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея",
-      "status": "needs_generation",
-      "prompt_file": "references/scenes/scene-90/S90R-moya-semya-vader-leia.image-prompt.txt"
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90R-moya-semya-vader-leia.image-prompt.txt",
+      "sha256": "d056f99bc3b818d53a2a5a7d7a86f3cf5f4db8584b234ad62bb7c0fb9079ca84",
+      "bytes": 266549,
+      "media_type": "image",
+      "encoding_note": "JPEG data under .png name (original generator output, <1 MB)",
+      "generated_by": "grok GenerateImage 2026-12-05",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
     }
   ],
+  "pending_references": [],
   "approved": [],
   "rejected": [],
-  "note": "Все картинки рисует Dot по промптам *.image-prompt.txt; до их появления сцена не готова к генерации. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с.",
-  "updated_at": "2026-12-04T20:55:00Z"
+  "note": "Картинки сгенерированы Grok (GenerateImage) 05.12.2026: 29 листов персонажей и 18 кадров постановки, проверены по промптам; это не одобрение владельца. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с.",
+  "updated_at": "2026-12-04T22:00:00Z"
 }

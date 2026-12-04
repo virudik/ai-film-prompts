@@ -10,7 +10,7 @@
 
 - **🛠️ 11** рабочих направлений в блоке **«Сцены в работе»**: W5–W15. Из них W14–W15 — «обдумать», а не отдельные сцены для автоматической генерации.
 - **⏳ 25** сцен сейчас в медленной генерации: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89** — **0 активных Topview-задач / 0 занятых слотов из 6**. Редакционная приёмка будущих результатов отдельно. Новые генерации автоматически не запускать.
-- **Последняя оформленная активная сцена:** 90 — Реклама 2000-х со звёздными войнами: 18 подсцен 90A–90R, у каждой 30 с Wan 3.0 (главная) и 2 × 15 с Seedance 2.0; листы персонажей и кадры ждут картинки. DRAFT, очередь не менялась, видео не запускать. Ранее: 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
+- **Последняя оформленная активная сцена:** 90 — Реклама 2000-х со звёздными войнами: 18 подсцен 90A–90R, у каждой 30 с Wan 3.0 (главная) и 2 × 15 с Seedance 2.0; листы персонажей и кадры готовы (Grok, 05.12), ждут просмотра. DRAFT, очередь не менялась, видео не запускать. Ранее: 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
 - **История предыдущего оформления:** 73 — Виталик на троне перед титрами; титры — на существующем блоке 28; 71 после титров и перед трейлерами. Новых запусков нет. Прежде: 72 — пролог: Виталик на том же троне из кальянов в кантине Татуина: «Всем привет… Всем приятного просмотра. История-то понятная, житейская»; 71 — его финальное слово и объявление трейлеров. Обе в двух версиях: с заигрывающими инопланетянками по бокам (главная) и без (владелец 30.10; Wan3.0, 30 с; ждут три картинки от открытого чата ChatGPT Work). Прежняя запись: 70 — Татуин: непрерывный пролёт с улицы к столику Серёги в кантине. Связка 52 ч.7 → 66 → 67 → 68 → 69 → 70 → 65 использует настоящие последние3с предыдущего звена; вся уличная цепь и65/70 выбраны Wan3.0,30с,52P1–P6 остаются Seedance2.0. В67–69 одна и та же дыня и сумка;69 убирает оставленную Стичем кучу в лазерный совок. Новые сцены остаются DRAFT, видеостыки ожидаются; приоритет до49→50→51→28, ready-skip сохраняется. Никаких видео этой правкой не запущено.
 - **Ревизия Control Center:** дата определяется автоматически по содержательному изменению canonical master; чистая техническая пересинхронизация без изменения содержимого дату ревизии не меняет.
 - **Последняя полная синхронизация:** **01.12.2026 · текущая по live Topview/Drive сверке**. Точное техническое время свежей telemetry берётся из `topview-status.json.checked_at`.
@@ -161,7 +161,7 @@
 | 87 | [Реклама: Саша, лучший фотограф](#scene-87) | Саша; три кадра одного ролика | Черновик рекламы лучшего фотографа. DRAFT; видео не запускать. |
 | 88 | [Саша. Даже слишком красиво](#scene-88) | Саша; четыре постановки одного ролика | Отдельная пафосно-комедийная реклама. Семья-династия, дождь, фото на пропуск. DRAFT; видео не запускать. |
 | 89 | [Диалоги на переделку](#scene-89) | исходные ролики на Диске; Image1…N ещё не в git | Десять подсцен 89A–89J, у каждой 30 с и 15 с на одни и те же картинки. NEEDS_RERENDER; видео не запускать.<br>**⏳ В МЕДЛЕННОЙ ГЕНЕРАЦИИ** |
-| 90 | [Реклама 2000-х со звёздными войнами](#scene-90) | персонажи «Звёздных войн»; Маша Р, Серёга, Юля, Виталик — «покупатели»; подсцены 90A–90R | 18 пародий на рекламу 1990-х — 2000-х: Tide, Fairy, «А я томат», МММ, Rondo, Stimorol, «Домик в деревне», Twix, Мистер Пропер, Bounty, Мезим, Whiskas, Ace, Tefal, Snickers, Sprite, «Моя семья» ×2. DRAFT; картинки ждут; видео не запускать. |
+| 90 | [Реклама 2000-х со звёздными войнами](#scene-90) | персонажи «Звёздных войн»; Маша Р, Серёга, Юля, Виталик — «покупатели»; подсцены 90A–90R | 18 пародий на рекламу 1990-х — 2000-х: Tide, Fairy, «А я томат», МММ, Rondo, Stimorol, «Домик в деревне», Twix, Мистер Пропер, Bounty, Мезим, Whiskas, Ace, Tefal, Snickers, Sprite, «Моя семья» ×2. DRAFT; картинки готовы, ждут просмотра; видео не запускать. |
 
 ### 🎬 Татуинская связка — единый порядок сцепления и запуска
 
@@ -17437,7 +17437,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-trooper.png`, `references/scenes/scene-90/S90A-tide-vader.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -17445,7 +17445,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image4 — `references/scenes/scene-90/S90A-tide-vader.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17505,7 +17505,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image4 — `references/scenes/scene-90/S90A-tide-vader.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17559,7 +17559,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90A-tide-vader.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90A.
+**Входы:** @Image1 — `references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image4 — `references/scenes/scene-90/S90A-tide-vader.png`. @Video1 — настоящие последние 3 с P1 подсцены 90A.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17642,7 +17642,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/characters/S90-char-jabba.png`, `references/scenes/scene-90/characters/S90-char-gamorrean.png`, `references/scenes/scene-90/S90B-fairy-jabba.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -17650,7 +17650,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17710,7 +17710,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17763,7 +17763,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90B.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image4 — `references/scenes/scene-90/S90B-fairy-jabba.png`. @Video1 — настоящие последние 3 с P1 подсцены 90B.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17846,7 +17846,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-ewok.png`, `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/characters/S90-char-greedo.png`, `references/scenes/scene-90/S90C-fruit-garden-greedo.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -17854,7 +17854,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png`; @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17914,7 +17914,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png`; @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -17968,7 +17968,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90C.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-ewok.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-greedo.png`; @Image4 — `references/scenes/scene-90/S90C-fruit-garden-greedo.png`. @Video1 — настоящие последние 3 с P1 подсцены 90C.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18051,7 +18051,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-lando.png`, `references/scenes/scene-90/S90D-mmm-lando.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -18059,7 +18059,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png`; @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18117,7 +18117,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png`; @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18168,7 +18168,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90D.
+**Входы:** @Image1 — `references/full/serega.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-lando.png`; @Image3 — `references/scenes/scene-90/S90D-mmm-lando.png`. @Video1 — настоящие последние 3 с P1 подсцены 90D.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18249,7 +18249,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-admiral.png`, `references/scenes/scene-90/S90E-rondo-vader.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -18257,7 +18257,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png`; @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18315,7 +18315,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png`; @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18367,7 +18367,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90E.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-admiral.png`; @Image3 — `references/scenes/scene-90/S90E-rondo-vader.png`. @Video1 — настоящие последние 3 с P1 подсцены 90E.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18448,7 +18448,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jarjar.png`, `references/scenes/scene-90/characters/S90-char-palpatine.png`, `references/scenes/scene-90/S90F-stimorol-jarjar.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -18456,7 +18456,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18514,7 +18514,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18565,7 +18565,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90F.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jarjar.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90F-stimorol-jarjar.png`. @Video1 — настоящие последние 3 с P1 подсцены 90F.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18646,7 +18646,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-beru.png`, `references/scenes/scene-90/characters/S90-char-luke.png`, `references/scenes/scene-90/characters/S90-char-bantha.png`, `references/scenes/scene-90/S90G-domik-beru.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -18654,7 +18654,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png`; @Image4 — `references/scenes/scene-90/S90G-domik-beru.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18714,7 +18714,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png`; @Image4 — `references/scenes/scene-90/S90G-domik-beru.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18767,7 +18767,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90G-domik-beru.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90G.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-bantha.png`; @Image4 — `references/scenes/scene-90/S90G-domik-beru.png`. @Video1 — настоящие последние 3 с P1 подсцены 90G.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18849,7 +18849,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-han.png`, `references/scenes/scene-90/characters/S90-char-leia.png`, `references/scenes/scene-90/S90H-twix-han.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -18857,7 +18857,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image3 — `references/scenes/scene-90/S90H-twix-han.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18915,7 +18915,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image3 — `references/scenes/scene-90/S90H-twix-han.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -18966,7 +18966,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90H-twix-han.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90H.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-han.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image3 — `references/scenes/scene-90/S90H-twix-han.png`. @Video1 — настоящие последние 3 с P1 подсцены 90H.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19047,7 +19047,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-windu.png`, `references/scenes/scene-90/S90I-proper-windu.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -19055,7 +19055,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png`; @Image3 — `references/scenes/scene-90/S90I-proper-windu.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19113,7 +19113,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png`; @Image3 — `references/scenes/scene-90/S90I-proper-windu.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19164,7 +19164,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90I-proper-windu.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90I.
+**Входы:** @Image1 — `references/full/yulya.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-windu.png`; @Image3 — `references/scenes/scene-90/S90I-proper-windu.png`. @Video1 — настоящие последние 3 с P1 подсцены 90I.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19245,7 +19245,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-leia.png`, `references/scenes/scene-90/characters/S90-char-shoretrooper.png`, `references/scenes/scene-90/S90J-bounty-leia.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -19253,7 +19253,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png`; @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19311,7 +19311,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png`; @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19362,7 +19362,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90J.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-leia.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-shoretrooper.png`; @Image3 — `references/scenes/scene-90/S90J-bounty-leia.png`. @Video1 — настоящие последние 3 с P1 подсцены 90J.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19442,7 +19442,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-sarlacc.png`, `references/scenes/scene-90/characters/S90-char-boba.png`, `references/scenes/scene-90/characters/S90-char-jawa.png`, `references/scenes/scene-90/S90K-mezim-sarlacc.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -19450,7 +19450,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19510,7 +19510,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19563,7 +19563,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90K.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-sarlacc.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-boba.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-jawa.png`; @Image4 — `references/scenes/scene-90/S90K-mezim-sarlacc.png`. @Video1 — настоящие последние 3 с P1 подсцены 90K.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19646,7 +19646,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-rancor.png`, `references/scenes/scene-90/characters/S90-char-gamorrean.png`, `references/scenes/scene-90/characters/S90-char-malakili.png`, `references/scenes/scene-90/S90L-whiskas-rancor.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -19654,7 +19654,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png`; @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19714,7 +19714,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png`; @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19767,7 +19767,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90L.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-rancor.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-gamorrean.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-malakili.png`; @Image4 — `references/scenes/scene-90/S90L-whiskas-rancor.png`. @Video1 — настоящие последние 3 с P1 подсцены 90L.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19850,7 +19850,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-obiwan.png`, `references/scenes/scene-90/characters/S90-char-beru.png`, `references/scenes/scene-90/characters/S90-char-luke.png`, `references/scenes/scene-90/S90M-ace-obiwan.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -19858,7 +19858,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19918,7 +19918,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -19971,7 +19971,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png` (ждёт картинки); @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90M.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-obiwan.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-beru.png`; @Image3 — `references/scenes/scene-90/characters/S90-char-luke.png`; @Image4 — `references/scenes/scene-90/S90M-ace-obiwan.png`. @Video1 — настоящие последние 3 с P1 подсцены 90M.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20054,7 +20054,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-palpatine.png`, `references/scenes/scene-90/S90N-tefal-palpatine.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -20062,7 +20062,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20120,7 +20120,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки).
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20171,7 +20171,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90N.
+**Входы:** @Image1 — `references/full/vitalik.jpg`; @Image2 — `references/scenes/scene-90/characters/S90-char-palpatine.png`; @Image3 — `references/scenes/scene-90/S90N-tefal-palpatine.png`. @Video1 — настоящие последние 3 с P1 подсцены 90N.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20252,7 +20252,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-chewbacca.png`, `references/scenes/scene-90/characters/S90-char-c3po.png`, `references/scenes/scene-90/S90O-snickers-chewbacca.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -20260,7 +20260,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png`; @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20318,7 +20318,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png`; @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20369,7 +20369,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90O.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-chewbacca.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-c3po.png`; @Image3 — `references/scenes/scene-90/S90O-snickers-chewbacca.png`. @Video1 — настоящие последние 3 с P1 подсцены 90O.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20450,7 +20450,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-anakin.png`, `references/scenes/scene-90/characters/S90-char-watto.png`, `references/scenes/scene-90/S90P-sprite-anakin.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -20458,7 +20458,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png`; @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20516,7 +20516,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png`; @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20567,7 +20567,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90P.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-anakin.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-watto.png`; @Image3 — `references/scenes/scene-90/S90P-sprite-anakin.png`. @Video1 — настоящие последние 3 с P1 подсцены 90P.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20648,7 +20648,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-jabba.png`, `references/scenes/scene-90/characters/S90-char-bib.png`, `references/scenes/scene-90/S90Q-moya-semya-jabba.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -20656,7 +20656,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png`; @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20714,7 +20714,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png`; @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20765,7 +20765,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90Q.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-jabba.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-bib.png`; @Image3 — `references/scenes/scene-90/S90Q-moya-semya-jabba.png`. @Video1 — настоящие последние 3 с P1 подсцены 90Q.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20846,7 +20846,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
 
-**Блокеры:** ждут картинки — `references/scenes/scene-90/characters/S90-char-vader.png`, `references/scenes/scene-90/characters/S90-char-leia-child.png`, `references/scenes/scene-90/S90R-moya-semya-vader-leia.png`. Промпты картинок лежат рядом (`*.image-prompt.txt`).
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
 
 <div class="engine-tabs" data-scene="90">
 
@@ -20854,7 +20854,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Wan 3.0 / Seedance 2.5 · 30 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png`; @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png`.
 
 ```text
 Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20912,7 +20912,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 1 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки).
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png`; @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png`.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
@@ -20963,7 +20963,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 #### Seedance 2.0 · часть 2 · 15 с
 
-**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png` (ждёт картинки); @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png` (ждёт картинки); @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png` (ждёт картинки). @Video1 — настоящие последние 3 с P1 подсцены 90R.
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-vader.png`; @Image2 — `references/scenes/scene-90/characters/S90-char-leia-child.png`; @Image3 — `references/scenes/scene-90/S90R-moya-semya-vader-leia.png`. @Video1 — настоящие последние 3 с P1 подсцены 90R.
 
 ```text
 Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
