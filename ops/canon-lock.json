@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:12fd0473-08ee-4bde-aa81-40926c17429a",
-  "task": "scene 90 images",
-  "acquired_at": "2026-12-04T21:51:33Z",
-  "expires_at": null,
-  "released_at": "2026-12-04T21:56:01Z",
+  "state": "held",
+  "holder": "grok:8733420d-e6df-4b97-8476-d6cb47a6122b",
+  "task": "A-43 note",
+  "acquired_at": "2026-12-04T22:02:44Z",
+  "expires_at": "2026-12-04T22:17:44Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
