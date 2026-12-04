@@ -50,6 +50,17 @@ class RelayWakeTests(unittest.TestCase):
         self.assertEqual(json.loads(req.data), {'address': 'chatgpt@cloud-1', 'text': 'TOPVIEW_SLOT_WAKE_V2 test',
                                                 'data': {'event_id': 'result:a'}})
 
+    def test_bare_agent_name_uses_the_to_field(self):
+        seen = []
+
+        def opener(req, timeout):
+            seen.append(req)
+            return Resp(b'{"ok":true,"data":{"message":{"id":"12345"}}}')
+        status, _ = relay_wake.send_dm(self.repo(dict(CFG, address='chatgpt')), 'TOPVIEW_SLOT_WAKE_V2 test',
+                                       token='at_live_x', opener=opener)
+        self.assertEqual(status, 'sent')
+        self.assertEqual(json.loads(seen[0].data), {'to': 'chatgpt', 'text': 'TOPVIEW_SLOT_WAKE_V2 test'})
+
     def test_no_config_disabled_or_no_token_is_a_clean_noop(self):
         def boom(*a, **k):
             raise AssertionError('must not call the network')

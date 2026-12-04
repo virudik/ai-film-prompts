@@ -41,7 +41,10 @@ def build_request(cfg, token, text, data=None, address=None, key_prefix="topview
         raise ValueError("unexpected Relay API origin")
     if not token.startswith("at_live_"):
         raise ValueError("robot requires its own agent token")
-    body = {"address": address or cfg["address"], "text": text}
+    dest = address or cfg["address"]
+    # Machine addresses (agent@node) go stale when the recipient's node is replaced: Relay answers 404
+    # address_not_found (Dot's chatgpt@cloud-239644772681871360 since 26.11.2026). A bare agent name has no node part.
+    body = {("address" if "@" in dest else "to"): dest, "text": text}
     if data:
         body["data"] = data
     # Stable across HTTP retries; a deliberate duplicate test can use a separate nonce.
