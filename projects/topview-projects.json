@@ -1,25 +1,23 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T20:30:52Z",
+  "checked_at": "2026-12-04T20:40:36Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
-  "active": [
+  "active": [],
+  "recent": [
     {
       "project": "stikhiy",
       "scene_id": 1,
       "task_id": "d5b05cb8477c41b08471b9472550e0a6",
       "model": "Wan 3.0",
-      "status": "running",
+      "final_status": "success",
+      "finished_at": "2026-12-04T20:36:36Z",
       "started_at": "2026-12-02T20:29:44Z",
-      "queue_count": null,
-      "wait_seconds": null,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
-      "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
-    }
-  ],
-  "recent": [
+      "recorded_at": "2026-12-04T20:40:41Z"
+    },
     {
       "project": "stikhiy",
       "scene_id": 1,
