@@ -148,16 +148,18 @@
       ],
       "heroes": [],
       "star_wars": [
-        "jarjar",
-        "palpatine"
+        "jarjar"
       ],
       "joke": "Джа-Джа жуёт с блаженным лицом и замолкает — весь сенат одновременно выдыхает, а ложи облегчённо уплывают на места.",
       "seedance_risk": "high",
       "primary": "Wan 3.0 · 30 s",
       "pending_images": [
         "references/scenes/scene-90/characters/S90-char-jarjar.png",
-        "references/scenes/scene-90/characters/S90-char-palpatine.png",
+        "references/full/serega.jpg",
         "references/scenes/scene-90/S90F-stimorol-jarjar.png"
+      ],
+      "seregius_cast": [
+        "serega"
       ]
     },
     {
@@ -203,7 +205,7 @@
       "seedance_risk": "high",
       "primary": "Wan 3.0 · 30 s",
       "pending_images": [
-        "references/scenes/scene-90/characters/S90-char-han.png",
+        "references/scenes/scene-10/S10-Image2-han-source.png",
         "references/scenes/scene-90/characters/S90-char-leia.png",
         "references/scenes/scene-90/S90H-twix-han.png"
       ]
@@ -333,7 +335,7 @@
     },
     {
       "code": "90N",
-      "title": "Tefal: «Ты всегда думаешь о нас» — Палпатин жарит блины молниями",
+      "title": "Tefal: «Ты всегда думаешь о нас» — Серёга жарит блины молниями",
       "brand": "посуда Tefal",
       "slogan": "«Tefal. Ты всегда думаешь о нас»",
       "verification": "проверено: слоган Tefal (Sostav ММФР-20 №88; Викицитатник); годы кампании в источниках расходятся (1990-е — начало 2010-х)",
@@ -344,15 +346,16 @@
       "heroes": [
         "vitalik"
       ],
-      "star_wars": [
-        "palpatine"
-      ],
-      "joke": "Виталик с салфеткой за воротом получает стопку блинов; Палпатин ласково-зловеще: «Ешь… ешь, мой юный ученик». Последний блин — с выжженным узором молнии, пищит пожарный датчик.",
+      "star_wars": [],
+      "joke": "Виталик с салфеткой за воротом получает стопку блинов; Серёга ласково-зловеще: «Ешь… ешь, мой юный ученик». Последний блин — с выжженным узором молнии, пищит пожарный датчик.",
       "seedance_risk": "high",
       "primary": "Wan 3.0 · 30 s",
       "pending_images": [
-        "references/scenes/scene-90/characters/S90-char-palpatine.png",
+        "references/full/serega.jpg",
         "references/scenes/scene-90/S90N-tefal-palpatine.png"
+      ],
+      "seregius_cast": [
+        "serega"
       ]
     },
     {
@@ -458,7 +461,8 @@
   "corrections": [
     "Тётя Ася — Ace, не Белизна",
     "Мезим: «для желудка незаменим»; «желудок не железный» не подтверждён",
-    "«А ты не лопнешь, деточка?» и «А ты налей и отойди» — один ролик «Моя семья»"
+    "«А ты не лопнешь, деточка?» и «А ты налей и отойди» — один ролик «Моя семья»",
+    "05.12.2026 t1087u/t1088u: на упаковках читаемые надписи брендов; Хан — лист сцены 10, Боба — кроп сцены 65, Гридо перерисован; Палпатин заменён Серёгой в 90F и 90N."
   ],
   "blockers": {
     "character_sheets": [
@@ -472,11 +476,11 @@
       "references/scenes/scene-90/characters/S90-char-lando.png",
       "references/scenes/scene-90/characters/S90-char-admiral.png",
       "references/scenes/scene-90/characters/S90-char-jarjar.png",
-      "references/scenes/scene-90/characters/S90-char-palpatine.png",
+      "references/full/serega.jpg",
       "references/scenes/scene-90/characters/S90-char-beru.png",
       "references/scenes/scene-90/characters/S90-char-luke.png",
       "references/scenes/scene-90/characters/S90-char-bantha.png",
-      "references/scenes/scene-90/characters/S90-char-han.png",
+      "references/scenes/scene-10/S10-Image2-han-source.png",
       "references/scenes/scene-90/characters/S90-char-leia.png",
       "references/scenes/scene-90/characters/S90-char-windu.png",
       "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
