@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T15:18:43Z",
+  "checked_at": "2026-12-04T01:23:41Z",
   "status": "warn",
-  "warnings": 1,
+  "warnings": 2,
   "info": 12,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -83,6 +83,12 @@
       "code": "ops-stale",
       "text": "ops/dance-model-comparison.md: проверялся 18.11.2026, больше 14 дней назад.",
       "file": "ops/dance-model-comparison.md"
+    },
+    {
+      "level": "warn",
+      "code": "resume-selected-stale",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 26.11.2026, старше 7 дней (7).",
+      "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
 }
