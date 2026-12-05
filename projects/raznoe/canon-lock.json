@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:0b077bc9-3c60-484f-860c-d84cf60cf0ef",
-  "task": "t1113u: сцена 14 Хакатон, пустая заготовка в Разном",
-  "acquired_at": "2026-12-05T21:29:11Z",
-  "expires_at": null,
-  "released_at": "2026-12-05T21:30:30Z",
+  "state": "held",
+  "holder": "grok:c6945fbd-aa5f-403b-a893-bdeb4549cd2b",
+  "task": "t1115u: формат и блоки хакатона в заготовке сцены 14",
+  "acquired_at": "2026-12-05T21:46:34Z",
+  "expires_at": "2026-12-05T22:31:34Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
