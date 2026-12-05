@@ -6029,9 +6029,9 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 216145,
-   "thumb_bytes": 36774,
-   "src_sha256": "eb5b7710eca968fcd929b8297c5b9f34cb5acaf05bd3fa50ac801a3d03c067c0"
+   "src_bytes": 216228,
+   "thumb_bytes": 41844,
+   "src_sha256": "8475432eb6f63d52b67442a6fb9b9c1658ea5d796d6b015b7cc1499aaa6debe6"
   },
   "references/scenes/scene-90/S90G-domik-beru.png": {
    "thumb": "references/thumbs/scenes/scene-90/S90G-domik-beru.png.webp",
@@ -6049,9 +6049,9 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 203670,
-   "thumb_bytes": 30752,
-   "src_sha256": "38fdbbd3b81f788a69612ded40ec43b2b853cb8eef522f13ee1b266e2a347424"
+   "src_bytes": 205910,
+   "thumb_bytes": 26586,
+   "src_sha256": "9826268e721a3e9290ad7c0017b4498c6974e719d7dee70bd4c146f2134865d0"
   },
   "references/scenes/scene-90/S90I-proper-windu.png": {
    "thumb": "references/thumbs/scenes/scene-90/S90I-proper-windu.png.webp",
@@ -6059,9 +6059,9 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 142712,
-   "thumb_bytes": 16344,
-   "src_sha256": "e0646730b320cd9d5d6a53eac4628edb4d8c2a63efade8d2bdc7a0b8e56da42e"
+   "src_bytes": 153771,
+   "thumb_bytes": 15386,
+   "src_sha256": "b20acc15eb36de7be12f3dcc39efc7c2832c43613999d76f3d306ec67ec83ac8"
   },
   "references/scenes/scene-90/S90J-bounty-leia.png": {
    "thumb": "references/thumbs/scenes/scene-90/S90J-bounty-leia.png.webp",
@@ -6416,12 +6416,12 @@
   "references/scenes/scene-90/characters/S90-char-windu.png": {
    "thumb": "references/thumbs/scenes/scene-90/characters/S90-char-windu.png.webp",
    "width": 640,
-   "height": 360,
+   "height": 236,
    "src_width": 1280,
-   "src_height": 720,
-   "src_bytes": 179075,
-   "thumb_bytes": 19834,
-   "src_sha256": "f971d30d96cf56fe46cfbeb0c48be5c9433309e26858d2ae1be338ecc0caf70d"
+   "src_height": 473,
+   "src_bytes": 105914,
+   "thumb_bytes": 15700,
+   "src_sha256": "59a3a068bc3a727fbe39725839404265ea927d60a59fc33b5739e54b3ea66043"
   },
   "references/scenes/ship-locations/Serega-ship-flagship-space.png": {
    "thumb": "references/thumbs/scenes/ship-locations/Serega-ship-flagship-space.png.webp",
