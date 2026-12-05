@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-04T06:14:10Z",
+  "checked_at": "2026-12-05T14:37:17Z",
   "window_hours": 24,
   "verdict": "launch_stalled",
   "launches": [],
@@ -13,102 +13,77 @@
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-03T22:50:44Z",
+      "at": "2026-12-05T12:50:37Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T21:50:44Z",
+      "at": "2026-12-05T09:50:54Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T20:51:01Z",
+      "at": "2026-12-05T07:00:36Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T20:00:48Z",
+      "at": "2026-12-05T04:00:56Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T19:01:07Z",
+      "at": "2026-12-05T01:10:39Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T18:00:54Z",
+      "at": "2026-12-04T22:10:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T17:00:54Z",
+      "at": "2026-12-04T20:40:42Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T16:10:53Z",
+      "at": "2026-12-04T20:30:59Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T15:10:51Z",
+      "at": "2026-12-04T20:10:38Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T15:00:41Z",
+      "at": "2026-12-04T19:11:18Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T14:10:41Z",
+      "at": "2026-12-04T18:21:03Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T13:20:49Z",
+      "at": "2026-12-04T17:30:38Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T12:30:44Z",
+      "at": "2026-12-04T16:40:33Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T11:30:41Z",
+      "at": "2026-12-04T15:50:33Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-03T10:40:38Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-03T09:50:40Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-03T09:00:36Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-03T08:10:38Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-03T07:20:40Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-03T06:30:38Z",
+      "at": "2026-12-04T15:00:33Z",
       "occupied": 0,
       "capacity": 6
     }
@@ -117,10 +92,10 @@
   "launcher_health": {
     "state": "reconciliation_required",
     "unresolved": true,
-    "episode": "2f42ef36",
-    "unresolved_since": "2026-12-04T01:00:43Z",
+    "episode": "da39a3ee",
+    "unresolved_since": "2026-12-04T20:40:41Z",
     "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 4,
+    "free_slots_global": 6,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -135,7 +110,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:2f42ef36:155",
+    "last_event_id": "slots:da39a3ee:174",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -146,9 +121,9 @@
     "last_confirmed_launch_task_ids": [
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
-    "escalation_attempted_episode": "2f42ef36",
-    "checked_at": "2026-12-04T05:52:48Z"
+    "escalation_attempted_episode": "da39a3ee",
+    "checked_at": "2026-12-05T13:00:36Z"
   },
-  "launcher_observation_stale": false,
+  "launcher_observation_stale": true,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
 }
