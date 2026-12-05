@@ -353,20 +353,20 @@
       "path": "references/scenes/scene-90/characters/S90-char-windu.png",
       "kind": "character_sheet",
       "character": "windu",
-      "caption": "Мейс Винду владельца — три кадра из фильма «Серёгиус» (сцена «Арест»)",
+      "caption": "Мейс Винду владельца — готовый референс-лист с Topview «My First Board», Images, закреплён первым",
       "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-windu.image-prompt.txt",
       "used_in": [
         "90I"
       ],
-      "sha256": "59a3a068bc3a727fbe39725839404265ea927d60a59fc33b5739e54b3ea66043",
-      "bytes": 105914,
+      "sha256": "89650b123b3e885703075e00a23932d04b0ecad6fc606c485b7a883917351f5e",
+      "bytes": 137834,
       "media_type": "image",
-      "encoding_note": "JPEG-лист ≤250 KB под именем .png; оригинал на Яндекс Диске GitHub/Серёгиус/references/scenes/scene-90/characters/S90-char-windu.png",
-      "generated_by": "film stills of the owner's cut, composed into a sheet 2026-12-05",
+      "encoding_note": "JPEG preview ≤250 KB under .png name; full-quality original PNG on Yandex Disk GitHub/Серёгиус/references/scenes/scene-90/characters/S90-char-windu.png",
+      "generated_by": "owner sheet, not generated; Topview task 260907_0006_upload_7084 (file 260608_0001_image_edit_4028.png)",
       "owner_approval": "pending_review",
       "technical_success_is_editorial_approval": false,
-      "source": "Мейс Винду владельца — кадры из фильма «Серёгиус»: полный монтаж `Нейровидео/Серёгиус/.Целиком видео/без потока/Серёгиус.mp4` на Яндекс Диске, сцена «Арест» (в монтажном разборе 04:29–05:41), в этой версии файла около 05:28–05:58; три кадра склеены в лист"
+      "source": "готовый референс-лист владельца с доски Topview «My First Board», раздел Images, закреплён первым (t1093u); задача 260907_0006_upload_7084, исходное имя файла 260608_0001_image_edit_4028.png, 2752×1536"
     },
     {
       "path": "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
@@ -717,14 +717,14 @@
       "kind": "scene_staging",
       "clip": "90I",
       "slot": "@Image3",
-      "caption": "90I — Мистер Пропер: Мейс Винду — «в доме чисто в два раза быстрей»",
+      "caption": "90I — Мистер Пропер: Мейс Винду владельца — «в доме чисто в два раза быстрей»",
       "status": "available",
       "prompt_file": "references/scenes/scene-90/S90I-proper-windu.image-prompt.txt",
-      "sha256": "b20acc15eb36de7be12f3dcc39efc7c2832c43613999d76f3d306ec67ec83ac8",
-      "bytes": 153771,
+      "sha256": "bda80ff826ef3e4ab7c7a85520ec19541e1d4b47375e78e6a6531db80bf41ec0",
+      "bytes": 178923,
       "media_type": "image",
       "encoding_note": "JPEG preview ≤250 KB under .png name; full-quality original on Yandex Disk GitHub/Серёгиус/references/scenes/scene-90/S90I-proper-windu.png",
-      "generated_by": "grok GenerateImage 2026-12-05 (v3, Винду владельца)",
+      "generated_by": "grok GenerateImage 2026-12-05 (v4, owner Windu sheet from Topview)",
       "owner_approval": "pending_review",
       "technical_success_is_editorial_approval": false
     },
@@ -876,6 +876,6 @@
   "pending_references": [],
   "approved": [],
   "rejected": [],
-  "note": "Картинки сгенерированы Grok (GenerateImage) 05.12.2026 и проверены по промптам; не одобрение владельца. Раунд t1087u/t1088u: на упаковках читаемые надписи брендов; Хан — готовый лист сцены 10, Боба — кроп из сцены 65, Гридо перерисован по киношному виду, Палпатина нет — его роль играет Серёга (references/full/serega.jpg). Остальные листы — 27 штук в characters/. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с. Раунд t1090u: Мейс Винду владельца — кадры из фильма (источник в записи S90-char-windu), 90F и 90H перегенерированы с композицией прошлых версий, 90I с Винду владельца. Правка надписи 90F (05.12.2026): на пачке усилена ножка L, чтобы читалось STIMOROL, а не STIMOROI; остальной кадр без изменений.",
-  "updated_at": "2026-12-05T03:20:00Z"
+  "note": "Картинки сгенерированы Grok (GenerateImage) 05.12.2026 и проверены по промптам; не одобрение владельца. Раунд t1087u/t1088u: на упаковках читаемые надписи брендов; Хан — готовый лист сцены 10, Боба — кроп из сцены 65, Гридо перерисован по киношному виду, Палпатина нет — его роль играет Серёга (references/full/serega.jpg). Остальные листы — 27 штук в characters/. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с. Раунд t1090u: Мейс Винду владельца — кадры из фильма (источник в записи S90-char-windu), 90F и 90H перегенерированы с композицией прошлых версий, 90I с Винду владельца. Правка надписи 90F (05.12.2026): на пачке усилена ножка L, чтобы читалось STIMOROL, а не STIMOROI; остальной кадр без изменений. Раунд t1091u–t1093u: S90-char-windu.png заменён готовым листом владельца с Topview «My First Board» / Images (закреплён первым, задача 260907_0006_upload_7084); 90I перегенерирован по этому листу.",
+  "updated_at": "2026-12-05T09:15:00Z"
 }
