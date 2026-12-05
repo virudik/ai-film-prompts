@@ -116,7 +116,8 @@
       "status": "available",
       "prompt_file": "references/scenes/scene-90/characters/S90-char-trooper.image-prompt.txt",
       "used_in": [
-        "90A"
+        "90A",
+        "90S"
       ],
       "sha256": "f75acb6ae13d476baf782c6cb0be4eb9ea8d49ec977453d322dd4e4afc028f93",
       "bytes": 210349,
@@ -753,11 +754,11 @@
       "caption": "90K — Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта",
       "status": "available",
       "prompt_file": "references/scenes/scene-90/S90K-mezim-sarlacc.image-prompt.txt",
-      "sha256": "59dcf4fb34f26cb061ceef411c55854e7111fc8b84a8261ae79ba51a1c0bb533",
-      "bytes": 243608,
+      "sha256": "f1150183943b1d3048499b126d34992c400d14d13e70646f2692c022b7034c45",
+      "bytes": 223968,
       "media_type": "image",
       "encoding_note": "JPEG preview ≤250 KB under .png name; full-quality original on Yandex Disk GitHub/Серёгиус/references/scenes/scene-90/S90K-mezim-sarlacc.png",
-      "generated_by": "grok GenerateImage 2026-12-05",
+      "generated_by": "grok GenerateImage 2026-12-05, t1097u point-fix: chosen 90K-3 (S90K-v2 / Boba sheet); extra helmet mark removed; МЕЗИМ lettering left as generated — already legible",
       "owner_approval": "pending_review",
       "technical_success_is_editorial_approval": false
     },
@@ -865,11 +866,27 @@
       "caption": "90R — «Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея",
       "status": "available",
       "prompt_file": "references/scenes/scene-90/S90R-moya-semya-vader-leia.image-prompt.txt",
-      "sha256": "f73e790e53d342558276bf1301345229da1615188a5b791a50833820ab5d6c06",
-      "bytes": 200193,
+      "sha256": "416025b62ea614fc5d98ece8d1bd8b75d5c0c7d44c6230f446e7765e6bde0d89",
+      "bytes": 159560,
       "media_type": "image",
       "encoding_note": "JPEG preview ≤250 KB under .png name; full-quality original on Yandex Disk GitHub/Серёгиус/references/scenes/scene-90/S90R-moya-semya-vader-leia.png",
-      "generated_by": "grok GenerateImage 2026-12-05",
+      "generated_by": "grok GenerateImage 2026-12-05, t1097u point-fix: chosen 90R-1; readable «Моя семья» typography added on the carton, composition unchanged",
+      "owner_approval": "pending_review",
+      "technical_success_is_editorial_approval": false
+    },
+    {
+      "path": "references/scenes/scene-90/S90S-dirol-troopers.png",
+      "kind": "scene_staging",
+      "clip": "90S",
+      "slot": "@Image2",
+      "caption": "90S — Dirol: «Привет, подушка! Привет, подружка!» — штурмовики-горничные",
+      "status": "available",
+      "prompt_file": "references/scenes/scene-90/S90S-dirol-troopers.image-prompt.txt",
+      "sha256": "b2f7a2b23168ec8b83280c01d0bb371ab82b45aa19bfc1d635f792473e4a1178",
+      "bytes": 167622,
+      "media_type": "image",
+      "encoding_note": "JPEG preview ≤250 KB under .png name; full-quality original on Yandex Disk GitHub/Серёгиус/references/scenes/scene-90/S90S-dirol-troopers.png",
+      "generated_by": "grok GenerateImage 2026-12-05 (t1098u)",
       "owner_approval": "pending_review",
       "technical_success_is_editorial_approval": false
     }
@@ -877,6 +894,6 @@
   "pending_references": [],
   "approved": [],
   "rejected": [],
-  "note": "Картинки сгенерированы Grok (GenerateImage) 05.12.2026 и проверены по промптам; не одобрение владельца. Раунд t1087u/t1088u: на упаковках читаемые надписи брендов; Хан — готовый лист сцены 10, Боба — кроп из сцены 65, Гридо перерисован по киношному виду, Палпатина нет — его роль играет Серёга (references/full/serega.jpg). Остальные листы — 27 штук в characters/. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с. Раунд t1090u: Мейс Винду владельца — кадры из фильма (источник в записи S90-char-windu), 90F и 90H перегенерированы с композицией прошлых версий, 90I с Винду владельца. Правка надписи 90F (05.12.2026): на пачке усилена ножка L, чтобы читалось STIMOROL, а не STIMOROI; остальной кадр без изменений. Раунд t1091u–t1093u: S90-char-windu.png заменён готовым листом владельца с Topview «My First Board» / Images (закреплён первым, задача 260907_0006_upload_7084); 90I перегенерирован по этому листу. Раунд t1094u: лицо Винду в 90I заменено по кропам с листа владельца (остальной кадр v4, включая Юлю, разрезной стол и читаемый Mr. Proper, без изменений). Раунд t1095u: S90-char-boba.png заменён чистым листом (спереди, сбоку, сзади) по Бобе владельца из сцены 65, без гаморреанца; кадр 90K оставлен прежний — он уже лучше совпадает со шлемом, чем перегенерация.",
-  "updated_at": "2026-12-05T11:59:44+03:00"
+  "note": "Картинки сгенерированы Grok (GenerateImage) 05.12.2026 и проверены по промптам; не одобрение владельца. Раунд t1087u/t1088u: на упаковках читаемые надписи брендов; Хан — готовый лист сцены 10, Боба — кроп из сцены 65, Гридо перерисован по киношному виду, Палпатина нет — его роль играет Серёга (references/full/serega.jpg). Остальные листы — 27 штук в characters/. Seedance может отказать на персонажей «Звёздных войн» — главная версия Wan 3.0, 30 с. Раунд t1090u: Мейс Винду владельца — кадры из фильма (источник в записи S90-char-windu), 90F и 90H перегенерированы с композицией прошлых версий, 90I с Винду владельца. Правка надписи 90F (05.12.2026): на пачке усилена ножка L, чтобы читалось STIMOROL, а не STIMOROI; остальной кадр без изменений. Раунд t1091u–t1093u: S90-char-windu.png заменён готовым листом владельца с Topview «My First Board» / Images (закреплён первым, задача 260907_0006_upload_7084); 90I перегенерирован по этому листу. Раунд t1094u: лицо Винду в 90I заменено по кропам с листа владельца (остальной кадр v4, включая Юлю, разрезной стол и читаемый Mr. Proper, без изменений). Раунд t1095u: S90-char-boba.png заменён чистым листом (спереди, сбоку, сзади) по Бобе владельца из сцены 65, без гаморреанца; кадр 90K оставлен прежний — он уже лучше совпадает со шлемом, чем перегенерация. Раунд t1097u: 90K заменён на выбранный 90K-3 (по листу Бобы); точечно убран лишний знак на шлеме, надпись «МЕЗИМ» оставлена — уже читалась. 90R заменён на выбранный 90R-1; на пакет точечно добавлена читаемая надпись «Моя семья», композиция сохранена. Раунд t1098u: добавлена подсцена 90S — пародия на кампанию Dirol «Подружки-подушки» (2005); в кадре два штурмовика.",
+  "updated_at": "2026-12-05T19:15:50+03:00"
 }

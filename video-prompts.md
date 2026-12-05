@@ -6,11 +6,11 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**47 сцен к генерации/доработке · 346 полных текстов промта**
+**47 сцен к генерации/доработке · 349 полных текстов промта**
 
 - **🛠️ 11** рабочих направлений в блоке **«Сцены в работе»**: W5–W15. Из них W14–W15 — «обдумать», а не отдельные сцены для автоматической генерации.
 - **⏳ 25** сцен сейчас в медленной генерации: **16, 28, 42, 48, 49, 51, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 89** — **0 активных Topview-задач / 0 занятых слотов из 6**. Редакционная приёмка будущих результатов отдельно. Новые генерации автоматически не запускать.
-- **Последняя оформленная активная сцена:** 90 — Реклама 2000-х со звёздными войнами: 18 подсцен 90A–90R, у каждой 30 с Wan 3.0 (главная) и 2 × 15 с Seedance 2.0; листы персонажей и кадры готовы (Grok, 05.12), ждут просмотра. DRAFT, очередь не менялась, видео не запускать. Ранее: 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
+- **Последняя оформленная активная сцена:** 90 — Реклама 2000-х со звёздными войнами: 19 подсцен 90A–90S, у каждой 30 с Wan 3.0 (главная) и 2 × 15 с Seedance 2.0; листы персонажей и кадры готовы (Grok, 05.12), ждут просмотра. DRAFT, очередь не менялась, видео не запускать. Ранее: 89 — Диалоги на переделку. Пятнадцать старых речевых роликов Seedance (совет, голограммы, кантина) и заглушка 89I. У каждой найденной подсцены текст на 30 с и на 15 с, одни и те же Image1…N, картинок в git ещё нет. NEEDS_RERENDER, очередь не менялась. Ранее: 88 — Саша. Даже слишком красиво. Отдельная версия ChatGPT по прямой команде владельца 10.11: 4 имеющихся PNG + исходный лист Саши, 30 с и 2 × 15 с. DRAFT, без запуска видео; 87 сохранена. Ранее: 87 — Реклама: Саша, лучший фотограф. Пародии 74–80 обновлены 10.11 по команде t506u: кадры и промпты. 81–87 добавлены как DRAFT, номера оставлены. У 74 восемь подсцен 74A–H; основной кадр 75 — рыбалка на месяце, рыбка возвращена. Видео не запускались; очередь и монтажный порядок не менялись; это не одобрение роликов. 10.11 t540u: подсцены 76, 84, 85, 86 и история 81–83 внесены в промпты. 10.11 t550u: портреты Гузеевой, Сябитовой (анфас + вполоборота, одно лицо), Гослинга, Ди Каприо, Питта и отдельные кадры подсцен 76/84/85/86 подключены; в 81A Алексей отвечает Гузеевой «Я сам решу».
 - **История предыдущего оформления:** 73 — Виталик на троне перед титрами; титры — на существующем блоке 28; 71 после титров и перед трейлерами. Новых запусков нет. Прежде: 72 — пролог: Виталик на том же троне из кальянов в кантине Татуина: «Всем привет… Всем приятного просмотра. История-то понятная, житейская»; 71 — его финальное слово и объявление трейлеров. Обе в двух версиях: с заигрывающими инопланетянками по бокам (главная) и без (владелец 30.10; Wan3.0, 30 с; ждут три картинки от открытого чата ChatGPT Work). Прежняя запись: 70 — Татуин: непрерывный пролёт с улицы к столику Серёги в кантине. Связка 52 ч.7 → 66 → 67 → 68 → 69 → 70 → 65 использует настоящие последние3с предыдущего звена; вся уличная цепь и65/70 выбраны Wan3.0,30с,52P1–P6 остаются Seedance2.0. В67–69 одна и та же дыня и сумка;69 убирает оставленную Стичем кучу в лазерный совок. Новые сцены остаются DRAFT, видеостыки ожидаются; приоритет до49→50→51→28, ready-skip сохраняется. Никаких видео этой правкой не запущено.
 - **Ревизия Control Center:** дата определяется автоматически по содержательному изменению canonical master; чистая техническая пересинхронизация без изменения содержимого дату ревизии не меняет.
 - **Последняя полная синхронизация:** **01.12.2026 · текущая по live Topview/Drive сверке**. Точное техническое время свежей telemetry берётся из `topview-status.json.checked_at`.
@@ -161,7 +161,7 @@
 | 87 | [Реклама: Саша, лучший фотограф](#scene-87) | Саша; три кадра одного ролика | Черновик рекламы лучшего фотографа. DRAFT; видео не запускать. |
 | 88 | [Саша. Даже слишком красиво](#scene-88) | Саша; четыре постановки одного ролика | Отдельная пафосно-комедийная реклама. Семья-династия, дождь, фото на пропуск. DRAFT; видео не запускать. |
 | 89 | [Диалоги на переделку](#scene-89) | исходные ролики на Диске; Image1…N ещё не в git | Десять подсцен 89A–89J, у каждой 30 с и 15 с на одни и те же картинки. NEEDS_RERENDER; видео не запускать.<br>**⏳ В МЕДЛЕННОЙ ГЕНЕРАЦИИ** |
-| 90 | [Реклама 2000-х со звёздными войнами](#scene-90) | персонажи «Звёздных войн»; Маша Р, Серёга, Юля, Виталик — «покупатели»; подсцены 90A–90R | 18 пародий на рекламу 1990-х — 2000-х: Tide, Fairy, «А я томат», МММ, Rondo, Stimorol, «Домик в деревне», Twix, Мистер Пропер, Bounty, Мезим, Whiskas, Ace, Tefal, Snickers, Sprite, «Моя семья» ×2. DRAFT; картинки готовы, ждут просмотра; видео не запускать. |
+| 90 | [Реклама 2000-х со звёздными войнами](#scene-90) | персонажи «Звёздных войн»; Маша Р, Серёга, Юля, Виталик — «покупатели»; подсцены 90A–90S | 19 пародий на рекламу 1990-х — 2000-х: Tide, Fairy, «А я томат», МММ, Rondo, Stimorol, «Домик в деревне», Twix, Мистер Пропер, Bounty, Мезим, Whiskas, Ace, Tefal, Snickers, Sprite, «Моя семья» ×2, Dirol «Подружки-подушки». DRAFT; картинки готовы, ждут просмотра; видео не запускать. |
 
 ### 🎬 Татуинская связка — единый порядок сцепления и запуска
 
@@ -17401,7 +17401,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Статус:** черновик (DRAFT), оформлено 04.12.2026 ~23:55 МСК по команде владельца (t1082u, t1083u и дополнение про «Моя семья»). Не READY и не запуск видео; в `ops/topview-launch-queue.json` не добавлялась. Все картинки нарисованы Grok (05.12.2026) и ждут просмотра владельцем; лица Хана, Бобы Фетта и Серёги — из готовых листов «Серёгиуса» (см. «Общее»). Это не запуск видео.
 
-**Идея:** блок пародий на узнаваемые русские телерекламы конца 1990-х — 2000-х, где роли играют персонажи «Звёздных войн». Каждая реклама — своя подсцена 90A–90R (18 штук) длиной 30 с: узнаваемый слоган, завязка → развитие → удар, предмет шутки в кадре, короткий пэкшот в стиле эпохи. Герои «Серёгиуса» — «покупатели» в четырёх роликах: Маша Р (90A), Серёга (90D), Юля (90I), Виталик (90N). Кроме того, Серёга играет роль Палпатина: сенатор-канцлер в 90F и повар с молниями в 90N (решение владельца t1088u; лист Палпатина не используется).
+**Идея:** блок пародий на узнаваемые русские телерекламы конца 1990-х — 2000-х, где роли играют персонажи «Звёздных войн». Каждая реклама — своя подсцена 90A–90S (19 штук) длиной 30 с: узнаваемый слоган, завязка → развитие → удар, предмет шутки в кадре, короткий пэкшот в стиле эпохи. Герои «Серёгиуса» — «покупатели» в четырёх роликах: Маша Р (90A), Серёга (90D), Юля (90I), Виталик (90N). Кроме того, Серёга играет роль Палпатина: сенатор-канцлер в 90F и повар с молниями в 90N (решение владельца t1088u; лист Палпатина не используется).
 
 **Общее:** вид — реклама 2000-х на Betacam (SD-мягкость, лёгкое VHS-зерно, яркий студийный свет, пэкшот на градиенте) плюс живые костюмы и аниматроника «Звёздных войн». Упаковки — настоящие, с читаемой надписью бренда (решение владельца t1087u: логотипы и бренды разрешены); бренд звучит и в слогане. Лица героев «Серёгиуса» — только с их листов, одежда — по подсцене. У каждого персонажа «Звёздных войн» — свой лист внешности (`references/scenes/scene-90/characters/`; Хан — готовый лист «Серёгиуса» `references/scenes/scene-10/S10-Image2-han-source.png`; Боба Фетт — чистый лист по кадру владельца из сцены 65 (спереди, сбоку и сзади, без гаморреанца), `S90-char-boba.png`; Мейс Винду — готовый референс-лист владельца с Topview «My First Board», раздел Images, закреплён первым (задача 260907_0006_upload_7084), `S90-char-windu.png`; Палпатина нет — его роль играет Серёга), групповой кадр постановки — только расстановка. 16:9, 720p, 24 fps, родной звук, русская речь.
 
@@ -17409,9 +17409,9 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Слоганы:** проверены веб-поиском 04.12.2026, источники — у каждой подсцены и в `reports/scene-90-sw-ads-2026-12-04.json`. Исправления: «Тётя Ася» — отбеливатель Ace (не «Белизна»); у Мезима настоящий слоган «Мезим — для желудка незаменим» («желудок не железный» не подтвердился и оставлен репликой джавы); «А ты не лопнешь, деточка?» и «А ты налей и отойди» — вопрос и ответ из одного ролика соков «Моя семья». МММ (1994), Ace (1996–2000), Fairy и Rondo — по сути 1990-е.
 
-**Блокеры (общие):** картинки готовы (Grok, 05.12.2026): 27 листов внешности персонажей в `references/scenes/scene-90/characters/` (Хан — лист из сцены 10, Серёга — `references/full/serega.jpg`) и 18 кадров постановки ждут просмотра владельцем; промпты картинок — `*.image-prompt.txt` рядом с путями. Длительности сверены: в каждом 30-секундном тексте 4–5 бит с таймкодами, реплики целиком внутри своей части. Зависимостей от других сцен нет.
+**Блокеры (общие):** картинки готовы (Grok, 05.12.2026): 27 листов внешности персонажей в `references/scenes/scene-90/characters/` (Хан — лист из сцены 10, Серёга — `references/full/serega.jpg`) и 19 кадров постановки ждут просмотра владельцем; промпты картинок — `*.image-prompt.txt` рядом с путями. Длительности сверены: в каждом 30-секундном тексте 4–5 бит с таймкодами, реплики целиком внутри своей части. Зависимостей от других сцен нет.
 
-<p><strong>Подсцены:</strong> <a href="#scene-90A">90A</a> · <a href="#scene-90B">90B</a> · <a href="#scene-90C">90C</a> · <a href="#scene-90D">90D</a> · <a href="#scene-90E">90E</a> · <a href="#scene-90F">90F</a> · <a href="#scene-90G">90G</a> · <a href="#scene-90H">90H</a> · <a href="#scene-90I">90I</a> · <a href="#scene-90J">90J</a> · <a href="#scene-90K">90K</a> · <a href="#scene-90L">90L</a> · <a href="#scene-90M">90M</a> · <a href="#scene-90N">90N</a> · <a href="#scene-90O">90O</a> · <a href="#scene-90P">90P</a> · <a href="#scene-90Q">90Q</a> · <a href="#scene-90R">90R</a>.</p>
+<p><strong>Подсцены:</strong> <a href="#scene-90A">90A</a> · <a href="#scene-90B">90B</a> · <a href="#scene-90C">90C</a> · <a href="#scene-90D">90D</a> · <a href="#scene-90E">90E</a> · <a href="#scene-90F">90F</a> · <a href="#scene-90G">90G</a> · <a href="#scene-90H">90H</a> · <a href="#scene-90I">90I</a> · <a href="#scene-90J">90J</a> · <a href="#scene-90K">90K</a> · <a href="#scene-90L">90L</a> · <a href="#scene-90M">90M</a> · <a href="#scene-90N">90N</a> · <a href="#scene-90O">90O</a> · <a href="#scene-90P">90P</a> · <a href="#scene-90Q">90Q</a> · <a href="#scene-90R">90R</a> · <a href="#scene-90S">90S</a>.</p>
 
 <a id="scene-90A"></a>
 
@@ -21008,6 +21008,197 @@ For this part, speak ONLY lines explicitly present in its STORY FLOW; do not pre
 
 NEGATIVE:
 no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+</div>
+
+---
+
+<a id="scene-90S"></a>
+
+### 90S · Dirol: «Привет, подушка! Привет, подружка!» — штурмовики-горничные
+
+**Реклама-оригинал:** жевательная резинка Dirol (Dirol Cadbury), кампания «Dirol. Подружки-подушки», РА McCann Erickson, старт 16 мая 2005; первые ролики 30 с — «Кофе и еда» и «Острая еда» (реж. Алексей Розенберг, Park Production). Две блондинки в белых костюмах — актрисы Мария Климова и Виктория Герасимова, «лица» бренда — играют подушечки-горничных, которые наводят порядок в «комнате-рте» (интерьер в духе комнаты Мей Вест у Дали / внутри человеческой челюсти). Кампания продолжалась как сериал (в т.ч. «Лаборатория», 2007). **Слоган:** «Привет, подушка!» — «Привет, подружка!». **Проверка:** проверено: бренд, название кампании, дата старта, первые ролики и концепция комнаты-рта с двумя подружками-горничными — по отраслевым сообщениям McCann Erickson (Sostav 20.05.2005, Advertology 19.05.2005); актрисы и приветствие — Sostav 03.07.2006 (по интервью «КП»); белые костюмы внутри челюсти — статья о Dirol в Википедии; продолжение сериала — Sostav 14.02.2007. Расшифровка самого известного обмена («Налёт! — Глаз алмаз! — Блеск! — Фирма!» и отбивка «Чистая свежесть. Чистая сенсация») — вторичный источник, блог «Рекламомания» 27.01.2021; фраза «прохладно — да ладно» названа уже в 2005 креативным директором McCann Александром Алексеевым. Упаковка в кадре постановки — по пэкшоту той же кампании: белая пачка, синяя надпись Dirol, синее поле со снежинкой (не «улыбающийся» логотип редизайна Uniqa C.E. 2013) ([источник 1](https://www.sostav.ru/news/2005/05/20/r1/) · [источник 2](https://www.advertology.ru/article14258.htm) · [источник 3](https://www.sostav.ru/news/2006/07/03/13/) · [источник 4](https://www.sostav.ru/news/2007/02/14/81/) · [источник 5](https://ru.wikipedia.org/wiki/Dirol) · [источник 6](http://lovereklama.blogspot.com/2021/01/blog-post.html) · [источник 7](https://www.sostav.ru/publication/uniqa-c-e-zastavila-dirol-ulybatsya-7648.html)).
+
+**Кто в кадре:** два штурмовика (один дизайн на весь отряд).
+
+**Что происходит:** Пародия на «подружек-подушек»: две одинаковые белые фигуры — штурмовики — работают горничными в сюрреалистической комнате-рте. Они здороваются фирменной фразой и снимают налёт с огромного зуба пачкой Dirol.
+
+**Шутка:** Два неразличимых белых штурмовика — идеальные «подружки-подушки». «Привет, подушка!» — «Привет, подружка!» Потом: «Налёт!» — «Глаз алмаз!» — «Блеск!» — «Фирма!» Зуб сверкает, как их броня. «Прохладно?» — «Да ладно!»
+
+**Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
+
+- 0–6 с — Камера въезжает в комнату-рот: розовые глянцевые дёсны, зубы-колонны, дверной проём в форме губ. Два штурмовика стоят лицом друг к другу. Левый поднимает ладонь в чёрной перчатке: «Привет, подушка!» Правый, держа пачку Dirol, отвечает: «Привет, подружка!»
+- 6–13 с — Они замечают коричневый кофейный налёт на огромном переднем зубе. Один тычет перчаткой: «Налёт!» У второго вспыхивает визор: «Глаз алмаз!»
+- 13–21 с — Они «наводят порядок»: полируют зуб белыми подушечками Dirol, как броню. Налёт сходит. «Блеск!» — «Фирма!» Зуб сияет так, что в нём отражаются двое штурмовиков.
+- 21–26 с — По комнате проходит короткий холодок, на десне блестит иней. Один: «Прохладно?» Второй невозмутимо: «Да ладно!»
+- 26–30 с — Пэкшот: белая пачка Dirol с синей надписью и снежинкой, белые подушечки на градиенте. Диктор: «Dirol. Чистая свежесть. Чистая сенсация.»
+
+**Стык 15+15:** P1 заканчивается так: _Both troopers have finished the greeting; they have just noticed the brown stain on the giant front tooth and freeze, pointing at it. Greeting lines are complete; no further lines yet._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
+
+**Риск Seedance:** высокий — узнаваемые персонажи «Звёздных войн» в референсах; Seedance раньше отказывал на такие картинки (сцена 50 ушла на Wan 30 с). Главная версия — Wan 3.0, 30 с. Вкладка 2 × 15 с — запасная, только по решению владельца.
+
+**Блокеры:** картинки есть (Grok, 05.12.2026), ждут просмотра владельцем.
+
+<div class="engine-tabs" data-scene="90">
+
+<div class="engine-pane" data-engine="wan30" data-main="1">
+
+#### Wan 3.0 / Seedance 2.5 · 30 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image2 — `references/scenes/scene-90/S90S-dirol-troopers.png`.
+
+```text
+Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPER individual appearance reference — one design for the whole pair; helmet, body and costume of this character only.
+@Image2 = references/scenes/scene-90/S90S-dirol-troopers.png — staging still of subscene 90S ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+STORMTROOPERS (two, identical): live-action Imperial stormtroopers, full white armor, black gloves and undersuit, standard helmet with a black visor band, a frowning brow and the two vocoder buzzsaws; no faces visible. Same design for both, as on the character sheet. Slightly filtered voices through the helmets, almost the same timbre. They move like tidy, cheerful maids, not like a combat patrol.
+Each design exists as a pair of identical troopers. No face blending, no swapped identities, no extra limbs, no helmets off.
+
+SCENE / SPACE:
+A surreal bright studio set: the interior of a giant human mouth treated as a room — glossy pink gums as walls and floor, huge wet white teeth as columns, a lip-shaped doorway in the background, one giant front tooth with a brown coffee stain.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, weathered props. Cinematic, thought-out light, colour and composition; physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is the real mid-2000s Dirol chewing-gum pack (a small white rectangular box, the word Dirol in large bold blue slightly italic letters, a blue end-panel with a white snowflake, white pillow-shaped gum pieces). Brand lettering is allowed: it must be sharp, correctly spelled DIROL and fully legible on the pack, and the brand is also named by the voice-over. Do not use the later 2013 “smiling” Dirol logo.
+
+START STATE:
+Inside the mouth-room, two stormtroopers face each other; the left one is about to wave, the right one already holds the Dirol pack; the stained front tooth is visible behind them.
+
+STORY FLOW:
+0–6s — SETUP. The camera pushes into the mouth-room. The left trooper raises a gloved hand: «Привет, подушка!» The right trooper, holding the pack, answers: «Привет, подружка!»
+6–13s — DEVELOPMENT. They notice the brown coffee stain on the giant front tooth. One points: «Налёт!» The other's visor glints: «Глаз алмаз!»
+13–21s — They polish the tooth with white Dirol pillows as if buffing armor; the stain vanishes. «Блеск!» — «Фирма!» The tooth shines so hard that both troopers are reflected in it.
+21–26s — PAYOFF. A brief chill runs through the room, a sparkle of frost on the gum. One trooper: «Прохладно?» The other, unruffled: «Да ладно!»
+26–30s — PACKSHOT. The white Dirol pack with the blue wordmark and snowflake, and a few white gum pillows, on a clean gradient. Announcer: «Dirol. Чистая свежесть. Чистая сенсация.»
+
+END STATE:
+Packshot: Dirol pack and gum pillows.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright 2005 TV-ad framing: a wide establishing push into the mouth-room, then medium two-shots and a close packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+Left trooper: «Привет, подушка!» Right trooper: «Привет, подружка!» Then, one then the other: «Налёт!» «Глаз алмаз!» «Блеск!» «Фирма!» Then: «Прохладно?» «Да ладно!» Each once, clear Russian, slightly filtered through the helmets, almost the same cheerful timbre. Announcer: «Dirol. Чистая свежесть. Чистая сенсация.» Light 2000s jingle, soft polishing sounds, a brief icy sparkle.
+
+NEGATIVE:
+no blasters fired, no combat, no helmets off, no faces shown, no misspelled or garbled brand lettering, no 2013 smiling Dirol logo, no subtitles, no extra characters. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+</div>
+
+<div class="engine-pane" data-engine="sd20x2">
+
+#### Seedance 2.0 · часть 1 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image2 — `references/scenes/scene-90/S90S-dirol-troopers.png`.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPER individual appearance reference — one design for the whole pair; helmet, body and costume of this character only.
+@Image2 = references/scenes/scene-90/S90S-dirol-troopers.png — staging still of subscene 90S ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+STORMTROOPERS (two, identical): live-action Imperial stormtroopers, full white armor, black gloves and undersuit, standard helmet with a black visor band, a frowning brow and the two vocoder buzzsaws; no faces visible. Same design for both, as on the character sheet. Slightly filtered voices through the helmets, almost the same timbre. They move like tidy, cheerful maids, not like a combat patrol.
+Each design exists as a pair of identical troopers. No face blending, no swapped identities, no extra limbs, no helmets off.
+
+SCENE / SPACE:
+A surreal bright studio set: the interior of a giant human mouth treated as a room — glossy pink gums as walls and floor, huge wet white teeth as columns, a lip-shaped doorway in the background, one giant front tooth with a brown coffee stain.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing. Fused with photoreal live-action Star Wars production design: practical costumes, weathered props. Cinematic, thought-out light, colour and composition; physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is the real mid-2000s Dirol chewing-gum pack (a small white rectangular box, the word Dirol in large bold blue slightly italic letters, a blue end-panel with a white snowflake, white pillow-shaped gum pieces). Brand lettering is allowed: it must be sharp, correctly spelled DIROL and fully legible on the pack. Do not use the later 2013 “smiling” Dirol logo.
+
+START STATE:
+Inside the mouth-room, two stormtroopers face each other; the left one is about to wave, the right one already holds the Dirol pack; the stained front tooth is visible behind them.
+
+STORY FLOW:
+0–8s — The camera pushes into the mouth-room. The left trooper raises a gloved hand: «Привет, подушка!» The right trooper, holding the pack, answers: «Привет, подружка!»
+8–15s — They notice the brown coffee stain on the giant front tooth and freeze, pointing at it. No further lines in this part.
+
+END STATE:
+Both troopers have finished the greeting; they have just noticed the brown stain on the giant front tooth and freeze, pointing at it. Greeting lines are complete; no further lines yet.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright 2005 TV-ad framing: a wide establishing push into the mouth-room, then a medium two-shot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Left trooper: «Привет, подушка!» Right trooper: «Привет, подружка!» Each once, clear Russian, slightly filtered through the helmets. Light 2000s jingle, footsteps on the glossy gum floor. No announcer in this part.
+
+NEGATIVE:
+no blasters fired, no combat, no helmets off, no faces shown, no misspelled or garbled brand lettering, no 2013 smiling Dirol logo, no subtitles, no extra characters. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+
+FRAME FILL / NO BARS:
+Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
+```
+
+#### Seedance 2.0 · часть 2 · 15 с
+
+**Входы:** @Image1 — `references/scenes/scene-90/characters/S90-char-trooper.png`; @Image2 — `references/scenes/scene-90/S90S-dirol-troopers.png`. @Video1 — настоящие последние 3 с P1 подсцены 90S.
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters
+
+REFERENCES / AUTHORITY:
+@Image1 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPER individual appearance reference — one design for the whole pair; helmet, body and costume of this character only.
+@Image2 = references/scenes/scene-90/S90S-dirol-troopers.png — staging still of subscene 90S ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Video1 = actual final 3 seconds of Scene 90 subscene 90S Seedance Part 1 — real continuity, not a generated substitute.
+Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
+
+CHARACTER APPEARANCE / IDENTITY LOCK:
+STORMTROOPERS (two, identical): live-action Imperial stormtroopers, full white armor, black gloves and undersuit, standard helmet with a black visor band, a frowning brow and the two vocoder buzzsaws; no faces visible. Same design for both, as on the character sheet. Slightly filtered voices through the helmets, almost the same timbre. They move like tidy, cheerful maids, not like a combat patrol.
+Each design exists as a pair of identical troopers. No face blending, no swapped identities, no extra limbs, no helmets off.
+
+SCENE / SPACE:
+A surreal bright studio set: the interior of a giant human mouth treated as a room — glossy pink gums as walls and floor, huge wet white teeth as columns, a lip-shaped doorway in the background, one giant front tooth with a brown coffee stain that will be polished away.
+
+LOOK / 2000s AD STYLE:
+A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, weathered props. Cinematic, thought-out light, colour and composition; physical comedy with specific funny details. Never a cartoon, never glossy CG.
+
+PRODUCT HANDLING:
+The product is the real mid-2000s Dirol chewing-gum pack (a small white rectangular box, the word Dirol in large bold blue slightly italic letters, a blue end-panel with a white snowflake, white pillow-shaped gum pieces). Brand lettering is allowed: it must be sharp, correctly spelled DIROL and fully legible on the pack, and the brand is also named by the voice-over. Do not use the later 2013 “smiling” Dirol logo.
+
+START STATE:
+Continue the actual last moment of @Video1, without replaying it. Target continuity: Both troopers have finished the greeting; they have just noticed the brown stain on the giant front tooth and freeze, pointing at it. Greeting lines are complete; no further lines yet.
+
+STORY FLOW:
+0–8s — One trooper points: «Налёт!» The other: «Глаз алмаз!» They polish the tooth with white Dirol pillows as if buffing armor; the stain vanishes. «Блеск!» — «Фирма!» The tooth reflects both troopers. A brief chill, a sparkle of frost. «Прохладно?» — «Да ладно!»
+8–15s — Packshot. Announcer: «Dirol. Чистая свежесть. Чистая сенсация.»
+
+END STATE:
+Packshot: Dirol pack and gum pillows.
+
+CAMERA / LIGHT / PERFORMANCE:
+Bright 2005 TV-ad framing: medium two-shots on the polishing, then a close packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
+
+AUDIO:
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. «Налёт!» «Глаз алмаз!» «Блеск!» «Фирма!» «Прохладно?» «Да ладно!» Each once, clear Russian, slightly filtered through the helmets. Announcer: «Dirol. Чистая свежесть. Чистая сенсация.» Soft polishing sounds, a brief icy sparkle, light 2000s jingle.
+
+NEGATIVE:
+no blasters fired, no combat, no helmets off, no faces shown, no misspelled or garbled brand lettering, no 2013 smiling Dirol logo, no subtitles, no extra characters. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
 
 FRAME FILL / NO BARS:
 Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
