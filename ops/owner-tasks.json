@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-05T14:49:14Z",
+  "updated_at": "2026-12-05T15:49:12Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-canon-health-202611211319",
@@ -761,6 +761,21 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот Topview не сканировал 78 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2026-12-05T13:49:14Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "done",
+      "taken_by": null,
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот Topview не сканировал 138 мин (норма — каждые 10 минут).",
+      "result_commit": null,
+      "closed_at": "2026-12-05T15:49:12Z"
+    },
+    {
+      "id": "self-heal-pages-lag-202612051549",
+      "heal_key": "pages-lag",
+      "created_at": "2026-12-05T15:49:12Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Сайт показывает статус от 2026-12-05T15:02:28Z, а в main уже 2026-12-05T15:40:39Z (отставание 38 мин). Робот уже пересобрал сайт на GitHub Pages 2026-12-05T15:19:16Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
       "status": "open",
       "taken_by": null,
       "taken_at": null
