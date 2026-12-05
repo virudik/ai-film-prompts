@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "chatgpt:ordinary:f4325595-8f6f-44b7-b6a8-59b709eabef1",
-  "task": "Разное: подтверждённые черновые монтажи сцен 7 и 9",
-  "acquired_at": "2026-11-19T22:50:03.235Z",
-  "expires_at": null,
-  "released_at": "2026-11-19T22:50:26.890Z",
+  "state": "held",
+  "holder": "grok:0b077bc9-3c60-484f-860c-d84cf60cf0ef",
+  "task": "t1113u: сцена 14 Хакатон, пустая заготовка в Разном",
+  "acquired_at": "2026-12-05T21:29:11Z",
+  "expires_at": "2026-12-05T22:14:11Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
