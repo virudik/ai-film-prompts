@@ -17403,7 +17403,7 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Идея:** блок пародий на узнаваемые русские телерекламы конца 1990-х — 2000-х, где роли играют персонажи «Звёздных войн». Каждая реклама — своя подсцена 90A–90R (18 штук) длиной 30 с: узнаваемый слоган, завязка → развитие → удар, предмет шутки в кадре, короткий пэкшот в стиле эпохи. Герои «Серёгиуса» — «покупатели» в четырёх роликах: Маша Р (90A), Серёга (90D), Юля (90I), Виталик (90N). Кроме того, Серёга играет роль Палпатина: сенатор-канцлер в 90F и повар с молниями в 90N (решение владельца t1088u; лист Палпатина не используется).
 
-**Общее:** вид — реклама 2000-х на Betacam (SD-мягкость, лёгкое VHS-зерно, яркий студийный свет, пэкшот на градиенте) плюс живые костюмы и аниматроника «Звёздных войн». Упаковки — настоящие, с читаемой надписью бренда (решение владельца t1087u: логотипы и бренды разрешены); бренд звучит и в слогане. Лица героев «Серёгиуса» — только с их листов, одежда — по подсцене. У каждого персонажа «Звёздных войн» — свой лист внешности (`references/scenes/scene-90/characters/`; Хан — готовый лист «Серёгиуса» `references/scenes/scene-10/S10-Image2-han-source.png`; Боба Фетт — кроп из сцены 65, `S90-char-boba.png`; Палпатина нет — его роль играет Серёга), групповой кадр постановки — только расстановка. 16:9, 720p, 24 fps, родной звук, русская речь.
+**Общее:** вид — реклама 2000-х на Betacam (SD-мягкость, лёгкое VHS-зерно, яркий студийный свет, пэкшот на градиенте) плюс живые костюмы и аниматроника «Звёздных войн». Упаковки — настоящие, с читаемой надписью бренда (решение владельца t1087u: логотипы и бренды разрешены); бренд звучит и в слогане. Лица героев «Серёгиуса» — только с их листов, одежда — по подсцене. У каждого персонажа «Звёздных войн» — свой лист внешности (`references/scenes/scene-90/characters/`; Хан — готовый лист «Серёгиуса» `references/scenes/scene-10/S10-Image2-han-source.png`; Боба Фетт — кроп из сцены 65, `S90-char-boba.png`; Мейс Винду — три кадра из фильма «Серёгиус» (сцена «Арест», `Нейровидео/Серёгиус/.Целиком видео/без потока/Серёгиус.mp4`, ~05:28–05:58), `S90-char-windu.png`; Палпатина нет — его роль играет Серёга), групповой кадр постановки — только расстановка. 16:9, 720p, 24 fps, родной звук, русская речь.
 
 **Движок:** главная версия каждой подсцены — Wan 3.0, 30 с (русская речь и риск отказа Seedance на персонажей «Звёздных войн»). Вкладка Seedance 2.0 · 2 × 15 с написана по правилу §7А, P2 продолжает P1 через @Video1, но запускать её — только по решению владельца.
 
@@ -19063,13 +19063,13 @@ Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial par
 
 REFERENCES / AUTHORITY:
 @Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
-@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference (the owner's Windu: three stills from the Серёгиус film, arrest scene) — design, face/mask, body and costume of this one character only.
 @Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
 CHARACTER APPEARANCE / IDENTITY LOCK:
 YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
-MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+MACE WINDU: the owner's Windu from the Серёгиус film (film stills on the sheet): tall imposing bald dark-skinned man of about 50, strong brow, stern focused eyes, tan layered Jedi robes with a long brown over-cloak and a wide belt; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
 Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
 
 SCENE / SPACE:
@@ -19121,13 +19121,13 @@ Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starri
 
 REFERENCES / AUTHORITY:
 @Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
-@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference (the owner's Windu: three stills from the Серёгиус film, arrest scene) — design, face/mask, body and costume of this one character only.
 @Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
 CHARACTER APPEARANCE / IDENTITY LOCK:
 YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
-MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+MACE WINDU: the owner's Windu from the Серёгиус film (film stills on the sheet): tall imposing bald dark-skinned man of about 50, strong brow, stern focused eyes, tan layered Jedi robes with a long brown over-cloak and a wide belt; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
 Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
 
 SCENE / SPACE:
@@ -19172,14 +19172,14 @@ Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starri
 
 REFERENCES / AUTHORITY:
 @Image1 = references/full/yulya.jpg — YULYA identity reference — exact face and age only; scene wardrobe from the lock below.
-@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference — design, face/mask, body and costume of this one character only.
+@Image2 = references/scenes/scene-90/characters/S90-char-windu.png — MACE WINDU individual appearance reference (the owner's Windu: three stills from the Серёгиус film, arrest scene) — design, face/mask, body and costume of this one character only.
 @Image3 = references/scenes/scene-90/S90I-proper-windu.png — staging still of subscene 90I ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
 @Video1 = actual final 3 seconds of Scene 90 subscene 90I Seedance Part 1 — real continuity, not a generated substitute.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
 CHARACTER APPEARANCE / IDENTITY LOCK:
 YULYA: exact adult face, age and build of her reference, long chestnut hair. Scene wardrobe (not from the sheet): soft grey home tracksuit, a cheerful kitchen apron, hair in a loose ponytail, yellow rubber gloves. Not armour, not a cloak. One Yulya only, no face blending.
-MACE WINDU: tall imposing bald man of about 50, dark skin, stern focused eyes, layered brown-and-tan Jedi robes; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
+MACE WINDU: the owner's Windu from the Серёгиус film (film stills on the sheet): tall imposing bald dark-skinned man of about 50, strong brow, stern focused eyes, tan layered Jedi robes with a long brown over-cloak and a wide belt; a single purple lightsaber hilt. In this parody he crosses his arms and flashes a gleaming confident smile like a cleaning-product genie.
 Each character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.
 
 SCENE / SPACE:
