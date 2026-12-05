@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project seregius`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-12-05T20:13:35+00:00
+Проверено: 2026-12-05T20:18:03+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -62,4 +62,6 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
+- brief was invalid at generation
+- master vs project-status sha256 mismatch
 - selected checkpoint hash mismatch
