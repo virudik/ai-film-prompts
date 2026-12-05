@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-05T21:23:19+00:00",
-  "source_head": "07596287494d6c919e1376cb4cef22a36f683f6e",
-  "source_fingerprint": "d6786d2d31fab2af5d4165cd6942972c93925ef36c5215f9f3818b54c4f2cbbe",
+  "checked_at": "2026-12-05T21:31:00+00:00",
+  "source_head": "8109b84b8245d624900936fcf2be7b1158c08d84",
+  "source_fingerprint": "5cf5fe07b03849f8bcfb5dab1e17dcae4c50752dd26087d8e3848b73c072ad00",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -209,13 +209,13 @@
     },
     {
       "file": "projects/raznoe/HANDOFF.md",
-      "sha256": "0fb79d8cc4910c66f308d9c7debbe75382392d04c0cc7972b60c64bdd1c95bc7",
-      "bytes": 10495
+      "sha256": "f5df5e968a30e36aa570cfef4f2531faeb1156ee8c1360b468b07d0c7f4b6832",
+      "bytes": 11169
     },
     {
       "file": "projects/raznoe/INSTRUCTIONS.md",
-      "sha256": "aa1a8402b5a6962b39ee3709c886baa9a370deccf3a0be9d42ca8d0910a453b7",
-      "bytes": 4016
+      "sha256": "fcc0cc7dc6aedbca0128a90fc21b02fc802a77fbb0d74241f1ce256a4f7acc72",
+      "bytes": 4348
     },
     {
       "file": "projects/raznoe/ops/topview-launch-queue.json",
@@ -224,13 +224,13 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "3df5345080363831765f040622981d2a3e6d7e031b92a3294f0b4495eb361206",
-      "bytes": 13552
+      "sha256": "9166ecc0b980adb5d82c45cbe9c88dd625cda46a40f3d900f5f8247f90e1ba07",
+      "bytes": 14018
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
-      "sha256": "c5f4fb140d393f724b1d43e74f4ae8a8b43b1fa85bf18ec615f830fdb0321c59",
-      "bytes": 10058
+      "sha256": "3d649064c93174fe3125b7243d378003746802bb52aec167778463aa8c371851",
+      "bytes": 11076
     },
     {
       "file": "projects/raznoe/reports/handoff-receipts.json",
@@ -239,8 +239,8 @@
     },
     {
       "file": "projects/raznoe/video-prompts.md",
-      "sha256": "42e2c23edbde3e4adee21afee283093af824d1f27e9f851044bd8be865a2ed5e",
-      "bytes": 758822
+      "sha256": "fba50930936b18b7561c40f78428308584b1446b619227fb2d44cb477a1f843a",
+      "bytes": 763317
     },
     {
       "file": "projects/raznoe/work-resume-register.json",
