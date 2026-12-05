@@ -73,6 +73,19 @@ class Scene90QueueTests(unittest.TestCase):
         manifest = json.loads((ROOT / 'references/scenes/scene-90/manifest.json').read_text(encoding='utf-8'))
         self.assertTrue(manifest['video_launch_approval'])
 
+    def test_scene90_ahead_of_s28_dances(self):
+        chosen = qr.launch_candidates(ROOT)['chosen']
+        self.assertTrue(chosen)
+        self.assertEqual(chosen[:6], IDS[:6])
+        self.assertLess(chosen.index('S90A-WAN30'), chosen.index('S28-A10-20261023'))
+        self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A10-20261023'))
+        self.assertLess(chosen.index('S90F-WAN30'), chosen.index('S28-A11-20261023'))
+        order = qr.t601_order(self.queue)
+        self.assertLess(order.index('S90A-WAN30'), order.index('S28-A10-20261023'))
+        policy = self.queue['owner_policy_20261205_t1101u']
+        self.assertEqual(policy['effect'], 'explicit_front_order_prepend')
+        self.assertEqual(policy['order'], IDS)
+
 
 if __name__ == '__main__':
     unittest.main()

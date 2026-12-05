@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "55d47a96e3900a13fd84c19808af55ec7eb3e6c0185e73525724b09883323b7a",
+  "source_queue_sha256": "f7f962732f2c782f9226897ff1ab09012e44be505b21b845ba209c07bde008f7",
   "source_task_map_sha256": "25494435ae4bdfad0e8db53952c67a556fb55ab462e905314970515962e14e40",
   "topview_checked_at": "2026-12-05T15:40:33Z",
   "items": [
@@ -39,96 +39,6 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "claimed"
-    },
-    {
-      "id": "S28-A10-20261023",
-      "scene_id": 28,
-      "part_label": "28 A10",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S28-A11-20261023",
-      "scene_id": 28,
-      "part_label": "28 A11",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S28-A12-20261023",
-      "scene_id": 28,
-      "part_label": "28 A12",
-      "code": "waiting_result",
-      "ready": false,
-      "text": "@Video1: ждёт результат 28 A11 (ещё не запущен)",
-      "queue_state": "blocked_inputs"
-    },
-    {
-      "id": "S62-SEED20-P1-R2-20261108",
-      "scene_id": 62,
-      "part_label": "Часть 1",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S62-SEED20-P2",
-      "scene_id": 62,
-      "part_label": "Часть 2",
-      "code": "continuity_qc_failed",
-      "ready": false,
-      "text": "@Video1: исходный результат получен, но не прошёл проверку стыка",
-      "queue_state": "blocked_inputs"
-    },
-    {
-      "id": "S89D-WAN30",
-      "scene_id": 89,
-      "part_label": "89D · Wan 3.0",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "blocked_recovery"
-    },
-    {
-      "id": "S89D-WAN30-R2",
-      "scene_id": 89,
-      "part_label": "89D · Wan 3.0",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "claimed"
-    },
-    {
-      "id": "S89F-WAN30",
-      "scene_id": 89,
-      "part_label": "89F · Wan 3.0",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "submitting"
-    },
-    {
-      "id": "S49A-WAN30-20261118",
-      "scene_id": 49,
-      "part_label": "Часть 5",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S89F-WAN30-R2",
-      "scene_id": 89,
-      "part_label": "89F · Wan 3.0",
-      "code": "preflight_required",
-      "ready": false,
-      "text": "Входы найдены; требуется снять записанный блокер после проверки",
-      "queue_state": "submitting"
     },
     {
       "id": "S90A-WAN30",
@@ -300,8 +210,98 @@
       "ready": true,
       "text": "Готова по входам, ждёт свободный слот",
       "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S28-A10-20261023",
+      "scene_id": 28,
+      "part_label": "28 A10",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S28-A11-20261023",
+      "scene_id": 28,
+      "part_label": "28 A11",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S28-A12-20261023",
+      "scene_id": 28,
+      "part_label": "28 A12",
+      "code": "waiting_result",
+      "ready": false,
+      "text": "@Video1: ждёт результат 28 A11 (ещё не запущен)",
+      "queue_state": "blocked_inputs"
+    },
+    {
+      "id": "S62-SEED20-P1-R2-20261108",
+      "scene_id": 62,
+      "part_label": "Часть 1",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S62-SEED20-P2",
+      "scene_id": 62,
+      "part_label": "Часть 2",
+      "code": "continuity_qc_failed",
+      "ready": false,
+      "text": "@Video1: исходный результат получен, но не прошёл проверку стыка",
+      "queue_state": "blocked_inputs"
+    },
+    {
+      "id": "S89D-WAN30",
+      "scene_id": 89,
+      "part_label": "89D · Wan 3.0",
+      "code": "preflight_required",
+      "ready": false,
+      "text": "Входы найдены; требуется снять записанный блокер после проверки",
+      "queue_state": "blocked_recovery"
+    },
+    {
+      "id": "S89D-WAN30-R2",
+      "scene_id": 89,
+      "part_label": "89D · Wan 3.0",
+      "code": "preflight_required",
+      "ready": false,
+      "text": "Входы найдены; требуется снять записанный блокер после проверки",
+      "queue_state": "claimed"
+    },
+    {
+      "id": "S89F-WAN30",
+      "scene_id": 89,
+      "part_label": "89F · Wan 3.0",
+      "code": "preflight_required",
+      "ready": false,
+      "text": "Входы найдены; требуется снять записанный блокер после проверки",
+      "queue_state": "submitting"
+    },
+    {
+      "id": "S49A-WAN30-20261118",
+      "scene_id": 49,
+      "part_label": "Часть 5",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S89F-WAN30-R2",
+      "scene_id": 89,
+      "part_label": "89F · Wan 3.0",
+      "code": "preflight_required",
+      "ready": false,
+      "text": "Входы найдены; требуется снять записанный блокер после проверки",
+      "queue_state": "submitting"
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-05T17:41:54.180990Z"
+  "checked_at": "2026-12-05T17:50:17.261727Z"
 }

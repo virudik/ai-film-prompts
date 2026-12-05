@@ -282,17 +282,28 @@ def t601_order(queue):
 
 
 def t980_front(queue):
-    """t980u, 27.11.2026 01:27 MSK: Stakhiy scene 1 Wan 3.0 parts go next, ahead of the t601u list.
+    """Combined explicit_front_order_prepend policies, in date order, ahead of the t601u list.
 
+    t980u, 27.11.2026 01:27 MSK: Stakhiy scene 1 Wan 3.0 parts.
+    t1101u, 05.12.2026: scene 90 S90A…S90S, ahead of remaining t601u dances (S28-A10/A11).
     Only the order changes. Readiness, dependencies, music consent and Unlimited 0 still apply.
     """
-    policy = queue.get('owner_policy_20261127_t980u') if isinstance(queue, dict) else None
-    if not isinstance(policy, dict) or policy.get('effect') != 'explicit_front_order_prepend':
-        return []
-    order = policy.get('order')
-    if not isinstance(order, list) or not all(isinstance(item_id, str) and item_id for item_id in order):
-        return []
-    return list(order)
+    fronts, seen = [], set()
+    for key in (
+        'owner_policy_20261127_t980u',
+        'owner_policy_20261205_t1101u',
+    ):
+        policy = queue.get(key) if isinstance(queue, dict) else None
+        if not isinstance(policy, dict) or policy.get('effect') != 'explicit_front_order_prepend':
+            continue
+        order = policy.get('order')
+        if not isinstance(order, list) or not all(isinstance(item_id, str) and item_id for item_id in order):
+            continue
+        for item_id in order:
+            if item_id not in seen:
+                fronts.append(item_id)
+                seen.add(item_id)
+    return fronts
 
 
 def launch_band(queue, item):
