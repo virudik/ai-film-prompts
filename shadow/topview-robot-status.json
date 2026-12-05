@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-05T07:00:26Z",
+  "checked_at": "2026-12-05T07:10:26Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "last full scan 179 min ago"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -28,9 +26,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 750
     },
-    "pages_scanned": 18,
-    "tasks_seen": 703,
-    "api_requests": 20,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 2,
     "detail_failed": []
   },
   "cursor": {
@@ -58,32 +56,17 @@
     "occupied": 0,
     "free": 6,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [],
   "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [
-    {
-      "task_id": "d5b05cb8477c41b08471b9472550e0a6",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-04 20:36:36"
-    },
-    {
-      "task_id": "8da59f2a7b704287b7dd1e0c7b9d00f9",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-04 10:46:04"
-    }
-  ],
+  "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-05T04:00:40Z",
-    "monitor_age_minutes": 180,
+    "monitor_checked_at": "2026-12-05T07:00:26Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 0,
     "consistent": true,
