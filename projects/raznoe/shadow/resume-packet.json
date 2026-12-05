@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-05T21:48:33+00:00",
-  "source_head": "994ad2d2050f687822ab58f29fb1cf8508bb33fa",
-  "source_fingerprint": "165a6d68a18a74698e6d6c248594ecf8261a7b574a5095a5d02d92203f50d988",
+  "checked_at": "2026-12-05T21:52:56+00:00",
+  "source_head": "b9d316a3308a7814e9ec4a46b8422444195069c7",
+  "source_fingerprint": "8359b288bc61dfbfae1629a8957b46e548bc15962ab7c46d2d30c9195b703ac3",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,6 +32,8 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
+    "brief was invalid at generation",
+    "master vs project-status sha256 mismatch",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -254,14 +256,14 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "c6c5a875e8896371ee7fe25331ce19fadf78ea6660f39d6b49dc759795eeecaf",
-      "bytes": 32910
+      "sha256": "851e8370aca94e989612943bcf301c1a4ea9fad7dfe6975782768b7f818d16ec",
+      "bytes": 32911
     },
     {
       "file": "video-prompts.md",
-      "sha256": "d471c8ae3eabe7d3c8b3d4cd03f49c727be7a7970694c8f2465630787674b1f4",
-      "bytes": 2450797
+      "sha256": "1ca129a0ad23ccc64080ca837038c3ca66fd8a3a2b2e4a219e3b3991607cfd46",
+      "bytes": 2451111
     }
   ],
-  "packet_bytes": 3906
+  "packet_bytes": 3983
 }
