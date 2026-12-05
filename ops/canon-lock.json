@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:1c1bf697-3c93-4068-b457-e90efdd5ef8f",
-  "task": "t1101u scene 90 Grok videos",
-  "acquired_at": "2026-12-05T20:15:33Z",
-  "expires_at": null,
-  "released_at": "2026-12-05T20:17:50Z",
+  "state": "held",
+  "holder": "grok:12c08022-2e81-180f-2925-da51f92cfa01",
+  "task": "t1108u: пародии, рекламы и заставки внутрь Серёгиус, правка путей",
+  "acquired_at": "2026-12-05T21:13:16Z",
+  "expires_at": "2026-12-05T21:58:16Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
