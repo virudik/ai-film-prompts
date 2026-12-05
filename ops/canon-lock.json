@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:26819721-2ccc-4d20-b5e3-448107f33c01",
   "task": "t1097u 90K/90R stills + t1098u 90S Dirol подсцена",
   "acquired_at": "2026-12-05T16:15:43Z",
-  "expires_at": "2026-12-05T17:15:43Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-05T16:18:15Z",
   "rules": "ops/CANON-LOCK.md"
 }
