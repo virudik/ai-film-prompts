@@ -288,7 +288,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-05T15:40:33Z",
+      "checked_at": "2026-12-05T18:40:30Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -306,8 +306,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-05T15:40:39Z",
-    "completed_at": "2026-12-05T15:40:39Z",
+    "started_at": "2026-12-05T18:40:36Z",
+    "completed_at": "2026-12-05T18:40:36Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -378,8 +378,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-05T15:40:39Z",
-  "last_successful_cycle_at": "2026-12-05T15:40:39Z",
+  "last_completed_cycle_at": "2026-12-05T18:40:36Z",
+  "last_successful_cycle_at": "2026-12-05T18:40:36Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -394,13 +394,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-05T15:40:39Z"
+    "robot": "2026-12-05T18:40:36Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-05T15:40:39Z"
+    "robot": "2026-12-05T18:40:36Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -518,6 +518,25 @@
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
+      "S90A-WAN30",
+      "S90B-WAN30",
+      "S90C-WAN30",
+      "S90D-WAN30",
+      "S90E-WAN30",
+      "S90F-WAN30",
+      "S90G-WAN30",
+      "S90H-WAN30",
+      "S90I-WAN30",
+      "S90J-WAN30",
+      "S90K-WAN30",
+      "S90L-WAN30",
+      "S90M-WAN30",
+      "S90N-WAN30",
+      "S90O-WAN30",
+      "S90P-WAN30",
+      "S90Q-WAN30",
+      "S90R-WAN30",
+      "S90S-WAN30",
       "S28-A10-20261023",
       "S28-A11-20261023",
       "S62-SEED20-P1-R2-20261108",
@@ -541,6 +560,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "da39a3ee",
-    "checked_at": "2026-12-05T15:50:31Z"
+    "checked_at": "2026-12-05T18:40:36Z"
   }
 }
