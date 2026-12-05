@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-05T16:23:13+00:00",
-  "source_head": "a730bf7911e1587a099ca8d1b60828cc4b9d0da1",
-  "source_fingerprint": "20c46c66b9f45d25f16f3acd05c2abe1879c1f61aa1217af74c4bc105f5508e8",
+  "checked_at": "2026-12-05T16:39:46+00:00",
+  "source_head": "21252fc5955af73ed9ccc7ebdf7be27cb32f1964",
+  "source_fingerprint": "19663b8a15728927f66ad082ce655528e0f8ef6059622375f56ac3d54900f702",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -173,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "e6f9d57c7510d4919151d1cb840297762ddc596b83056d38ddd87a0a4dde7387",
-      "bytes": 30019
+      "sha256": "6ed88afccfc41ddcf26eb8ea3bbf5a61ac0b600bb864371771c213c4cfab7544",
+      "bytes": 29654
     },
     {
       "file": "projects/README.md",
@@ -233,13 +233,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "009164a3ea0fd2eb895b764dbc2f161b52c6b8b894f576199a5a11ff246f1d3d",
+      "sha256": "345a47348544379d282d1a46d17259c3a0ac7d77688b26281ad4ea1af78c5bd0",
       "bytes": 32902
     },
     {
       "file": "video-prompts.md",
-      "sha256": "e394db0d2a6090ca7d452f293e15627953740d522cddad8674bb48bf224c4f76",
-      "bytes": 2437690
+      "sha256": "bc65c418d7a5f5393acb6ec23679320b4fe39bd9c385b02cbbba372da90b1547",
+      "bytes": 2441045
     }
   ],
   "packet_bytes": 4738
