@@ -2,8 +2,8 @@
 
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project stikhiy`; разрешением на запуск не является.
 
-Состояние: needs_recovery
-Проверено: 2026-12-05T21:16:49+00:00
+Состояние: ready
+Проверено: 2026-12-05T21:23:19+00:00
 Задача: STIKHIY-SCENE1-20261118 — Стахий: сцена 1 и разбивка 15/30 секунд
 
 Последний подтверждённый этап: Подготовлены четыре референса, 25 базовых и восемь дополнительных промптов, карта русских реплик для Grok и единственный монтаж 03:52.
@@ -55,5 +55,4 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- brief was invalid at generation
-- master vs project-status sha256 mismatch
+Нет ошибок локальной проверки. Живые проверки выше обязательны.

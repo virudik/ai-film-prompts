@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-05T21:16:49+00:00",
-  "source_head": "7b99891ced38e92a888a07b69cc471b10da90879",
-  "source_fingerprint": "b14789bc038261ad77bbcc20885e5118184ec51305e9f916644dccfbf631029d",
+  "checked_at": "2026-12-05T21:23:19+00:00",
+  "source_head": "07596287494d6c919e1376cb4cef22a36f683f6e",
+  "source_fingerprint": "d6786d2d31fab2af5d4165cd6942972c93925ef36c5215f9f3818b54c4f2cbbe",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,8 +32,6 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
-    "brief was invalid at generation",
-    "master vs project-status sha256 mismatch",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -196,7 +194,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "207564dbbaf0d823262020e640c989a6e1025d4ab6c2a52fca8d69758e2c5ca1",
+      "sha256": "5d321980bc07b56bc54e3f027c41091b1d5d1a84968f09c1b3ea8db053302fbc",
       "bytes": 30045
     },
     {
@@ -226,8 +224,8 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "364279bd73b5b40a0f0285b6c9bbdcc7387aacddbe1996c3922bca3302899580",
-      "bytes": 13550
+      "sha256": "3df5345080363831765f040622981d2a3e6d7e031b92a3294f0b4495eb361206",
+      "bytes": 13552
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
@@ -256,8 +254,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "5285a71ec7a5cea482b14345a2a9eb5cefd5806cce2ba199fa28d6ad30c96854",
-      "bytes": 32911
+      "sha256": "c6c5a875e8896371ee7fe25331ce19fadf78ea6660f39d6b49dc759795eeecaf",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -265,5 +263,5 @@
       "bytes": 2450797
     }
   ],
-  "packet_bytes": 3983
+  "packet_bytes": 3906
 }
