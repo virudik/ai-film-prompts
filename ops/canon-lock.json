@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:f75af808-3acf-46af-b646-5b140075c916",
   "task": "t1099u 90R Force pour wording (no image change)",
   "acquired_at": "2026-12-05T16:38:14Z",
-  "expires_at": "2026-12-05T17:18:14Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-05T16:39:36Z",
   "rules": "ops/CANON-LOCK.md"
 }
