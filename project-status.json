@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-05T04:19:49.530452+03:00",
+  "synced_at": "2026-12-05T01:22:16Z",
   "revision_date": "05.12.2026",
   "master_declared_last_full_sync": "01.12.2026 · текущая по live Topview/Drive сверке",
   "canonical_master_sha256": "8ab19043557f60cd789cbeaa68800de10d2390ad055bd4ca1562180dc6957851",
@@ -148,12 +148,12 @@
     55
   ],
   "instruction_sync": {
-    "health": "stale",
+    "health": "ok",
     "snapshot_at": "2026-12-04T04:18:42.131Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": null,
+    "age_hours_at_status_build": 21.059,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -230,15 +230,15 @@
   "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "stale",
-      "age_hours": null,
+      "state": "ok",
+      "age_hours": 21.059,
       "blocking": false
     },
     "topview_task_map": {
-      "state": "unverified",
+      "state": "ok",
       "blocking": false,
-      "task_map_matches_snapshot": null,
-      "terminal_cache_consistent": null
+      "task_map_matches_snapshot": true,
+      "terminal_cache_consistent": true
     }
   },
   "scene_meta": {
@@ -1214,7 +1214,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "05.12.2026",
-    "synced_at": "2026-12-05T04:19:49.530452+03:00",
+    "synced_at": "2026-12-05T01:22:16Z",
     "canonical_master_sha256": "8ab19043557f60cd789cbeaa68800de10d2390ad055bd4ca1562180dc6957851",
     "canonical_revision_sha256": "f12e55737fa428facc8e47b1c809c5da8ce8c73219af4a49bef87c9f71901383",
     "scene_count": 47,
@@ -1309,7 +1309,7 @@
       89
     ],
     "health": "ok",
-    "instruction_sync_health": "stale"
+    "instruction_sync_health": "ok"
   },
   "health": "ok",
   "checks": {
@@ -1343,6 +1343,15 @@
     "scene_meta_allowed_fields_valid": true,
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
-    "scene_meta_target_engine_valid": true
+    "scene_meta_target_engine_valid": true,
+    "instruction_mirrors_match_drive": true,
+    "topview_snapshot_valid": true,
+    "topview_telemetry_task_ids_unique": true,
+    "topview_active_statuses_valid": true,
+    "topview_active_scene_ids_exist": true,
+    "topview_occupied_matches_active_tasks": true,
+    "topview_free_slots_equation": true,
+    "topview_capacity_not_exceeded": true,
+    "topview_active_scene_ids_exist_in_master": true
   }
 }
