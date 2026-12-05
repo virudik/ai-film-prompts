@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90M",
+  "queue_item_id": "S90M-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90M · Ace: «Тётя Ася приехала!» — Оби-Ван в платке на Татуине",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90M (Wan 3.0 pane, first ```text block)",
+      "sha256": "0577a1dd297cb75420dcaabfb7198fc4bb43e3c65e7bc08448ae34467007b3e6",
+      "normalized_sha256": "4d500336fc5adefbe957ad7ac1b82f12dd25b45a19fee846d0b5a6563f5196ae",
+      "chars": 5064,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-obiwan.png — OBI-WAN KENOBI (old Ben) individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90M-ace-obiwan.png — staging still of subscene 90M ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nOBI-WAN KENOBI (old Ben): wise man of about 60, short white hair and neat white beard, kind twinkling eyes; rough brown hooded desert robe over cream tunics. In this parody he wears a flowery Russian headscarf tied under his chin over the hood.\nAUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.\nLUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe sunken courtyard of the Lars homestead: round sandy adobe walls, doorways, a stone staircase down from the surface, a cauldron of boiling greyish robes over a fire, a washtub, a clothes line, twin suns overhead.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a white bleach bottle with a blue cap, the label clearly reading ACE). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nSunken courtyard, Beru stirring greyish robes in the boiling cauldron with a stick; the staircase empty.\n\nSTORY FLOW:\n0–7s — SETUP. The sunken Lars courtyard under two suns. Aunt Beru stirs greyish robes in a boiling cauldron with a long stick, wipes her brow and sighs.\n7–12s — Luke bounds down the steps shouting joyfully: «Ура! Тётя Ася приехала!» Down the stone staircase comes old Ben Kenobi in a flowery Russian headscarf tied under his beard over his hood, carrying a white bottle.\n12–20s — DEVELOPMENT. Obi-Wan lays a gentle hand on Beru's shoulder: «Кипятить не нужно.» He pours the bleach into a washtub; the robes sink into the water.\n20–26s — PAYOFF. The robes on the line flash dazzling white — and so does his own brown robe; Luke and Beru squint and shield their eyes; the light is so bright the frame blooms.\n26–30s — PACKSHOT. The white bleach bottle on a sky-blue gradient with a sparkle. Announcer: «Эйс. Тётя Ася приехала!»\n\nEND STATE:\nPackshot: white bottle on the sky-blue gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nLate-1990s soap-opera-ad look: soft warm diffusion, simple domestic framing, a dramatic glow-bloom on the whitening. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nLuke: «Ура! Тётя Ася приехала!» Obi-Wan: «Кипятить не нужно.» Each once, clear Russian. Announcer: «Эйс. Тётя Ася приехала!» Bubbling cauldron, splash, a magical chime. Soft soap-opera strings.\n\nNEGATIVE:\nno lightsaber, no Force tricks, no misspelled or garbled brand lettering, no subtitles, no extra speakers. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-obiwan.png",
+        "sha256": "7afff34887434f45f72f5a449f92bffaebb06981465127a4531b65b8ad5184b1",
+        "required": true,
+        "bytes": 214281,
+        "pixels": "1280x720",
+        "role": "OBI-WAN KENOBI (old Ben) individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-beru.png",
+        "sha256": "75feac51ed049d51599a6aa0c254459788f1244bd3a7f780a63a0bac3e0afc42",
+        "required": true,
+        "bytes": 187333,
+        "pixels": "1280x720",
+        "role": "AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-luke.png",
+        "sha256": "c7ae400985f78f637e4d693c265afaa1238eec15a371e686daca64811eb415a5",
+        "required": true,
+        "bytes": 234209,
+        "pixels": "1280x720",
+        "role": "LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90M-ace-obiwan.png",
+        "sha256": "e026cf2f7dfd9dca493983e0433168020f68dfef64042f2b7a1073bb02cc5071",
+        "required": true,
+        "bytes": 228861,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90M ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90M-ace-obiwan.png",
+      "sha256": "e026cf2f7dfd9dca493983e0433168020f68dfef64042f2b7a1073bb02cc5071",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90M.jpg (box, not in repo)",
+        "sha256": "334e0a34a1485842e2a73c65e6978e406a9879e49d3cc791f51874903d252238",
+        "bytes": 332489,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.6
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.6, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

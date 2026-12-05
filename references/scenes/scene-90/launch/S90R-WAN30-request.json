@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90R",
+  "queue_item_id": "S90R-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90R · «Моя семья»: «А ты налей и отойди» — Вейдер и маленькая Лея",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90R (Wan 3.0 pane, first ```text block)",
+      "sha256": "0fdf94f713c1640113846e92a79fed2cc8aa6921bbc0179b4a377f024cab1a11",
+      "normalized_sha256": "bc0fd2209017512b70817dddb9e60763870429d53e3413ac77f4b4292debfc33",
+      "chars": 5817,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references. The juice carton hovering in mid-air in this still is the intended Force pour, not an error: in motion it must float, tilt by itself and keep pouring; it must not fall.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nDARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.\nLITTLE LEIA: a cheeky girl of about six, dark-brown hair in two little side buns, a small white dress, a juice moustache, utterly unimpressed eyes. A child — wholesome family-comedy staging only.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nA family kitchen in Imperial style — black-and-grey panels and a round porthole with stars — softened with gingham curtains, a fruit bowl and a child's booster chair.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over. In the Force-pour payoff the carton levitates and tilts by itself while Vader only makes a characteristic gloved-hand gesture (palm slightly raised); this is intentional, and the pack must stay aloft and must not fall.\n\nSTART STATE:\nKitchen, little Leia at the table finishing her glass of juice; Vader standing beside her holding the juice carton.\n\nSTORY FLOW:\n0–7s — SETUP. A black-and-grey Imperial-style kitchen softened by gingham curtains. Little Leia, two side buns, drains her glass of juice and holds out the empty glass with a juice moustache.\n7–13s — Vader towers beside her with the juice carton, breathing heavily: «Ты же лопнешь, деточка.»\n13–20s — DEVELOPMENT. Leia, unimpressed, without blinking: «Пап, а ты налей и отойди.» Vader freezes mid-breath.\n20–26s — PAYOFF. He obediently pours the first glass from the carton in his hands, then takes exactly one step back, hands clasped behind his back, leaving the carton by the table. Leia drinks and holds out the glass again. Vader does not step forward and does not touch the carton: he only lifts one gloved hand, palm slightly raised, in the characteristic Force gesture. The carton rises by itself, hovers in mid-air, tilts, and pours a steady stream into the glass by the Force. This levitation is intentional, not a mistake; the carton must not fall, drop, or be grabbed back.\n26–30s — PACKSHOT. A fruit-printed juice carton and a full glass on a sunny gradient. Announcer: «Моя семья».\n\nEND STATE:\nPackshot: juice carton and full glass.\n\nCAMERA / LIGHT / PERFORMANCE:\n2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nVader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing; during the Force pour, a pouring stream and a soft Force hum as the carton hovers and tilts — it does not hit the floor. Light family jingle.\n\nNEGATIVE:\nno lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No falling or dropping juice carton, no treating the levitating pack as a mistake to “correct”, no Vader grabbing the carton during the Force pour. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+        "sha256": "258e1fca136d37ae0a18d92b7ffc479e363b8ccea5ebdb978a190f79b9caa158",
+        "required": true,
+        "bytes": 171684,
+        "pixels": "1280x720",
+        "role": "DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-leia-child.png",
+        "sha256": "cd61585d9b17ef23cfdbe111d4ed36f327c6821b5a9f08a016d8fbb78ccc7b1c",
+        "required": true,
+        "bytes": 198418,
+        "pixels": "1280x720",
+        "role": "LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/S90R-moya-semya-vader-leia.png",
+        "sha256": "416025b62ea614fc5d98ece8d1bd8b75d5c0c7d44c6230f446e7765e6bde0d89",
+        "required": true,
+        "bytes": 159560,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references. The juice carton hovering in mid-air in this still is the intended Force pour, not an error: in motion it must float, tilt by itself and keep pouring; it must not fall."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image3",
+      "path": "references/scenes/scene-90/S90R-moya-semya-vader-leia.png",
+      "sha256": "416025b62ea614fc5d98ece8d1bd8b75d5c0c7d44c6230f446e7765e6bde0d89",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90R.jpg (box, not in repo)",
+        "sha256": "28753dd63737f54e4c8209c72c9911f9b875a9de78ae611b7297fb332d2d0384",
+        "bytes": 359685,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.39
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.39, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

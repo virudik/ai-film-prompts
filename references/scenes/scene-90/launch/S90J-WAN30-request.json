@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90J",
+  "queue_item_id": "S90J-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90J · Bounty: «Райское наслаждение» — Лея на пляже Скарифа",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90J (Wan 3.0 pane, first ```text block)",
+      "sha256": "37112e49db97400b532c8beeab9066327c6699ecc0877f0cb961363930d635f6",
+      "normalized_sha256": "494750a13bf2e6581a76f79d4f598e4a96fc25e496625dbe73364853732022f1",
+      "chars": 4738,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-leia.png — PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-shoretrooper.png — SHORETROOPER individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/S90J-bounty-leia.png — staging still of subscene 90J ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nPRINCESS LEIA: young woman in her early 20s, dark-brown hair in two side buns, determined witty eyes; flowing long white gown with a silver belt (on the beach the same white gown, barefoot).\nSHORETROOPER: Scarif beach stormtrooper in sand-white armour with light-grey-blue chest and helmet panels, black lenses, helmet always on, face never shown.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nScarif beach: turquoise lagoon, white sand, leaning palm trees, warm tropical sun, a distant Imperial landing pad on a palm-lined islet.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a blue-wrapped coconut chocolate bar, the wrapper clearly reading BOUNTY, resting on a coconut half). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nBright Scarif beach, Leia barefoot in the white gown stretching lazily; the shoretrooper at the foot of a leaning palm.\n\nSTORY FLOW:\n0–7s — SETUP. A turquoise Scarif lagoon and white sand. Leia, barefoot in her long white gown, stretches lazily in the warm sun; palm fronds sway.\n7–14s — A shoretrooper climbs a leaning palm toward a coconut, armour creaking, slipping, hugging the trunk.\n14–20s — DEVELOPMENT. The coconut drops and lands softly in Leia's open hands, splitting open — a slow-motion splash of coconut milk glittering in the sun. The trooper loses grip and plants helmet-first into the sand, legs sticking up.\n20–26s — PAYOFF. Leia bites into white coconut filling in chocolate and closes her eyes in bliss. Behind her the Death Star slowly rises over the horizon and eclipses the sun; the beach dims; Leia does not even open her eyes.\n26–30s — PACKSHOT. A blue-wrapped coconut bar on a coconut half on white sand, turquoise water. Announcer, languid: «Баунти. Райское наслаждение».\n\nEND STATE:\nPackshot: blue bar on a coconut half.\n\nCAMERA / LIGHT / PERFORMANCE:\nLush tropical-ad cinematography: slow motion, sun flares, glistening coconut, saturated turquoise, then a slow light dip as the Death Star eclipses the sun. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nNo character speech. Announcer, languid: «Баунти. Райское наслаждение». Waves, palm rustle, coconut crack, the trooper's muffled «уф» into the sand. Dreamy exotic jingle.\n\nNEGATIVE:\nno battle, no explosions, no blaster fire, no misspelled or garbled brand lettering, no subtitles, no swimsuit — Leia stays in the white gown. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-leia.png",
+        "sha256": "f482170f6127421a8ebeee87ef711dcc655372c6b380186e05e8298f779f143c",
+        "required": true,
+        "bytes": 210331,
+        "pixels": "1280x720",
+        "role": "PRINCESS LEIA individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-shoretrooper.png",
+        "sha256": "43c2e3a45a554547cc1bda6f0bc155ed509870613b5d75a8c6b6b98e7916310b",
+        "required": true,
+        "bytes": 182880,
+        "pixels": "1280x720",
+        "role": "SHORETROOPER individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/S90J-bounty-leia.png",
+        "sha256": "d768722eeb962bceea9f369fef257d2a568c98580ae1953fc8a906e6bb5f4376",
+        "required": true,
+        "bytes": 236633,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90J ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image3",
+      "path": "references/scenes/scene-90/S90J-bounty-leia.png",
+      "sha256": "d768722eeb962bceea9f369fef257d2a568c98580ae1953fc8a906e6bb5f4376",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90J.jpg (box, not in repo)",
+        "sha256": "0bec24963138f3d55c8f06749952973f6a2260dfd62b723b66ec5d00e8ddea2c",
+        "bytes": 350214,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.8
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.8, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

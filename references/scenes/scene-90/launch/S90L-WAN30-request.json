@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90L",
+  "queue_item_id": "S90L-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90L · Whiskas: «Ваша киска купила бы Вискас» — ранкор воротит нос",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90L (Wan 3.0 pane, first ```text block)",
+      "sha256": "d7075f8c0e428a397fbbfe811d444d49d749d396c4407da3660147f6700cf93f",
+      "normalized_sha256": "6d46340304ba840261954749759699da45c48e6f126df42f698c31e3147c12e9",
+      "chars": 4992,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-rancor.png — RANCOR individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-malakili.png — MALAKILI individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90L-whiskas-rancor.png — staging still of subscene 90L ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nRANCOR: a giant reptilian beast, three times human height, rough brown-grey hide, huge long-armed claws, a wide fanged mouth and small deep-set eyes; here it behaves like a fussy house cat.\nGAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.\nMALAKILI: big bald bare-chested rancor keeper with a round belly, a leather apron and cloth headband, kind soft eyes, tears of tenderness for his pet.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe rancor pit beneath Jabba's throne room: damp stone walls, straw, an iron grate overhead with light falling through, a barred keeper's door.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a purple-and-pink pet-food bag clearly reading Whiskas and a giant metal bowl of crunchy brown kibble). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nThe empty pit under the grate; the trapdoor opening above, the Gamorrean beginning to fall.\n\nSTORY FLOW:\n0–7s — SETUP. The damp rancor pit under a shaft of grate light. The trapdoor bangs open and a squealing Gamorrean guard drops onto the straw, scrambling back against the wall.\n7–14s — The rancor emerges from the dark, lowers its huge head and sniffs the guard loudly from head to toe… wrinkles its nose, turns away and flicks one claw like a picky cat refusing food.\n14–21s — DEVELOPMENT. Keeper Malakili, tears of tenderness in his eyes, rattles a giant metal bowl of crunchy kibble at the barred door: «Кис-кис-кис…»\n21–26s — PAYOFF. The rancor happily crunches the kibble, then rubs its enormous head against the bars and purrs with a deep rumble while Malakili scratches its chin. The guard quietly faints with relief.\n26–30s — PACKSHOT. A purple pet-food bag and the bowl on a soft purple gradient. Announcer: «Ваша киска купила бы Вискас».\n\nEND STATE:\nPackshot: purple bag and bowl on the gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\n2007 pet-food-ad framing applied to a monster: low wide on the rancor, tender close-ups on Malakili, warm shaft of grate light, soft purple packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nMalakili: «Кис-кис-кис…» Announcer: «Ваша киска купила бы Вискас». Gamorrean squeal, huge sniffing, kibble crunch, deep purr rumble, the soft thud of the faint. Warm cosy jingle.\n\nNEGATIVE:\nno eating of the guard, no gore, no bones, no violence, no misspelled or garbled brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-rancor.png",
+        "sha256": "43a45748362e2b29f3bf54681a6480f9dd18969c341b761af374cb8212469843",
+        "required": true,
+        "bytes": 227404,
+        "pixels": "1280x720",
+        "role": "RANCOR individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+        "sha256": "419cc7dc66237b8f427e9f6ac4220793aa1f1d41747129796046756a54eb9c34",
+        "required": true,
+        "bytes": 199509,
+        "pixels": "1280x720",
+        "role": "GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-malakili.png",
+        "sha256": "1481af12b61678d50e3e818ba901c89401c8525dbbf273b8422c42e2c4ff4a75",
+        "required": true,
+        "bytes": 195250,
+        "pixels": "1280x720",
+        "role": "MALAKILI individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90L-whiskas-rancor.png",
+        "sha256": "e4353f536d18ed0107a115d98f3f7d682aba94ff8ea1e7c48eea7efeb32eed54",
+        "required": true,
+        "bytes": 197278,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90L ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90L-whiskas-rancor.png",
+      "sha256": "e4353f536d18ed0107a115d98f3f7d682aba94ff8ea1e7c48eea7efeb32eed54",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90L.jpg (box, not in repo)",
+        "sha256": "3b15db1cc8c3af45813be8fc71b3a49a2f4efdc102bcba73a368c33163702d40",
+        "bytes": 372500,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 2.17
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 2.17, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

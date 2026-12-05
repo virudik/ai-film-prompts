@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90N",
+  "queue_item_id": "S90N-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90N · Tefal: «Ты всегда думаешь о нас» — Серёга жарит блины молниями",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90N (Wan 3.0 pane, first ```text block)",
+      "sha256": "16f860a5aeec7da2412da04913b3cca14919ab557f05881b18884d3c00dfd807",
+      "normalized_sha256": "b9ab4629c64741bf0f790c742a6456a56bebf16bde2df5ac5ce3024e7d2e3763",
+      "chars": 4985,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/full/vitalik.jpg — VITALIK identity reference — exact face and age only; scene wardrobe from the lock below.\n@Image2 = references/full/serega.jpg — SEREGA identity reference (plays the Serega role) — exact face and figure only; wardrobe from the lock below.\n@Image3 = references/scenes/scene-90/S90N-tefal-palpatine.png — staging still of subscene 90N ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nVITALIK: exact adult stocky fair-skinned man of his reference — round face, short light-brown hair, light stubble, grey-green eyes. Scene wardrobe: a checked home shirt and a paper napkin tucked into the collar like a bib. Not a Jedi outfit. One Vitalik only, no face blending.\nSEREGA (plays the Serega role): the real Serega from his model sheet — balding pale man, high forehead, thin pale-blond hair at the sides, pale blue-grey eyes, calm deadpan face — in a deep black hooded Sith robe with the hood pushed back; his fingers can crackle with blue-white Force lightning. Quiet calm voice.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nA sunny cosy 2000s kitchen: yellow walls, gingham curtains, a gas stove, a wooden table with a jar of sour cream and a jam bowl, steam over pancakes.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a dark non-stick frying pan with a red heat-indicator circle in the centre, clearly marked Tefal on the pan and handle). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nThe kitchen, Serega at the stove holding the pan, fingers raised; Vitalik already seated at the table with a napkin in his collar.\n\nSTORY FLOW:\n0–7s — SETUP. A sunny cosy 2000s kitchen. Serega in his black hooded robe stands at the stove and zaps the frying pan with crackling blue-white Force lightning from his fingertips; the curtains flutter.\n7–13s — The red indicator circle in the centre of the pan lights up — ready. With a flick Serega tosses a golden pancake high and catches it perfectly.\n13–21s — DEVELOPMENT. At the table Vitalik, napkin tucked into his collar, watches a tall stack of pancakes grow in front of him. Serega leans in, sinisterly tender: «Ешь… ешь, мой юный ученик.»\n21–26s — PAYOFF. The last pancake flops onto the stack scorched with a black lightning pattern and a wisp of smoke; the smoke detector starts beeping. Vitalik and Serega slowly look up at the ceiling together.\n26–30s — PACKSHOT. The dark pan with its glowing red indicator on a warm gradient, a pancake sizzling. Announcer: «Тефаль. Ты всегда думаешь о нас».\n\nEND STATE:\nPackshot: the pan with red indicator on the warm gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nWarm family cookware-ad look with a sinister twist: bright window light, blue lightning rim on Serega's face, macro on the indicator, cosy two-shot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nSerega: «Ешь… ешь, мой юный ученик.» Vitalik silent, chewing. Announcer: «Тефаль. Ты всегда думаешь о нас». Lightning crackle, sizzling, smoke-detector beeps. Warm family jingle.\n\nNEGATIVE:\nno lightning at Vitalik, no fire, no injuries, no misspelled or garbled brand lettering, no subtitles, no face blending. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/full/vitalik.jpg",
+        "sha256": "69a25930e321ebf8a37a8d2e48ad4eba95854b2bc06d9a34859899df10f5c00d",
+        "required": true,
+        "bytes": 277558,
+        "pixels": "1536x1536",
+        "role": "VITALIK identity reference — exact face and age only; scene wardrobe from the lock below."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/full/serega.jpg",
+        "sha256": "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+        "required": true,
+        "bytes": 155182,
+        "pixels": "1536x857",
+        "role": "SEREGA identity reference (plays the Serega role) — exact face and figure only; wardrobe from the lock below."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/S90N-tefal-palpatine.png",
+        "sha256": "6bad718b19b95d0f063ad29a5d727f3d00d28790f17a597d1e653764561d8b41",
+        "required": true,
+        "bytes": 216887,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90N ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image3",
+      "path": "references/scenes/scene-90/S90N-tefal-palpatine.png",
+      "sha256": "6bad718b19b95d0f063ad29a5d727f3d00d28790f17a597d1e653764561d8b41",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90N.jpg (box, not in repo)",
+        "sha256": "a02947c9b9f3aefd383e4c215431dae849ff5714f5c05bf504913d88c55842b4",
+        "bytes": 322965,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.6
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.6, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

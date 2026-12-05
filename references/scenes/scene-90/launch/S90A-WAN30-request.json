@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90A",
+  "queue_item_id": "S90A-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90A · Tide: «Вы всё ещё кипятите?» — Вейдер идёт к вам",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90A (Wan 3.0 pane, first ```text block)",
+      "sha256": "c8c1abf8cf5d1dfc19d182c206b23f2f381308d639735a49cb77c3deb6983122",
+      "normalized_sha256": "deeac1229264b0ad505a0bfa5588587575a5c7e5b9083f2add6466b142070d35",
+      "chars": 6279,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png — MASHA R identity reference — exact face and age only; scene wardrobe from the lock below.\n@Image2 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-trooper.png — STORMTROOPERS individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90A-tide-vader.png — staging still of subscene 90A ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nMASHA R: the same adult woman as her face reference — exact face and age, long wavy copper-red hair with bangs, fair skin. Scene wardrobe (not from the sheet): a faded floral 2000s cotton house robe, hair in a scrunchie, rubber gloves, house slippers. Not Masha F, not Masha Laguna. One woman only, no beautifying, no face blending.\nDARTH VADER: towering armoured figure, glossy black helmet with an angular faceplate, triangular mouth grille and dark eye lenses, black cape, chest control box with small red/green/blue lights, belt boxes, black gloves and boots. Face never shown. Slow heavy mechanical breathing, deep calm voice, regal unhurried moves.\nSTORMTROOPERS: classic glossy white-and-black plastic armour, rounded helmets with black eye lenses and grille, white utility belts, black body glove at the joints. Identical squad, helmets always on, faces never shown. Slightly clumsy.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nA narrow 2000s Soviet panel-block stairwell with chipped green-painted walls, a bare bulb, mailboxes, then Masha's tiny kitchen: gas stove, a huge white enamel laundry tub boiling greyish sheets, steam, wooden laundry tongs, floral oilcloth on the table.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (an orange-and-white detergent box with a bright concentric spiral, the front clearly reading Tide). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nStairwell, Vader one step below Masha's padded brown door, finger raised to the doorbell, the trooper column behind him on the stairs. Door still closed.\n\nSTORY FLOW:\n0–7s — SETUP. Vader climbs the last steps of the narrow stairwell with slow regal strides, cape brushing peeling paint; six stormtroopers follow in a tight column, helmets bumping the low ceiling pipe. He presses the doorbell: a cheap two-tone «ding-dong», his breathing hisses.\n7–14s — Masha R opens the padded door in a floral house robe and yellow rubber gloves; behind her the kitchen is fogged with steam from a huge enamel tub of boiling greyish sheets. Vader slowly lifts one greyish pillowcase off the drying rack between two gloved fingers.\n14–21s — DEVELOPMENT. The nearest trooper holds the pillowcase against his own gleaming white chest plate: dull grey against dazzling white, a tiny sparkle pings on the armour. Masha hides the wooden tongs behind her back, guilty. Vader, deep and calm: «Вы всё ещё кипятите?» Masha nods slowly.\n21–26s — PAYOFF. Vader turns his helmet straight to the lens: «Тогда мы идём к вам!» The whole squad marches in single file into the tiny kitchen; the last trooper bonks his helmet on the door frame with a hollow plastic «tok», freezes, straightens and follows.\n26–30s — PACKSHOT. Hard cut to a clean blue-to-white studio gradient: the orange-and-white detergent box turns slowly with a sparkle; one white trooper glove gives a thumbs-up into frame. Announcer: «Тайд».\n\nEND STATE:\nPackshot: the detergent box on the gradient with one trooper glove thumbs-up. Nobody speaks after «Тайд».\n\nCAMERA / LIGHT / PERFORMANCE:\nHandheld «reportage» camera like the original 2000s ad, slightly fish-eye in the stairwell, then a clean locked studio packshot. Warm tungsten stairwell, cool steamy kitchen window light, armour highlights blooming in the VHS look. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nVader: «Вы всё ещё кипятите?» … «Тогда мы идём к вам!» — deep, calm, clear Russian through the mask, mechanical breathing between lines. Masha does not speak. Announcer: «Тайд». Doorbell, boiling bubbles, armour clatter, the helmet «tok». Light upbeat 2000s ad jingle bed, no lyrics.\n\nNEGATIVE:\nno lightsaber, no blasters fired, no violence, no Masha F, no extra women, no misspelled or garbled brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+        "sha256": "fe06ccb38f1d57bbccc5a654d2f6741e769c4d832c8cd642068958c325003a7d",
+        "required": true,
+        "bytes": 137460,
+        "pixels": "1280x720",
+        "role": "MASHA R identity reference — exact face and age only; scene wardrobe from the lock below."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+        "sha256": "258e1fca136d37ae0a18d92b7ffc479e363b8ccea5ebdb978a190f79b9caa158",
+        "required": true,
+        "bytes": 171684,
+        "pixels": "1280x720",
+        "role": "DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-trooper.png",
+        "sha256": "f75acb6ae13d476baf782c6cb0be4eb9ea8d49ec977453d322dd4e4afc028f93",
+        "required": true,
+        "bytes": 210349,
+        "pixels": "1280x720",
+        "role": "STORMTROOPERS individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90A-tide-vader.png",
+        "sha256": "b62d3a4e3b2b84d8583797f68604b68c2806e65c2ae36e2f586c1516478d394a",
+        "required": true,
+        "bytes": 237876,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90A ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90A-tide-vader.png",
+      "sha256": "b62d3a4e3b2b84d8583797f68604b68c2806e65c2ae36e2f586c1516478d394a",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90A.jpg (box, not in repo)",
+        "sha256": "4d499dfc87062ef66e3323c1e6f69e5d3bebeb53e91b92fecf44f1fd070fa4a7",
+        "bytes": 352225,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.82
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.82, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

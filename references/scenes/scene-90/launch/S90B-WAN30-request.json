@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90B",
+  "queue_item_id": "S90B-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90B · Fairy: Вилларибо и Виллабаджо — джавы гуляют, у Джаббы всё ещё моют",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90B (Wan 3.0 pane, first ```text block)",
+      "sha256": "85a613cedb21a06489354b80d41447a8e5939aa071042442d814ef84bd62833b",
+      "normalized_sha256": "6e81c46cedf167447d1bbb40e6a7f51781b476e4dced8876d088712b7ebfad7c",
+      "chars": 5727,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-jabba.png — JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-gamorrean.png — GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90B-fairy-jabba.png — staging still of subscene 90B ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nJAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.\nJABBA THE HUTT: enormous slug-like crime lord, olive-brown wrinkled glistening skin, wide toad-like mouth, large amber reptilian eyes with slit pupils, small stubby arms, thick tail; he rests on a raised dais; deep rumbling Huttese-accented voice. Practical animatronic look, never cartoon.\nGAMORREAN GUARD: hulking green pig-faced guard, small eyes, short tusks and snout, leather-and-fur harness, heavy belly, rough grunting voice.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nTwo contrasting Tatooine locations: a Jawa camp beside a rusty sandcrawler at golden sunset with a bonfire and gleaming pans hung like gongs; and Jabba's hot stone palace kitchen with torchlight, a giant burnt cauldron-sized frying pan crusted with black grease, buckets of grey water.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a small green dish-soap bottle with a white cap, the label clearly reading Fairy). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nGolden sunset at the Jawa camp: Jawas mid-dance around the bonfire, clean pans swinging. Jabba's kitchen not yet shown.\n\nSTORY FLOW:\n0–7s — SETUP. Golden Tatooine sunset at a Jawa camp beside a rusty sandcrawler: a dozen Jawas dance in a ring around a bonfire, banging spotless shining frying pans like gongs, eyes glowing yellow. Announcer: «В Вилларибо давно продолжается праздник…»\n7–15s — DEVELOPMENT. Hard cut to Jabba's stuffy torchlit palace kitchen: two sweating Gamorrean guards scrub a gigantic burnt frying pan crusted with black grease; their brushes squeak and slip. Announcer: «…а в Виллабаджо всё ещё моют посуду». Jabba on his dais drums his stubby fingers and rumbles impatiently.\n15–23s — A single Jawa peeks around the doorway, waddles in and squeezes ONE drop from a small green bottle onto the grease. The grease ring flees outward, one sponge stroke clears a glowing streak, then the whole pan flashes clean.\n23–27s — PAYOFF. The pan now shines like a mirror; Jabba leans in, sees his own huge face reflected, flinches back with a startled gurgle. One Gamorrean bursts into happy tears and hugs the little Jawa, lifting it off the floor.\n27–30s — PACKSHOT. Clean green-to-white studio gradient: the green bottle beside the mirror-bright pan, a sparkle. Announcer: «Фейри».\n\nEND STATE:\nPackshot: the green bottle and the shining pan on the gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nClassic 1990s/2000s split-world ad cutting: warm orange sunset vs. greasy green-brown torchlight; slow push-in on the drop, glossy macro on the grease ring, locked packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nAnnouncer only, warm and amused Russian: «В Вилларибо давно продолжается праздник, а в Виллабаджо всё ещё моют посуду.» … «Фейри». Jawa chatter («Утини!»), pan gongs, scrubbing squeaks, Gamorrean grunts, Jabba rumble. Festive Spanish-guitar-like bed, no lyrics.\n\nNEGATIVE:\nno misspelled or garbled brand lettering, no subtitles, no human cooks, no violence, no extra Hutts. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "sha256": "ec1e80934359963c4d816b59af34c3f1e280607606ea6a24db13a576a85e2fd7",
+        "required": true,
+        "bytes": 235264,
+        "pixels": "1280x720",
+        "role": "JAWAS individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-jabba.png",
+        "sha256": "7174bd307dabca5c4642106c2811e3d380180db151c50e73c26c80c2824a95fc",
+        "required": true,
+        "bytes": 217813,
+        "pixels": "1280x720",
+        "role": "JABBA THE HUTT individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-gamorrean.png",
+        "sha256": "419cc7dc66237b8f427e9f6ac4220793aa1f1d41747129796046756a54eb9c34",
+        "required": true,
+        "bytes": 199509,
+        "pixels": "1280x720",
+        "role": "GAMORREAN GUARD individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90B-fairy-jabba.png",
+        "sha256": "c64d245c8fd36abb50ee16f36a0737b79c3ffae659e0b53b89bf1d2d025682be",
+        "required": true,
+        "bytes": 220180,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90B ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90B-fairy-jabba.png",
+      "sha256": "c64d245c8fd36abb50ee16f36a0737b79c3ffae659e0b53b89bf1d2d025682be",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90B.jpg (box, not in repo)",
+        "sha256": "ef2b4afa8e8f5ca6042188ce8c4e8c7df4b0b4d954f45a32317a89b9538287fe",
+        "bytes": 417399,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 2.52
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 2.52, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "194daac63e8c45523ae4fc72270277c8f7bd8359bdaee4be280ace9a270c2d2a",
+  "source_queue_sha256": "55d47a96e3900a13fd84c19808af55ec7eb3e6c0185e73525724b09883323b7a",
   "source_task_map_sha256": "25494435ae4bdfad0e8db53952c67a556fb55ab462e905314970515962e14e40",
   "topview_checked_at": "2026-12-05T15:40:33Z",
   "items": [
@@ -129,8 +129,179 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "submitting"
+    },
+    {
+      "id": "S90A-WAN30",
+      "scene_id": 90,
+      "part_label": "90A · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90B-WAN30",
+      "scene_id": 90,
+      "part_label": "90B · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90C-WAN30",
+      "scene_id": 90,
+      "part_label": "90C · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90D-WAN30",
+      "scene_id": 90,
+      "part_label": "90D · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90E-WAN30",
+      "scene_id": 90,
+      "part_label": "90E · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90F-WAN30",
+      "scene_id": 90,
+      "part_label": "90F · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90G-WAN30",
+      "scene_id": 90,
+      "part_label": "90G · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90H-WAN30",
+      "scene_id": 90,
+      "part_label": "90H · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90I-WAN30",
+      "scene_id": 90,
+      "part_label": "90I · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90J-WAN30",
+      "scene_id": 90,
+      "part_label": "90J · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90K-WAN30",
+      "scene_id": 90,
+      "part_label": "90K · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90L-WAN30",
+      "scene_id": 90,
+      "part_label": "90L · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90M-WAN30",
+      "scene_id": 90,
+      "part_label": "90M · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90N-WAN30",
+      "scene_id": 90,
+      "part_label": "90N · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90O-WAN30",
+      "scene_id": 90,
+      "part_label": "90O · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90P-WAN30",
+      "scene_id": 90,
+      "part_label": "90P · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90Q-WAN30",
+      "scene_id": 90,
+      "part_label": "90Q · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90R-WAN30",
+      "scene_id": 90,
+      "part_label": "90R · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90S-WAN30",
+      "scene_id": 90,
+      "part_label": "90S · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-05T15:40:40.709641Z"
+  "checked_at": "2026-12-05T17:41:54.180990Z"
 }

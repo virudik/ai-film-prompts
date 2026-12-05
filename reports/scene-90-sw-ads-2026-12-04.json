@@ -8,8 +8,8 @@
     "t1083u",
     "дополнение владельца: «А ты не лопнешь, деточка?» и «А ты налей и отойди»"
   ],
-  "video_launch": false,
-  "queue_changed": false,
+  "video_launch": "queued",
+  "queue_changed": true,
   "images_generated": false,
   "subscenes": [
     {
@@ -556,5 +556,12 @@
       "90G «Хорошо иметь домик в деревне» — точная формулировка по сводке поиска",
       "90N Tefal — годы кампании расходятся"
     ]
+  },
+  "launch_t1101u": {
+    "at": "2026-12-05",
+    "items": "S90A-WAN30…S90S-WAN30 in ops/topview-launch-queue.json, priority 0.9001…0.9019",
+    "requests": "references/scenes/scene-90/launch/",
+    "model": "Wan 3.0 omni_reference 30 s 16:9 720p",
+    "route": "website Unlimited 0 credits (Topview MCP is paid: 12 credits/video, balance 11.05, not used)"
   }
 }

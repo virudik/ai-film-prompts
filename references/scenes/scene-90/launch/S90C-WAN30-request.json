@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90C",
+  "queue_item_id": "S90C-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90C · «Фруктовый сад»: «А я томат!» — Гридо в костюме помидора",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90C (Wan 3.0 pane, first ```text block)",
+      "sha256": "c8724a624e71ddd85a971901a053b70da1456547b649a92d31c64d709427663b",
+      "normalized_sha256": "7b304f5a8027b0ff37f96e58d60641968a55d703974d947ce6c1533fc7bdde4f",
+      "chars": 5589,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-ewok.png — EWOK individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-greedo.png — GREEDO individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90C-fruit-garden-greedo.png — staging still of subscene 90C ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nEWOK: small furry forest creature about child height, warm brown fur, big glossy dark eyes, short snout, a little leather hood. Real fur costume, not cartoon.\nJAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.\nGREEDO: film-look Rodian bounty hunter — bumpy olive-green skin, two very large round glossy black faceted eyes, a short tapering tapir-like snout with a small mouth, small horn-like bumps on the forehead and head, olive padded vest with ribbed shoulders, gun holster; thin green fingers. Deadpan.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nA bright 2002-style children's TV ad set: painted cardboard fruit trees and a picket fence in front of a painted Tatooine dune backdrop with two suns, wooden fruit crates, soft high-key studio light.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a juice carton printed with painted fruit, the front clearly reading ФРУКТОВЫЙ САД). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nThe painted garden set, the Ewok in a purple plum costume stepping to the front mark; the Jawa waiting at the side; Greedo hidden behind a fruit crate.\n\nSTORY FLOW:\n0–6s — SETUP. A bright high-key children's-ad garden set with cardboard trees and a painted two-sun Tatooine backdrop. An Ewok in a round shiny purple plum costume waddles to the front mark and proudly declares: «Я слива лиловая, спелая, садовая!»\n6–12s — A Jawa in a fluffy orange apricot costume, yellow eyes glowing from the hood that pokes out of the top, hops forward: «А я абрикос, на юге рос!» and points behind at the two painted suns.\n12–20s — DEVELOPMENT. A beat of silence. Behind a wooden fruit crate Greedo slowly rises in a huge perfectly round glossy red tomato costume with a green leafy star on top of his green head. Totally deadpan: «А я томат!»\n20–26s — PAYOFF. The Ewok and the Jawa slowly turn and stare at him — his head is bright green. Greedo calmly straightens the leafy star and blinks his big black eyes. One real red tomato rolls into frame and bumps his foot.\n26–30s — PACKSHOT. All three stand together beside a painted-fruit juice carton on a sunny gradient. Children-like chorus: «Вместе мы — Фруктовый сад!»\n\nEND STATE:\nAll three costumed characters together with the juice carton.\n\nCAMERA / LIGHT / PERFORMANCE:\nLocked 2002 children's-ad camera at the eye level of the small characters, slight push-in on each speaker; bright soft studio light, saturated fruit colours, gentle SD softness. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nEwok: «Я слива лиловая, спелая, садовая!» — Jawa: «А я абрикос, на юге рос!» — Greedo: «А я томат!» Each line once, clear Russian, small-creature voices; Greedo flat and serious. Final chorus: «Вместе мы — Фруктовый сад!» Light bouncy jingle, no other lyrics.\n\nNEGATIVE:\nno human children, no blasters, no violence, no misspelled or garbled brand lettering, no subtitles, no extra fruits speaking. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-ewok.png",
+        "sha256": "7d9218cebdceec6c0c41ee12c1ef88b9718b0303223bcb9b17d76c6f3061534d",
+        "required": true,
+        "bytes": 207104,
+        "pixels": "1280x720",
+        "role": "EWOK individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "sha256": "ec1e80934359963c4d816b59af34c3f1e280607606ea6a24db13a576a85e2fd7",
+        "required": true,
+        "bytes": 235264,
+        "pixels": "1280x720",
+        "role": "JAWAS individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-greedo.png",
+        "sha256": "3c03d70ec3fab45f6566b90c92a33cbcba1e5ab5c0feb95e7976212dd08a5e2f",
+        "required": true,
+        "bytes": 173148,
+        "pixels": "1280x720",
+        "role": "GREEDO individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90C-fruit-garden-greedo.png",
+        "sha256": "80e888a03976c8ab624dd0506b3a913e763fbed11824a76e39db77102bca4462",
+        "required": true,
+        "bytes": 231380,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90C ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90C-fruit-garden-greedo.png",
+      "sha256": "80e888a03976c8ab624dd0506b3a913e763fbed11824a76e39db77102bca4462",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90C.jpg (box, not in repo)",
+        "sha256": "0fdcac54d276997a47aabb8d17678f8a2c09b3d83ff78df84233a94fc4d30a64",
+        "bytes": 347359,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.82
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.82, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

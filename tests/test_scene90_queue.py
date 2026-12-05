@@ -1,0 +1,78 @@
+"""Scene 90 (19 subscenes) Wan 3.0 30 s queued in the shared queue, owner t1101u 05.12.2026."""
+import hashlib
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import queue_readiness as qr  # noqa: E402
+
+LETTERS = 'ABCDEFGHIJKLMNOPQRS'
+IDS = [f'S90{c}-WAN30' for c in LETTERS]
+BOARD = '1a6244cf1ae747ef847d949a80d6133c'
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+class Scene90QueueTests(unittest.TestCase):
+    def setUp(self):
+        self.queue = json.loads((ROOT / 'ops/topview-launch-queue.json').read_text(encoding='utf-8'))
+        self.items = {i['id']: i for i in self.queue['items'] if str(i['id']).startswith('S90')}
+
+    def test_nineteen_items_in_order(self):
+        self.assertEqual(list(self.items), IDS)
+        prios = [self.items[i]['priority'] for i in IDS]
+        self.assertEqual(prios, sorted(prios))
+        self.assertEqual(len(set(prios)), 19)
+
+    def test_launch_settings(self):
+        for item in self.items.values():
+            self.assertEqual((item['model'], item['mode'], item['duration_seconds']), ('Wan 3.0', 'omni_reference', 30))
+            self.assertEqual((item['actual_resolution'], item['aspect_ratio'], item['quantity']), (720, '16:9', 1))
+            self.assertEqual((item['board_id'], item['max_credits'], item['max_new_submissions']), (BOARD, 0, 1))
+            self.assertTrue(item['unlimited_mode_required'] and item['paid_fallback_forbidden'])
+            self.assertFalse(item['automatic_retry'])
+            self.assertEqual(item['state'], 'waiting_for_slot')
+
+    def test_prompt_and_inputs_match_master_and_request_file(self):
+        master = (ROOT / 'video-prompts.md').read_text(encoding='utf-8')
+        for c in LETTERS:
+            item = self.items[f'S90{c}-WAN30']
+            req = json.loads((ROOT / item['request_file']).read_text(encoding='utf-8'))['what_goes_out']
+            a = master.find(f'<a id="scene-90{c}"></a>')
+            nxt = master.find('<a id="scene-90', a + 10)
+            sec = master[a:nxt if nxt != -1 else None]
+            pane = sec[sec.find('data-engine="wan30"'):]
+            block = re.search(r'```text\n(.*?)\n```', pane, re.S).group(1)
+            self.assertEqual(sha(block.encode()), item['canonical_prompt_sha256'], c)
+            self.assertEqual(req['prompt']['text'], block)
+            self.assertEqual(req['prompt']['sha256'], item['canonical_prompt_sha256'])
+            self.assertEqual([r['slot'] for r in req['references']], [r['slot'] for r in item['references']])
+            for ref in item['references']:
+                self.assertEqual(sha((ROOT / ref['path']).read_bytes()), ref['sha256'], ref['path'])
+            # the last input is this subscene's own staging still
+            self.assertRegex(item['references'][-1]['path'], rf'scene-90/S90{c}-')
+            self.assertEqual(req['start_frame']['path'], item['references'][-1]['path'])
+            self.assertEqual((req['model'], req['duration_seconds'], req['resolution']), ('Wan 3.0', 30, 720))
+
+    def test_ready_and_launch_order(self):
+        derived = {r['id']: r for r in qr.derive(ROOT)['items']}
+        for i in IDS:
+            self.assertTrue(derived[i]['ready'], i)
+        chosen = [i for i in qr.launch_candidates(ROOT)['chosen'] if i in IDS]
+        self.assertEqual(chosen, IDS)
+
+    def test_owner_record(self):
+        rec = self.queue['owner_instruction_20261205_t1101u']
+        self.assertEqual(rec['items'], IDS)
+        manifest = json.loads((ROOT / 'references/scenes/scene-90/manifest.json').read_text(encoding='utf-8'))
+        self.assertTrue(manifest['video_launch_approval'])
+
+
+if __name__ == '__main__':
+    unittest.main()

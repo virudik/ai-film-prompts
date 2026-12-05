@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90K",
+  "queue_item_id": "S90K-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90K · Мезим: «для желудка незаменим» — сарлакк выплёвывает Бобу Фетта",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90K (Wan 3.0 pane, first ```text block)",
+      "sha256": "596c0367f5f91bb8ae3580d3033b98d4a9487b99c1456fd1339e4372b8a33d39",
+      "normalized_sha256": "025d1dba7995c9fea1e9ab7fe5525a20ee325e1f3e8c71a4cdee7c2f917b2d88",
+      "chars": 5160,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-sarlacc.png — SARLACC individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-boba.png — BOBA FETT individual appearance reference (clean four-view sheet of the owner's Boba from scene 65, no Gamorrean) — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-jawa.png — JAWAS individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90K-mezim-sarlacc.png — staging still of subscene 90K ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nSARLACC: a huge creature buried in a sand pit — a round pink-ringed maw with a hooked central beak, rows of inward teeth and several thick slimy tentacles. Practical creature effect, never cartoon.\nBOBA FETT: Mandalorian bounty hunter in dented green-grey armour, T-visor helmet with a rangefinder antenna, jetpack, short worn cape; helmet always on, face never shown.\nJAWAS: small knee-height hooded creatures in rough sand-brown robes, two glowing yellow eyes inside a dark hood and no visible face, leather bandoliers, tiny gloved hands, quick chattering high-pitched voices.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe Great Pit of Carkoon in the Tatooine Dune Sea: a funnel of sand with the Sarlacc maw at the bottom, Jabba's sail barge hovering above, blazing midday light.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a pink-and-white blister pack of large pink tablets, clearly reading МЕЗИМ). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nThe pit at midday: the Sarlacc groaning, Boba Fett's rangefinder antenna sticking out of its beak; a Jawa at the rim.\n\nSTORY FLOW:\n0–7s — SETUP. The Great Pit of Carkoon at blazing midday, the sail barge hovering above. The Sarlacc groans and gurgles, overfed: Boba Fett's helmet antenna sticks out between the beak and the teeth.\n7–13s — Its tentacles clutch the rim like a sore belly, sand ripples in waves. A Jawa at the edge shakes its hood sympathetically: «Желудок-то не железный…»\n13–20s — DEVELOPMENT. The Jawa heaves a huge pink tablet into the maw with both arms. The Sarlacc swallows, freezes, tentacles go still…\n20–26s — PAYOFF. …a loud ringing hiccup: Boba Fett shoots out of the pit, tumbles through the air, lands in the sand covered in slime, sits up and gives a slow thumbs-up. The Sarlacc licks its beak, ready for more.\n26–30s — PACKSHOT. A pink-and-white tablet pack on a calm pastel gradient. Announcer: «Мезим — для желудка незаменим».\n\nEND STATE:\nPackshot: tablet pack on the gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nBright medical-ad meets desert epic: high wide on the pit, comic close-ups, a whip-pan following Boba's flight, soft clean packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nJawa: «Желудок-то не железный…» (small chattering voice, clear Russian). Announcer: «Мезим — для желудка незаменим». Sarlacc gurgles, groan, the big hiccup, slimy thud, wind. Gentle reassuring jingle.\n\nNEGATIVE:\nno gore, no digested remains, no violence, no misspelled or garbled brand lettering, no subtitles; Boba Fett never removes his helmet. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-sarlacc.png",
+        "sha256": "5198974fdbe59b39327231dad80bfa16f15f4c55ef6e34def93d237063858fb5",
+        "required": true,
+        "bytes": 202853,
+        "pixels": "1280x720",
+        "role": "SARLACC individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-boba.png",
+        "sha256": "85ac1efeb78e8c06aa4a4e5afcd43fb05960631cbf5071c49ba97960236747ab",
+        "required": true,
+        "bytes": 229900,
+        "pixels": "1280x720",
+        "role": "BOBA FETT individual appearance reference (clean four-view sheet of the owner's Boba from scene 65, no Gamorrean) — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
+        "sha256": "ec1e80934359963c4d816b59af34c3f1e280607606ea6a24db13a576a85e2fd7",
+        "required": true,
+        "bytes": 235264,
+        "pixels": "1280x720",
+        "role": "JAWAS individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90K-mezim-sarlacc.png",
+        "sha256": "f1150183943b1d3048499b126d34992c400d14d13e70646f2692c022b7034c45",
+        "required": true,
+        "bytes": 223968,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90K ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90K-mezim-sarlacc.png",
+      "sha256": "f1150183943b1d3048499b126d34992c400d14d13e70646f2692c022b7034c45",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90K.jpg (box, not in repo)",
+        "sha256": "19dc55145170cc65632de4886766a8cd99e30a28cb38cac6c6d68833a1f9c957",
+        "bytes": 522349,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 2.13
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 2.13, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

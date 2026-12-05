@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90G",
+  "queue_item_id": "S90G-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90G · «Домик в деревне»: тётя Беру наливает Люку синее молоко",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90G (Wan 3.0 pane, first ```text block)",
+      "sha256": "bf18e9dc8372936bfd229d8b6c27b48111c69e11e545e643ca4fa00011ae7ad3",
+      "normalized_sha256": "5d1b19b58295ac4ffb36757dd1ca009977e9fc385f0b99c281f0436f68d207ec",
+      "chars": 5099,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-beru.png — AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-luke.png — LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/characters/S90-char-bantha.png — BANTHA individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image4 = references/scenes/scene-90/S90G-domik-beru.png — staging still of subscene 90G ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nAUNT BERU: kind farm woman of about 50, grey-brown hair in a low bun, warm tired face, rough cream-and-tan homespun desert dress with an apron.\nLUKE SKYWALKER: farm boy of about 19, tousled sandy-blond hair, open earnest face, white wrap-around tunic with a belt, light-grey trousers and boots.\nBANTHA: huge shaggy Tatooine beast, long dark-brown fur, large curled ram-like horns, gentle sleepy eyes, slow chewing.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe Lars homestead on Tatooine: white dome above the sunken courtyard, a moisture vaporator, and a cosy cave-like kitchen with rounded adobe walls, a wooden table, a clay jug of thick pastel-blue milk, golden morning twin-sun light through a round window.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a rustic clay jug and a tall glass of pastel-blue milk, no packaging, no brand lettering). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nGolden dawn, Beru in the kitchen pouring blue milk from the clay jug into a tall glass. Luke not yet inside; the round window empty.\n\nSTORY FLOW:\n0–7s — SETUP. Golden twin-sun dawn over the dunes, the white dome and the moisture vaporator; inside the rounded adobe kitchen Aunt Beru pours thick pastel-blue milk from a clay jug in slow motion, a rich creamy stream.\n7–14s — Luke runs in from outside, dusty, and Beru hands him the tall glass; he gulps it down and lowers it with a big pastel-blue milk moustache.\n14–21s — DEVELOPMENT. Luke closes his eyes in bliss: «Тётя Беру… как в детстве!» Beru tenderly ruffles his hair.\n21–26s — PAYOFF. A huge shaggy bantha slowly pushes its horned head into the round window and chews loudly right beside Luke's ear. Luke chokes, a spray of blue milk; Beru, unbothered, shoos the bantha with a kitchen towel.\n26–30s — PACKSHOT. The clay jug and the full glass of blue milk on the wooden table, the twin suns glowing in the window. Announcer: «Хорошо иметь домик в деревне».\n\nEND STATE:\nPackshot: jug and glass of blue milk on the table, two suns in the window.\n\nCAMERA / LIGHT / PERFORMANCE:\nWarm nostalgic dairy-ad look: golden backlight, slow-motion pour macro, soft halation, gentle dolly-in; then a comic snap zoom to the bantha. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nLuke: «Тётя Беру… как в детстве!» Beru does not speak. Announcer: «Хорошо иметь домик в деревне». Milk pour, gulping, bantha chewing and snort, desert wind. Gentle acoustic-guitar folk bed.\n\nNEGATIVE:\nno droids, no stormtroopers, no burning homestead, no misspelled or garbled brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-beru.png",
+        "sha256": "75feac51ed049d51599a6aa0c254459788f1244bd3a7f780a63a0bac3e0afc42",
+        "required": true,
+        "bytes": 187333,
+        "pixels": "1280x720",
+        "role": "AUNT BERU individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-luke.png",
+        "sha256": "c7ae400985f78f637e4d693c265afaa1238eec15a371e686daca64811eb415a5",
+        "required": true,
+        "bytes": 234209,
+        "pixels": "1280x720",
+        "role": "LUKE SKYWALKER individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/characters/S90-char-bantha.png",
+        "sha256": "31c3b417ec313c335338cf2c920e5a6ad325787a9d2f27916a055b64e87a4ec6",
+        "required": true,
+        "bytes": 231903,
+        "pixels": "1280x720",
+        "role": "BANTHA individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image4",
+        "path": "references/scenes/scene-90/S90G-domik-beru.png",
+        "sha256": "67e4f6f1a966e587915e9c04544a1ff8adc6de37f71c8c3e1bc6bf23c09a5dc4",
+        "required": true,
+        "bytes": 216954,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90G ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image4",
+      "path": "references/scenes/scene-90/S90G-domik-beru.png",
+      "sha256": "67e4f6f1a966e587915e9c04544a1ff8adc6de37f71c8c3e1bc6bf23c09a5dc4",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90G.jpg (box, not in repo)",
+        "sha256": "07a5150e7e9ba1eb53138c859e12f73835e77013b082884f82c4f7b1f8b3e7b3",
+        "bytes": 321061,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.6
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.6, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90F",
+  "queue_item_id": "S90F-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90F · Stimorol: «Иногда лучше жевать, чем говорить» — Джа-Джа в сенате",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90F (Wan 3.0 pane, first ```text block)",
+      "sha256": "fbbcb0e1e28216190f746fb6010a8fd40a9f50d108483db4c1d12994035fdb5d",
+      "normalized_sha256": "0a62e28311a1acb006cf38674199b161a4d4f27d5801276d3863bd34419f80d0",
+      "chars": 4788,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-jarjar.png — JAR JAR BINKS individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/full/serega.jpg — SEREGA identity reference (plays the Serega role) — exact face and figure only; wardrobe from the lock below.\n@Image3 = references/scenes/scene-90/S90F-stimorol-jarjar.png — staging still of subscene 90F ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nJAR JAR BINKS: tall lanky Gungan, orange-brown amphibian skin, long floppy ear-flaps hanging from his head, duck-bill-like snout, eyes on short stalks, loose brown vest and trousers; flappy gestures and a squeaky clumsy voice.\nSEREGA (plays the Serega role): the real Serega from his model sheet — balding pale man, high forehead, thin pale-blond hair at the sides, pale blue-grey eyes, calm deadpan face — in a deep black hooded Sith robe with the hood pushed back; his fingers can crackle with blue-white Force lightning. Quiet calm voice.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe vast Galactic Senate dome: hundreds of floating disc-shaped senator pods in tiers, warm amber light from the centre, dust in the light beams.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a slim chewing-gum pack in deep blue and silver, the front clearly reading STIMOROL). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nThe Senate dome, Jar Jar's pod rising from its tier, Jar Jar at its rail with ears flapping; Serega's pod at the centre.\n\nSTORY FLOW:\n0–7s — SETUP. The vast Senate dome. Jar Jar's pod floats up; he grips the rail, ears flapping: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…»\n7–14s — He stumbles, rambles faster, arms windmilling; across the tiers senators drop their heads into their hands, one yawns, one alien plugs its ear-holes.\n14–21s — DEVELOPMENT. The Chancellor's pod glides alongside. Serega, with a fatherly smile, holds out one stick of gum between two fingers.\n21–26s — PAYOFF. Jar Jar pops it in, chews, eyes roll up in bliss — silence. The whole Senate exhales in unison «фу-ух», and dozens of pods glide calmly back to their places.\n26–30s — PACKSHOT. A slim blue-and-silver gum pack on a cool gradient, a sparkle. Announcer: «Иногда лучше жевать, чем говорить. Стиморол».\n\nEND STATE:\nPackshot: the gum pack on the gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nGrand sweeping crane shots of the dome cut with tight comic close-ups; warm amber key, haze beams, crisp packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nJar Jar: «Моя… большой речь! Моя хотеть сказать… про-по-зиция…» in squeaky clumsy Russian, then only chewing. Serega silent. The Senate: one collective «фу-ух». Announcer: «Иногда лучше жевать, чем говорить. Стиморол». Pod hum, murmurs.\n\nNEGATIVE:\nno Force lightning here, no violence, no misspelled or garbled brand lettering, no subtitles, no extra speeches. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-jarjar.png",
+        "sha256": "3853d7827addd416be88e0c660827be5f0a7b510293c9b066c11d727ff864840",
+        "required": true,
+        "bytes": 200266,
+        "pixels": "1280x720",
+        "role": "JAR JAR BINKS individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/full/serega.jpg",
+        "sha256": "0bed6618c2fe641eba5296119707604e982a5eacd544fd6e020a8b1518c426a9",
+        "required": true,
+        "bytes": 155182,
+        "pixels": "1536x857",
+        "role": "SEREGA identity reference (plays the Serega role) — exact face and figure only; wardrobe from the lock below."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/S90F-stimorol-jarjar.png",
+        "sha256": "dde2b8cba593d4c50d2e90163130008308c757069c098c089f2375afd24beacc",
+        "required": true,
+        "bytes": 216232,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90F ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image3",
+      "path": "references/scenes/scene-90/S90F-stimorol-jarjar.png",
+      "sha256": "dde2b8cba593d4c50d2e90163130008308c757069c098c089f2375afd24beacc",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90F.jpg (box, not in repo)",
+        "sha256": "fd9d082168b3b1a04cfd4121885f795f502a9ee9fdddecb4395c13098ba85a9c",
+        "bytes": 408486,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 1.98
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 1.98, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}

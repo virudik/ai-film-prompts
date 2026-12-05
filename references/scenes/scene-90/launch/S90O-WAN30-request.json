@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "task": "t1101u",
+  "scene_id": 90,
+  "subscene": "90O",
+  "queue_item_id": "S90O-WAN30",
+  "built_at": "2026-12-05T17:41:53Z",
+  "title": "90O · Snickers: «Не тормози — сникерсни!» — голодный Чубакка",
+  "what_goes_out": {
+    "model": "Wan 3.0",
+    "model_id": "qwen-wan3.0-video",
+    "mode": "omni_reference",
+    "duration_seconds": 30,
+    "resolution": 720,
+    "aspect_ratio": "16:9",
+    "quantity": 1,
+    "native_audio": true,
+    "board": {
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board"
+    },
+    "billing": {
+      "route": "topview.ai website, Unlimited mode, visible price 0",
+      "max_credits": 0,
+      "paid_mcp_forbidden": true,
+      "mcp_estimate_if_it_were_paid": {
+        "credits": 12,
+        "account_balance_at_check": 11.05,
+        "checked_at": "2026-12-05T17:41:53Z"
+      }
+    },
+    "prompt": {
+      "source": "video-prompts.md#scene-90O (Wan 3.0 pane, first ```text block)",
+      "sha256": "d86aa18969b49a7729d7826ce9694765ce6b033d8f2de9c82563a644e08c9db8",
+      "normalized_sha256": "aeef51367b26987cdc72cd5df0da4ed78d640d42183ac5081a986005dc060b95",
+      "chars": 4528,
+      "text": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starring live-action Star Wars characters\n\nREFERENCES / AUTHORITY:\n@Image1 = references/scenes/scene-90/characters/S90-char-chewbacca.png — CHEWBACCA individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image2 = references/scenes/scene-90/characters/S90-char-c3po.png — C-3PO individual appearance reference — design, face/mask, body and costume of this one character only.\n@Image3 = references/scenes/scene-90/S90O-snickers-chewbacca.png — staging still of subscene 90O ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.\nIndividual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.\n\nCHARACTER APPEARANCE / IDENTITY LOCK:\nCHEWBACCA: two-and-a-half-metre Wookiee covered in long brown fur, blue eyes, a leather bandolier across his chest; communicates with Wookiee roars and grumbles, never words.\nC-3PO: humanoid protocol droid with polished golden plating, round yellow eyes, stiff fussy gestures and a prim, worried voice.\nEach character exists exactly once unless the story names a group (troopers, Jawas). No face blending, no swapped identities, no extra limbs.\n\nSCENE / SPACE:\nThe cramped cockpit of the Millennium Falcon: worn panels, toggles, the hyperspace lever, a curved window with a starfield and flashing warning lights.\n\nLOOK / 2000s AD STYLE:\nA loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.\n\nPRODUCT HANDLING:\nThe product is the real branded pack (a brown-wrapped peanut-caramel chocolate bar, the wrapper clearly reading SNICKERS). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.\n\nSTART STATE:\nFalcon cockpit, alarms flashing; Chewbacca slumped in the pilot seat reaching lazily toward the lever; C-3PO behind him.\n\nSTORY FLOW:\n0–7s — SETUP. The Falcon cockpit, alarms flashing red, laser glints outside the window. Chewbacca, slumped and sleepy, reaches lazily for the hyperspace lever, misses it and lets out a long yawn.\n7–13s — C-3PO flails: «Мы же погибнем!» Chewie blinks slowly; his stomach growls loudly.\n13–20s — DEVELOPMENT. C-3PO whips out a brown-wrapped chocolate bar: «Не тормози!» Chewie swallows it in one bite, wrapper rustling.\n20–26s — PAYOFF. Chewie's eyes flash, he roars and yanks the lever — the stars stretch into hyperspace streaks; C-3PO is flung clattering to the back of the cockpit, legs in the air.\n26–30s — PACKSHOT. The brown bar split to show peanuts and caramel on an energetic orange gradient. Announcer: «Не тормози — сникерсни!»\n\nEND STATE:\nPackshot: brown bar with peanuts and caramel on the gradient.\n\nCAMERA / LIGHT / PERFORMANCE:\nEnergetic late-1990s youth-ad cutting: Dutch angles, snap zooms, the hyperspace stretch as a whoosh, punchy orange packshot. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.\n\nAUDIO:\nC-3PO: «Мы же погибнем!» … «Не тормози!» (prim worried Russian). Chewie: yawn, stomach growl, roar — no words. Announcer: «Не тормози — сникерсни!» Alarms, hyperspace whoosh, metallic clatter. Punchy rock jingle.\n\nNEGATIVE:\nno Han Solo, no blood, no misspelled or garbled brand lettering, no subtitles. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.\n\nFRAME FILL / NO BARS:\nFull 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins."
+    },
+    "references": [
+      {
+        "slot": "@Image1",
+        "path": "references/scenes/scene-90/characters/S90-char-chewbacca.png",
+        "sha256": "a5f52a8c49893b8a634b4265f6a713f3a13186daae228f01768d191cc9f77bcf",
+        "required": true,
+        "bytes": 212539,
+        "pixels": "1280x720",
+        "role": "CHEWBACCA individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image2",
+        "path": "references/scenes/scene-90/characters/S90-char-c3po.png",
+        "sha256": "0dca43521d39882e56e474ddc6ef05a0ba97969d57b0d004e1c0a79c05471f3b",
+        "required": true,
+        "bytes": 204605,
+        "pixels": "1280x720",
+        "role": "C-3PO individual appearance reference — design, face/mask, body and costume of this one character only."
+      },
+      {
+        "slot": "@Image3",
+        "path": "references/scenes/scene-90/S90O-snickers-chewbacca.png",
+        "sha256": "97b496e67876a0af1b8a14a2db2e78065f9f42b618474576451b4b1fb6cc88fd",
+        "required": true,
+        "bytes": 229564,
+        "pixels": "1280x720",
+        "role": "staging still of subscene 90O ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references."
+      }
+    ],
+    "start_frame": {
+      "slot": "@Image3",
+      "path": "references/scenes/scene-90/S90O-snickers-chewbacca.png",
+      "sha256": "97b496e67876a0af1b8a14a2db2e78065f9f42b618474576451b4b1fb6cc88fd",
+      "meaning": "Approved staging still of this subscene: set, props, light, placement. In the prompt it is a reference, not a literal first frame; faces come from the individual character references.",
+      "accepted_source": {
+        "file": "gen2/acc/S90O.jpg (box, not in repo)",
+        "sha256": "5a23bf824e9eb952e92d5837caa4d005b1f6352220fa75954652cb6992c89797",
+        "bytes": 427448,
+        "pixels": "1280x720",
+        "mean_abs_diff_to_repo_still": 2.52
+      }
+    }
+  },
+  "verification": {
+    "checked_at": "2026-12-05T17:41:53Z",
+    "checks": [
+      "mode line: reference-to-video, 30 s, 720p, 16:9",
+      "@ImageN roles in the prompt match the Входы list in video-prompts.md (path and order)",
+      "last input is the staging still of this subscene",
+      "no @Image beyond the inputs",
+      "prompt length <= 20000 (Wan 3.0 maxPromptLength)",
+      "repo staging still equals the accepted acc still (mean abs diff 2.52, JPEG recompression only)"
+    ],
+    "result": "passed"
+  },
+  "launch_rules": "ops/LAUNCHER-COORDINATION.md + ops/LAUNCHER-ENTRY.md: fresh scan, own lease, claim, intent, ONE Create. The launcher re-checks prompt SHA and reference SHA against this file and the queue item before clicking."
+}
