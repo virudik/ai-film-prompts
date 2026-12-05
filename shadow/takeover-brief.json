@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-12-05T09:01:49+00:00",
+ "generated_at": "2026-12-05T16:18:32+00:00",
  "valid_at_generation": true,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -52,8 +52,8 @@
   {
    "file": "video-prompts.md",
    "drive_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-   "sha256": "35accf562756f3a7fb9d4a531a4ba26529b6adf2ab7e32d1cad1a5de841688e8",
-   "bytes": 2415254
+   "sha256": "e394db0d2a6090ca7d452f293e15627953740d522cddad8674bb48bf224c4f76",
+   "bytes": 2437690
   }
  ],
  "invariants": [
@@ -190,7 +190,7 @@
  "runtime": {
   "project_health": "ok",
   "scenes": 47,
-  "prompt_texts": 346,
+  "prompt_texts": 349,
   "scene_ids": [
    13,
    16,
@@ -312,7 +312,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 58768,
+   "offset": 58794,
    "chars": 26337,
    "sha256_12": "53146e9d1886"
   },
@@ -334,7 +334,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 85105,
+   "offset": 85131,
    "chars": 28537,
    "sha256_12": "1cb49f8adfc7"
   },
@@ -355,7 +355,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 113642,
+   "offset": 113668,
    "chars": 180183,
    "sha256_12": "9f97019202fc"
   },
@@ -373,7 +373,7 @@
     "@Image1",
     "@Image2"
    ],
-   "offset": 293825,
+   "offset": 293851,
    "chars": 16356,
    "sha256_12": "9ed4ad5f905c"
   },
@@ -395,7 +395,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 310181,
+   "offset": 310207,
    "chars": 23987,
    "sha256_12": "ee119b556282"
   },
@@ -417,7 +417,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 334168,
+   "offset": 334194,
    "chars": 32497,
    "sha256_12": "809d46f72e41"
   },
@@ -441,7 +441,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 366665,
+   "offset": 366691,
    "chars": 28767,
    "sha256_12": "c95650c748d9"
   },
@@ -465,7 +465,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 395432,
+   "offset": 395458,
    "chars": 52511,
    "sha256_12": "1ac92330675d"
   },
@@ -492,7 +492,7 @@
     "@Image8",
     "@Image9"
    ],
-   "offset": 447943,
+   "offset": 447969,
    "chars": 106936,
    "sha256_12": "401381b5219d"
   },
@@ -515,7 +515,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 554879,
+   "offset": 554905,
    "chars": 25674,
    "sha256_12": "dfe4a2e45e04"
   },
@@ -542,7 +542,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 580553,
+   "offset": 580579,
    "chars": 109944,
    "sha256_12": "dedb83c0b02c"
   },
@@ -565,7 +565,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 690497,
+   "offset": 690523,
    "chars": 87414,
    "sha256_12": "40b232f09b4d"
   },
@@ -588,7 +588,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 777911,
+   "offset": 777937,
    "chars": 26764,
    "sha256_12": "51de054e3810"
   },
@@ -610,7 +610,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 804675,
+   "offset": 804701,
    "chars": 26056,
    "sha256_12": "9a880ca6b1f5"
   },
@@ -636,7 +636,7 @@
     "@Image7",
     "@Image8"
    ],
-   "offset": 830731,
+   "offset": 830757,
    "chars": 27659,
    "sha256_12": "853327fc3fe5"
   },
@@ -657,7 +657,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 858390,
+   "offset": 858416,
    "chars": 36503,
    "sha256_12": "dd7013641941"
   },
@@ -679,7 +679,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 894893,
+   "offset": 894919,
    "chars": 33219,
    "sha256_12": "27db03e5035b"
   },
@@ -699,7 +699,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 928112,
+   "offset": 928138,
    "chars": 25054,
    "sha256_12": "5fd864ce0015"
   },
@@ -721,7 +721,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 953166,
+   "offset": 953192,
    "chars": 30115,
    "sha256_12": "9d8b53e2231f"
   },
@@ -741,7 +741,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 983281,
+   "offset": 983307,
    "chars": 23656,
    "sha256_12": "cc415ed9cd2c"
   },
@@ -760,7 +760,7 @@
     "@Image2",
     "@Image3"
    ],
-   "offset": 1006937,
+   "offset": 1006963,
    "chars": 19481,
    "sha256_12": "6a29c065ea1e"
   },
@@ -781,7 +781,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1026418,
+   "offset": 1026444,
    "chars": 24340,
    "sha256_12": "7dbf810c1070"
   },
@@ -807,7 +807,7 @@
     "@Image7",
     "@Image8"
    ],
-   "offset": 1050758,
+   "offset": 1050784,
    "chars": 32633,
    "sha256_12": "01d156da9125"
   },
@@ -829,7 +829,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1083391,
+   "offset": 1083417,
    "chars": 22714,
    "sha256_12": "c128d0663287"
   },
@@ -854,7 +854,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 1106105,
+   "offset": 1106131,
    "chars": 29916,
    "sha256_12": "575d95bf0e1e"
   },
@@ -879,7 +879,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 1136021,
+   "offset": 1136047,
    "chars": 30626,
    "sha256_12": "58013561a453"
   },
@@ -901,7 +901,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1166647,
+   "offset": 1166673,
    "chars": 23051,
    "sha256_12": "2489d0d29145"
   },
@@ -921,7 +921,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1189698,
+   "offset": 1189724,
    "chars": 33765,
    "sha256_12": "998cc6c3fafe"
   },
@@ -941,7 +941,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1223463,
+   "offset": 1223489,
    "chars": 32552,
    "sha256_12": "5a9a477848a6"
   },
@@ -961,7 +961,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1256015,
+   "offset": 1256041,
    "chars": 12622,
    "sha256_12": "44a3e069731c"
   },
@@ -979,7 +979,7 @@
     "@Image1",
     "@Image2"
    ],
-   "offset": 1268637,
+   "offset": 1268663,
    "chars": 127288,
    "sha256_12": "5c4ee4a41e23"
   },
@@ -997,7 +997,7 @@
     "@Image1",
     "@Image2"
    ],
-   "offset": 1395925,
+   "offset": 1395951,
    "chars": 20834,
    "sha256_12": "d18604fe4e58"
   },
@@ -1016,7 +1016,7 @@
     "@Image2",
     "@Image3"
    ],
-   "offset": 1416759,
+   "offset": 1416785,
    "chars": 29405,
    "sha256_12": "04fe044e7ca3"
   },
@@ -1036,7 +1036,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1446164,
+   "offset": 1446190,
    "chars": 21266,
    "sha256_12": "7a39ca78b911"
   },
@@ -1059,7 +1059,7 @@
     "@Image6",
     "@Image7"
    ],
-   "offset": 1467430,
+   "offset": 1467456,
    "chars": 21337,
    "sha256_12": "31de319bf584"
   },
@@ -1079,7 +1079,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1488767,
+   "offset": 1488793,
    "chars": 28564,
    "sha256_12": "d44e7edb985b"
   },
@@ -1099,7 +1099,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1517331,
+   "offset": 1517357,
    "chars": 26140,
    "sha256_12": "95546b2e1554"
   },
@@ -1121,7 +1121,7 @@
     "@Image5",
     "@Image6"
    ],
-   "offset": 1543471,
+   "offset": 1543497,
    "chars": 17268,
    "sha256_12": "914360c9f562"
   },
@@ -1142,7 +1142,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1560739,
+   "offset": 1560765,
    "chars": 15328,
    "sha256_12": "f3d2a27f6f88"
   },
@@ -1161,7 +1161,7 @@
     "@Image2",
     "@Image3"
    ],
-   "offset": 1576067,
+   "offset": 1576093,
    "chars": 10750,
    "sha256_12": "5802fd822db5"
   },
@@ -1181,7 +1181,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1586817,
+   "offset": 1586843,
    "chars": 26936,
    "sha256_12": "2f8b0ec5a8fe"
   },
@@ -1202,7 +1202,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1613753,
+   "offset": 1613779,
    "chars": 34002,
    "sha256_12": "b9f3f04afa3c"
   },
@@ -1223,7 +1223,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1647755,
+   "offset": 1647781,
    "chars": 33674,
    "sha256_12": "075fc29b7363"
   },
@@ -1243,7 +1243,7 @@
     "@Image3",
     "@Image4"
    ],
-   "offset": 1681429,
+   "offset": 1681455,
    "chars": 15073,
    "sha256_12": "b6de9470cefb"
   },
@@ -1264,7 +1264,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1696502,
+   "offset": 1696528,
    "chars": 26834,
    "sha256_12": "a08e40c8a705"
   },
@@ -1285,7 +1285,7 @@
     "@Image4",
     "@Image5"
    ],
-   "offset": 1723336,
+   "offset": 1723362,
    "chars": 107336,
    "sha256_12": "31aa19ad59e3"
   },
@@ -1298,16 +1298,16 @@
    "duration_s": 30,
    "dialogue": "ru",
    "depends_on": [],
-   "prompts": 54,
+   "prompts": 57,
    "refs": [
     "@Image1",
     "@Image2",
     "@Image3",
     "@Image4"
    ],
-   "offset": 1830672,
-   "chars": 326829,
-   "sha256_12": "07858136b0b9"
+   "offset": 1830698,
+   "chars": 346067,
+   "sha256_12": "74de5723a9b5"
   }
  ],
  "read_sets": {
