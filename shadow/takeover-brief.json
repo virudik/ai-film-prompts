@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-12-04T22:53:15+00:00",
+ "generated_at": "2026-12-05T01:10:46+00:00",
  "valid_at_generation": true,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -52,8 +52,8 @@
   {
    "file": "video-prompts.md",
    "drive_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-   "sha256": "6817da20145aef6e478efb64792b12d7bbee55c6ba6d9a74a10249372636132e",
-   "bytes": 2414167
+   "sha256": "8ab19043557f60cd789cbeaa68800de10d2390ad055bd4ca1562180dc6957851",
+   "bytes": 2415042
   }
  ],
  "invariants": [
@@ -1306,8 +1306,8 @@
     "@Image4"
    ],
    "offset": 1830672,
-   "chars": 325877,
-   "sha256_12": "be2243c53bd3"
+   "chars": 326606,
+   "sha256_12": "889c426ef4de"
   }
  ],
  "read_sets": {
