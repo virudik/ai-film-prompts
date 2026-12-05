@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:c6945fbd-aa5f-403b-a893-bdeb4549cd2b",
   "task": "t1115u: формат и блоки хакатона в заготовке сцены 14",
   "acquired_at": "2026-12-05T21:46:34Z",
-  "expires_at": "2026-12-05T22:31:34Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-05T21:48:17Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
