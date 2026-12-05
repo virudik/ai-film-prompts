@@ -119,9 +119,9 @@ class RegistryTests(unittest.TestCase):
                          ["S6-Stakhiy-age-1-Head-V2", "S6-Stakhiy-age-2-Head-V2", "S6-Stakhiy-age-3-Head-V2"])
         raznoe = prj.get(ROOT, "raznoe")
         old = json.loads((ROOT / raznoe["status"]).read_text())
-        self.assertEqual(old["scene_ids"], list(range(1, 14)))
+        self.assertEqual(old["scene_ids"], list(range(1, 15)))
         self.assertEqual(old["reserved_scene_ids"], [])
-        for sid in range(6, 14):
+        for sid in range(6, 15):
             self.assertTrue((ROOT / f"projects/raznoe/references/scenes/scene-{sid}/storyboard-and-prompts.md").is_file())
 
     def test_roscosmos_stays_paused_and_raznoe_is_the_independent_project(self):
