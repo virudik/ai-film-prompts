@@ -20830,16 +20830,16 @@ Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, dec
 
 **Кто в кадре:** Дарт Вейдер, маленькая Лея (девочка ~6 лет).
 
-**Что происходит:** Семейный завтрак: папа — Дарт Вейдер, дочка — маленькая Лея с двумя пучками. Она требует ещё сока.
+**Что происходит:** Семейный завтрак: папа — Дарт Вейдер, дочка — маленькая Лея с двумя пучками. Она требует ещё сока. Вторую порцию Вейдер наливает Силой: пакет парит в воздухе и сам наклоняется, а он только делает характерный жест рукой в перчатке (ладонь чуть приподнята); пакет не падает.
 
-**Шутка:** «Ты же лопнешь, деточка», — гудит Вейдер. «Пап, а ты налей и отойди». Вейдер послушно наливает и отходит на шаг… а следующий стакан доливает, не сходя с места, — Силой.
+**Шутка:** «Ты же лопнешь, деточка», — гудит Вейдер. «Пап, а ты налей и отойди». Вейдер послушно наливает из рук и отходит на шаг. Когда Лея снова протягивает стакан, он не подходит: чуть поднимает ладонь в перчатке — характерный жест Силы, — и пакет сам парит в воздухе, наклоняется и доливает. Парящий пакет — задумка, а не ошибка: он не падает.
 
 **Покадровый сценарий 30 с (завязка → развитие → удар → пэкшот):**
 
 - 0–7 с — Кухня в чёрно-сером имперском стиле, но с клетчатыми занавесками. Маленькая Лея за столом допивает сок и протягивает пустой стакан.
 - 7–13 с — Вейдер с пакетом сока нависает над ней, дыхание шипит: «Ты же лопнешь, деточка».
 - 13–20 с — Лея, не моргнув: «Пап, а ты налей и отойди». Вейдер замирает.
-- 20–26 с — Он послушно наливает и делает ровно шаг назад, руки за спиной. Лея выпивает и снова протягивает стакан — Вейдер не двигается, лишь поднимает ладонь: пакет сам взлетает и доливает.
+- 20–26 с — Он послушно наливает первый стакан из пакета в руках и делает ровно шаг назад, руки за спиной (пакет остаётся у стола). Лея выпивает и снова протягивает стакан. Вейдер с места не сходит и пакет руками не берёт: чуть поднимает ладонь в перчатке — характерный жест Силы. Пакет сам поднимается, парит в воздухе, наклоняется и ровной струёй доливает стакан. Это налив Силой, задумка, а не ошибка; пакет не падает.
 - 26–30 с — Пэкшот: пакет сока с фруктами с читаемой надписью «Моя семья» и стакан на градиенте. Диктор: «Моя семья».
 
 **Стык 15+15:** P1 заканчивается так: _Vader frozen with the carton beside the table; Leia holding out her empty glass, unimpressed. Both lines are complete._ P2 стартует из этого состояния по @Video1 (настоящие последние 3 с P1), без повтора; каждая реплика целиком в одной части, ничего не обрывается на полуслове.
@@ -20863,7 +20863,7 @@ Optimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial par
 REFERENCES / AUTHORITY:
 @Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
 @Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
-@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references. The juice carton hovering in mid-air in this still is the intended Force pour, not an error: in motion it must float, tilt by itself and keep pouring; it must not fall.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
 CHARACTER APPEARANCE / IDENTITY LOCK:
@@ -20878,7 +20878,7 @@ LOOK / 2000s AD STYLE:
 A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
 
 PRODUCT HANDLING:
-The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.
+The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over. In the Force-pour payoff the carton levitates and tilts by itself while Vader only makes a characteristic gloved-hand gesture (palm slightly raised); this is intentional, and the pack must stay aloft and must not fall.
 
 START STATE:
 Kitchen, little Leia at the table finishing her glass of juice; Vader standing beside her holding the juice carton.
@@ -20887,7 +20887,7 @@ STORY FLOW:
 0–7s — SETUP. A black-and-grey Imperial-style kitchen softened by gingham curtains. Little Leia, two side buns, drains her glass of juice and holds out the empty glass with a juice moustache.
 7–13s — Vader towers beside her with the juice carton, breathing heavily: «Ты же лопнешь, деточка.»
 13–20s — DEVELOPMENT. Leia, unimpressed, without blinking: «Пап, а ты налей и отойди.» Vader freezes mid-breath.
-20–26s — PAYOFF. He obediently pours and takes exactly one step back, hands clasped behind his back. Leia drinks and holds out the glass again — Vader does not move, only lifts one gloved hand: the carton floats up by itself and refills the glass with the Force.
+20–26s — PAYOFF. He obediently pours the first glass from the carton in his hands, then takes exactly one step back, hands clasped behind his back, leaving the carton by the table. Leia drinks and holds out the glass again. Vader does not step forward and does not touch the carton: he only lifts one gloved hand, palm slightly raised, in the characteristic Force gesture. The carton rises by itself, hovers in mid-air, tilts, and pours a steady stream into the glass by the Force. This levitation is intentional, not a mistake; the carton must not fall, drop, or be grabbed back.
 26–30s — PACKSHOT. A fruit-printed juice carton and a full glass on a sunny gradient. Announcer: «Моя семья».
 
 END STATE:
@@ -20897,10 +20897,10 @@ CAMERA / LIGHT / PERFORMANCE:
 2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
 
 AUDIO:
-Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing; during the Force pour, a pouring stream and a soft Force hum as the carton hovers and tilts — it does not hit the floor. Light family jingle.
 
 NEGATIVE:
-no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No falling or dropping juice carton, no treating the levitating pack as a mistake to “correct”, no Vader grabbing the carton during the Force pour. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
 
 FRAME FILL / NO BARS:
 Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
@@ -20921,7 +20921,7 @@ Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starri
 REFERENCES / AUTHORITY:
 @Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
 @Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
-@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references. The juice carton hovering in mid-air in this still is the intended Force pour, not an error: in motion it must float, tilt by itself and keep pouring; it must not fall.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
 CHARACTER APPEARANCE / IDENTITY LOCK:
@@ -20936,7 +20936,7 @@ LOOK / 2000s AD STYLE:
 A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
 
 PRODUCT HANDLING:
-The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.
+The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over. In the Force-pour payoff the carton levitates and tilts by itself while Vader only makes a characteristic gloved-hand gesture (palm slightly raised); this is intentional, and the pack must stay aloft and must not fall.
 
 START STATE:
 Kitchen, little Leia at the table finishing her glass of juice; Vader standing beside her holding the juice carton.
@@ -20952,10 +20952,10 @@ CAMERA / LIGHT / PERFORMANCE:
 2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
 
 AUDIO:
-For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. No announcer and no Force-pour sound in this part. Breathing. Light family jingle.
 
 NEGATIVE:
-no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
+no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No falling or dropping juice carton, no treating the levitating pack as a mistake to “correct”, no Vader grabbing the carton during the Force pour. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop.
 
 FRAME FILL / NO BARS:
 Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
@@ -20972,7 +20972,7 @@ Optimized for Seedance 2.0 | Photoreal 2000s Russian TV-commercial parody starri
 REFERENCES / AUTHORITY:
 @Image1 = references/scenes/scene-90/characters/S90-char-vader.png — DARTH VADER individual appearance reference — design, face/mask, body and costume of this one character only.
 @Image2 = references/scenes/scene-90/characters/S90-char-leia-child.png — LITTLE LEIA individual appearance reference — design, face/mask, body and costume of this one character only.
-@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references.
+@Image3 = references/scenes/scene-90/S90R-moya-semya-vader-leia.png — staging still of subscene 90R ONLY — set, props, light and placement; not a literal first frame; faces come from the individual references. The juice carton hovering in mid-air in this still is the intended Force pour, not an error: in motion it must float, tilt by itself and keep pouring; it must not fall.
 @Video1 = actual final 3 seconds of Scene 90 subscene 90R Seedance Part 1 — real continuity, not a generated substitute.
 Individual character references outrank the staging still for face, mask, body, proportions and costume. The staging still sets location, props, light and placement only and is not a literal first frame. Images are references, not frames to show in sequence: do not animate a slideshow or a collage; generate real continuous motion.
 
@@ -20988,13 +20988,13 @@ LOOK / 2000s AD STYLE:
 A loving parody of a Russian TV commercial from the late 1990s–2000s, shot like a real ad of that era on Betacam: soft SD texture, gentle VHS grain and slight colour bleed, warm over-bright studio key light, saturated product colours, confident simple framing, and a short end packshot on a clean gradient with a sparkle. Fused with photoreal live-action Star Wars production design: practical costumes, real latex creatures and animatronics, weathered props. Cinematic, thought-out light, colour and composition; alive eyes, real emotions, physical comedy with specific funny details. Never a cartoon, never glossy CG.
 
 PRODUCT HANDLING:
-The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over.
+The product is the real branded pack (a big juice carton printed with fruit, the front clearly reading «Моя семья»). Brand lettering is allowed: it must be sharp, correctly spelled and fully legible on the pack, and the brand is also named by the voice-over. In the Force-pour payoff the carton levitates and tilts by itself while Vader only makes a characteristic gloved-hand gesture (palm slightly raised); this is intentional, and the pack must stay aloft and must not fall.
 
 START STATE:
 Continue the actual last moment of @Video1, without replaying it. Target continuity: Vader frozen with the carton beside the table; Leia holding out her empty glass, unimpressed. Both lines are complete.
 
 STORY FLOW:
-0–8s — Vader pours and steps back one step; Leia drinks and holds out the glass again; the carton floats up and refills it by the Force.
+0–8s — He obediently pours the first glass from the carton in his hands and takes exactly one step back, hands behind his back, leaving the carton by the table. Leia drinks and holds out the glass again. Vader does not move closer and does not touch the carton: he lifts one gloved hand, palm slightly raised, in the characteristic Force gesture. The carton rises, hovers in mid-air, tilts by itself and refills the glass by the Force. This levitation is intentional, not a mistake; the carton must not fall.
 8–15s — Packshot. Announcer: «Моя семья».
 
 END STATE:
@@ -21004,10 +21004,10 @@ CAMERA / LIGHT / PERFORMANCE:
 2003 family-sitcom-ad framing: eye level of the child, then a low angle up at Vader, warm daylight mixed with cool Imperial panel light. Russian speech is lip-synced only on the assigned speaker; masks and helmets do not deform when speaking.
 
 AUDIO:
-For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. Vader: «Ты же лопнешь, деточка.» Leia: «Пап, а ты налей и отойди.» Each once, clear Russian; Vader deep through the mask, Leia a cheeky child voice. Announcer: «Моя семья». Breathing, pouring, a soft Force hum. Light family jingle.
+For this part, speak ONLY lines explicitly present in its STORY FLOW; do not preview or repeat another part's dialogue; every line is complete inside this part. No character dialogue in this part. Announcer: «Моя семья». During the Force pour, a pouring stream and a soft Force hum as the carton hovers and tilts — it does not hit the floor. Light family jingle.
 
 NEGATIVE:
-no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
+no lightsaber, no Force choke, no menace toward the child, no misspelled or garbled brand lettering, no subtitles, no extra family members. No falling or dropping juice carton, no treating the levitating pack as a mistake to “correct”, no Vader grabbing the carton during the Force pour. No cartoon, no collage, no freeze-frame slideshow, no watermark, no extra limbs, no identity drift, no repeated action loop. No replay of Part 1 action or dialogue.
 
 FRAME FILL / NO BARS:
 Full 16:9 landscape edge-to-edge. No letterboxing, pillarboxing, black bars, decorative borders or empty margins.
