@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-05T20:50:25Z",
+  "checked_at": "2026-12-05T21:00:28Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -67,10 +67,10 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:49:51",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2926,
-      "wait_seconds": 120613,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2925,
+      "wait_seconds": 120009,
       "process_seconds": null
     },
     {
@@ -80,10 +80,10 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:45:57",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 1662,
-      "wait_seconds": 51492,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 1661,
+      "wait_seconds": 50889,
       "process_seconds": null
     },
     {
@@ -93,10 +93,10 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:47:22",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2029,
-      "wait_seconds": 68773,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2028,
+      "wait_seconds": 68169,
       "process_seconds": null
     },
     {
@@ -106,10 +106,10 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:49:01",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2635,
-      "wait_seconds": 103333,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2634,
+      "wait_seconds": 102729,
       "process_seconds": null
     },
     {
@@ -119,10 +119,10 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:48:12",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2337,
-      "wait_seconds": 86052,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2336,
+      "wait_seconds": 85449,
       "process_seconds": null
     },
     {
@@ -132,121 +132,24 @@
       "unlimited": true,
       "created_at": "2026-12-05 20:44:39",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 1273,
-      "wait_seconds": 34211,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 1268,
+      "wait_seconds": 33608,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:44:39",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "4d8b0b33f1ce46598f4b33486c95efde",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:45:57",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "741d79c3554642ce99532de842ed057b",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:47:22",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "d19ab72376bc441bb53e79bd511c71fd",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:48:12",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "adaa059e3d68496d91c851318d7fc6a9",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:49:01",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-05 20:49:51",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-05T18:40:30Z",
-    "monitor_age_minutes": 130,
-    "monitor_occupied": 0,
+    "monitor_checked_at": "2026-12-05T20:50:25Z",
+    "monitor_age_minutes": 10,
+    "monitor_occupied": 6,
     "robot_occupied": 6,
-    "consistent": false,
-    "monitor_may_lag": true,
-    "differences": [
-      {
-        "type": "only_in_robot",
-        "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "4d8b0b33f1ce46598f4b33486c95efde",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "741d79c3554642ce99532de842ed057b",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "adaa059e3d68496d91c851318d7fc6a9",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "d19ab72376bc441bb53e79bd511c71fd",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "occupied_differs",
-        "monitor": 0,
-        "robot": 6
-      }
-    ]
+    "consistent": true,
+    "monitor_may_lag": false,
+    "differences": []
   }
 }
