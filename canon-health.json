@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T22:12:39Z",
+  "checked_at": "2026-12-05T22:47:18Z",
   "status": "warn",
   "warnings": 2,
   "info": 12,
@@ -87,7 +87,7 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 26.11.2026, старше 7 дней (8).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 26.11.2026, старше 7 дней (9).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
