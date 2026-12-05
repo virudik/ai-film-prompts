@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-05T22:33:31+00:00",
-  "source_head": "d437c176d11f865ef0d12049ad16b6b80616959e",
-  "source_fingerprint": "9c990693d351f53afea873f541dcddbd6e995a826c71565e291ba9e00d005560",
+  "checked_at": "2026-12-05T22:48:13+00:00",
+  "source_head": "fbf155e8e4a98bdc710232bb9f8ba18edb20439f",
+  "source_fingerprint": "cc2cf20f6fe85a7f1de34fb15f323bf380be3325421bfdc78e81a8141da40617",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -224,7 +224,7 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "d44617d34b1622fc7fae2c2448fd25a8f1b387fdb2e2e9e0d214d1c6389bd8d0",
+      "sha256": "673a897319e654e967b20c91f847b52ee78e71289e702f64571b08004f45a927",
       "bytes": 14020
     },
     {
@@ -239,8 +239,8 @@
     },
     {
       "file": "projects/raznoe/video-prompts.md",
-      "sha256": "6f74df6e70ef31e0731a2959ad53861e816161bbb3da37f1569423a832ab7848",
-      "bytes": 765076
+      "sha256": "20a5286293a98b6c28fa136f3a2b7a29aab01a8807b363217e8074d5937304a1",
+      "bytes": 765513
     },
     {
       "file": "projects/raznoe/work-resume-register.json",
