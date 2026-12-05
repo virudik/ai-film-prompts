@@ -6059,9 +6059,9 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 178923,
-   "thumb_bytes": 20088,
-   "src_sha256": "bda80ff826ef3e4ab7c7a85520ec19541e1d4b47375e78e6a6531db80bf41ec0"
+   "src_bytes": 230614,
+   "thumb_bytes": 20086,
+   "src_sha256": "25a7fc6edc0c22adddad020392d190e53e1bb09268995eeb8032e6babbd57304"
   },
   "references/scenes/scene-90/S90J-bounty-leia.png": {
    "thumb": "references/thumbs/scenes/scene-90/S90J-bounty-leia.png.webp",
@@ -6205,13 +6205,13 @@
   },
   "references/scenes/scene-90/characters/S90-char-boba.png": {
    "thumb": "references/thumbs/scenes/scene-90/characters/S90-char-boba.png.webp",
-   "width": 400,
-   "height": 660,
-   "src_width": 400,
-   "src_height": 660,
-   "src_bytes": 72128,
-   "thumb_bytes": 40136,
-   "src_sha256": "bbc25f1d175b4a9403a909a75c299f86380542a2d0522575cc9520a125cf429d"
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 229900,
+   "thumb_bytes": 25470,
+   "src_sha256": "85ac1efeb78e8c06aa4a4e5afcd43fb05960631cbf5071c49ba97960236747ab"
   },
   "references/scenes/scene-90/characters/S90-char-c3po.png": {
    "thumb": "references/thumbs/scenes/scene-90/characters/S90-char-c3po.png.webp",
