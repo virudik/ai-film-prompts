@@ -160,7 +160,7 @@
 4. Обновить `ops/pending-topview-launch.json`: `state: submitted` (или `partial`, если ушли не все шесть), проставить task_id по items, `updated_at`.
 5. Обновить `ops/queue-readiness.json` (`python3 scripts/queue_readiness.py .`).
 6. Коммит в `main`, замок освободить последним коммитом. Комментарий в чат/issue — со ссылками на task id.
-7. Раскладка готовых роликов на Яндекс (когда дойдут): `Нейровидео/Реклама 2000-х со Звёздными войнами/. Topview/<YYYY-MM-DD>/S90_Wan-3.0_<task_id>.mp4`, затем индекс и сайт, как в `ops/TOPVIEW-VIDEO-ARCHIVE.md`. Это отдельный цикл, не путать с Create.
+7. Раскладка готовых роликов на Яндекс (когда дойдут): `Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/<YYYY-MM-DD>/S90_Wan-3.0_<task_id>.mp4`, затем индекс и сайт, как в `ops/TOPVIEW-VIDEO-ARCHIVE.md`. Это отдельный цикл, не путать с Create.
 
 ## Полные тексты промтов
 
