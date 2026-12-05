@@ -1,17 +1,18 @@
 {
-  "checked_at": "2026-12-04T04:18:42Z",
+  "checked_at": "2026-12-05T11:59:06Z",
   "mode": "sync",
   "summary": {
-    "current": 10
+    "written": 1,
+    "current": 9
   },
   "files": [
     {
       "name": "video-prompts.md",
-      "github_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
+      "github_sha256": "35accf562756f3a7fb9d4a531a4ba26529b6adf2ab7e32d1cad1a5de841688e8",
       "file_id": "1yoUVfEAumOClvlBg8prFIX_BFFfoCZqj",
-      "drive_sha256": "a788e92061504b573d39adc35474bf9ba06dbfadc804eb9e05caa0c015802acc",
-      "status": "current",
-      "drive_modified": "2026-12-01T21:08:10.171Z"
+      "drive_sha256": "35accf562756f3a7fb9d4a531a4ba26529b6adf2ab7e32d1cad1a5de841688e8",
+      "status": "written",
+      "drive_modified": "2026-12-05T11:59:00.152Z"
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
