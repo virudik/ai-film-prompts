@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-05T20:22:14Z",
+  "synced_at": "2026-12-05T20:50:30Z",
   "revision_date": "05.12.2026",
-  "master_declared_last_full_sync": "01.12.2026 · текущая по live Topview/Drive сверке",
-  "canonical_master_sha256": "031edf48e08a91032afa5901a216b918f2ea36103fb61f675c20e0a06b0628a5",
-  "canonical_revision_sha256": "af5e8ee7ec233635a2aef4e757790fbd05b795a9ef45e1fd8e2b070815c5d3d3",
-  "canonical_master_bytes": 2449001,
+  "master_declared_last_full_sync": "05.12.2026 · текущая по live Topview/Drive сверке",
+  "canonical_master_sha256": "4e21214d400bf34eb8d898be1dde3061dcf09581fab06e1fa759c5e60ff9bed7",
+  "canonical_revision_sha256": "b57eb7dde27a26d6405b379cb95024a40af1ee6a275bcac0e447ff3c2b949068",
+  "canonical_master_bytes": 2450763,
   "scenes": 47,
   "prompt_texts": 349,
   "work_items": [
@@ -50,9 +50,10 @@
     71,
     72,
     73,
-    89
+    89,
+    90
   ],
-  "slow_scenes_count": 25,
+  "slow_scenes_count": 26,
   "scene_ids": [
     13,
     16,
@@ -153,7 +154,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 8.385,
+    "age_hours_at_status_build": 8.856,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -231,7 +232,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 8.385,
+      "age_hours": 8.856,
       "blocking": false
     },
     "topview_task_map": {
@@ -1209,14 +1210,14 @@
         "references_pending",
         "not_a_video_launch"
       ],
-      "render_state": "IDLE"
+      "render_state": "SLOW_PENDING"
     }
   },
   "audit_fingerprint": {
     "revision_date": "05.12.2026",
-    "synced_at": "2026-12-05T20:22:14Z",
-    "canonical_master_sha256": "031edf48e08a91032afa5901a216b918f2ea36103fb61f675c20e0a06b0628a5",
-    "canonical_revision_sha256": "af5e8ee7ec233635a2aef4e757790fbd05b795a9ef45e1fd8e2b070815c5d3d3",
+    "synced_at": "2026-12-05T20:50:30Z",
+    "canonical_master_sha256": "4e21214d400bf34eb8d898be1dde3061dcf09581fab06e1fa759c5e60ff9bed7",
+    "canonical_revision_sha256": "b57eb7dde27a26d6405b379cb95024a40af1ee6a275bcac0e447ff3c2b949068",
     "scene_count": 47,
     "prompt_count": 349,
     "scene_ids": [
@@ -1306,7 +1307,8 @@
       71,
       72,
       73,
-      89
+      89,
+      90
     ],
     "health": "ok",
     "instruction_sync_health": "ok"
