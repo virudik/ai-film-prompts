@@ -6079,9 +6079,9 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 243608,
-   "thumb_bytes": 46856,
-   "src_sha256": "59dcf4fb34f26cb061ceef411c55854e7111fc8b84a8261ae79ba51a1c0bb533"
+   "src_bytes": 223968,
+   "thumb_bytes": 45518,
+   "src_sha256": "f1150183943b1d3048499b126d34992c400d14d13e70646f2692c022b7034c45"
   },
   "references/scenes/scene-90/S90L-whiskas-rancor.png": {
    "thumb": "references/thumbs/scenes/scene-90/S90L-whiskas-rancor.png.webp",
@@ -6149,9 +6149,19 @@
    "height": 360,
    "src_width": 1280,
    "src_height": 720,
-   "src_bytes": 200193,
-   "thumb_bytes": 28764,
-   "src_sha256": "f73e790e53d342558276bf1301345229da1615188a5b791a50833820ab5d6c06"
+   "src_bytes": 159560,
+   "thumb_bytes": 25260,
+   "src_sha256": "416025b62ea614fc5d98ece8d1bd8b75d5c0c7d44c6230f446e7765e6bde0d89"
+  },
+  "references/scenes/scene-90/S90S-dirol-troopers.png": {
+   "thumb": "references/thumbs/scenes/scene-90/S90S-dirol-troopers.png.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 167622,
+   "thumb_bytes": 28992,
+   "src_sha256": "b2f7a2b23168ec8b83280c01d0bb371ab82b45aa19bfc1d635f792473e4a1178"
   },
   "references/scenes/scene-90/characters/S90-char-admiral.png": {
    "thumb": "references/thumbs/scenes/scene-90/characters/S90-char-admiral.png.webp",
