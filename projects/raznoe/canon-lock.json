@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:dc348e17-78a0-4ccd-ad4a-25800f27b057",
   "task": "t1117u: папки генераторов и параллельная загрузка сцены 14",
   "acquired_at": "2026-12-05T22:04:11Z",
-  "expires_at": "2026-12-05T22:49:11Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-05T22:05:25Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
