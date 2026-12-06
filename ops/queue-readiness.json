@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "c01b0e82c27ae10739d7f8b66300d0b25b42fbb37d2afe78a1b5344729751136",
+  "source_queue_sha256": "d7a97a8749cd2f4d63422471d9e1a68ed2d2a52dd0db96f2bcf834ef4e9a241d",
   "source_task_map_sha256": "2fbc0fee75cbc02611bcd95799a16bf4a5a6ff0ad0a35c6839a424ea8005ed34",
   "topview_checked_at": "2026-12-06T06:40:28Z",
   "items": [
@@ -39,60 +39,6 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "claimed"
-    },
-    {
-      "id": "S90A-WAN30",
-      "scene_id": 90,
-      "part_label": "90A · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90B-WAN30",
-      "scene_id": 90,
-      "part_label": "90B · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90C-WAN30",
-      "scene_id": 90,
-      "part_label": "90C · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90D-WAN30",
-      "scene_id": 90,
-      "part_label": "90D · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90E-WAN30",
-      "scene_id": 90,
-      "part_label": "90E · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90F-WAN30",
-      "scene_id": 90,
-      "part_label": "90F · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "S90G-WAN30",
@@ -303,5 +249,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-06T06:40:34.228087Z"
+  "checked_at": "2026-12-06T07:12:21.089134Z"
 }
