@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "reconciled_after_browser",
-  "updated_at": "2026-12-06T07:11:04Z",
+  "state": "s90gh_reconciled_s90i_next",
+  "updated_at": "2026-12-06T16:25:05Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -478,6 +478,27 @@
         "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
         "status": "init",
         "receipt": "reports/topview-queue-2026-12-06/S90F-WAN30-2026-12-05T204951Z.json"
+      }
+    }
+  },
+  "reconciliation_s90gh": {
+    "at": "2026-12-06T16:25:05Z",
+    "note": "S90G–H were sent in the browser 2026-12-06 10:14–10:16 Europe/Moscow without recorded task ids. Live scan matched both. S90C finished success 2026-12-06T16:17:38Z and was archived to Yandex. Next eligible item: S90I-WAN30 (1 free slot).",
+    "tasks": {
+      "S90G-WAN30": {
+        "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90G-WAN30-2026-12-06T071455Z.json"
+      },
+      "S90H-WAN30": {
+        "task_id": "c271517a213f4cf193384e5118d39a8c",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90H-WAN30-2026-12-06T071630Z.json"
+      },
+      "S90C-WAN30": {
+        "task_id": "741d79c3554642ce99532de842ed057b",
+        "status": "success",
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-06/S90_Wan-3.0_741d79c3554642ce99532de842ed057b.mp4"
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-06T07:11:04Z",
+  "updated_at": "2026-12-06T16:25:05Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -1382,11 +1382,15 @@
       "reconciliation": {
         "at": "2026-12-06T07:11:04Z",
         "method": "live_board_scan_prompt_staging_still",
-        "status_at_reconciliation": "init",
+        "status_at_reconciliation": "success",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261205_0003_video_edit_1564"
-      }
+        "custom_name": "261205_0003_video_edit_1564",
+        "completed_at": "2026-12-06T16:17:38Z",
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-06/S90_Wan-3.0_741d79c3554642ce99532de842ed057b.mp4",
+        "updated_at": "2026-12-06T16:25:05Z"
+      },
+      "final_status": "success"
     },
     {
       "id": "S90D-WAN30",
@@ -1607,7 +1611,7 @@
       "canonical_prompt_sha256": "bf18e9dc8372936bfd229d8b6c27b48111c69e11e545e643ca4fa00011ae7ad3",
       "normalized_prompt_sha256": "5d1b19b58295ac4ffb36757dd1ca009977e9fc385f0b99c281f0436f68d207ec",
       "priority": 0.9007,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1654,7 +1658,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1662,7 +1666,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90G-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90G-WAN30-request.json",
+      "submitted_at": "2026-12-06T07:14:55Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90G-WAN30-2026-12-06T071455Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T16:25:05Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261206_0001_video_edit_5787"
+      }
     },
     {
       "id": "S90H-WAN30",
@@ -1673,7 +1687,7 @@
       "canonical_prompt_sha256": "c5ee19a7b23d57edb7420171f0a841dfdec3707f715d7d2bb1274a26e673aca7",
       "normalized_prompt_sha256": "aca8fe8996936f4b359e4767cb6bf13e8551f254d7df4a76ab79ecb58585f571",
       "priority": 0.9008,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1714,7 +1728,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "c271517a213f4cf193384e5118d39a8c",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1722,7 +1736,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90H-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90H-WAN30-request.json",
+      "submitted_at": "2026-12-06T07:16:30Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90H-WAN30-2026-12-06T071630Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T16:25:05Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261206_0002_video_edit_5288"
+      }
     },
     {
       "id": "S90I-WAN30",
