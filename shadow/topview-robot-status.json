@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-06T04:30:31Z",
+  "checked_at": "2026-12-06T04:40:30Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2449,
-      "wait_seconds": 93006,
+      "queue_count": 2436,
+      "wait_seconds": 92407,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 961,
-      "wait_seconds": 23886,
+      "queue_count": 936,
+      "wait_seconds": 23287,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1441,
-      "wait_seconds": 41166,
+      "queue_count": 1421,
+      "wait_seconds": 40567,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2148,
-      "wait_seconds": 75725,
+      "queue_count": 2133,
+      "wait_seconds": 75126,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1808,
-      "wait_seconds": 58445,
+      "queue_count": 1790,
+      "wait_seconds": 57846,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 316,
-      "wait_seconds": 6605,
+      "queue_count": 288,
+      "wait_seconds": 6005,
       "process_seconds": null
     }
   ],
@@ -144,8 +144,8 @@
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-06T03:30:38Z",
-    "monitor_age_minutes": 60,
+    "monitor_checked_at": "2026-12-06T04:30:31Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
