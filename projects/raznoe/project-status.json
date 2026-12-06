@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-06T08:02:20Z",
+  "synced_at": "2026-12-06T11:12:15Z",
   "revision_date": "06.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
   "canonical_master_sha256": "20a5286293a98b6c28fa136f3a2b7a29aab01a8807b363217e8074d5937304a1",
@@ -39,7 +39,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 20.054,
+    "age_hours_at_status_build": 23.219,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -117,7 +117,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 20.054,
+      "age_hours": 23.219,
       "blocking": false
     },
     "topview_task_map": {
@@ -401,7 +401,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "06.12.2026",
-    "synced_at": "2026-12-06T08:02:20Z",
+    "synced_at": "2026-12-06T11:12:15Z",
     "canonical_master_sha256": "20a5286293a98b6c28fa136f3a2b7a29aab01a8807b363217e8074d5937304a1",
     "canonical_revision_sha256": "5fc191030d00fb44a06c43c52b80067360ab14ef76517486707634b39e6f9cf7",
     "scene_count": 14,
