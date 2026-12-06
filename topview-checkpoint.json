@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "purpose": "Stable commit marker written LAST after topview-status.json and topview-task-map.json have both been verified. Integration tests trigger on this file, not on intermediate telemetry commits.",
-  "committed_at": "2026-12-06T22:30:31.786Z",
-  "checked_at": "2026-12-06T22:30:27Z",
+  "committed_at": "2026-12-06T23:20:36.115Z",
+  "checked_at": "2026-12-06T23:20:29Z",
   "occupied_slots": 6,
   "active_task_ids": [
     "4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -15,10 +15,10 @@
   "active_scene_ids": [
     90
   ],
-  "task_map_updated_at": "2026-12-06T22:30:27Z",
-  "task_map_last_scan_at": "2026-12-06T22:30:27Z",
+  "task_map_updated_at": "2026-12-06T23:20:29Z",
+  "task_map_last_scan_at": "2026-12-06T23:20:29Z",
   "canonical_validation": {
-    "verified_at": "2026-12-06T22:30:31Z",
+    "verified_at": "2026-12-06T23:20:35Z",
     "health": "ok",
     "canonical_master_sha256": "3db51fbed2cc9baa894eb706f3a5dfeda7940720b7f393ef436fc61846d17b84",
     "all_project_checks_true": true
