@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-06T07:13:28+00:00",
-  "source_head": "3bb333b1bdfee6906c201803c064cbc94b52596a",
-  "source_fingerprint": "3c423039e88debc2486db249c12ad51da8096a26df755a4e38c694c11602fda9",
+  "checked_at": "2026-12-06T07:23:31+00:00",
+  "source_head": "89952db120523f0c5b35c6bc9a90af419f803011",
+  "source_fingerprint": "be27e02bbc22cd92ead5c1ffa9963784a16fa180c25a95839d7e738eba62a3f9",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -205,8 +205,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "4ed4341c85c507508f73c4b50f5a6de94f51df206d1238835531d12f4cf15d86",
-      "bytes": 30045
+      "sha256": "8e4c30fb947f5d1391e49b596c9b9d83e7a256e118eaea00f14ba0da2d07d2cf",
+      "bytes": 30047
     },
     {
       "file": "projects/README.md",
@@ -275,13 +275,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "589042a66a5cf9239e8f49f961a051fb7915ceae34185960c856f086b11f1f66",
+      "sha256": "70b226ccaa83e0a0c4a111894d1479ac1a0f6bd53ed3d46ba6efdf8e3a55f8ee",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "ce98c0e5f790736c8b9f44ad6312aa2fb9654114d929229f2c8c98072eb11abc",
-      "bytes": 2451668
+      "sha256": "9f11d0a25d32f059790e9a24906a8e080e967d5aa9f91ee5ac85432da4408a33",
+      "bytes": 2452224
     }
   ],
   "packet_bytes": 5953
