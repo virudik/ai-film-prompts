@@ -272,22 +272,22 @@
     ],
     "robot_rewake": {
       "episode": "b52f1e78",
-      "count": 0,
-      "last_at": "2026-12-06T06:40:32Z",
-      "sequence": 176,
+      "count": 1,
+      "last_at": "2026-12-06T07:00:46Z",
+      "sequence": 177,
       "first_at": "2026-12-06T06:40:32Z",
-      "last_event_id": "result:4d8b0b33f1ce46598f4b33486c95efde",
+      "last_event_id": "slots:b52f1e78:177",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
       "episode": "b52f1e78",
-      "event_id": "result:4d8b0b33f1ce46598f4b33486c95efde",
-      "target": "primary",
-      "actor": "grok",
+      "event_id": "slots:b52f1e78:177",
+      "target": "backup",
+      "actor": "dot",
       "primary_actor": "grok",
       "backup_actor": "dot",
-      "reason": "new_episode",
-      "attempted_at": "2026-12-06T06:40:32Z"
+      "reason": "no_ack_after_20_minutes",
+      "attempted_at": "2026-12-06T07:00:46Z"
     }
   },
   "phases": {
@@ -563,7 +563,7 @@
     "last_confirmed_launch_task_ids": [
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
-    "escalation_attempted_episode": "da39a3ee",
-    "checked_at": "2026-12-06T06:50:37Z"
+    "escalation_attempted_episode": "b52f1e78",
+    "checked_at": "2026-12-06T07:00:46Z"
   }
 }
