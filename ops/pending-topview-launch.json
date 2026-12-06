@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "prepared_for_browser",
-  "updated_at": "2026-12-05T17:50:12Z",
+  "state": "reconciled_after_browser",
+  "updated_at": "2026-12-06T07:11:04Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -444,5 +444,41 @@
         }
       }
     }
-  ]
+  ],
+  "reconciliation": {
+    "at": "2026-12-06T07:11:04Z",
+    "note": "S90A–F were sent in the browser 2026-12-05 23:44–23:50 Europe/Moscow without recorded task ids or ledger claims. Live scan on 2026-12-06 matched all six. S90A failed (7000); S90B succeeded and was archived to Yandex; S90C–F remain init. Next eligible items: S90G-WAN30, S90H-WAN30.",
+    "tasks": {
+      "S90A-WAN30": {
+        "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
+        "status": "fail",
+        "receipt": "reports/topview-queue-2026-12-06/S90A-WAN30-2026-12-05T204439Z.json"
+      },
+      "S90B-WAN30": {
+        "task_id": "4d8b0b33f1ce46598f4b33486c95efde",
+        "status": "success",
+        "receipt": "reports/topview-queue-2026-12-06/S90B-WAN30-2026-12-05T204557Z.json"
+      },
+      "S90C-WAN30": {
+        "task_id": "741d79c3554642ce99532de842ed057b",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90C-WAN30-2026-12-05T204722Z.json"
+      },
+      "S90D-WAN30": {
+        "task_id": "d19ab72376bc441bb53e79bd511c71fd",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90D-WAN30-2026-12-05T204812Z.json"
+      },
+      "S90E-WAN30": {
+        "task_id": "adaa059e3d68496d91c851318d7fc6a9",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90E-WAN30-2026-12-05T204901Z.json"
+      },
+      "S90F-WAN30": {
+        "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-06/S90F-WAN30-2026-12-05T204951Z.json"
+      }
+    }
+  }
 }

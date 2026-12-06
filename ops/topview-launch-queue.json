@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-05T17:50:12Z",
+  "updated_at": "2026-12-06T07:11:04Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -1166,7 +1166,7 @@
       "canonical_prompt_sha256": "c8c1abf8cf5d1dfc19d182c206b23f2f381308d639735a49cb77c3deb6983122",
       "normalized_prompt_sha256": "deeac1229264b0ad505a0bfa5588587575a5c7e5b9083f2add6466b142070d35",
       "priority": 0.9001,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1213,15 +1213,27 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
       "claim": null,
-      "blocker": null,
+      "blocker": "Provider 7000 IPInfringementSuspect on media[2] (reference_image). automatic_retry=false; do not resubmit without a new owner decision and a changed input.",
       "story_not_music": true,
       "authorization": "Owner t1101u 05.12.2026: «Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так». Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene, no auto-retry. The paid MCP route is NOT used (12 credits per video, balance 11.05).",
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90A-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90A-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:44:39Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90A-WAN30-2026-12-05T204439Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "fail",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0001_video_edit_7239"
+      },
+      "final_status": "fail",
+      "error_code": "7000"
     },
     {
       "id": "S90B-WAN30",
@@ -1232,7 +1244,7 @@
       "canonical_prompt_sha256": "85a613cedb21a06489354b80d41447a8e5939aa071042442d814ef84bd62833b",
       "normalized_prompt_sha256": "6e81c46cedf167447d1bbb40e6a7f51781b476e4dced8876d088712b7ebfad7c",
       "priority": 0.9002,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1279,7 +1291,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "4d8b0b33f1ce46598f4b33486c95efde",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1287,7 +1299,18 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90B-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90B-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:45:57Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90B-WAN30-2026-12-05T204557Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "success",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0002_video_edit_5182"
+      },
+      "final_status": "success"
     },
     {
       "id": "S90C-WAN30",
@@ -1298,7 +1321,7 @@
       "canonical_prompt_sha256": "c8724a624e71ddd85a971901a053b70da1456547b649a92d31c64d709427663b",
       "normalized_prompt_sha256": "7b304f5a8027b0ff37f96e58d60641968a55d703974d947ce6c1533fc7bdde4f",
       "priority": 0.9003,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1345,7 +1368,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "741d79c3554642ce99532de842ed057b",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1353,7 +1376,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90C-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90C-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:47:22Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90C-WAN30-2026-12-05T204722Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0003_video_edit_1564"
+      }
     },
     {
       "id": "S90D-WAN30",
@@ -1364,7 +1397,7 @@
       "canonical_prompt_sha256": "2f3d4d7a9b90c1345fbfb7093e5e9169ff60a4884f8df6c7ddb7edf2bdfa6575",
       "normalized_prompt_sha256": "e7a0480660e2d96cbd424bf488a955b2a6184a1de89f8b941edaeda0f2851226",
       "priority": 0.9004,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1405,7 +1438,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "d19ab72376bc441bb53e79bd511c71fd",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1413,7 +1446,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90D-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90D-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:48:12Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90D-WAN30-2026-12-05T204812Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0004_video_edit_8557"
+      }
     },
     {
       "id": "S90E-WAN30",
@@ -1424,7 +1467,7 @@
       "canonical_prompt_sha256": "4b17cb42fd81180602548d02939216b987ecf6d537b4756a7c45ddc41c2d694b",
       "normalized_prompt_sha256": "933646d5aef04ddb08638d770301d5c97df2abbbef566a3e968babb8c79f514e",
       "priority": 0.9005,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1465,7 +1508,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "adaa059e3d68496d91c851318d7fc6a9",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1473,7 +1516,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90E-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90E-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:49:01Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90E-WAN30-2026-12-05T204901Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0005_video_edit_4167"
+      }
     },
     {
       "id": "S90F-WAN30",
@@ -1484,7 +1537,7 @@
       "canonical_prompt_sha256": "fbbcb0e1e28216190f746fb6010a8fd40a9f50d108483db4c1d12994035fdb5d",
       "normalized_prompt_sha256": "0a62e28311a1acb006cf38674199b161a4d4f27d5801276d3863bd34419f80d0",
       "priority": 0.9006,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1525,7 +1578,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1533,7 +1586,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90F-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90F-WAN30-request.json",
+      "submitted_at": "2026-12-05T20:49:51Z",
+      "receipt": "reports/topview-queue-2026-12-06/S90F-WAN30-2026-12-05T204951Z.json",
+      "reconciliation": {
+        "at": "2026-12-06T07:11:04Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261205_0006_video_edit_3642"
+      }
     },
     {
       "id": "S90G-WAN30",
