@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:4a66492b-3ef6-4665-8889-13be1ebda5ab",
   "task": "S90C archive + S90G/H ledger reconcile + S90I slot #1398",
   "acquired_at": "2026-12-06T16:24:46Z",
-  "expires_at": "2026-12-06T17:09:46Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-06T16:25:30Z",
   "rules": "ops/CANON-LOCK.md"
 }
