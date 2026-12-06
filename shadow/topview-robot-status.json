@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-06T07:20:29Z",
+  "checked_at": "2026-12-06T07:30:23Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2271,
-      "wait_seconds": 83453,
+      "queue_count": 2266,
+      "wait_seconds": 82860,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1179,
-      "wait_seconds": 31613,
+      "queue_count": 1171,
+      "wait_seconds": 31019,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1953,
-      "wait_seconds": 66172,
+      "queue_count": 1947,
+      "wait_seconds": 65579,
       "process_seconds": null
     },
     {
@@ -106,10 +106,10 @@
       "unlimited": true,
       "created_at": "2026-12-06 07:16:30",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2860,
-      "wait_seconds": 118012,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2855,
+      "wait_seconds": 117419,
       "process_seconds": null
     },
     {
@@ -119,10 +119,10 @@
       "unlimited": true,
       "created_at": "2026-12-06 07:14:55",
       "model": "Wan 3.0",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2568,
-      "wait_seconds": 100731,
+      "scene_id": 90,
+      "mapping": "task_map",
+      "queue_count": 2564,
+      "wait_seconds": 100140,
       "process_seconds": null
     },
     {
@@ -134,31 +134,12 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1594,
-      "wait_seconds": 48891,
+      "queue_count": 1589,
+      "wait_seconds": 48300,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-06 07:14:55",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    },
-    {
-      "task_id": "c271517a213f4cf193384e5118d39a8c",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "created_at": "2026-12-06 07:16:30",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
@@ -178,30 +159,12 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-06T06:40:28Z",
-    "monitor_age_minutes": 40,
-    "monitor_occupied": 4,
+    "monitor_checked_at": "2026-12-06T07:20:29Z",
+    "monitor_age_minutes": 10,
+    "monitor_occupied": 6,
     "robot_occupied": 6,
-    "consistent": false,
+    "consistent": true,
     "monitor_may_lag": false,
-    "differences": [
-      {
-        "type": "only_in_robot",
-        "task_id": "c271517a213f4cf193384e5118d39a8c",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "only_in_robot",
-        "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
-        "scene_id": null,
-        "mapping": "unknown_new"
-      },
-      {
-        "type": "occupied_differs",
-        "monitor": 4,
-        "robot": 6
-      }
-    ]
+    "differences": []
   }
 }
