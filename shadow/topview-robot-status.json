@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-06T07:10:24Z",
+  "checked_at": "2026-12-06T07:20:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -24,11 +24,11 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 756
+      "1a6244cf1ae747ef847d949a80d6133c": 758
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 6,
+    "api_requests": 8,
     "detail_failed": []
   },
   "cursor": {
@@ -47,14 +47,14 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 756
+      "1a6244cf1ae747ef847d949a80d6133c": 758
     },
     "last_full_scan_at": "2026-12-06T06:30:32Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 4,
-    "free": 2,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": false,
     "active_not_unlimited": 0
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2287,
-      "wait_seconds": 84059,
+      "queue_count": 2271,
+      "wait_seconds": 83453,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1202,
-      "wait_seconds": 32219,
+      "queue_count": 1179,
+      "wait_seconds": 31613,
       "process_seconds": null
     },
     {
@@ -95,8 +95,34 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1970,
-      "wait_seconds": 66779,
+      "queue_count": 1953,
+      "wait_seconds": 66172,
+      "process_seconds": null
+    },
+    {
+      "task_id": "c271517a213f4cf193384e5118d39a8c",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-06 07:16:30",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2860,
+      "wait_seconds": 118012,
+      "process_seconds": null
+    },
+    {
+      "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-06 07:14:55",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2568,
+      "wait_seconds": 100731,
       "process_seconds": null
     },
     {
@@ -108,12 +134,31 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1612,
-      "wait_seconds": 49499,
+      "queue_count": 1594,
+      "wait_seconds": 48891,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-06 07:14:55",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
+    },
+    {
+      "task_id": "c271517a213f4cf193384e5118d39a8c",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-06 07:16:30",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
@@ -134,11 +179,29 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-06T06:40:28Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 4,
-    "robot_occupied": 4,
-    "consistent": true,
+    "robot_occupied": 6,
+    "consistent": false,
     "monitor_may_lag": false,
-    "differences": []
+    "differences": [
+      {
+        "type": "only_in_robot",
+        "task_id": "c271517a213f4cf193384e5118d39a8c",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "occupied_differs",
+        "monitor": 4,
+        "robot": 6
+      }
+    ]
   }
 }
