@@ -184,7 +184,8 @@
       "result:ec1469a331f94970804cdfcd0ba1587f",
       "result:8da59f2a7b704287b7dd1e0c7b9d00f9",
       "result:d5b05cb8477c41b08471b9472550e0a6",
-      "result:ea7f9250a0aa4237a493dfb5fb4f7a7d"
+      "result:ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "result:4d8b0b33f1ce46598f4b33486c95efde"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -266,31 +267,32 @@
       "result:ec1469a331f94970804cdfcd0ba1587f",
       "result:8da59f2a7b704287b7dd1e0c7b9d00f9",
       "result:d5b05cb8477c41b08471b9472550e0a6",
-      "result:ea7f9250a0aa4237a493dfb5fb4f7a7d"
+      "result:ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "result:4d8b0b33f1ce46598f4b33486c95efde"
     ],
     "robot_rewake": {
-      "episode": "6fda099b",
+      "episode": "b52f1e78",
       "count": 0,
-      "last_at": "2026-12-06T06:30:47Z",
+      "last_at": "2026-12-06T06:40:32Z",
       "sequence": 176,
-      "first_at": "2026-12-06T06:30:47Z",
-      "last_event_id": "result:ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "first_at": "2026-12-06T06:40:32Z",
+      "last_event_id": "result:4d8b0b33f1ce46598f4b33486c95efde",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
-      "episode": "6fda099b",
-      "event_id": "result:ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "episode": "b52f1e78",
+      "event_id": "result:4d8b0b33f1ce46598f4b33486c95efde",
       "target": "primary",
       "actor": "grok",
       "primary_actor": "grok",
       "backup_actor": "dot",
       "reason": "new_episode",
-      "attempted_at": "2026-12-06T06:30:47Z"
+      "attempted_at": "2026-12-06T06:40:32Z"
     }
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-06T06:30:32Z",
+      "checked_at": "2026-12-06T06:40:28Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -308,8 +310,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-06T06:30:47Z",
-    "completed_at": "2026-12-06T06:30:47Z",
+    "started_at": "2026-12-06T06:40:32Z",
+    "completed_at": "2026-12-06T06:40:32Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -321,7 +323,7 @@
     ],
     "phases_missing": [],
     "runner": "robot_scheduled_task",
-    "note": "GitHub robot: 5 из 6 слотов занято, новых 0, завершено 1."
+    "note": "GitHub robot: 4 из 6 слотов занято, новых 0, завершено 1."
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -380,8 +382,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-06T06:30:47Z",
-  "last_successful_cycle_at": "2026-12-06T06:30:47Z",
+  "last_completed_cycle_at": "2026-12-06T06:40:32Z",
+  "last_successful_cycle_at": "2026-12-06T06:40:32Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -396,13 +398,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-06T06:30:47Z"
+    "robot": "2026-12-06T06:40:32Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-06T06:30:47Z"
+    "robot": "2026-12-06T06:40:32Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -513,10 +515,10 @@
   "launcher_health": {
     "state": "reconciliation_required",
     "unresolved": true,
-    "episode": "6fda099b",
-    "unresolved_since": "2026-12-06T06:30:47Z",
+    "episode": "b52f1e78",
+    "unresolved_since": "2026-12-06T06:40:32Z",
     "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "free_slots_global": 2,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -550,7 +552,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:da39a3ee:176",
+    "last_event_id": "result:ea7f9250a0aa4237a493dfb5fb4f7a7d",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -562,6 +564,6 @@
       "8da59f2a7b704287b7dd1e0c7b9d00f9"
     ],
     "escalation_attempted_episode": "da39a3ee",
-    "checked_at": "2026-12-06T06:30:47Z"
+    "checked_at": "2026-12-06T06:40:32Z"
   }
 }
