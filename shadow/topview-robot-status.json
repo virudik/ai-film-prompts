@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-07T12:00:26Z",
+  "checked_at": "2026-12-07T12:10:24Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -24,7 +24,7 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 761
+      "1a6244cf1ae747ef847d949a80d6133c": 762
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
@@ -47,19 +47,32 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 761
+      "1a6244cf1ae747ef847d949a80d6133c": 762
     },
     "last_full_scan_at": "2026-12-07T11:40:37Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
+    {
+      "task_id": "289129545eb14ff29a50078ac44e2eb8",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-07 12:07:13",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "queue_count": 2920,
+      "wait_seconds": 119788,
+      "process_seconds": null
+    },
     {
       "task_id": "3b8b51d8cac04921b249600e68f73364",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -69,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2337,
-      "wait_seconds": 85826,
+      "queue_count": 2328,
+      "wait_seconds": 85228,
       "process_seconds": null
     },
     {
@@ -82,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2635,
-      "wait_seconds": 103105,
+      "queue_count": 2630,
+      "wait_seconds": 102509,
       "process_seconds": null
     },
     {
@@ -95,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2023,
-      "wait_seconds": 68545,
+      "queue_count": 2012,
+      "wait_seconds": 67948,
       "process_seconds": null
     },
     {
@@ -108,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1665,
-      "wait_seconds": 51265,
+      "queue_count": 1654,
+      "wait_seconds": 50668,
       "process_seconds": null
     },
     {
@@ -121,21 +134,13 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1271,
-      "wait_seconds": 33985,
+      "queue_count": 1259,
+      "wait_seconds": 33387,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
-      "scene_id": 90,
-      "final_status": "success",
-      "completed_at": "2026-12-07 11:50:54",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
     {
@@ -168,22 +173,23 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-07T11:50:31Z",
+    "monitor_checked_at": "2026-12-07T12:00:26Z",
     "monitor_age_minutes": 10,
-    "monitor_occupied": 6,
-    "robot_occupied": 5,
+    "monitor_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
       {
-        "type": "only_in_monitor",
-        "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
-        "scene_id": 90
+        "type": "only_in_robot",
+        "task_id": "289129545eb14ff29a50078ac44e2eb8",
+        "scene_id": null,
+        "mapping": "launch_queue"
       },
       {
         "type": "occupied_differs",
-        "monitor": 6,
-        "robot": 5
+        "monitor": 5,
+        "robot": 6
       }
     ]
   }
