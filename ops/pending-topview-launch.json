@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90g_archived_s90a_r2_brief_ready",
-  "updated_at": "2026-12-07T21:57:00Z",
+  "state": "s90a_r2_submitted_s90e_r2_next",
+  "updated_at": "2026-12-07T22:05:00Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -640,5 +640,19 @@
     "at": "2026-12-07T21:57:00Z",
     "wake_issue": 1434,
     "note": "S90G-WAN30 task c6cd02fdae1c400c87094f53dfe975d4 success (provider gmtModify 2026-12-07 21:37:50); archived to Yandex Disk and site. Live read-only scan: S90H, S90I, S90J, S90K, S90L init (5 active of 6); no tasks created on My First Board after S90L (after 2026-12-07T12:08Z). Next eligible item: S90A-WAN30-R2 (attempt 2, same inputs, t1144u). No Create in this preparation."
+  },
+  "reconciliation_s90a_r2": {
+    "at": "2026-12-07T22:05:00Z",
+    "wake_issue": 1434,
+    "note": "S90A-WAN30-R2 browser Create 2026-12-08 01:01:57 Europe/Moscow (Unlimited 0). Task id 213621ff64934f969922e45fcc7b4e2c (init, 261207_0004_video_edit_4749). browser click, launcher_entry не выполнялся. Next eligible: S90E-WAN30-R2.",
+    "tasks": {
+      "S90A-WAN30-R2": {
+        "task_id": "213621ff64934f969922e45fcc7b4e2c",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json",
+        "claim_id": null,
+        "submission_intent_id": null
+      }
+    }
   }
 }

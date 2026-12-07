@@ -16,7 +16,7 @@ R2 = ['S90A-WAN30-R2', 'S90E-WAN30-R2']
 # Live front order: A–L, then authorized 7000 retries, then M–S (t1144u).
 FRONT = IDS[:12] + R2 + IDS[12:]
 BOARD = '1a6244cf1ae747ef847d949a80d6133c'
-WAITING = R2 + IDS[12:]
+WAITING = ['S90E-WAN30-R2'] + IDS[12:]
 
 
 def sha(data):
@@ -55,6 +55,7 @@ class Scene90QueueTests(unittest.TestCase):
             'S90J-WAN30': '3b8b51d8cac04921b249600e68f73364',
             'S90K-WAN30': '62a35beb460d4515b28dbe86bbc88c5c',
             'S90L-WAN30': '289129545eb14ff29a50078ac44e2eb8',
+            'S90A-WAN30-R2': '213621ff64934f969922e45fcc7b4e2c',
         }
         for iid, tid in submitted.items():
             item = self.items[iid]
@@ -109,7 +110,7 @@ class Scene90QueueTests(unittest.TestCase):
         for i in IDS[:11]:
             self.assertNotIn(i, derived)
         chosen = [i for i in qr.launch_candidates(ROOT)['chosen'] if i in FRONT]
-        self.assertEqual(chosen, WAITING)  # A–L submitted; A-R2, E-R2, M–S waiting
+        self.assertEqual(chosen, WAITING)  # A–L and A-R2 submitted; E-R2, M–S waiting
 
     def test_owner_record(self):
         rec = self.queue['owner_instruction_20261205_t1101u']
@@ -122,15 +123,14 @@ class Scene90QueueTests(unittest.TestCase):
     def test_scene90_ahead_of_s28_dances(self):
         chosen = qr.launch_candidates(ROOT)['chosen']
         self.assertTrue(chosen)
-        self.assertEqual(chosen[:6], WAITING[:6])  # A-R2, E-R2, M–P
-        self.assertEqual(chosen[0], 'S90A-WAN30-R2')
-        self.assertLess(chosen.index('S90A-WAN30-R2'), chosen.index('S90E-WAN30-R2'))
+        self.assertEqual(chosen[:6], WAITING[:6])  # E-R2, M–Q
+        self.assertEqual(chosen[0], 'S90E-WAN30-R2')
         self.assertLess(chosen.index('S90E-WAN30-R2'), chosen.index('S90M-WAN30'))
-        self.assertLess(chosen.index('S90A-WAN30-R2'), chosen.index('S28-A10-20261023'))
         self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A10-20261023'))
         self.assertLess(chosen.index('S90M-WAN30'), chosen.index('S28-A11-20261023'))
         order = qr.t601_order(self.queue)
         self.assertLess(order.index('S90L-WAN30'), order.index('S90A-WAN30-R2'))
+        self.assertLess(order.index('S90A-WAN30-R2'), order.index('S90E-WAN30-R2'))
         self.assertLess(order.index('S90A-WAN30'), order.index('S28-A10-20261023'))
         policy = self.queue['owner_policy_20261205_t1101u']
         self.assertEqual(policy['effect'], 'explicit_front_order_prepend')

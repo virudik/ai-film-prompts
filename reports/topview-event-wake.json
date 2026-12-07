@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T21:57:00Z",
+  "updated_at": "2026-12-07T22:05:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2953,11 +2953,13 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "04eb0ccd-e884-4ec1-80e2-49b3a717ac9e",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90A-WAN30-R2",
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "213621ff64934f969922e45fcc7b4e2c"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
       "owner_command": {
         "standing_command_id": "t1101u-20261205",
@@ -2971,7 +2973,7 @@
         "at": "2026-12-05T17:41:53Z",
         "at_local": "2026-12-05T20:41 Europe/Moscow"
       },
-      "checked_at": "2026-12-07T21:57:00Z",
+      "checked_at": "2026-12-07T22:05:00Z",
       "completed_result": {
         "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
         "item_id": "S90G-WAN30",
@@ -3006,13 +3008,18 @@
         "expires_at": "2026-12-07T22:24:57Z",
         "commit": "d4dc916"
       },
-      "reason": "ACK started. S90G-WAN30 (task c6cd02fdae1c400c87094f53dfe975d4) success and archived: Yandex Disk + site. Browser brief for S90A-WAN30-R2 prepared/updated; no Create. Slot free: 5 of 6 active.",
+      "reason": "S90A-WAN30-R2 (attempt 2, same inputs as S90A fail 7000, t1144u) submitted in the browser 2026-12-08 01:01:57 Europe/Moscow (Unlimited, visible price 0). Task id 213621ff64934f969922e45fcc7b4e2c (init, 261207_0004_video_edit_4749, created 2026-12-07 22:01:57 provider clock = 22:01:57Z, creditsCost=0, 4 references). browser click, launcher_entry не выполнялся. S90G remains success, archived. Next eligible item: S90E-WAN30-R2, then S90M–S.",
       "execution": {
-        "state": "started",
-        "stage": "browser_brief_ready",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-07T21:57:00Z",
-        "updated_at": "2026-12-07T21:57:00Z"
-      }
+        "updated_at": "2026-12-07T22:05:00Z",
+        "completed_at": "2026-12-07T22:05:00Z"
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json"
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
