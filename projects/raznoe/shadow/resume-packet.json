@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-07T07:03:11+00:00",
-  "source_head": "fe65523bca446e696b9560ba4c8305adb935ff3f",
-  "source_fingerprint": "6fc46310ff8c99112273095f14594542c2ae83efef51f6ac77be16a0b8f24587",
+  "checked_at": "2026-12-07T07:24:48+00:00",
+  "source_head": "f73e19b7a15f2842a110997c2bd2828eb90a84c3",
+  "source_fingerprint": "ac36636efce601a411afd04d07cc8b11c58fe469620d91bc8889366f8906b78c",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -154,8 +154,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
-      "bytes": 31423
+      "sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
+      "bytes": 32851
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -179,8 +179,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "b262cd5a6a9fcd8476481b6fcd5146ea72d9c30e5e9e131ff793c4a4e4f0f8f6",
-      "bytes": 5134
+      "sha256": "fd73147e0f2a6892ec970000368c35c462b1649be335a79025e57a2fc21fa23d",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -189,8 +189,8 @@
     },
     {
       "file": "ops/CONTINUE-PROTOCOL.md",
-      "sha256": "7775747a1190299fa378ed4cd0a36319e9005dffc552864b3137ae3280868edd",
-      "bytes": 43746
+      "sha256": "c05cd6dcf190d1a896b77399021edd8d314c052de61141f11989c0757a5d1c1e",
+      "bytes": 43825
     },
     {
       "file": "project-status.json",
@@ -249,12 +249,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
-      "bytes": 31423
+      "sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
+      "bytes": 32851
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "55c797b8c55c81f6e902c3731a113ad55aa19d3c51772af1b930e3b4be307000",
+      "sha256": "1897ae2e23cdfaa158e9864273e56dd9c26d69519535c4e181ca95ae199d695f",
       "bytes": 32910
     },
     {
