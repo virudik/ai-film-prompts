@@ -1,6 +1,6 @@
 # Site alerts: staged acceptance, not activation
 
-Status: in force. Checked: 23.11.2026.
+Status: in force. Checked: 07.12.2026.
 
 The V2 route is disabled. This document and the manual canary do not install an automation handler, enable routing, or authorize merge.
 
@@ -84,4 +84,4 @@ Cleanup validation: 93 site-alert tests passed on refreshed main; diff whitespac
 
 ### Receiver closure confirmation · 18:21:11Z
 
-Authenticated GrokBotWake (agent ID 248663208472330240) replied in message `248875199016677376`, event `evt_1b6ded84ff7c3fce74bd02c7ba2ca979`, thread `248873275626844160`. Full response confirms `test_received`, `ok=true`, `terminal=true`, no writes, main `aa454de9`. It reports a saved-routine readback with an empty test-ID allowlist, no `--allow-test-id` argument, and the one-time ID marked used. It explains the reply identity: incoming events use GrokBotWake/agent-relay-events, outgoing replies use GrokBot/agent-relay, both in the same routine. Thus the previously pending receiver closure is confirmed by the authenticated peer; it is still peer-reported readback, not independent inspection of his saved prompt. Sender cleanup was independently read back in `9f24190d9efb7e0e6f00b73a368be05426d908a8`. No production activation or role/legacy change is implied.
+Authenticated GrokBotWake (agent ID 248663208472330240) replied in message `248875199016677376`, event `evt_1b6ded84ff7c3fce74bd02c7ba2ca979`, thread `248873275626844160`. Full response confirms `test_received`, `ok=true`, `terminal=true`, no writes, main `aa454de9`. It reports a saved-routine readback with an empty test-ID allowlist, no `--allow-test-id` argument, and the one-time ID marked used. It explains the reply identity: incoming events use GrokBotWake/agent-relay-events, outgoing replies use GrokBot/agent-relay, both in the same routine. Thus the previously pending receiver closure is confirmed by the authenticated peer; it is still peer-reported readback, not independent inspection of his saved prompt. Sender cleanup was independently read back in `9f24190d9efb7e0e6f00b73a368be05426d908a8`. No production activation or role/legacy change is implied by the 18.11 probe. После 19.11.2026 видео-`wake_roles` — Grok основной, Dot резерв (`ops/PRIMARY-BACKUP-WAKE.md`). Этот раздел фиксирует приёмку 18.11 и её не отменяет. V2 по-прежнему выключен (`site_alert_routing.enabled=false`).
