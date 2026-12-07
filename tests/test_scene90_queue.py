@@ -73,6 +73,7 @@ class Scene90QueueTests(unittest.TestCase):
         self.assertEqual(self.items['S90D-WAN30']['final_status'], 'success')
         self.assertEqual(self.items['S90E-WAN30']['final_status'], 'fail')
         self.assertEqual(self.items['S90E-WAN30']['error_code'], '7000')
+        self.assertEqual(self.items['S90F-WAN30']['final_status'], 'success')
 
     def test_prompt_and_inputs_match_master_and_request_file(self):
         master = (ROOT / 'video-prompts.md').read_text(encoding='utf-8')

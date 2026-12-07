@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90k_submitted_s90l_then_a_r2_e_r2",
-  "updated_at": "2026-12-07T11:56:53Z",
+  "state": "s90f_archived_s90l_next",
+  "updated_at": "2026-12-07T12:04:22Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -588,5 +588,38 @@
   "t1144u": {
     "at": "2026-12-07T11:54:00Z",
     "note": "Owner authorized same-input retries after 7000. New waiting items S90A-WAN30-R2 and S90E-WAN30-R2 go after S90L-WAN30, then S90M–S. Failed S90A/S90E task ids are kept and not reused."
+  },
+  "reconciliation_s90f": {
+    "at": "2026-12-07T12:04:22Z",
+    "note": "S90F (4c719d7afb1c4dd6aaac4644c5b755f3) finished success 2026-12-07T11:50:54Z, Unlimited 0, archived to Yandex and the site. Not a 7000 fail; no S90F-R2. S90G–K remain init. Next eligible: S90L-WAN30 (1 free slot). Claim/intent for S90L not written here (LAUNCHER-ENTRY: same execution as Create, intent TTL 120s).",
+    "wake_issue": 1423,
+    "tasks": {
+      "S90F-WAN30": {
+        "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
+        "status": "success",
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-07/S90_Wan-3.0_4c719d7afb1c4dd6aaac4644c5b755f3.mp4",
+        "site": "https://промты.рудик.рф/videos.html?task=4c719d7afb1c4dd6aaac4644c5b755f3"
+      },
+      "S90G-WAN30": {
+        "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+        "status": "init"
+      },
+      "S90H-WAN30": {
+        "task_id": "c271517a213f4cf193384e5118d39a8c",
+        "status": "init"
+      },
+      "S90I-WAN30": {
+        "task_id": "bcf02f7360464aa588302e69871a89af",
+        "status": "init"
+      },
+      "S90J-WAN30": {
+        "task_id": "3b8b51d8cac04921b249600e68f73364",
+        "status": "init"
+      },
+      "S90K-WAN30": {
+        "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
+        "status": "init"
+      }
+    }
   }
 }
