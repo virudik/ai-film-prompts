@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90k_submitted_s90l_next",
-  "updated_at": "2026-12-07T11:51:36Z",
+  "state": "s90k_submitted_s90l_then_a_r2_e_r2",
+  "updated_at": "2026-12-07T11:56:53Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -584,5 +584,9 @@
         "submission_intent_id": null
       }
     }
+  },
+  "t1144u": {
+    "at": "2026-12-07T11:54:00Z",
+    "note": "Owner authorized same-input retries after 7000. New waiting items S90A-WAN30-R2 and S90E-WAN30-R2 go after S90L-WAN30, then S90M–S. Failed S90A/S90E task ids are kept and not reused."
   }
 }

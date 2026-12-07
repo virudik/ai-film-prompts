@@ -1,4 +1,4 @@
-"""Scene 90 (19 subscenes) Wan 3.0 30 s queued in the shared queue, owner t1101u 05.12.2026."""
+"""Scene 90 (19 subscenes plus t1144u 7000 retries) Wan 3.0 30 s in the shared queue."""
 import hashlib
 import json
 import re
@@ -12,7 +12,11 @@ import queue_readiness as qr  # noqa: E402
 
 LETTERS = 'ABCDEFGHIJKLMNOPQRS'
 IDS = [f'S90{c}-WAN30' for c in LETTERS]
+R2 = ['S90A-WAN30-R2', 'S90E-WAN30-R2']
+# Live front order: A–L, then authorized 7000 retries, then M–S (t1144u).
+FRONT = IDS[:12] + R2 + IDS[12:]
 BOARD = '1a6244cf1ae747ef847d949a80d6133c'
+WAITING = ['S90L-WAN30'] + R2 + IDS[12:]
 
 
 def sha(data):
@@ -25,10 +29,11 @@ class Scene90QueueTests(unittest.TestCase):
         self.items = {i['id']: i for i in self.queue['items'] if str(i['id']).startswith('S90')}
 
     def test_nineteen_items_in_order(self):
-        self.assertEqual(list(self.items), IDS)
-        prios = [self.items[i]['priority'] for i in IDS]
+        self.assertEqual(list(self.items), FRONT)
+        prios = [self.items[i]['priority'] for i in FRONT]
         self.assertEqual(prios, sorted(prios))
-        self.assertEqual(len(set(prios)), 19)
+        self.assertEqual(len(set(prios)), 21)
+        self.assertEqual(FRONT[FRONT.index('S90L-WAN30') + 1:FRONT.index('S90L-WAN30') + 3], R2)
 
     def test_launch_settings(self):
         for item in self.items.values():
@@ -54,9 +59,13 @@ class Scene90QueueTests(unittest.TestCase):
             item = self.items[iid]
             self.assertEqual(item['state'], 'submitted', iid)
             self.assertEqual(item['task_id'], tid)
-        for iid in IDS[11:]:
+        for iid in WAITING:
             self.assertEqual(self.items[iid]['state'], 'waiting_for_slot', iid)
             self.assertIsNone(self.items[iid]['task_id'])
+        for iid in R2:
+            self.assertTrue(self.items[iid]['owner_retry_authorized'], iid)
+            self.assertEqual(self.items[iid]['attempt'], 2)
+            self.assertIsNone(self.items[iid]['blocker'], iid)
         self.assertEqual(self.items['S90A-WAN30']['final_status'], 'fail')
         self.assertEqual(self.items['S90A-WAN30']['error_code'], '7000')
         self.assertEqual(self.items['S90B-WAN30']['final_status'], 'success')
@@ -85,35 +94,46 @@ class Scene90QueueTests(unittest.TestCase):
             self.assertRegex(item['references'][-1]['path'], rf'scene-90/S90{c}-')
             self.assertEqual(req['start_frame']['path'], item['references'][-1]['path'])
             self.assertEqual((req['model'], req['duration_seconds'], req['resolution']), ('Wan 3.0', 30, 720))
+        for r2, src in (('S90A-WAN30-R2', 'S90A-WAN30'), ('S90E-WAN30-R2', 'S90E-WAN30')):
+            self.assertEqual(self.items[r2]['canonical_prompt_sha256'], self.items[src]['canonical_prompt_sha256'])
+            self.assertEqual(self.items[r2]['request_file'], self.items[src]['request_file'])
+            self.assertEqual([r['sha256'] for r in self.items[r2]['references']],
+                             [r['sha256'] for r in self.items[src]['references']])
 
     def test_ready_and_launch_order(self):
         derived = {r['id']: r for r in qr.derive(ROOT)['items']}
-        for i in IDS[11:]:
+        for i in WAITING:
             self.assertTrue(derived[i]['ready'], i)
         for i in IDS[:11]:
             self.assertNotIn(i, derived)
-        chosen = [i for i in qr.launch_candidates(ROOT)['chosen'] if i in IDS]
-        self.assertEqual(chosen, IDS[11:])  # A–K already submitted; L–S still waiting
+        chosen = [i for i in qr.launch_candidates(ROOT)['chosen'] if i in FRONT]
+        self.assertEqual(chosen, WAITING)  # A–K submitted; L, A-R2, E-R2, M–S waiting
 
     def test_owner_record(self):
         rec = self.queue['owner_instruction_20261205_t1101u']
         self.assertEqual(rec['items'], IDS)
+        r2 = self.queue['owner_instruction_20261207_t1144u']
+        self.assertEqual(r2['items'], R2)
         manifest = json.loads((ROOT / 'references/scenes/scene-90/manifest.json').read_text(encoding='utf-8'))
         self.assertTrue(manifest['video_launch_approval'])
 
     def test_scene90_ahead_of_s28_dances(self):
         chosen = qr.launch_candidates(ROOT)['chosen']
         self.assertTrue(chosen)
-        self.assertEqual(chosen[:6], IDS[11:17])  # S90L–Q, after A–K were submitted
+        self.assertEqual(chosen[:6], WAITING[:6])  # L, A-R2, E-R2, M–O
         self.assertEqual(chosen[0], 'S90L-WAN30')
+        self.assertLess(chosen.index('S90L-WAN30'), chosen.index('S90A-WAN30-R2'))
+        self.assertLess(chosen.index('S90A-WAN30-R2'), chosen.index('S90E-WAN30-R2'))
+        self.assertLess(chosen.index('S90E-WAN30-R2'), chosen.index('S90M-WAN30'))
         self.assertLess(chosen.index('S90L-WAN30'), chosen.index('S28-A10-20261023'))
         self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A10-20261023'))
+        self.assertLess(chosen.index('S90A-WAN30-R2'), chosen.index('S28-A10-20261023'))
         self.assertLess(chosen.index('S90M-WAN30'), chosen.index('S28-A11-20261023'))
         order = qr.t601_order(self.queue)
         self.assertLess(order.index('S90A-WAN30'), order.index('S28-A10-20261023'))
         policy = self.queue['owner_policy_20261205_t1101u']
         self.assertEqual(policy['effect'], 'explicit_front_order_prepend')
-        self.assertEqual(policy['order'], IDS)
+        self.assertEqual(policy['order'], FRONT)
 
 
 if __name__ == '__main__':

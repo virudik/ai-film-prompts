@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-07T11:51:36Z",
+  "updated_at": "2026-12-07T11:56:53Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -1233,7 +1233,10 @@
         "custom_name": "261205_0001_video_edit_7239"
       },
       "final_status": "fail",
-      "error_code": "7000"
+      "error_code": "7000",
+      "retry_followup_item": "S90A-WAN30-R2",
+      "owner_retry_authorized": true,
+      "retry_note": "t1144u: same-input retry queued as S90A-WAN30-R2; this failed task id is not reused."
     },
     {
       "id": "S90B-WAN30",
@@ -1540,7 +1543,10 @@
         "updated_at": "2026-12-07T11:45:00Z"
       },
       "final_status": "fail",
-      "error_code": "7000"
+      "error_code": "7000",
+      "retry_followup_item": "S90E-WAN30-R2",
+      "owner_retry_authorized": true,
+      "retry_note": "t1144u: same-input retry queued as S90E-WAN30-R2; this failed task id is not reused."
     },
     {
       "id": "S90F-WAN30",
@@ -2052,6 +2058,176 @@
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
       "request_file": "references/scenes/scene-90/launch/S90L-WAN30-request.json"
+    },
+    {
+      "scene_id": 90,
+      "part": "90A",
+      "prompt_id": "S90A-WAN30",
+      "canonical_block_label": "90A · Wan 3.0",
+      "canonical_prompt_sha256": "c8c1abf8cf5d1dfc19d182c206b23f2f381308d639735a49cb77c3deb6983122",
+      "normalized_prompt_sha256": "deeac1229264b0ad505a0bfa5588587575a5c7e5b9083f2add6466b142070d35",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board",
+      "story_not_music": true,
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+          "sha256": "fe06ccb38f1d57bbccc5a654d2f6741e769c4d832c8cd642068958c325003a7d",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+          "sha256": "258e1fca136d37ae0a18d92b7ffc479e363b8ccea5ebdb978a190f79b9caa158",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/scenes/scene-90/characters/S90-char-trooper.png",
+          "sha256": "f75acb6ae13d476baf782c6cb0be4eb9ea8d49ec977453d322dd4e4afc028f93",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-90/S90A-tide-vader.png",
+          "sha256": "b62d3a4e3b2b84d8583797f68604b68c2806e65c2ae36e2f586c1516478d394a",
+          "required": true
+        }
+      ],
+      "request_file": "references/scenes/scene-90/launch/S90A-WAN30-request.json",
+      "id": "S90A-WAN30-R2",
+      "priority": 0.90121,
+      "state": "waiting_for_slot",
+      "task_id": null,
+      "credits_cost": 0,
+      "claim": null,
+      "blocker": null,
+      "created_at": "2026-12-07T11:56:53Z",
+      "owner_source": "t1144u",
+      "attempt": 2,
+      "owner_retry_authorized": true,
+      "owner_retry_authorization": {
+        "decision_id": "t1144u",
+        "at": "2026-12-07T11:54:00Z",
+        "at_local": "2026-12-07 14:54 Europe/Moscow",
+        "same_inputs": true,
+        "previous_item_id": "S90A-WAN30",
+        "max_total_attempts": 3
+      },
+      "authorization": "Owner t1144u 07.12.2026 14:54 Europe/Moscow: same-input retry after provider 7000 IPInfringementSuspect is allowed (often succeeds on a later attempt). Attempt 2 of S90A-WAN30 as S90A-WAN30-R2. Prompts and references unchanged. Website Unlimited 0 only. One Create. automatic_retry remains false. After 2–3 total attempts, report to the owner.",
+      "preserves_previous_task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "preserves_previous_receipt": "reports/topview-queue-2026-12-06/S90A-WAN30-2026-12-05T204439Z.json",
+      "replaces_not": "S90A-WAN30",
+      "submission_history": [
+        {
+          "item_id": "S90A-WAN30",
+          "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
+          "attempt": 1,
+          "outcome": "fail",
+          "error_code": "7000",
+          "error_detail": "IPInfringementSuspect media[2] (reference_image)",
+          "receipt": "reports/topview-queue-2026-12-06/S90A-WAN30-2026-12-05T204439Z.json"
+        }
+      ]
+    },
+    {
+      "scene_id": 90,
+      "part": "90E",
+      "prompt_id": "S90E-WAN30",
+      "canonical_block_label": "90E · Wan 3.0",
+      "canonical_prompt_sha256": "4b17cb42fd81180602548d02939216b987ecf6d537b4756a7c45ddc41c2d694b",
+      "normalized_prompt_sha256": "933646d5aef04ddb08638d770301d5c97df2abbbef566a3e968babb8c79f514e",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board",
+      "story_not_music": true,
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+          "sha256": "258e1fca136d37ae0a18d92b7ffc479e363b8ccea5ebdb978a190f79b9caa158",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/scenes/scene-90/characters/S90-char-admiral.png",
+          "sha256": "0bfcb5f3e886f59f7f753cf2b237b907c3e6af41729e5761272ec510b0da5aa6",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/scenes/scene-90/S90E-rondo-vader.png",
+          "sha256": "f95c87c48004f703b8189acf338d63cf4917dc5e653d15192403ad5f03714626",
+          "required": true
+        }
+      ],
+      "request_file": "references/scenes/scene-90/launch/S90E-WAN30-request.json",
+      "id": "S90E-WAN30-R2",
+      "priority": 0.90122,
+      "state": "waiting_for_slot",
+      "task_id": null,
+      "credits_cost": 0,
+      "claim": null,
+      "blocker": null,
+      "created_at": "2026-12-07T11:56:53Z",
+      "owner_source": "t1144u",
+      "attempt": 2,
+      "owner_retry_authorized": true,
+      "owner_retry_authorization": {
+        "decision_id": "t1144u",
+        "at": "2026-12-07T11:54:00Z",
+        "at_local": "2026-12-07 14:54 Europe/Moscow",
+        "same_inputs": true,
+        "previous_item_id": "S90E-WAN30",
+        "max_total_attempts": 3
+      },
+      "authorization": "Owner t1144u 07.12.2026 14:54 Europe/Moscow: same-input retry after provider 7000 IPInfringementSuspect is allowed (often succeeds on a later attempt). Attempt 2 of S90E-WAN30 as S90E-WAN30-R2. Prompts and references unchanged. Website Unlimited 0 only. One Create. automatic_retry remains false. After 2–3 total attempts, report to the owner.",
+      "preserves_previous_task_id": "adaa059e3d68496d91c851318d7fc6a9",
+      "preserves_previous_receipt": "reports/topview-queue-2026-12-06/S90E-WAN30-2026-12-05T204901Z.json",
+      "replaces_not": "S90E-WAN30",
+      "submission_history": [
+        {
+          "item_id": "S90E-WAN30",
+          "task_id": "adaa059e3d68496d91c851318d7fc6a9",
+          "attempt": 1,
+          "outcome": "fail",
+          "error_code": "7000",
+          "error_detail": "IPInfringementSuspect media[1] (reference_image)",
+          "receipt": "reports/topview-queue-2026-12-06/S90E-WAN30-2026-12-05T204901Z.json"
+        }
+      ]
     },
     {
       "id": "S90M-WAN30",
@@ -7368,7 +7544,15 @@
     "reset_on_wake": false,
     "on_exhausted": "record blocker; continue next independent ready item in the same cycle",
     "unknown_submit": "reconcile only; never retry on timeout/absence alone",
-    "scope": "current selected Seregius videos, website Unlimited0 only"
+    "scope": "current selected Seregius videos, website Unlimited0 only",
+    "content_refusal_7000": {
+      "rule": "fail 7000 IPInfringementSuspect: a same-input retry is allowed, up to 2–3 total attempts; after that report to the owner. Do not change prompts or references unless the owner asks. Still one Create per attempt, Unlimited 0 only. automatic_retry stays false: this is an owner-authorized new queue item, not an automatic resubmit of the failed task.",
+      "authorized_at": "2026-12-07T11:56:53Z",
+      "authorized_at_local": "2026-12-07 14:54 Europe/Moscow",
+      "decision_id": "t1144u",
+      "source": "ops/TOPVIEW-RETRY.md",
+      "max_total_attempts": 3
+    }
   },
   "prompt_revision_20261030": {
     "report": "reports/final-music-number-2026-10-30.json",
@@ -7676,6 +7860,8 @@
       "S90J-WAN30",
       "S90K-WAN30",
       "S90L-WAN30",
+      "S90A-WAN30-R2",
+      "S90E-WAN30-R2",
       "S90M-WAN30",
       "S90N-WAN30",
       "S90O-WAN30",
@@ -7695,6 +7881,40 @@
       "music_consent",
       "board_routing_rule"
     ],
-    "note": "t980u Stakhiy prepend remains first in the combined front (those parts are already submitted). This prepend places scene 90 immediately after that leftover and before t601u dances."
+    "note": "t980u Stakhiy prepend remains first in the combined front (those parts are already submitted). This prepend places scene 90 immediately after that leftover and before t601u dances. Order amended 07.12.2026 by t1144u: S90A-WAN30-R2 and S90E-WAN30-R2 (attempt 2, same inputs after 7000) go immediately after S90L-WAN30, then S90M–S.",
+    "order_amended_by": "owner_policy_20261207_t1144u"
+  },
+  "owner_policy_20261207_t1144u": {
+    "id": "owner-20261207-t1144u-7000-retry",
+    "at_local": "2026-12-07T14:54 Europe/Moscow",
+    "at": "2026-12-07T11:54:00Z",
+    "source": "t1144u",
+    "quote": "Не получившиеся сцены из-за авторских прав может так как есть ещё раз запустить. Через раз прокатывает и получается. Поставь их заново в очередь",
+    "effect": "authorize_same_input_retry_after_7000",
+    "rule": "fail 7000 IPInfringementSuspect → a same-input retry is allowed, up to 2–3 total attempts, then report to the owner. Prompts and references stay unchanged. One Create per attempt, website Unlimited 0 only. automatic_retry remains false.",
+    "items": [
+      "S90A-WAN30-R2",
+      "S90E-WAN30-R2"
+    ],
+    "queue_order": "after S90L-WAN30, A-R2 then E-R2, then S90M–S",
+    "preserves_failed_items": [
+      "S90A-WAN30",
+      "S90E-WAN30"
+    ],
+    "does_not_authorize": "paid MCP Create, automatic resubmit of the failed task id, a fourth attempt without a new owner decision"
+  },
+  "owner_instruction_20261207_t1144u": {
+    "id": "owner-20261207-t1144u",
+    "at_local": "2026-12-07T14:54 Europe/Moscow",
+    "at": "2026-12-07T11:54:00Z",
+    "source": "t1144u",
+    "effect": "enqueue_same_input_7000_retries",
+    "items": [
+      "S90A-WAN30-R2",
+      "S90E-WAN30-R2"
+    ],
+    "attempt": 2,
+    "same_inputs": true,
+    "place_after": "S90L-WAN30"
   }
 }
