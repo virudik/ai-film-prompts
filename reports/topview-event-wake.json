@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:52:46Z",
+  "updated_at": "2026-12-07T11:45:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2841,6 +2841,50 @@
       "archive": {
         "yandex_public_url": "https://yadi.sk/i/r5fvJzKjj8Iciw",
         "site": "https://промты.рудик.рф/videos.html?project=stikhiy&task=d5b05cb8477c41b08471b9472550e0a6"
+      }
+    },
+    {
+      "event_id": "result:adaa059e3d68496d91c851318d7fc6a9",
+      "issue_number": 1422,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1422 (primary); owner_policy_20261205_t1101u (scene 90 ahead of remaining S28 dances)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "6026e3ef-6d43-4537-a647-7f77a3c08fee",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90K-WAN30",
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene, no auto-retry. Paid MCP forbidden."
+      },
+      "order_basis": {
+        "source": "owner_policy_20261205_t1101u",
+        "at": "2026-12-05T17:41:53Z",
+        "at_local": "2026-12-05T20:41 Europe/Moscow"
+      },
+      "checked_at": "2026-12-07T11:45:00Z",
+      "completed_result": {
+        "task_id": "adaa059e3d68496d91c851318d7fc6a9",
+        "item_id": "S90E-WAN30",
+        "final_status": "fail",
+        "error_code": "7000",
+        "completed_at": "2026-12-07T11:40:36Z"
+      },
+      "reason": "ACK started for #1422. S90E (adaa059e3d68496d91c851318d7fc6a9) finished fail 7000 IPInfringementSuspect media[1]; not retried; no result URL so nothing archived. S90J reconciled as 3b8b51d8cac04921b249600e68f73364 (init, Unlimited 0, created 2026-12-07T02:19:34Z); claim/intent were not present and were not invented. S90F running; S90G–I init. 1 free slot. Next eligible S90K-WAN30; browser brief prepared (Unlimited, visible price 0). Claim/intent for S90K not written here: LAUNCHER-ENTRY requires them in the same uninterrupted execution as the one Create (intent TTL 120s). Issue comment posted 2026-12-07 14:43 Europe/Moscow.",
+      "issue_comment": "https://github.com/virudik/ai-film-prompts/issues/1422#issuecomment-7480964299",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-07T11:42:02Z",
+        "updated_at": "2026-12-07T11:45:00Z"
       }
     }
   ],

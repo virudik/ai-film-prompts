@@ -3,8 +3,8 @@
   "task_id": "adaa059e3d68496d91c851318d7fc6a9",
   "submitted_at": "2026-12-05T20:49:01Z",
   "submitted_at_local": "2026-12-05 23:49:01 Europe/Moscow",
-  "status": "init",
-  "queued": true,
+  "status": "fail",
+  "queued": false,
   "create_click_count": 1,
   "useUnlimitMode": true,
   "creditsCost": 0,
@@ -41,5 +41,11 @@
       "4c719d7afb1c4dd6aaac4644c5b755f3"
     ],
     "free_slots": 2
-  }
+  },
+  "completed_at": "2026-12-07T11:40:36Z",
+  "final_status": "fail",
+  "error_code": "7000",
+  "error_message": "IPInfringementSuspect: Input data is suspected of being involved in IP infringement The flagged content is media[1] (reference_image). credits have been refunded",
+  "retry": "forbidden: automatic_retry=false, provider code 7000 content/IP refusal (ops/TOPVIEW-RETRY.md)",
+  "reconciled_completed_at": "2026-12-07T11:45:00Z"
 }
