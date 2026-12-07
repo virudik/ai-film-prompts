@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-06T16:25:05Z",
+  "updated_at": "2026-12-07T02:15:40Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -1456,11 +1456,15 @@
       "reconciliation": {
         "at": "2026-12-06T07:11:04Z",
         "method": "live_board_scan_prompt_staging_still",
-        "status_at_reconciliation": "init",
+        "status_at_reconciliation": "success",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261205_0004_video_edit_8557"
-      }
+        "custom_name": "261205_0004_video_edit_8557",
+        "completed_at": "2026-12-07T02:04:14Z",
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-07/S90_Wan-3.0_d19ab72376bc441bb53e79bd511c71fd.mp4",
+        "updated_at": "2026-12-07T02:15:40Z"
+      },
+      "final_status": "success"
     },
     {
       "id": "S90E-WAN30",
@@ -1529,7 +1533,9 @@
         "status_at_reconciliation": "init",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261205_0005_video_edit_4167"
+        "custom_name": "261205_0005_video_edit_4167",
+        "live_status_at": "2026-12-07T02:12:30Z",
+        "live_status": "init"
       }
     },
     {
@@ -1599,7 +1605,9 @@
         "status_at_reconciliation": "init",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261205_0006_video_edit_3642"
+        "custom_name": "261205_0006_video_edit_3642",
+        "live_status_at": "2026-12-07T02:12:30Z",
+        "live_status": "init"
       }
     },
     {
@@ -1675,7 +1683,9 @@
         "status_at_reconciliation": "init",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261206_0001_video_edit_5787"
+        "custom_name": "261206_0001_video_edit_5787",
+        "live_status_at": "2026-12-07T02:12:30Z",
+        "live_status": "init"
       }
     },
     {
@@ -1745,7 +1755,9 @@
         "status_at_reconciliation": "init",
         "credits_cost": 0,
         "useUnlimitMode": true,
-        "custom_name": "261206_0002_video_edit_5288"
+        "custom_name": "261206_0002_video_edit_5288",
+        "live_status_at": "2026-12-07T02:12:30Z",
+        "live_status": "init"
       }
     },
     {
@@ -1757,7 +1769,7 @@
       "canonical_prompt_sha256": "5639055f53f26caa8feb2eef3c8eb19c010ac260317391047ccce24c354c0a2a",
       "normalized_prompt_sha256": "90fff5f6f1666e88fa7f4bb3bf7072510b49a5828798589d80b6e467394f11b2",
       "priority": 0.9009,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -1798,7 +1810,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "bcf02f7360464aa588302e69871a89af",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -1806,7 +1818,17 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90I-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90I-WAN30-request.json",
+      "submitted_at": "2026-12-06T16:27:43Z",
+      "receipt": "reports/topview-queue-2026-12-07/S90I-WAN30-2026-12-06T162743Z.json",
+      "reconciliation": {
+        "at": "2026-12-07T02:15:40Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261206_0003_video_edit_4920"
+      }
     },
     {
       "id": "S90J-WAN30",
