@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "cd59d85317e5d7c3218e23d6344481e676ac5336a8681b9808084715ee4ba0b8",
+  "source_queue_sha256": "44f68affd2adc96f3b755d3864b4ea7d921198e8be43b769484e89eb6d9ac34a",
   "source_task_map_sha256": "db50cb0a00854c3740960e96e514ed76ca09637454edae552e5bee34d426236f",
   "topview_checked_at": "2026-12-07T11:50:31Z",
   "items": [
@@ -44,6 +44,24 @@
       "id": "S90L-WAN30",
       "scene_id": 90,
       "part_label": "90L · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90A-WAN30-R2",
+      "scene_id": 90,
+      "part_label": "90A · Wan 3.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "S90E-WAN30-R2",
+      "scene_id": 90,
+      "part_label": "90E · Wan 3.0",
       "code": "ready",
       "ready": true,
       "text": "Готова по входам, ждёт свободный слот",
@@ -204,5 +222,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-07T11:53:02.117875Z"
+  "checked_at": "2026-12-07T11:58:40.183814Z"
 }
