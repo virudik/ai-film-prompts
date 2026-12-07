@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-07T07:02:11Z",
+  "synced_at": "2026-12-07T07:24:51Z",
   "revision_date": "07.12.2026",
   "master_declared_last_full_sync": "07.12.2026 · текущая по live Topview/Drive сверке",
   "canonical_master_sha256": "c36ce32645b30834c0ca243bced45f5c1b550830b7bb48e1f7ae35251255021c",
@@ -150,21 +150,21 @@
   ],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-06T11:56:37.928Z",
+    "snapshot_at": "2026-12-07T07:01:46.682Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 19.093,
+    "age_hours_at_status_build": 0.385,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
         "drive_copy_checked_at": "2026-12-06T11:56:37.928Z",
         "drive_copy_modified_at": "2026-12-01T21:08:14.575Z",
-        "github_blob": "e8844039c08463c59d874f7b76a6d74f133d77fc",
-        "mirror_sha256": "fe8716caa75d0ff83680a22df47f6b66a1a380a5168ebcb0b0a6ece3caef5088",
+        "github_blob": "2101cfd3a274eefa58a7cd177f7e9ec698690430",
+        "mirror_sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -232,7 +232,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 19.093,
+      "age_hours": 0.385,
       "blocking": false
     },
     "topview_task_map": {
@@ -1215,7 +1215,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "07.12.2026",
-    "synced_at": "2026-12-07T07:02:11Z",
+    "synced_at": "2026-12-07T07:24:51Z",
     "canonical_master_sha256": "c36ce32645b30834c0ca243bced45f5c1b550830b7bb48e1f7ae35251255021c",
     "canonical_revision_sha256": "b6d6e726e546a7a30b9397bdcfe4b150ac1aa31ae03c7388c24ce09f97a06fb3",
     "scene_count": 47,
