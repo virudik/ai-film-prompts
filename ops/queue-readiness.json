@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "5162ff63eb856f70895e7b83a3287e7b90462467448b73b1b63dc0d5a505bb83",
+  "source_queue_sha256": "8434fa8a5d442f4451f7f1537bcee1b7c7f9fcea40388510bae46a487198c80d",
   "source_task_map_sha256": "c40ac1bae2fa65e3d7ebfe2e32af0bdac9b902b7b35b938353c70a36444aea55",
   "topview_checked_at": "2026-12-07T02:10:27Z",
   "items": [
@@ -39,15 +39,6 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "claimed"
-    },
-    {
-      "id": "S90I-WAN30",
-      "scene_id": 90,
-      "part_label": "90I · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "S90J-WAN30",
@@ -231,5 +222,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-07T02:10:34.033716Z"
+  "checked_at": "2026-12-07T02:17:12.737817Z"
 }
