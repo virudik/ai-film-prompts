@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-07T12:04:22Z",
+  "updated_at": "2026-12-07T12:08:10Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -2010,7 +2010,7 @@
       "canonical_prompt_sha256": "d7075f8c0e428a397fbbfe811d444d49d749d396c4407da3660147f6700cf93f",
       "normalized_prompt_sha256": "6d46340304ba840261954749759699da45c48e6f126df42f698c31e3147c12e9",
       "priority": 0.9012,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -2057,7 +2057,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "289129545eb14ff29a50078ac44e2eb8",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -2065,7 +2065,20 @@
       "owner_source": "t1101u",
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90L-WAN30-request.json"
+      "request_file": "references/scenes/scene-90/launch/S90L-WAN30-request.json",
+      "submitted_at": "2026-12-07T12:07:13Z",
+      "receipt": "reports/topview-queue-2026-12-07/S90L-WAN30-2026-12-07T120713Z.json",
+      "reconciliation": {
+        "at": "2026-12-07T12:08:10Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261207_0003_video_edit_8169",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "scene_id": 90,
