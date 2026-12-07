@@ -3,8 +3,8 @@
   "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
   "submitted_at": "2026-12-06T07:14:55Z",
   "submitted_at_local": "2026-12-06 10:14:55 Europe/Moscow",
-  "status": "init",
-  "queued": true,
+  "status": "success",
+  "queued": false,
   "create_click_count": 1,
   "useUnlimitMode": true,
   "creditsCost": 0,
@@ -44,5 +44,11 @@
     ],
     "free_slots": 1
   },
-  "wake_issue": 1398
+  "wake_issue": 1398,
+  "final_status": "success",
+  "provider_gmt_modify": "2026-12-07 21:37:50 (provider clock; wake observed 21:40:30Z)",
+  "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-08/S90_Wan-3.0_c6cd02fdae1c400c87094f53dfe975d4.mp4",
+  "yandex_public_url": "https://yadi.sk/i/T8PwLN6Qjh4poA",
+  "site": "https://промты.рудик.рф/videos.html?task=c6cd02fdae1c400c87094f53dfe975d4",
+  "reconciled_completed_at": "2026-12-07T21:57:00Z"
 }

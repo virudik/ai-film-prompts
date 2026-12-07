@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90l_submitted_s90a_r2_next",
-  "updated_at": "2026-12-07T12:08:10Z",
+  "state": "s90g_archived_s90a_r2_brief_ready",
+  "updated_at": "2026-12-07T21:57:00Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -635,5 +635,10 @@
         "submission_intent_id": null
       }
     }
+  },
+  "reconciliation_s90g": {
+    "at": "2026-12-07T21:57:00Z",
+    "wake_issue": 1434,
+    "note": "S90G-WAN30 task c6cd02fdae1c400c87094f53dfe975d4 success (provider gmtModify 2026-12-07 21:37:50); archived to Yandex Disk and site. Live read-only scan: S90H, S90I, S90J, S90K, S90L init (5 active of 6); no tasks created on My First Board after S90L (after 2026-12-07T12:08Z). Next eligible item: S90A-WAN30-R2 (attempt 2, same inputs, t1144u). No Create in this preparation."
   }
 }

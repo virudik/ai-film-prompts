@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T12:08:10Z",
+  "updated_at": "2026-12-07T21:57:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -2942,6 +2942,77 @@
       "claim_id": null,
       "submission_intent_id": null,
       "claim_intent_note": "browser click, launcher_entry не выполнялся"
+    },
+    {
+      "event_id": "result:c6cd02fdae1c400c87094f53dfe975d4",
+      "issue_number": 1434,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1434 (primary, new_episode); owner_policy_20261205_t1101u (scene 90) and t1144u (7000 same-input retries)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "04eb0ccd-e884-4ec1-80e2-49b3a717ac9e",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90A-WAN30-R2",
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "order_basis": {
+        "source": "owner_policy_20261205_t1101u",
+        "amended_by": "owner_policy_20261207_t1144u",
+        "at": "2026-12-05T17:41:53Z",
+        "at_local": "2026-12-05T20:41 Europe/Moscow"
+      },
+      "checked_at": "2026-12-07T21:57:00Z",
+      "completed_result": {
+        "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+        "item_id": "S90G-WAN30",
+        "final_status": "success",
+        "provider_gmt_modify": "2026-12-07 21:37:50"
+      },
+      "archive": {
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-08/S90_Wan-3.0_c6cd02fdae1c400c87094f53dfe975d4.mp4",
+        "yandex_public_url": "https://yadi.sk/i/T8PwLN6Qjh4poA",
+        "site": "https://промты.рудик.рф/videos.html?task=c6cd02fdae1c400c87094f53dfe975d4"
+      },
+      "live_scan": {
+        "at": "2026-12-07T21:57:00Z",
+        "active_scene90": {
+          "S90H-WAN30": "init",
+          "S90I-WAN30": "init",
+          "S90J-WAN30": "init",
+          "S90K-WAN30": "init",
+          "S90L-WAN30": "init"
+        },
+        "new_tasks_after_s90l": 0,
+        "slot_capacity": 6,
+        "free_slots_global": 1
+      },
+      "continue_preflight": {
+        "result": "ready_for_resume=false, execution_authorized=false",
+        "reason": "selected checkpoint hash mismatch (Continue recovery checkpoint for SEREGIUS-SHIFT-20261113-T611U in reports/current-work-checkpoint.md); not a queue/retry blocker for S90A-WAN30-R2, not repaired here"
+      },
+      "lease": {
+        "holder": "grok:04eb0ccd-e884-4ec1-80e2-49b3a717ac9e",
+        "acquired_at": "2026-12-07T21:54:57Z",
+        "expires_at": "2026-12-07T22:24:57Z",
+        "commit": "d4dc916"
+      },
+      "reason": "ACK started. S90G-WAN30 (task c6cd02fdae1c400c87094f53dfe975d4) success and archived: Yandex Disk + site. Browser brief for S90A-WAN30-R2 prepared/updated; no Create. Slot free: 5 of 6 active.",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-07T21:57:00Z",
+        "updated_at": "2026-12-07T21:57:00Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
