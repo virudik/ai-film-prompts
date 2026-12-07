@@ -2,9 +2,9 @@
   "schema_version": 1,
   "state": "free",
   "holder": "grok",
-  "task": "S90E fail ledger + S90J reconcile + S90K brief #1422",
-  "acquired_at": "2026-12-07T11:44:05Z",
+  "task": "Reconcile S90K submit receipt #1422",
+  "acquired_at": "2026-12-07T11:51:36Z",
   "expires_at": null,
-  "released_at": "2026-12-07T11:45:37Z",
+  "released_at": "2026-12-07T11:52:06Z",
   "rules": "ops/CANON-LOCK.md"
 }

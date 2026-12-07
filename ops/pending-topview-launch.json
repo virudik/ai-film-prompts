@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90j_reconciled_s90k_next",
-  "updated_at": "2026-12-07T11:45:00Z",
+  "state": "s90k_submitted_s90l_next",
+  "updated_at": "2026-12-07T11:51:36Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -568,6 +568,20 @@
       "S90I-WAN30": {
         "task_id": "bcf02f7360464aa588302e69871a89af",
         "status": "init"
+      }
+    }
+  },
+  "reconciliation_s90k": {
+    "at": "2026-12-07T11:51:36Z",
+    "note": "S90K browser Create 2026-12-07 14:50:12 Europe/Moscow (Unlimited 0). Task id matched by live scan: 62a35beb460d4515b28dbe86bbc88c5c (init, 261207_0002_video_edit_3562). browser click, launcher_entry не выполнялся. Next eligible: S90L-WAN30.",
+    "wake_issue": 1422,
+    "tasks": {
+      "S90K-WAN30": {
+        "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-07/S90K-WAN30-2026-12-07T115006Z.json",
+        "claim_id": null,
+        "submission_intent_id": null
       }
     }
   }
