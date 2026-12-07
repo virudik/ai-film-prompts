@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-07T11:52:26+00:00",
-  "source_head": "a06db3a51cdddf5772c345fd836cae159550970a",
-  "source_fingerprint": "beccc7eda54d67f225bcd14dbb40c65c05e6edc039dc14a6c0336d3377cfc9fa",
+  "checked_at": "2026-12-07T12:03:15+00:00",
+  "source_head": "afe2cd8e2ad4f15864b87040edad2abc18682c57",
+  "source_fingerprint": "5b3935e045509cc7e860d40024a1881862e1b79b582d62cbee4d20e55b56300b",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -190,7 +190,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "f4a5f6111690ee38c7bd2efa71602f1b07392e64e0689485c3b56438d96123c9",
+      "sha256": "9ccc5f42ef905befd8d8968c7a85b51a6a3498d79c134bc7fbc4713df7443184",
       "bytes": 30046
     },
     {
@@ -255,13 +255,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "1a7d50b49da612e9dfdbb642c0235eadf9c3f336d8696c55753e6bfb551c5e2f",
+      "sha256": "ffe5b6da4a63f09929e72982ee377c6ca6b93194105e353a36d4c78894dd25a4",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "0a3eec5eaeb5089d300396a06762dd4e018238b2acf347fd4cbe1138a6de5126",
-      "bytes": 2453910
+      "sha256": "068142d61481101685bcecb2c9680911b6f2477e5a6e482aa9c7a2c5d459ca03",
+      "bytes": 2454222
     }
   ],
   "packet_bytes": 6958
