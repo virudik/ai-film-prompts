@@ -281,31 +281,32 @@
       "result:adaa059e3d68496d91c851318d7fc6a9",
       "result:4c719d7afb1c4dd6aaac4644c5b755f3",
       "result:c6cd02fdae1c400c87094f53dfe975d4",
-      "result:c271517a213f4cf193384e5118d39a8c"
+      "result:c271517a213f4cf193384e5118d39a8c",
+      "result:bcf02f7360464aa588302e69871a89af"
     ],
     "robot_rewake": {
-      "episode": "fc4ffeea",
+      "episode": "d38dd16a",
       "count": 0,
-      "last_at": "2026-12-08T07:30:33Z",
+      "last_at": "2026-12-08T10:41:04Z",
       "sequence": 177,
-      "first_at": "2026-12-08T07:30:33Z",
-      "last_event_id": "result:c271517a213f4cf193384e5118d39a8c",
+      "first_at": "2026-12-08T10:41:04Z",
+      "last_event_id": "result:bcf02f7360464aa588302e69871a89af",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
-      "episode": "fc4ffeea",
-      "event_id": "result:c271517a213f4cf193384e5118d39a8c",
+      "episode": "d38dd16a",
+      "event_id": "result:bcf02f7360464aa588302e69871a89af",
       "target": "primary",
       "actor": "grok",
       "primary_actor": "grok",
       "backup_actor": "dot",
       "reason": "new_episode",
-      "attempted_at": "2026-12-08T07:30:33Z"
+      "attempted_at": "2026-12-08T10:41:04Z"
     }
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-08T10:30:31Z",
+      "checked_at": "2026-12-08T10:40:47Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -321,19 +322,22 @@
       "blocking": false
     }
   },
-  "health": "degraded",
+  "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-08T10:30:47Z",
-    "completed_at": "2026-12-08T10:30:47Z",
-    "health": "degraded",
+    "started_at": "2026-12-08T10:41:04Z",
+    "completed_at": "2026-12-08T10:41:04Z",
+    "health": "ok",
     "phases_completed": [
-      "topview_scan"
+      "role_check",
+      "topview_scan_api",
+      "task_map_master_consistency",
+      "telemetry_publish",
+      "project_status_health_ok",
+      "checkpoint_last"
     ],
-    "phases_missing": [
-      "telemetry_publish"
-    ],
+    "phases_missing": [],
     "runner": "robot_scheduled_task",
-    "note": "hold: finished_without_scene:1a60dfc2"
+    "note": "GitHub robot: 5 из 6 слотов занято, новых 0, завершено 1."
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -392,8 +396,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-08T10:30:47Z",
-  "last_successful_cycle_at": "2026-12-08T10:00:35Z",
+  "last_completed_cycle_at": "2026-12-08T10:41:04Z",
+  "last_successful_cycle_at": "2026-12-08T10:41:04Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -408,13 +412,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-08T10:30:47Z"
+    "robot": "2026-12-08T10:41:04Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-08T10:00:35Z"
+    "robot": "2026-12-08T10:41:04Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -523,12 +527,12 @@
     }
   },
   "launcher_health": {
-    "state": "capacity_full",
-    "unresolved": false,
-    "episode": "d92130e7",
-    "unresolved_since": null,
-    "reason": "no_free_global_slot; launcher_health_not_proven",
-    "free_slots_global": 0,
+    "state": "reconciliation_required",
+    "unresolved": true,
+    "episode": "d38dd16a",
+    "unresolved_since": "2026-12-08T10:41:04Z",
+    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
+    "free_slots_global": 1,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -562,6 +566,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "64926798",
-    "checked_at": "2026-12-08T10:00:35Z"
+    "checked_at": "2026-12-08T10:41:04Z"
   }
 }
