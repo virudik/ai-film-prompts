@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T08:50:27Z",
+  "checked_at": "2026-12-08T09:00:37Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 15 -> 28"
+      "board c934cec563ea45e1b37d12657821ebd5 count 28 -> 39"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 28,
+      "c934cec563ea45e1b37d12657821ebd5": 39,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 28,
+      "c934cec563ea45e1b37d12657821ebd5": 39,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,7 +51,7 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "last_full_scan_at": "2026-12-08T08:50:27Z"
+    "last_full_scan_at": "2026-12-08T09:00:37Z"
   },
   "slots": {
     "capacity": 6,
@@ -59,35 +59,9 @@
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
-    "active_not_unlimited": 6
+    "active_not_unlimited": 0
   },
   "active_tasks": [
-    {
-      "task_id": "0c34927bc441477f9ec72113830f864a",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "10bb28667b0149958becbd15c216e206",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
     {
       "task_id": "213621ff64934f969922e45fcc7b4e2c",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -97,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2230,
-      "wait_seconds": 77269,
+      "queue_count": 2142,
+      "wait_seconds": 72169,
       "process_seconds": null
     },
     {
@@ -110,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1896,
-      "wait_seconds": 59989,
+      "queue_count": 1796,
+      "wait_seconds": 54889,
       "process_seconds": null
     },
     {
@@ -123,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1040,
-      "wait_seconds": 25428,
+      "queue_count": 866,
+      "wait_seconds": 20329,
       "process_seconds": null
     },
     {
@@ -136,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1519,
-      "wait_seconds": 42709,
+      "queue_count": 1406,
+      "wait_seconds": 37608,
       "process_seconds": null
     },
     {
@@ -149,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2532,
-      "wait_seconds": 94548,
+      "queue_count": 2448,
+      "wait_seconds": 89448,
       "process_seconds": null
     },
     {
@@ -162,122 +136,100 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 392,
-      "wait_seconds": 8148,
+      "queue_count": 167,
+      "wait_seconds": 3048,
       "process_seconds": null
-    },
-    {
-      "task_id": "d0e701b3d8e7433eb93e2ab0fb05b54f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "dd10309a909540a5988adb1573a575d9",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "f36c71bf24434e608297d39ffd19598d",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "f6235c9d0855447a82a791c107f51531",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
     }
   ],
-  "unknown_new": [
+  "unknown_new": [],
+  "finished_known": [
     {
-      "task_id": "f6235c9d0855447a82a791c107f51531",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Slow camera rise. The remaining walls and seats dissolve into drifting particles of light, the people stay and take each other by the hands, holographic figures in the r"
-    },
-    {
-      "task_id": "dd10309a909540a5988adb1573a575d9",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Slow circular orbit. The red-haired young woman places her palm toward the holographic map of Russia, which keeps its exact outline, and a new point lights up, then poin"
+      "task_id": "0c34927bc441477f9ec72113830f864a",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:37",
+      "error_code": null
     },
     {
       "task_id": "10bb28667b0149958becbd15c216e206",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the identities of the red-haired young woman and the elderly mentor unchanged. Slow orbit. The mentor turns his palm, the hologram rotates and opens to show the roo"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:02",
+      "error_code": null
     },
     {
       "task_id": "d0e701b3d8e7433eb93e2ab0fb05b54f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the red-haired woman's identity unchanged. Slow dolly-in. The AI helper pulses and shows two alternative versions of the simulated landscape, the roads and trees re"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:07",
+      "error_code": null
+    },
+    {
+      "task_id": "dd10309a909540a5988adb1573a575d9",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:04",
+      "error_code": null
     },
     {
       "task_id": "f36c71bf24434e608297d39ffd19598d",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Slow pull-back and rise. The network of light spreads outward from the campus to the horizon, nodes light up one by one, drones glide across the sky, the sun rises. Hope"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:50:46",
+      "error_code": null
     },
     {
-      "task_id": "0c34927bc441477f9ec72113830f864a",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 08:46:39",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the red-haired woman's identity and hair unchanged. Smooth tracking shot behind the woman at walking pace. The red sign pulses with a soft warm light as she approac"
+      "task_id": "f6235c9d0855447a82a791c107f51531",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:50:52",
+      "error_code": null
     }
   ],
-  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "0c34927bc441477f9ec72113830f864a",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:37"
+    },
+    {
+      "task_id": "d0e701b3d8e7433eb93e2ab0fb05b54f",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:07"
+    },
+    {
+      "task_id": "dd10309a909540a5988adb1573a575d9",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:04"
+    },
+    {
+      "task_id": "10bb28667b0149958becbd15c216e206",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:02"
+    },
+    {
+      "task_id": "f6235c9d0855447a82a791c107f51531",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:50:52"
+    },
+    {
+      "task_id": "f36c71bf24434e608297d39ffd19598d",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:50:46"
+    },
     {
       "task_id": "bb1fb2b5b1c842289d6ce775f8bc1549",
       "scene_id": null,
@@ -351,7 +303,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T08:40:32Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
