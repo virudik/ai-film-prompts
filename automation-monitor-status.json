@@ -191,7 +191,8 @@
       "result:adaa059e3d68496d91c851318d7fc6a9",
       "result:4c719d7afb1c4dd6aaac4644c5b755f3",
       "result:c6cd02fdae1c400c87094f53dfe975d4",
-      "result:c271517a213f4cf193384e5118d39a8c"
+      "result:c271517a213f4cf193384e5118d39a8c",
+      "result:bcf02f7360464aa588302e69871a89af"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -304,7 +305,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-08T10:00:27Z",
+      "checked_at": "2026-12-08T10:10:26Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -320,22 +321,19 @@
       "blocking": false
     }
   },
-  "health": "ok",
+  "health": "degraded",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-08T10:00:35Z",
-    "completed_at": "2026-12-08T10:00:35Z",
-    "health": "ok",
+    "started_at": "2026-12-08T10:10:37Z",
+    "completed_at": "2026-12-08T10:10:37Z",
+    "health": "degraded",
     "phases_completed": [
-      "role_check",
-      "topview_scan_api",
-      "task_map_master_consistency",
-      "telemetry_publish",
-      "project_status_health_ok",
-      "checkpoint_last"
+      "topview_scan"
     ],
-    "phases_missing": [],
+    "phases_missing": [
+      "telemetry_publish"
+    ],
     "runner": "robot_scheduled_task",
-    "note": "GitHub robot: 6 из 6 слотов занято, новых 0, завершено 0."
+    "note": "hold: finished_without_scene:442bf256; finished_without_scene:582f8742; finished_without_scene:a78b5a14"
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -394,7 +392,7 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-08T10:00:35Z",
+  "last_completed_cycle_at": "2026-12-08T10:10:37Z",
   "last_successful_cycle_at": "2026-12-08T10:00:35Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
@@ -410,7 +408,7 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-08T10:00:35Z"
+    "robot": "2026-12-08T10:10:37Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
