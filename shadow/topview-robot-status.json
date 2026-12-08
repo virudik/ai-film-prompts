@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T23:20:34Z",
+  "checked_at": "2026-12-08T23:29:10Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -24,7 +24,7 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 804
+      "1a6244cf1ae747ef847d949a80d6133c": 805
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
@@ -47,14 +47,14 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 804
+      "1a6244cf1ae747ef847d949a80d6133c": 805
     },
     "last_full_scan_at": "2026-12-08T22:30:39Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": false,
     "active_not_unlimited": 0
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1305,
-      "wait_seconds": 34187,
+      "queue_count": 1298,
+      "wait_seconds": 33672,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2401,
-      "wait_seconds": 86027,
+      "queue_count": 2399,
+      "wait_seconds": 85513,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2700,
-      "wait_seconds": 103306,
+      "queue_count": 2698,
+      "wait_seconds": 102791,
       "process_seconds": null
     },
     {
@@ -108,8 +108,21 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1730,
-      "wait_seconds": 51466,
+      "queue_count": 1724,
+      "wait_seconds": 50951,
+      "process_seconds": null
+    },
+    {
+      "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-08 23:28:54",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2988,
+      "wait_seconds": 120071,
       "process_seconds": null
     },
     {
@@ -121,21 +134,23 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2087,
-      "wait_seconds": 68746,
+      "queue_count": 2083,
+      "wait_seconds": 68230,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
-  "finished_known": [
+  "unknown_new": [
     {
-      "task_id": "289129545eb14ff29a50078ac44e2eb8",
-      "scene_id": 90,
-      "final_status": "success",
-      "completed_at": "2026-12-08 23:14:24",
-      "error_code": null
+      "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-08 23:28:54",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
     }
   ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
     {
@@ -175,22 +190,23 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-08T23:10:34Z",
-    "monitor_age_minutes": 10,
-    "monitor_occupied": 6,
-    "robot_occupied": 5,
+    "monitor_checked_at": "2026-12-08T23:20:34Z",
+    "monitor_age_minutes": 9,
+    "monitor_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
       {
-        "type": "only_in_monitor",
-        "task_id": "289129545eb14ff29a50078ac44e2eb8",
-        "scene_id": 90
+        "type": "only_in_robot",
+        "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+        "scene_id": null,
+        "mapping": "unknown_new"
       },
       {
         "type": "occupied_differs",
-        "monitor": 6,
-        "robot": 5
+        "monitor": 5,
+        "robot": 6
       }
     ]
   }
