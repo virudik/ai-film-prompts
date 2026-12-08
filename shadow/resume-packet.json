@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-08T23:23:15+00:00",
-  "source_head": "887eeac38abc849a125a3aba91533a0dbd32743d",
-  "source_fingerprint": "e61d488cdf267cacd9eeb5c006f411033b4663b6a89457efa411d667817fead8",
+  "checked_at": "2026-12-08T23:31:15+00:00",
+  "source_head": "5dd704cee76139e2c404bbfcdddcb45bdc87411e",
+  "source_fingerprint": "7e23834705b2e72321fd07038e721cc441389fc9054baa05c099c0485cab62be",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 135,
+    "existing_task_count": 136,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -285,6 +285,10 @@
       {
         "item_id": "S90O-WAN30",
         "task_id": "89a2de9849274d27b273affb1f380193"
+      },
+      {
+        "item_id": "S90P-WAN30",
+        "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc"
       },
       {
         "item_id": "S51G",
@@ -813,12 +817,12 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "14b3b02cabdabf3b0adc8ff3ab71462f03769ac384c0c5d1b162ac7a6e79326f",
-      "bytes": 363156
+      "sha256": "75ac523b471e38282a5d22a098a7d8d983c786292f2f66295e88f95633f1223e",
+      "bytes": 363722
     },
     {
       "file": "project-status.json",
-      "sha256": "37b1cd9205547af9c46ae32220e4dd03d74ca6c35f37c22babb2f9807aa4d75b",
+      "sha256": "970b88ac96b52e1e1d56453620a14eef5ec6fc254d0585d19879dbef8d3f840c",
       "bytes": 30046
     },
     {
@@ -843,13 +847,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "615b5683b37ceff0721ffde091811be89f488758bd036ec30851f144c39177ed",
+      "sha256": "7bfdd3ce804985efb7e55bc2b54dae93e519024b2d58bc3e43fe42aed6456e38",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "f113e8802a47777518db08eb25b57a72c4307a96faa35919b88bbfc4399a4332",
-      "bytes": 2457746
+      "sha256": "07da54862acc957105a61076463cd60ef2d6acb7938967ca4a5e83482d41e213",
+      "bytes": 2458024
     },
     {
       "file": "work-resume-register.json",
