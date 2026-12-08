@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "reservation_id": "FILM-20261205-S90A-F",
-  "state": "s90a_r2_submitted_s90e_r2_next",
-  "updated_at": "2026-12-07T22:05:00Z",
+  "state": "s90m_n_o_submitted_s90p_next",
+  "updated_at": "2026-12-08T17:03:00Z",
   "previous_reservation_archived": "archive/ops/pending-topview-launch-B6-20261016.json",
   "authorization": {
     "source": "Owner t1101u 05.12.2026",
@@ -650,6 +650,34 @@
         "task_id": "213621ff64934f969922e45fcc7b4e2c",
         "status": "init",
         "receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json",
+        "claim_id": null,
+        "submission_intent_id": null
+      }
+    }
+  },
+  "reconciliation_s90mno": {
+    "at": "2026-12-08T17:03:00Z",
+    "wake_issue": 1462,
+    "note": "S90M/S90N/S90O browser Creates 19:57:42, 19:59:22, 20:00:23 Europe/Moscow (Unlimited 0, balance 63.75 unchanged). browser click, launcher_entry не выполнялся. Slots 6/6. Next eligible: S90P-WAN30.",
+    "tasks": {
+      "S90M-WAN30": {
+        "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-08/S90M-WAN30-20261208T165743Z.json",
+        "claim_id": null,
+        "submission_intent_id": null
+      },
+      "S90N-WAN30": {
+        "task_id": "6db72e80c48b4d0a848434e9497cf785",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-08/S90N-WAN30-20261208T165923Z.json",
+        "claim_id": null,
+        "submission_intent_id": null
+      },
+      "S90O-WAN30": {
+        "task_id": "89a2de9849274d27b273affb1f380193",
+        "status": "init",
+        "receipt": "reports/topview-queue-2026-12-08/S90O-WAN30-20261208T170024Z.json",
         "claim_id": null,
         "submission_intent_id": null
       }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T16:53:30Z",
+  "updated_at": "2026-12-08T17:03:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3109,16 +3109,20 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "f5054d18-559d-46bc-a9a6-9d397c41ab4c",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90M-WAN30",
       "prepared_items": [
         "S90M-WAN30",
         "S90N-WAN30",
         "S90O-WAN30"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "fe601a3f173a446ea184ea1383eb67bd",
+        "6db72e80c48b4d0a848434e9497cf785",
+        "89a2de9849274d27b273affb1f380193"
+      ],
+      "new_submissions": 3,
       "credits_spent": 0,
       "owner_command": {
         "standing_command_id": "t1101u-20261205",
@@ -3126,7 +3130,7 @@
         "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
         "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
       },
-      "checked_at": "2026-12-08T16:53:30Z",
+      "checked_at": "2026-12-08T17:03:00Z",
       "completed_result": {
         "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
         "item_id": "S90K-WAN30",
@@ -3162,12 +3166,30 @@
         "intent": null,
         "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before each Create. launcher_entry prepares one item at a time; S90N/S90O only after the previous item is submitted."
       },
-      "reason": "ACK started. S90K (62a35beb460d4515b28dbe86bbc88c5c) success, archived by background autosync (d7c424971). 3 of 6 slots busy. Browser briefs prepared for S90M, S90N, S90O. No Create.",
+      "reason": "S90M-WAN30, S90N-WAN30, S90O-WAN30 submitted in the browser with one Create each at 19:57:42, 19:59:22, 20:00:23 Europe/Moscow (Unlimited, price 0). Task ids: S90M fe601a3f173a446ea184ea1383eb67bd (261208_0062_video_edit_3884), S90N 6db72e80c48b4d0a848434e9497cf785 (261208_0063_video_edit_3270), S90O 89a2de9849274d27b273affb1f380193 (261208_0064_video_edit_9059); all init. browser click, launcher_entry не выполнялся. Credit balance 63.75 unchanged. Slots 6/6. Next eligible item: S90P-WAN30.",
       "execution": {
-        "state": "started",
-        "stage": "browser_brief_ready",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-08T16:53:30Z",
-        "updated_at": "2026-12-08T16:53:30Z"
+        "updated_at": "2026-12-08T17:03:00Z",
+        "completed_at": "2026-12-08T17:03:00Z"
+      },
+      "submitted_items": {
+        "S90M-WAN30": "fe601a3f173a446ea184ea1383eb67bd",
+        "S90N-WAN30": "6db72e80c48b4d0a848434e9497cf785",
+        "S90O-WAN30": "89a2de9849274d27b273affb1f380193"
+      },
+      "receipts": {
+        "S90M-WAN30": "reports/topview-queue-2026-12-08/S90M-WAN30-20261208T165743Z.json",
+        "S90N-WAN30": "reports/topview-queue-2026-12-08/S90N-WAN30-20261208T165923Z.json",
+        "S90O-WAN30": "reports/topview-queue-2026-12-08/S90O-WAN30-20261208T170024Z.json"
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "credit_balance_after": {
+        "remainCredit": 63.75,
+        "checked_at": "2026-12-08T17:03:00Z"
       }
     }
   ],

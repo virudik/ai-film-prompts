@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-07T22:05:00Z",
+  "updated_at": "2026-12-08T17:03:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -2293,7 +2293,7 @@
       "canonical_prompt_sha256": "0577a1dd297cb75420dcaabfb7198fc4bb43e3c65e7bc08448ae34467007b3e6",
       "normalized_prompt_sha256": "4d500336fc5adefbe957ad7ac1b82f12dd25b45a19fee846d0b5a6563f5196ae",
       "priority": 0.9013,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -2340,7 +2340,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "fe601a3f173a446ea184ea1383eb67bd",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -2349,7 +2349,19 @@
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
       "request_file": "references/scenes/scene-90/launch/S90M-WAN30-request.json",
-      "reconciliation": {}
+      "reconciliation": {
+        "at": "2026-12-08T17:03:00Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261208_0062_video_edit_3884",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-08T16:57:43Z",
+      "receipt": "reports/topview-queue-2026-12-08/S90M-WAN30-20261208T165743Z.json"
     },
     {
       "id": "S90N-WAN30",
@@ -2360,7 +2372,7 @@
       "canonical_prompt_sha256": "16f860a5aeec7da2412da04913b3cca14919ab557f05881b18884d3c00dfd807",
       "normalized_prompt_sha256": "b9ab4629c64741bf0f790c742a6456a56bebf16bde2df5ac5ce3024e7d2e3763",
       "priority": 0.9014,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -2401,7 +2413,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "6db72e80c48b4d0a848434e9497cf785",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -2410,7 +2422,19 @@
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
       "request_file": "references/scenes/scene-90/launch/S90N-WAN30-request.json",
-      "reconciliation": {}
+      "reconciliation": {
+        "at": "2026-12-08T17:03:00Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261208_0063_video_edit_3270",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-08T16:59:23Z",
+      "receipt": "reports/topview-queue-2026-12-08/S90N-WAN30-20261208T165923Z.json"
     },
     {
       "id": "S90O-WAN30",
@@ -2421,7 +2445,7 @@
       "canonical_prompt_sha256": "d86aa18969b49a7729d7826ce9694765ce6b033d8f2de9c82563a644e08c9db8",
       "normalized_prompt_sha256": "aeef51367b26987cdc72cd5df0da4ed78d640d42183ac5081a986005dc060b95",
       "priority": 0.9015,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -2462,7 +2486,7 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "89a2de9849274d27b273affb1f380193",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
@@ -2471,7 +2495,19 @@
       "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
       "created_at": "2026-12-05T17:41:53Z",
       "request_file": "references/scenes/scene-90/launch/S90O-WAN30-request.json",
-      "reconciliation": {}
+      "reconciliation": {
+        "at": "2026-12-08T17:03:00Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261208_0064_video_edit_9059",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-08T17:00:24Z",
+      "receipt": "reports/topview-queue-2026-12-08/S90O-WAN30-20261208T170024Z.json"
     },
     {
       "id": "S90P-WAN30",
