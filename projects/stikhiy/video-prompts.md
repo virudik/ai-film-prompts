@@ -2011,17 +2011,17 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 ```
 
 <a id="scene-1-v3"></a>
-### Версия v3 · «как в сериале» · 41 шот · Grok (08.12.2026)
+### Версия v3.1 · «как в сериале» · 41 шот · Grok (08.12.2026)
 
 Задание владельца 08.12.2026: больше динамики, диалогов и эмоций; меньше общих планов, больше крупных; закадр очень редко; киношные моменты и живость общения, как в телесериале. Сюжет и персонажи — как в v2 (1-G01…1-G18). Закадр взрослого Стахия — только 2 раза (S38, S41). Сцена смерти деда (S15–S18) — драма, без комедии.
 
-**Монтаж v3 (04:36, 1080×1920, 24 fps, звук AAC 256 кбит/с):** [открыть на Яндекс Диске](https://yadi.sk/i/Cgb2x5TEYPsI3g) · **Папка v3:** [Сцена 1/Версии/v3](https://yadi.sk/d/HYGR4lZThZ20Rg) · [Сценарий и покадровый план](projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md)
+**Актуальный монтаж v3.1 (04:36, 1080×1920, 24 fps, звук AAC 256 кбит/с):** [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) · Прежний монтаж v3 (сохранён): [открыть](https://yadi.sk/i/Cgb2x5TEYPsI3g) · **Папка v3:** [Сцена 1/Версии/v3](https://yadi.sk/d/HYGR4lZThZ20Rg) · [Сценарий и покадровый план](projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md)
 
-Генератор: Grok Imagine (reference-to-video, 720p, 9:16, звук включён), каждый шот — свой промт; у каждого лица своя привязка к листу персонажа. Превью — кадр из клипа; по клику — полный оригинал на Яндекс Диске.
+В v3.1 перегенерированы шоты S01, S35, S36, S38, S39, S41 (дефекты v3: однотипные сарайчики, надписи на камере, лицо и одежда Надежды, кадр без кропа); их промты исправлены, старые дубли лежат в подпапках «Отбраковка». Генератор: Grok Imagine (reference-to-video, 720p, 9:16, звук включён), каждый шот — свой промт; у каждого лица своя привязка к листу персонажа. Превью — кадр из клипа; по клику — полный оригинал на Яндекс Диске.
 
 | Шот | Превью | Эпизод | План | с | Реплики |
 |---|---|---|---|---|---|
-| [1-V01](#1-V01) Дача: утро лета | [![1-V01](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V01.jpg)](https://yadi.sk/i/OyzIYPKd2Bev0w) | 01 Лето | общий (установка) | 6 | — |
+| [1-V01](#1-V01) Дача: утро лета | [![1-V01](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V01-r2.jpg)](https://yadi.sk/i/ni2Am9jG3EM5eA) | 01 Лето | общий (установка) | 6 | — |
 | [1-V02](#1-V02) «Кто у нас ягодку хочет?» | [![1-V02](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V02.jpg)](https://yadi.sk/i/zo2VHN50tnzhvg) | 01 Лето | крупный | 7 | Надежда: «Ну-ка, кто у нас ягодку хочет? А?» |
 | [1-V03](#1-V03) «Смотри, морщится!» | [![1-V03](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V03.jpg)](https://yadi.sk/i/P_24MblB5D80iQ) | 01 Лето | крупный двойной | 8 | Аркадий: «Ой, кислая! Надь, смотри, морщится!» |
 | [1-V04](#1-V04) Пётр и Нина в саду | [![1-V04](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V04.jpg)](https://yadi.sk/i/Je_AMEjLCItKtQ) | 01 Лето | средний | 8 | Пётр: «Аркаша! Помидоры пошли! Первый!»; Нина: «Петя, руки вытри сначала.» |
@@ -2055,33 +2055,33 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 | [1-V32](#1-V32) Год надежды | [![1-V32](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V32.jpg)](https://yadi.sk/i/iuDC2bcaYY8P3A) | 07 Год надежды | детали | 7 | — |
 | [1-V33](#1-V33) «Ты мало мяса ел» | [![1-V33](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V33.jpg)](https://yadi.sk/i/T8gPltVSrpdMpQ) | 08 Зенит | крупный | 11 | Стахий (3): «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать — и ты поправишься.» |
 | [1-V34](#1-V34) «Буду, сынок» | [![1-V34](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V34.jpg)](https://yadi.sk/i/Vt-1ts4GkBIAhw) | 08 Зенит | крупный, реакция | 6 | Аркадий: «Буду, сынок. Обещаю.» |
-| [1-V35](#1-V35) Подарок | [![1-V35](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V35.jpg)](https://yadi.sk/i/yUbGMpxkhFF8hQ) | 08 Зенит | средний → деталь | 10 | Надежда: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.» |
-| [1-V36](#1-V36) «Ради такого можно жить» | [![1-V36](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V36.jpg)](https://yadi.sk/i/R9NUTwOvpDtMcQ) | 08 Зенит | крупный | 9 | Аркадий: «Надюш… Ради такого фотоаппарата можно дальше жить.» |
+| [1-V35](#1-V35) Подарок | [![1-V35](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V35-r3.jpg)](https://yadi.sk/i/CXu7XdshjR88vQ) | 08 Зенит | средний → деталь | 10 | Надежда: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.» |
+| [1-V36](#1-V36) «Ради такого можно жить» | [![1-V36](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V36-r5.jpg)](https://yadi.sk/i/46xZHxjyV9cJWA) | 08 Зенит | крупный | 9 | Аркадий: «Надюш… Ради такого фотоаппарата можно дальше жить.» |
 | [1-V37](#1-V37) Щелчок | [![1-V37](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V37.jpg)](https://yadi.sk/i/5t_un1FxLhyEww) | 08 Зенит | субъективный (видоискатель) | 6 | Надежда: «Выздоравливай. Будем фотографировать.» |
-| [1-V38](#1-V38) Похороны | [![1-V38](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V38.jpg)](https://yadi.sk/i/ul_UElCp39Kl8A) | 09 Тишина | общий → крупный | 9 | закадр взрослого Стахия: «Папе было тридцать. Мне — три.» |
-| [1-V39](#1-V39) «Мам, а папа где?» | [![1-V39](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V39.jpg)](https://yadi.sk/i/e0i8VpnX3FjALg) | 09 Тишина | крупный, низкая точка | 6 | Стахий (3): «Мам… А папа где?» |
+| [1-V38](#1-V38) Похороны | [![1-V38](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V38-r2.jpg)](https://yadi.sk/i/fUYejcNX5eh_sA) | 09 Тишина | средний, статика | 7 | закадр взрослого Стахия: «Папе было тридцать. Мне — три.» |
+| [1-V39](#1-V39) «Мам, а папа где?» | [![1-V39](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V39-r4.jpg)](https://yadi.sk/i/uWaFUuxrfIF_uQ) | 09 Тишина | средний, низкая точка | 6 | Стахий (3): «Мам… А папа где?» |
 | [1-V40](#1-V40) Полка: «Это папин» | [![1-V40](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V40.jpg)](https://yadi.sk/i/T3BgIY4uby2T3g) | 10 Полка | средний | 11 | Надежда: «Смотри. Это папин. Вырастешь — будет твой.» |
-| [1-V41](#1-V41) Взгляд на «Зенит» | [![1-V41](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V41.jpg)](https://yadi.sk/i/LKQaJtpr0MWk_g) | 10 Полка | крупный, финал | 10 | закадр взрослого Стахия: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.» |
+| [1-V41](#1-V41) Взгляд на «Зенит» | [![1-V41](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V41-r3.jpg)](https://yadi.sk/i/pnLy2MLfFee3oA) | 10 Полка | средний, финал | 10 | закадр взрослого Стахия: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.» |
 
 <a id="1-V01"></a>
 #### 1-V01 · Дача: утро лета · 6 с · v3
 
-**Эпизод:** 01 Лето · **План:** общий (установка) · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/OyzIYPKd2Bev0w)
+**Эпизод:** 01 Лето · **План:** общий (установка) · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/ni2Am9jG3EM5eA)
 
-**Примечание:** голос генератора убран (demucs), оставлен фон.
+**Примечание:** v3.1, дубль r2: на фоне дом и забор, без сарайчиков; голос генератора убран (demucs), оставлен фон (r1 — однотипные сарайчики-душевые).
 
-**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
 ```text
 Дача: утро лета — Stakhiy, scene 1 v3 (TV-series cut), shot S01, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: slow descending crane move from cherry leaves down to the yard, ending as a medium-wide shot of the bench.
+CAMERA: slow descending crane move from cherry leaves down to the yard, ending as a medium-wide shot of the bench; the background is only the dacha house wall with its lace-curtained windows, a cherry tree and a plain garden fence.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_6>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
 
-ACTION: Bright warm summer day at the dacha. Arkady sits on the wooden bench in front of the house with little Stakhiy securely on his knees; Nadezhda crouches beside them holding a small enamel bowl of garden strawberries. Leaves sway, sun flares through the cherry tree.
+ACTION: Bright warm summer day at the dacha. Arkady sits on the wooden bench in front of the plank house with little Stakhiy securely on his knees; Nadezhda crouches beside them holding a small enamel bowl of garden strawberries. Leaves sway, sun flares through the cherry tree. BACKGROUND: only the weathered plank house wall, lace-curtained windows, cherry branches, grass and a low wooden fence; NO sheds, NO outhouses, NO booths, NO barrels, NO small wooden cabins anywhere in the frame.
 
 SPEECH: No speech at all, only natural ambience.
 
@@ -2976,11 +2976,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 <a id="1-V35"></a>
 #### 1-V35 · Подарок · 10 с · v3
 
-**Эпизод:** 08 Зенит · **План:** средний → деталь · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/yUbGMpxkhFF8hQ)
+**Эпизод:** 08 Зенит · **План:** средний → деталь · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/CXu7XdshjR88vQ)
 
 **Реплики:** ~1 с Надежда: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.»
 
-**Примечание:** на камере мелкая псевдонадпись; Аркадий стоит, а не лежит.
+**Примечание:** v3.1, дубль r3: камера в руках Надежды; на верхней крышке слабые псевдознаки видны только при 3-кратном увеличении, читаемых надписей нет; Аркадий лежит в кровати (дубль r1 — надпись на камере, Аркадий стоял; r2 — читаемая надпись).
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
@@ -2989,11 +2989,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: medium shot of Nadezhda, then close on her hands and the box.
+CAMERA: over-the-shoulder shot from behind Nadezhda: her back and curly hair in the foreground edge, Arkady lying in the bed beyond her, his face fully visible; the camera is held by her with its LENS POINTING AT ARKADY, so the viewer sees only its back (viewfinder side) and her fingers, never its front.
 
 REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
 
-ACTION: Nadezhda opens a closed cardboard box and lifts out the camera, holding it in both palms towards Arkady, smiling. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+ACTION: Arkady lies propped on a pillow in the iron hospital bed, in buttoned striped hospital pyjamas, weak and pale, blanket to his chest; he stays in bed the whole shot. Nadezhda sits on the edge of the bed with a closed cardboard box on her knees, opens it and lifts out the camera in both hands, holding it up towards Arkady with the lens turned to him and the back of the camera towards the viewer; Arkady looks at it with growing wonder. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text; no readable lettering anywhere in the frame.
 
 SPEECH: At about 1 s Nadezhda, warm, a little shy, on screen with matching lip movement: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.» No other words.
 
@@ -3005,11 +3005,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 <a id="1-V36"></a>
 #### 1-V36 · «Ради такого можно жить» · 9 с · v3
 
-**Эпизод:** 08 Зенит · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/R9NUTwOvpDtMcQ)
+**Эпизод:** 08 Зенит · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/46xZHxjyV9cJWA)
 
 **Реплики:** ~1 с Аркадий: «Надюш… Ради такого фотоаппарата можно дальше жить.»
 
-**Примечание:** на камере мелкая псевдонадпись; Аркадий стоит.
+**Примечание:** v3.1, дубль r5: камеры в кадре нет, крупное лицо Аркадия в постели (r1–r4 отбракованы: Аркадий стоял или на камере читалось «ZENIT/ZENIE»).
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
@@ -3018,11 +3018,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: close-up of Arkady with the camera.
+CAMERA: tight close-up of Arkady's face on the pillow, the frame ends at his collarbone: no hands, no camera and no strap in the frame; slow push-in on his eyes.
 
 REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
 
-ACTION: Arkady takes the camera with both hands, turns it, looks at it, then up at his wife and son, his eyes fill with light; he slowly raises it to his eye. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+ACTION: Arkady lies propped on pillows in the iron hospital bed in buttoned striped pyjamas; he stays in bed the whole shot. The grey hospital blanket is pulled up to his collarbone and both of his hands are under the blanket; NOTHING lies on his chest, nothing is in his hands, no camera and no strap are visible anywhere (he has just seen the camera and is moved by it). He looks down for a moment, then slowly raises his eyes to his wife and son off-screen; his eyes fill with light and a weak smile appears. Only his head, neck and pillow are visible. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text; no readable lettering anywhere in the frame.
 
 SPEECH: At about 1 s Arkady, quiet, moved, on screen with matching lip movement: «Надюш… Ради такого фотоаппарата можно дальше жить.» No other words.
 
@@ -3059,26 +3059,26 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 ```
 
 <a id="1-V38"></a>
-#### 1-V38 · Похороны · 9 с · v3
+#### 1-V38 · Похороны · 7 с · v3
 
-**Эпизод:** 09 Тишина · **План:** общий → крупный · **В кадре:** Надежда, Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/ul_UElCp39Kl8A)
+**Эпизод:** 09 Тишина · **План:** средний, статика · **В кадре:** Надежда, Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/fUYejcNX5eh_sA)
 
 **Реплики:** ~2 с закадр взрослого Стахия: «Папе было тридцать. Мне — три.»
 
-**Примечание:** в монтаже 0–5 с: дальше лицо Надежды уходит от канона.
+**Примечание:** v3.1, дубль r2: статичный средний план, лицо Надежды по канону весь шот, толпа только тёмными силуэтами спиной (r1 — лицо уходило от канона после 5 с).
 
 **Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
 ```text
-Похороны — Stakhiy, scene 1 v3 (TV-series cut), shot S38, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+Похороны — Stakhiy, scene 1 v3 (TV-series cut), shot S38, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: wide establishing shot, then a slow push to a close-up of Nadezhda.
+CAMERA: static locked-off medium shot at eye level, no push-in and no zoom, shallow depth of field; the whole shot keeps the same framing: Nadezhda from the knees up with the boy beside her.
 
 REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
 
-ACTION: Late autumn cemetery. Nadezhda in dark clothes and a dark headscarf stands still, holding little Stakhiy in a dark coat by the hand; mourners only as backs and out-of-focus figures. Wind in bare branches, no readable inscriptions.
+ACTION: Late autumn cemetery, overcast. Nadezhda in a dark coat and a dark headscarf stands still facing the camera, holding little Stakhiy in a dark coat by the hand, her face calm, grieving, with the same face from the first to the last frame. Behind them stand mourners ONLY as dark silhouettes seen from behind, blurred and very far away, all facing away from us, with NO visible faces in the background; bare birch trees, wind in the branches, no readable inscriptions. Nobody speaks on screen.
 
 SPEECH: At about 2 s, off-screen adult male narrator (grown-up Stakhiy), calm, low; nobody on screen speaks: «Папе было тридцать. Мне — три.» No other words.
 
@@ -3090,11 +3090,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 <a id="1-V39"></a>
 #### 1-V39 · «Мам, а папа где?» · 6 с · v3
 
-**Эпизод:** 09 Тишина · **План:** крупный, низкая точка · **В кадре:** Стахий (3), Надежда · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/e0i8VpnX3FjALg)
+**Эпизод:** 09 Тишина · **План:** средний, низкая точка · **В кадре:** Стахий (3), Надежда · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/uWaFUuxrfIF_uQ)
 
 **Реплики:** ~1 с Стахий (3): «Мам… А папа где?»
 
-**Примечание:** в монтаже кадрирован на мальчика (у Надежды в кадре летняя одежда).
+**Примечание:** v3.1, дубль r4: Надежда в тёмном пальто и платке, без кропа, кадр не повёрнут (r1 — летняя одежда; r2 и r3 — кадр сгенерирован повёрнутым на 90°).
 
 **Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года) · `<IMAGE_2>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_3>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова)
 
@@ -3103,11 +3103,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: low close-up of the child looking up, Nadezhda above him soft.
+CAMERA: upright vertical portrait frame, sky at the top and ground at the bottom, never rotated; eye-level medium-wide two-shot, both standing side by side on a cemetery path facing the camera three-quarters: Nadezhda from the knees up, the boy beside her reaching only to her hip, both faces fully visible.
 
 REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>.
 
-ACTION: Little Stakhiy looks up at his mother and asks; Nadezhda squeezes his hand, presses her lips together, cannot answer, looks away.
+ACTION: Late autumn cemetery, overcast, bare birches. Nadezhda wears a DARK WOOL COAT and a DARK HEADSCARF (no light summer T-shirt, no bare arms); little Stakhiy, about three, wears a small dark autumn coat. The boy tilts his head up, looks at his mother and asks; Nadezhda squeezes his hand, presses her lips together, cannot answer and looks away.
 
 SPEECH: At about 1 s Stakhiy, small child voice, quiet, on screen with matching lip movement: «Мам… А папа где?» No other words.
 
@@ -3146,11 +3146,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 <a id="1-V41"></a>
 #### 1-V41 · Взгляд на «Зенит» · 10 с · v3
 
-**Эпизод:** 10 Полка · **План:** крупный, финал · **В кадре:** Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/LKQaJtpr0MWk_g)
+**Эпизод:** 10 Полка · **План:** средний, финал · **В кадре:** Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/pnLy2MLfFee3oA)
 
 **Реплики:** ~1 с закадр взрослого Стахия: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.»
 
-**Примечание:** в монтаже верх кадра размыт: на камере проступила псевдонадпись.
+**Примечание:** v3.1, дубль r3: камера мелким тёмным силуэтом на фоне окна, читаемых надписей нет (слабые псевдознаки видны только при 3-кратном увеличении); без размытия в монтаже (r1 — надпись; r2 — надпись на призме).
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
@@ -3159,11 +3159,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
 
-CAMERA: close-up of the boy looking up, the camera on the shelf a soft dark silhouette against the bright window.
+CAMERA: low angle from behind and slightly beside the boy: his head and shoulder in the soft foreground, the bookshelf standing directly in front of the bright window so that the camera on the shelf is only a SMALL BACKLIT DARK SILHOUETTE against the glare, with the camera's lens pointing towards the window; no surface detail is lit; never closer than a medium shot, no push-in on the camera.
 
 REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>.
 
-ACTION: Little Stakhiy looks up at the camera on the shelf for a long time, sunlight on his face; slow push in. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+ACTION: Late afternoon in the apartment. A tall open wooden bookshelf stands beside a bright window; on the shelf, directly in front of the bright window glare, stands one old Soviet 35mm film SLR turned with its lens towards the window and its back to the room (black leatherette body, chrome top, silver lens, thin black strap) as a small dark graphic silhouette with a thin rim of light on its chrome edges, so its shape is clear while NO surface detail, lettering, numbers or engraving is visible. Little Stakhiy, about three, seen from behind and three-quarters, looks up at it for a long time, sunlight on his hair; a very slow push-in on the boy only. He does not take the camera. No other people, no photos facing us, no mirrors. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text.
 
 SPEECH: At about 1 s, off-screen adult male narrator (grown-up Stakhiy), calm, low; nobody on screen speaks: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.» No other words.
 
@@ -3208,7 +3208,7 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 <a id="scene-1-video-grok-v3"></a>
 #### Версия Grok v3 · «как в сериале»
 
-Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и монтаж 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/Cgb2x5TEYPsI3g). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)». Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
+Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и актуальный монтаж v3.1 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) (прежний v3 — [тут](https://yadi.sk/i/Cgb2x5TEYPsI3g)). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)», актуальный монтаж — v3.1. Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
 
 <a id="scene-1-video-wan30"></a>
 #### Версия Wan 3.0
