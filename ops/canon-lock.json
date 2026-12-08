@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:f5054d18-559d-46bc-a9a6-9d397c41ab4c",
   "task": "Wake #1462 ACK + briefs S90M/N/O",
   "acquired_at": "2026-12-08T16:52:21Z",
-  "expires_at": "2026-12-08T17:22:21Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-08T16:53:49Z",
   "rules": "ops/CANON-LOCK.md"
 }
