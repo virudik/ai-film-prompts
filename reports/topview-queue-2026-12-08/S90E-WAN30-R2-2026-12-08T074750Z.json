@@ -1,0 +1,49 @@
+{
+  "item_id": "S90E-WAN30-R2",
+  "attempt": 2,
+  "previous_task_id": "adaa059e3d68496d91c851318d7fc6a9",
+  "task_id": "a5789bd9acf24856bd53026fcd363508",
+  "submitted_at": "2026-12-08T07:47:50Z",
+  "submitted_at_local": "2026-12-08 10:47:50 Europe/Moscow",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 3,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261208_0001_video_edit_3130",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "prompt_check": "normalized prompt equal to canonical S90E (canonical sha256 4b17cb42fd81180602548d02939216b987ecf6d537b4756a7c45ddc41c2d694b, 5171 chars); provider stores <<<ImageN>>> instead of @ImageN",
+  "reference_order": [
+    "@Image1 references/scenes/scene-90/characters/S90-char-vader.png",
+    "@Image2 references/scenes/scene-90/characters/S90-char-admiral.png",
+    "@Image3 references/scenes/scene-90/S90E-rondo-vader.png"
+  ],
+  "pre_create_scan": {
+    "at": "2026-12-08T07:45:52Z",
+    "boards": 15,
+    "active_video_tasks": 5,
+    "free_slots_global": 1,
+    "s90e_prompt_matches": [
+      "adaa059e3d68496d91c851318d7fc6a9 fail 7000 (attempt 1)"
+    ]
+  },
+  "source": "Browser Create 2026-12-08 10:47:50 Europe/Moscow (Unlimited selected, no price on Create, 3 references in order, prompt normalized-equal to canonical). plan/claim/intent/verify were not run before the click. Task id from read-only My First Board list: the only task created after 2026-12-07T22:01:57Z, created 2026-12-08 07:47:50 provider clock, Wan 3.0 / 30 s / 720p / 16:9, useUnlimitMode=true, creditsCost=0, 3 reference images. Distinct from first attempt adaa059e3d68496d91c851318d7fc6a9 (fail 7000).",
+  "reconciled_at": "2026-12-08T07:49:00Z",
+  "wake_issue": 1445
+}

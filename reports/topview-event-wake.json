@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:42:36Z",
+  "updated_at": "2026-12-08T07:49:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3031,10 +3031,10 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "c6b05eaa-929f-45e1-9904-c8e00643286a",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90E-WAN30-R2",
-      "new_submissions": 0,
+      "new_submissions": 1,
       "credits_spent": 0,
       "completed_result": {
         "task_id": "c271517a213f4cf193384e5118d39a8c",
@@ -3070,11 +3070,34 @@
         "commit": "d6af56168"
       },
       "execution": {
-        "state": "started",
-        "stage": "intake",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-08T07:42:36Z",
-        "updated_at": "2026-12-08T07:42:36Z"
-      }
+        "updated_at": "2026-12-08T07:49:00Z",
+        "completed_at": "2026-12-08T07:49:00Z"
+      },
+      "task_ids": [
+        "a5789bd9acf24856bd53026fcd363508"
+      ],
+      "checked_at": "2026-12-08T07:49:00Z",
+      "live_scan_before_create": {
+        "at": "2026-12-08T07:45:52Z",
+        "boards": 15,
+        "active_video_tasks": {
+          "S90A-WAN30-R2": "init",
+          "S90L-WAN30": "init",
+          "S90K-WAN30": "init",
+          "S90J-WAN30": "init",
+          "S90I-WAN30": "init"
+        },
+        "slot_capacity": 6,
+        "free_slots_global": 1
+      },
+      "reason": "S90E-WAN30-R2 (attempt 2, same inputs as S90E fail 7000, t1144u) submitted in the browser 2026-12-08 10:47:50 Europe/Moscow (Unlimited, no price on Create). Task id a5789bd9acf24856bd53026fcd363508 (init, 261208_0001_video_edit_3130, created 2026-12-08 07:47:50 provider clock, creditsCost=0, useUnlimitMode=true, 3 references). browser click, launcher_entry не выполнялся. S90H (c271517a213f4cf193384e5118d39a8c) success, archived to Yandex and site. Slots now 6/6. Next eligible item: S90M-WAN30, then S90N–S.",
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "receipt": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json"
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",

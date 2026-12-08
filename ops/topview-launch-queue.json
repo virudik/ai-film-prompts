@@ -2238,8 +2238,8 @@
       "request_file": "references/scenes/scene-90/launch/S90E-WAN30-request.json",
       "id": "S90E-WAN30-R2",
       "priority": 0.90122,
-      "state": "waiting_for_slot",
-      "task_id": null,
+      "state": "submitted",
+      "task_id": "a5789bd9acf24856bd53026fcd363508",
       "credits_cost": 0,
       "claim": null,
       "blocker": null,
@@ -2270,7 +2270,19 @@
           "receipt": "reports/topview-queue-2026-12-06/S90E-WAN30-2026-12-05T204901Z.json"
         }
       ],
-      "reconciliation": {}
+      "reconciliation": {
+        "at": "2026-12-08T07:49:00Z",
+        "method": "live_board_scan_normalized_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261208_0001_video_edit_3130",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-08T07:47:50Z",
+      "receipt": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json"
     },
     {
       "id": "S90M-WAN30",
