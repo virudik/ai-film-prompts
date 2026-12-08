@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**27.11.2026 · 1 сцен к генерации/доработке · 53 полных текстов промта**
+**08.12.2026 · 1 сцен к генерации/доработке · 94 полных текстов промта**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -2010,6 +2010,1168 @@ NOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 ye
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 ```
 
+<a id="scene-1-v3"></a>
+### Версия v3 · «как в сериале» · 41 шот · Grok (08.12.2026)
+
+Задание владельца 08.12.2026: больше динамики, диалогов и эмоций; меньше общих планов, больше крупных; закадр очень редко; киношные моменты и живость общения, как в телесериале. Сюжет и персонажи — как в v2 (1-G01…1-G18). Закадр взрослого Стахия — только 2 раза (S38, S41). Сцена смерти деда (S15–S18) — драма, без комедии.
+
+**Монтаж v3 (04:36, 1080×1920, 24 fps, звук AAC 256 кбит/с):** [открыть на Яндекс Диске](https://yadi.sk/i/Cgb2x5TEYPsI3g) · **Папка v3:** [Сцена 1/Версии/v3](https://yadi.sk/d/HYGR4lZThZ20Rg) · [Сценарий и покадровый план](projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md)
+
+Генератор: Grok Imagine (reference-to-video, 720p, 9:16, звук включён), каждый шот — свой промт; у каждого лица своя привязка к листу персонажа. Превью — кадр из клипа; по клику — полный оригинал на Яндекс Диске.
+
+| Шот | Превью | Эпизод | План | с | Реплики |
+|---|---|---|---|---|---|
+| [1-V01](#1-V01) Дача: утро лета | [![1-V01](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V01.jpg)](https://yadi.sk/i/OyzIYPKd2Bev0w) | 01 Лето | общий (установка) | 6 | — |
+| [1-V02](#1-V02) «Кто у нас ягодку хочет?» | [![1-V02](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V02.jpg)](https://yadi.sk/i/zo2VHN50tnzhvg) | 01 Лето | крупный | 7 | Надежда: «Ну-ка, кто у нас ягодку хочет? А?» |
+| [1-V03](#1-V03) «Смотри, морщится!» | [![1-V03](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V03.jpg)](https://yadi.sk/i/P_24MblB5D80iQ) | 01 Лето | крупный двойной | 8 | Аркадий: «Ой, кислая! Надь, смотри, морщится!» |
+| [1-V04](#1-V04) Пётр и Нина в саду | [![1-V04](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V04.jpg)](https://yadi.sk/i/Je_AMEjLCItKtQ) | 01 Лето | средний | 8 | Пётр: «Аркаша! Помидоры пошли! Первый!»; Нина: «Петя, руки вытри сначала.» |
+| [1-V05](#1-V05) Крёстный с ведром | [![1-V05](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V05.jpg)](https://yadi.sk/i/0cCbTFT7tCVUXg) | 01 Лето | средний | 6 | Владимир: «Крестник! Подрастёшь — будешь мне воду таскать!» |
+| [1-V06](#1-V06) «Как будто всегда так будет» | [![1-V06](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V06.jpg)](https://yadi.sk/i/1MkcARnN5vMcHw) | 01 Лето | крупный, восьмёрка | 8 | Надежда: «Хорошо-то как…»; Аркадий: «Как будто всегда так будет.» |
+| [1-V07](#1-V07) Дед на пороге | [![1-V07](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V07.jpg)](https://yadi.sk/i/QIuP0etRl86f_w) | 02 Вата | средний | 6 | Анатолий: «Тс-с… А где тут мой внук?» |
+| [1-V08](#1-V08) Сладкая вата | [![1-V08](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V08.jpg)](https://yadi.sk/i/NtGGwdjVFjfDHQ) | 02 Вата | крупный, низкая точка | 9 | Анатолий: «Держи, Стахий. Сладкая вата. Только для тебя.» |
+| [1-V09](#1-V09) «Опять балуешь» | [![1-V09](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V09.jpg)](https://yadi.sk/i/XD5g279FPWuEQw) | 02 Вата | средний, через плечо | 8 | Надежда: «Пап, ну опять ты его балуешь.»; Анатолий: «Деду можно.» |
+| [1-V10](#1-V10) Красная площадь, снег | [![1-V10](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V10.jpg)](https://yadi.sk/i/i5VlZNhCxW5Zpg) | 03 Мечта | общий (установка) | 5 | — |
+| [1-V11](#1-V11) «Своё жильё» | [![1-V11](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V11.jpg)](https://yadi.sk/i/oiyvYaBIZoo6wg) | 03 Мечта | средний двойной, проезд | 10 | Аркадий: «Надь… Я хочу, чтобы у нас было своё жильё. Только наше.»; Надежда: «Опять ты за своё?» |
+| [1-V12](#1-V12) «Своя комната» | [![1-V12](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V12.jpg)](https://yadi.sk/i/h-ehDsyLCu1BKQ) | 03 Мечта | крупный | 8 | Аркадий: «Нет, я серьёзно. Чтобы у Стахия была своя комната. Чтобы не по углам.» |
+| [1-V13](#1-V13) «Будет, Аркаш» | [![1-V13](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V13.jpg)](https://yadi.sk/i/WH70cdSVj9LVuQ) | 03 Мечта | крупный, ответ | 7 | Надежда: «Будет, Аркаш. Обязательно будет.» |
+| [1-V14](#1-V14) Тесная квартира | [![1-V14](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V14.jpg)](https://yadi.sk/i/bW6g9KU9pHg-EQ) | 03 Мечта | средний, ручная камера | 10 | Шура: «Посторонись! Горячее!»; Аркадий: «Своя комната, говоришь…» |
+| [1-V15](#1-V15) Дед и рыбалка | [![1-V15](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V15.jpg)](https://yadi.sk/i/VDGxIOpgJ8h3kg) | 04 Утрата | крупный | 8 | Анатолий: «Вот подрастёшь — я тебя на рыбалку возьму…» |
+| [1-V16](#1-V16) «Папа!» | [![1-V16](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V16.jpg)](https://yadi.sk/i/fqrPa4gnTZ9HWw) | 04 Утрата | средний, ручная камера | 10 | Надежда: «Папа! Папа, ты меня слышишь?»; Аркадий: «Надя, скорую! Я держу его.» |
+| [1-V17](#1-V17) Глаза Стахия | [![1-V17](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V17.jpg)](https://yadi.sk/i/TLSsj2zbvYv0KQ) | 04 Утрата | крупный, точка ребёнка | 6 | — |
+| [1-V18](#1-V18) Пустое кресло | [![1-V18](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V18.jpg)](https://yadi.sk/i/Tb5r9PExrDT9nA) | 04 Утрата | деталь, наезд | 6 | — |
+| [1-V19](#1-V19) Цех АЗЛК | [![1-V19](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V19.jpg)](https://yadi.sk/i/UWLNm7kzNL5FCQ) | 05 Кашель | проезд → крупный | 7 | — |
+| [1-V20](#1-V20) «Пыль просто» | [![1-V20](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V20.jpg)](https://yadi.sk/i/_0m_3B7Y-dYntg) | 05 Кашель | крупный | 9 | коллега в цеху (спиной, вне фокуса): «Аркаш, ты чего? Сходи к врачу.»; Аркадий: «Ерунда. Пыль просто.» |
+| [1-V21](#1-V21) «Папа!» | [![1-V21](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V21.jpg)](https://yadi.sk/i/Bgg-IsP7ceF8tA) | 06 Ночь | средний → крупный | 8 | Стахий (2): «Папа!»; Аркадий: «Ну здравствуй, мужик.» |
+| [1-V22](#1-V22) Ужин: «Ты совсем не ешь» | [![1-V22](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V22.jpg)](https://yadi.sk/i/_AwZd3A1Dy1AmA) | 06 Ночь | средний, восьмёрка | 9 | Надежда: «Ты совсем не ешь.»; Аркадий: «Устал просто. Ешь, Надь, ешь.» |
+| [1-V23](#1-V23) Бритва | [![1-V23](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V23.jpg)](https://yadi.sk/i/uhHWSwwmkKn80g) | 06 Ночь | крупный, зеркало | 7 | — |
+| [1-V24](#1-V24) «Впереди ещё много лет» | [![1-V24](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V24.jpg)](https://yadi.sk/i/ZVqzSI6TAPuF7w) | 06 Ночь | средний двойной, ночь | 12 | Аркадий: «Знаешь, Надь… Мы всё время думаем, что впереди ещё много лет. Что успеем — и квартиру, и Стахия вырастить…» |
+| [1-V25](#1-V25) «Ты чего вдруг?» | [![1-V25](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V25.jpg)](https://yadi.sk/i/TcPUGXdqokl59w) | 06 Ночь | крупный | 6 | Надежда: «Ты чего вдруг?» |
+| [1-V26](#1-V26) «Мне всё хуже» | [![1-V26](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V26.jpg)](https://yadi.sk/i/jfQ75oH6v3eYdg) | 06 Ночь | крупный | 10 | Аркадий: «Да так… Я давно кашляю. И мне всё хуже. Кажется, опять температура.» |
+| [1-V27](#1-V27) «Завтра же к врачу» | [![1-V27](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V27.jpg)](https://yadi.sk/i/FPGg9FWsGZeKCA) | 06 Ночь | крупный двойной | 8 | Надежда: «Горячий… Аркаш, завтра же к врачу. Не откладывай, слышишь?»; Аркадий: «Слышу.» |
+| [1-V28](#1-V28) Спящий сын | [![1-V28](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V28.jpg)](https://yadi.sk/i/qM0TlcqPJwF5dQ) | 06 Ночь | перевод фокуса | 5 | — |
+| [1-V29](#1-V29) Коридор: «Идём к папе» | [![1-V29](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V29.jpg)](https://yadi.sk/i/fy8FtaV5hhFt8A) | 07 Год надежды | проезд, средний | 8 | Надежда: «Идём к папе. Только тихонько, ладно?» |
+| [1-V30](#1-V30) «Кто это ко мне пришёл?» | [![1-V30](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V30.jpg)](https://yadi.sk/i/b4lC-54Jssq3TA) | 07 Год надежды | средний → крупный | 8 | Аркадий: «А кто это ко мне пришёл?» |
+| [1-V31](#1-V31) «Дышать и одним можно» | [![1-V31](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V31.jpg)](https://yadi.sk/i/iUJMwlnupMHZLw) | 07 Год надежды | крупный двойной | 11 | Надежда: «Врач сказал — одно лёгкое придётся удалить. Потом станет легче.»; Аркадий: «Ну и ладно. Дышать и одним можно.» |
+| [1-V32](#1-V32) Год надежды | [![1-V32](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V32.jpg)](https://yadi.sk/i/iuDC2bcaYY8P3A) | 07 Год надежды | детали | 7 | — |
+| [1-V33](#1-V33) «Ты мало мяса ел» | [![1-V33](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V33.jpg)](https://yadi.sk/i/T8gPltVSrpdMpQ) | 08 Зенит | крупный | 11 | Стахий (3): «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать — и ты поправишься.» |
+| [1-V34](#1-V34) «Буду, сынок» | [![1-V34](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V34.jpg)](https://yadi.sk/i/Vt-1ts4GkBIAhw) | 08 Зенит | крупный, реакция | 6 | Аркадий: «Буду, сынок. Обещаю.» |
+| [1-V35](#1-V35) Подарок | [![1-V35](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V35.jpg)](https://yadi.sk/i/yUbGMpxkhFF8hQ) | 08 Зенит | средний → деталь | 10 | Надежда: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.» |
+| [1-V36](#1-V36) «Ради такого можно жить» | [![1-V36](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V36.jpg)](https://yadi.sk/i/R9NUTwOvpDtMcQ) | 08 Зенит | крупный | 9 | Аркадий: «Надюш… Ради такого фотоаппарата можно дальше жить.» |
+| [1-V37](#1-V37) Щелчок | [![1-V37](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V37.jpg)](https://yadi.sk/i/5t_un1FxLhyEww) | 08 Зенит | субъективный (видоискатель) | 6 | Надежда: «Выздоравливай. Будем фотографировать.» |
+| [1-V38](#1-V38) Похороны | [![1-V38](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V38.jpg)](https://yadi.sk/i/ul_UElCp39Kl8A) | 09 Тишина | общий → крупный | 9 | закадр взрослого Стахия: «Папе было тридцать. Мне — три.» |
+| [1-V39](#1-V39) «Мам, а папа где?» | [![1-V39](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V39.jpg)](https://yadi.sk/i/e0i8VpnX3FjALg) | 09 Тишина | крупный, низкая точка | 6 | Стахий (3): «Мам… А папа где?» |
+| [1-V40](#1-V40) Полка: «Это папин» | [![1-V40](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V40.jpg)](https://yadi.sk/i/T3BgIY4uby2T3g) | 10 Полка | средний | 11 | Надежда: «Смотри. Это папин. Вырастешь — будет твой.» |
+| [1-V41](#1-V41) Взгляд на «Зенит» | [![1-V41](projects/stikhiy/references/scenes/scene-1/v3/previews/1-V41.jpg)](https://yadi.sk/i/LKQaJtpr0MWk_g) | 10 Полка | крупный, финал | 10 | закадр взрослого Стахия: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.» |
+
+<a id="1-V01"></a>
+#### 1-V01 · Дача: утро лета · 6 с · v3
+
+**Эпизод:** 01 Лето · **План:** общий (установка) · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/OyzIYPKd2Bev0w)
+
+**Примечание:** голос генератора убран (demucs), оставлен фон.
+
+**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+Дача: утро лета — Stakhiy, scene 1 v3 (TV-series cut), shot S01, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: slow descending crane move from cherry leaves down to the yard, ending as a medium-wide shot of the bench.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_6>.
+
+ACTION: Bright warm summer day at the dacha. Arkady sits on the wooden bench in front of the house with little Stakhiy securely on his knees; Nadezhda crouches beside them holding a small enamel bowl of garden strawberries. Leaves sway, sun flares through the cherry tree.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V02"></a>
+#### 1-V02 · «Кто у нас ягодку хочет?» · 7 с · v3
+
+**Эпизод:** 01 Лето · **План:** крупный · **В кадре:** Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/zo2VHN50tnzhvg)
+
+**Реплики:** ~1 с Надежда: «Ну-ка, кто у нас ягодку хочет? А?»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+«Кто у нас ягодку хочет?» — Stakhiy, scene 1 v3 (TV-series cut), shot S02, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Nadezhda, slight low angle, shallow focus, the baby's bonnet soft in the foreground.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Nadezhda, crouching, holds one strawberry towards the baby just off-frame, playful, eyes sparkling, teasing him with the berry.
+
+SPEECH: At about 1 s Nadezhda, playful, warm, on screen with matching lip movement: «Ну-ка, кто у нас ягодку хочет? А?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V03"></a>
+#### 1-V03 · «Смотри, морщится!» · 8 с · v3
+
+**Эпизод:** 01 Лето · **План:** крупный двойной · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/P_24MblB5D80iQ)
+
+**Реплики:** ~3 с Аркадий: «Ой, кислая! Надь, смотри, морщится!»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+«Смотри, морщится!» — Stakhiy, scene 1 v3 (TV-series cut), shot S03, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close two-shot: baby Stakhiy's face in the lower frame, Arkady's face just above him, gentle handheld.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Nadezhda's hand (only the hand and forearm) brings the strawberry to the baby's lips; he tastes it, scrunches his whole face, then breaks into a smile and reaches for more. Arkady bursts out laughing, looks towards his wife off-screen.
+
+SPEECH: At about 3 s Arkady, laughing, delighted, on screen with matching lip movement: «Ой, кислая! Надь, смотри, морщится!» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V04"></a>
+#### 1-V04 · Пётр и Нина в саду · 8 с · v3
+
+**Эпизод:** 01 Лето · **План:** средний · **В кадре:** Пётр, Нина · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/Je_AMEjLCItKtQ)
+
+**Реплики:** ~1 с Пётр: «Аркаша! Помидоры пошли! Первый!» → ~5 с Нина: «Петя, руки вытри сначала.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_1>` [S6-Petr-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) (Пётр) · `<IMAGE_2>` [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) (Нина)
+
+```text
+Пётр и Нина в саду — Stakhiy, scene 1 v3 (TV-series cut), shot S04, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot by the greenhouse, slow push-in.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_0>. Petr — the paternal grandfather, about sixty, light flat cap, checked shirt: face, age, hair and costume ONLY from <IMAGE_1>. Nina — the paternal grandmother, about sixty, light headscarf: face, age, hair and costume ONLY from <IMAGE_2>.
+
+ACTION: Petr straightens up from the greenhouse holding a big ripe tomato, proudly shows it towards the bench off-screen. Nina, under the cherry tree with a bowl, shakes her head with a smile.
+
+SPEECH: At about 1 s Petr, proud, loud, cheerful, on screen with matching lip movement: «Аркаша! Помидоры пошли! Первый!» Then at about 5 s Nina, fondly grumbling, on screen with matching lip movement: «Петя, руки вытри сначала.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V05"></a>
+#### 1-V05 · Крёстный с ведром · 6 с · v3
+
+**Эпизод:** 01 Лето · **План:** средний · **В кадре:** Владимир · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/0cCbTFT7tCVUXg)
+
+**Реплики:** ~1 с Владимир: «Крестник! Подрастёшь — будешь мне воду таскать!»
+
+**Примечание:** в монтаже с 0,8 с (в первом кадре мелькает лишний человек).
+
+**Рефы:** `<IMAGE_0>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_1>` [S6-Vladimir-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp) (Владимир)
+
+```text
+Крёстный с ведром — Stakhiy, scene 1 v3 (TV-series cut), shot S05, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot, slight low angle.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_0>. Vladimir — the godfather, about thirty, beige cap, blue tank top: face, age, hair and costume ONLY from <IMAGE_1>.
+
+ACTION: Vladimir lifts a metal bucket of water from the barrel, grins and calls towards the bench off-screen, winking.
+
+SPEECH: At about 1 s Vladimir, cheerful, joking, on screen with matching lip movement: «Крестник! Подрастёшь — будешь мне воду таскать!» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V06"></a>
+#### 1-V06 · «Как будто всегда так будет» · 8 с · v3
+
+**Эпизод:** 01 Лето · **План:** крупный, восьмёрка · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/1MkcARnN5vMcHw)
+
+**Реплики:** ~1 с Надежда: «Хорошо-то как…» → ~4 с Аркадий: «Как будто всегда так будет.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+«Как будто всегда так будет» — Stakhiy, scene 1 v3 (TV-series cut), shot S06, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: tight two-shot of Arkady and Nadezhda over the baby's head, warm backlight, slow push-in.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Nadezhda sits down on the bench next to Arkady and leans her head on his shoulder; the baby dozes against his chest. They look at each other, quiet happiness.
+
+SPEECH: At about 1 s Nadezhda, softly, content, on screen with matching lip movement: «Хорошо-то как…» Then at about 4 s Arkady, quietly, smiling, on screen with matching lip movement: «Как будто всегда так будет.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V07"></a>
+#### 1-V07 · Дед на пороге · 6 с · v3
+
+**Эпизод:** 02 Вата · **План:** средний · **В кадре:** Анатолий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/QIuP0etRl86f_w)
+
+**Реплики:** ~1 с Анатолий: «Тс-с… А где тут мой внук?»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова)
+
+```text
+Дед на пороге — Stakhiy, scene 1 v3 (TV-series cut), shot S07, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot from inside the room towards the open door.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Anatoly appears in the doorway of the apartment room holding one parcel wrapped in brown kraft paper with a visible fold, hides it behind his back, puts a finger to his lips with a conspiratorial grin.
+
+SPEECH: At about 1 s Anatoly, conspiratorial whisper, playful, on screen with matching lip movement: «Тс-с… А где тут мой внук?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V08"></a>
+#### 1-V08 · Сладкая вата · 9 с · v3
+
+**Эпизод:** 02 Вата · **План:** крупный, низкая точка · **В кадре:** Анатолий, Стахий (1,5) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/NtGGwdjVFjfDHQ)
+
+**Реплики:** ~2 с Анатолий: «Держи, Стахий. Сладкая вата. Только для тебя.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+Сладкая вата — Stakhiy, scene 1 v3 (TV-series cut), shot S08, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: low camera at the child's eye level, close shot, shallow focus.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Anatoly squats on the rug in front of little Stakhiy and slowly unfolds the brown kraft paper: a big fluffy pink cotton candy. The boy's eyes go wide, he reaches with both hands, laughs. Anatoly beams.
+
+SPEECH: At about 2 s Anatoly, kindly, tender, on screen with matching lip movement: «Держи, Стахий. Сладкая вата. Только для тебя.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V09"></a>
+#### 1-V09 · «Опять балуешь» · 8 с · v3
+
+**Эпизод:** 02 Вата · **План:** средний, через плечо · **В кадре:** Надежда, Анатолий, Стахий (1,5) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/XD5g279FPWuEQw)
+
+**Реплики:** ~1 с Надежда: «Пап, ну опять ты его балуешь.» → ~4 с Анатолий: «Деду можно.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_4>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+«Опять балуешь» — Stakhiy, scene 1 v3 (TV-series cut), shot S09, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: over-the-shoulder shot from behind Anatoly towards Nadezhda, then she is in close-up.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Nadezhda kneels behind the boy with mock-reproach, smiling despite herself; Anatoly, seen from behind and in profile, shrugs happily, still holding the kraft paper.
+
+SPEECH: At about 1 s Nadezhda, mock-scolding, smiling, on screen with matching lip movement: «Пап, ну опять ты его балуешь.» Then at about 4 s Anatoly, chuckling, on screen with matching lip movement: «Деду можно.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V10"></a>
+#### 1-V10 · Красная площадь, снег · 5 с · v3
+
+**Эпизод:** 03 Мечта · **План:** общий (установка) · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/i5VlZNhCxW5Zpg)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+Красная площадь, снег — Stakhiy, scene 1 v3 (TV-series cut), shot S10, 5 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: wide establishing shot, snowfall, slow lateral move.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Winter. A young couple, Arkady in a dark coat and fur hat and Nadezhda in a winter coat and knitted hat, push a Soviet pram across snowy Red Square, small in the frame; snow falls.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V11"></a>
+#### 1-V11 · «Своё жильё» · 10 с · v3
+
+**Эпизод:** 03 Мечта · **План:** средний двойной, проезд · **В кадре:** Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/oiyvYaBIZoo6wg)
+
+**Реплики:** ~1 с Аркадий: «Надь… Я хочу, чтобы у нас было своё жильё. Только наше.» → ~6 с Надежда: «Опять ты за своё?»
+
+**Примечание:** перегенерирован: в первом дубле лето вместо зимы (в «Отбраковке»).
+
+**Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+«Своё жильё» — Stakhiy, scene 1 v3 (TV-series cut), shot S11, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium two-shot tracking alongside the couple, then slow push in on Arkady.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Deep winter, snow falling. Arkady wears a heavy dark winter coat and a fur hat; Nadezhda wears a warm winter coat and a knitted hat; the baby is bundled up in the pram. Arkady and Nadezhda walk pushing the pram, breath visible in the cold. Arkady looks at his wife, then into the pram, hopeful. Nadezhda smiles sideways, amused.
+
+SPEECH: At about 1 s Arkady, dreamy, earnest, on screen with matching lip movement: «Надь… Я хочу, чтобы у нас было своё жильё. Только наше.» Then at about 6 s Nadezhda, teasing, smiling, on screen with matching lip movement: «Опять ты за своё?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V12"></a>
+#### 1-V12 · «Своя комната» · 8 с · v3
+
+**Эпизод:** 03 Мечта · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/h-ehDsyLCu1BKQ)
+
+**Реплики:** ~1 с Аркадий: «Нет, я серьёзно. Чтобы у Стахия была своя комната. Чтобы не по углам.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Своя комната» — Stakhiy, scene 1 v3 (TV-series cut), shot S12, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady, snowflakes on his fur hat, shallow focus, grey winter light.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Deep winter: Arkady in a heavy dark winter coat and fur hat. Arkady stops walking and looks straight at his wife off-screen, serious and tender.
+
+SPEECH: At about 1 s Arkady, serious, tender, with conviction, on screen with matching lip movement: «Нет, я серьёзно. Чтобы у Стахия была своя комната. Чтобы не по углам.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V13"></a>
+#### 1-V13 · «Будет, Аркаш» · 7 с · v3
+
+**Эпизод:** 03 Мечта · **План:** крупный, ответ · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/WH70cdSVj9LVuQ)
+
+**Реплики:** ~1 с Надежда: «Будет, Аркаш. Обязательно будет.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Будет, Аркаш» — Stakhiy, scene 1 v3 (TV-series cut), shot S13, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Nadezhda, Arkady's shoulder soft in the foreground.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+
+ACTION: Deep winter: Nadezhda in a warm winter coat and knitted hat. Nadezhda's eyes shine, a snowflake melts on her cheek; she takes his gloved hand in hers.
+
+SPEECH: At about 1 s Nadezhda, warm, certain, on screen with matching lip movement: «Будет, Аркаш. Обязательно будет.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V14"></a>
+#### 1-V14 · Тесная квартира · 10 с · v3
+
+**Эпизод:** 03 Мечта · **План:** средний, ручная камера · **В кадре:** Шура, Аркадий, Надежда, Стахий (1 год) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/bW6g9KU9pHg-EQ)
+
+**Реплики:** ~1 с Шура: «Посторонись! Горячее!» → ~5 с Аркадий: «Своя комната, говоришь…»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) (Шура) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
+
+```text
+Тесная квартира — Stakhiy, scene 1 v3 (TV-series cut), shot S14, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: handheld medium shot in a narrow crowded corridor.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Shura — the maternal grandmother, about fifty, dark wavy hair, floral blouse: face, age, hair and costume ONLY from <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_6>.
+
+ACTION: Hard cut to the cramped shared apartment in Lyubertsy: a narrow corridor full of coats, boxes and a folding bed. Shura pushes past with a steaming pot. Arkady, holding little Stakhiy, flattens himself against the wall, then exchanges an ironic look with Nadezhda; she bites back a laugh. Other relatives only as blurred backs.
+
+SPEECH: At about 1 s Shura, brisk, bossy, on screen with matching lip movement: «Посторонись! Горячее!» Then at about 5 s Arkady, dry irony, on screen with matching lip movement: «Своя комната, говоришь…» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V15"></a>
+#### 1-V15 · Дед и рыбалка · 8 с · v3
+
+**Эпизод:** 04 Утрата · **План:** крупный · **В кадре:** Анатолий, Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/VDGxIOpgJ8h3kg)
+
+**Реплики:** ~1 с Анатолий: «Вот подрастёшь — я тебя на рыбалку возьму…»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+Дед и рыбалка — Stakhiy, scene 1 v3 (TV-series cut), shot S15, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close shot of Anatoly at eye level of a seated child, soft daylight.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Daylight in the apartment. Anatoly stands next to his deep armchair, smiling down at little Stakhiy on the rug. Mid-sentence his smile fades: he blinks, his hand slowly goes to his chest, he falls silent. Serious, restrained, no comedy.
+
+SPEECH: At about 1 s Anatoly, warm, then trailing off, on screen with matching lip movement: «Вот подрастёшь — я тебя на рыбалку возьму…» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V16"></a>
+#### 1-V16 · «Папа!» · 10 с · v3
+
+**Эпизод:** 04 Утрата · **План:** средний, ручная камера · **В кадре:** Анатолий, Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/fqrPa4gnTZ9HWw)
+
+**Реплики:** ~2 с Надежда: «Папа! Папа, ты меня слышишь?» → ~6 с Аркадий: «Надя, скорую! Я держу его.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_6>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Папа!» — Stakhiy, scene 1 v3 (TV-series cut), shot S16, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: handheld medium shot, restrained, slightly out of focus at first.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>.
+
+ACTION: Anatoly sways and sinks heavily but safely back into the deep soft armchair, head resting against the soft backrest, eyes closing, one arm loose on the armrest; he never touches the floor or any hard edge, nothing graphic. Nadezhda rushes in and kneels, taking his face in her hands; Arkady holds him by the shoulders. Frightened, tender, sad, not comic in any way.
+
+SPEECH: At about 2 s Nadezhda, frightened, pleading, on screen with matching lip movement: «Папа! Папа, ты меня слышишь?» Then at about 6 s Arkady, urgent, controlled, on screen with matching lip movement: «Надя, скорую! Я держу его.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V17"></a>
+#### 1-V17 · Глаза Стахия · 6 с · v3
+
+**Эпизод:** 04 Утрата · **План:** крупный, точка ребёнка · **В кадре:** Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/TLSsj2zbvYv0KQ)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+Глаза Стахия — Stakhiy, scene 1 v3 (TV-series cut), shot S17, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: low close-up of the child's face, adults blurred behind.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_1>.
+
+ACTION: Little Stakhiy sits on the rug, looks up, not understanding, very still; behind him blurred adults move fast. Muffled voices, a ticking clock.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V18"></a>
+#### 1-V18 · Пустое кресло · 6 с · v3
+
+**Эпизод:** 04 Утрата · **План:** деталь, наезд · **В кадре:** без людей · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/Tb5r9PExrDT9nA)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация)
+
+```text
+Пустое кресло — Stakhiy, scene 1 v3 (TV-series cut), shot S18, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: slow push-in, static light, no people.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>.
+
+ACTION: Time cut: the same armchair now empty; on the small table next to it the same brown kraft paper from the cotton candy lies flat and motionless. Silence, a ticking clock.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V19"></a>
+#### 1-V19 · Цех АЗЛК · 7 с · v3
+
+**Эпизод:** 05 Кашель · **План:** проезд → крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/UWLNm7kzNL5FCQ)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+Цех АЗЛК — Stakhiy, scene 1 v3 (TV-series cut), shot S19, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: tracking shot past machines ending on a close-up of Arkady at the lathe.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Arkady in work overalls works concentrated at the lathe, hands well away from rotating parts; metal shavings curl, sparks of light. Workshop noise.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V20"></a>
+#### 1-V20 · «Пыль просто» · 9 с · v3
+
+**Эпизод:** 05 Кашель · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/_0m_3B7Y-dYntg)
+
+**Реплики:** ~3 с коллега в цеху (спиной, вне фокуса): «Аркаш, ты чего? Сходи к врачу.» → ~6 с Аркадий: «Ерунда. Пыль просто.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Пыль просто» — Stakhiy, scene 1 v3 (TV-series cut), shot S20, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady, a co-worker only as a blurred back in the foreground.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: A coughing fit: Arkady steps back from the machine, coughs hard into his fist, catches his breath; the co-worker (seen only from behind, out of focus) turns to him. Arkady waves it off, forces a smile. No blood.
+
+SPEECH: At about 3 s a co-worker, off-screen, concerned, male: «Аркаш, ты чего? Сходи к врачу.» Then at about 6 s Arkady, hoarse, dismissive, on screen with matching lip movement: «Ерунда. Пыль просто.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V21"></a>
+#### 1-V21 · «Папа!» · 8 с · v3
+
+**Эпизод:** 06 Ночь · **План:** средний → крупный · **В кадре:** Аркадий, Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/Bgg-IsP7ceF8tA)
+
+**Реплики:** ~1 с Стахий (2): «Папа!» → ~4 с Аркадий: «Ну здравствуй, мужик.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+«Папа!» — Stakhiy, scene 1 v3 (TV-series cut), shot S21, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot from the hallway, the camera follows Arkady down to the child.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Evening. Arkady comes home tired, coat on; little Stakhiy runs to him across the room; Arkady scoops him up, smiles through fatigue and holds him close.
+
+SPEECH: At about 1 s Stakhiy, joyful toddler shout, on screen with matching lip movement: «Папа!» Then at about 4 s Arkady, tired but tender, on screen with matching lip movement: «Ну здравствуй, мужик.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V22"></a>
+#### 1-V22 · Ужин: «Ты совсем не ешь» · 9 с · v3
+
+**Эпизод:** 06 Ночь · **План:** средний, восьмёрка · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/_AwZd3A1Dy1AmA)
+
+**Реплики:** ~1 с Надежда: «Ты совсем не ешь.» → ~4 с Аркадий: «Устал просто. Ешь, Надь, ешь.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC03-kitchen](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+Ужин: «Ты совсем не ешь» — Stakhiy, scene 1 v3 (TV-series cut), shot S22, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium two-shot across the kitchen table, then close on Nadezhda.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small late-1980s Soviet apartment kitchen <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+
+ACTION: Supper in the small kitchen. Nadezhda pours soup and watches him with worry; Arkady pushes the spoon around his plate, suppresses a cough, smiles at her to reassure.
+
+SPEECH: At about 1 s Nadezhda, worried, gentle, on screen with matching lip movement: «Ты совсем не ешь.» Then at about 4 s Arkady, reassuring, tired, on screen with matching lip movement: «Устал просто. Ешь, Надь, ешь.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V23"></a>
+#### 1-V23 · Бритва · 7 с · v3
+
+**Эпизод:** 06 Ночь · **План:** крупный, зеркало · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/uhHWSwwmkKn80g)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC04-bathroom](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+Бритва — Stakhiy, scene 1 v3 (TV-series cut), shot S23, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady in the bathroom mirror.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small tiled Soviet bathroom with a mirror over the sink <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Arkady shaves with an electric razor, switches it off, the hum stops; he coughs hard, grips the edge of the sink, looks at his own reflection for a long moment. No blood.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V24"></a>
+#### 1-V24 · «Впереди ещё много лет» · 12 с · v3
+
+**Эпизод:** 06 Ночь · **План:** средний двойной, ночь · **В кадре:** Аркадий, Надежда, Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/ZVqzSI6TAPuF7w)
+
+**Реплики:** ~1 с Аркадий: «Знаешь, Надь… Мы всё время думаем, что впереди ещё много лет. Что успеем — и квартиру, и Стахия вырастить…»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+«Впереди ещё много лет» — Stakhiy, scene 1 v3 (TV-series cut), shot S24, 12 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium two-shot of the couple in bed from above-side, low warm lamp light.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_5>.
+
+ACTION: Night. Arkady and Nadezhda lie in bed; Stakhiy sleeps in his cot nearby, soft in the background. Arkady looks at the ceiling and speaks slowly.
+
+SPEECH: At about 1 s Arkady, slow, thoughtful, on screen with matching lip movement: «Знаешь, Надь… Мы всё время думаем, что впереди ещё много лет. Что успеем — и квартиру, и Стахия вырастить…» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V25"></a>
+#### 1-V25 · «Ты чего вдруг?» · 6 с · v3
+
+**Эпизод:** 06 Ночь · **План:** крупный · **В кадре:** Надежда · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/TcPUGXdqokl59w)
+
+**Реплики:** ~1 с Надежда: «Ты чего вдруг?»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова)
+
+```text
+«Ты чего вдруг?» — Stakhiy, scene 1 v3 (TV-series cut), shot S25, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Nadezhda on the pillow, warm side light.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Nadezhda turns her head on the pillow towards him, alarmed, searching his face.
+
+SPEECH: At about 1 s Nadezhda, alarmed, quiet, on screen with matching lip movement: «Ты чего вдруг?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V26"></a>
+#### 1-V26 · «Мне всё хуже» · 10 с · v3
+
+**Эпизод:** 06 Ночь · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/jfQ75oH6v3eYdg)
+
+**Реплики:** ~1 с Аркадий: «Да так… Я давно кашляю. И мне всё хуже. Кажется, опять температура.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Мне всё хуже» — Stakhiy, scene 1 v3 (TV-series cut), shot S26, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady on the pillow, half his face in shadow.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Arkady holds her look for a moment, then admits it, his voice breaking slightly; he tries to smile.
+
+SPEECH: At about 1 s Arkady, quiet, honest, tired, on screen with matching lip movement: «Да так… Я давно кашляю. И мне всё хуже. Кажется, опять температура.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V27"></a>
+#### 1-V27 · «Завтра же к врачу» · 8 с · v3
+
+**Эпизод:** 06 Ночь · **План:** крупный двойной · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/FPGg9FWsGZeKCA)
+
+**Реплики:** ~1 с Надежда: «Горячий… Аркаш, завтра же к врачу. Не откладывай, слышишь?» → ~6 с Аркадий: «Слышу.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Завтра же к врачу» — Stakhiy, scene 1 v3 (TV-series cut), shot S27, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: tight two-shot on the pillows.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+
+ACTION: Nadezhda props herself up on an elbow, lays her palm on his forehead, her face tightens; Arkady nods.
+
+SPEECH: At about 1 s Nadezhda, firm but gentle, worried, on screen with matching lip movement: «Горячий… Аркаш, завтра же к врачу. Не откладывай, слышишь?» Then at about 6 s Arkady, quietly, on screen with matching lip movement: «Слышу.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V28"></a>
+#### 1-V28 · Спящий сын · 5 с · v3
+
+**Эпизод:** 06 Ночь · **План:** перевод фокуса · **В кадре:** Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/qM0TlcqPJwF5dQ)
+
+**Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+Спящий сын — Stakhiy, scene 1 v3 (TV-series cut), shot S28, 5 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: rack focus from the parents (soft) to the child asleep in the cot.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_1>.
+
+ACTION: Little Stakhiy sleeps peacefully in his cot in the warm lamp light. Silence, a distant train.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V29"></a>
+#### 1-V29 · Коридор: «Идём к папе» · 8 с · v3
+
+**Эпизод:** 07 Год надежды · **План:** проезд, средний · **В кадре:** Надежда, Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/fy8FtaV5hhFt8A)
+
+**Реплики:** ~1 с Надежда: «Идём к папе. Только тихонько, ладно?»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC08-hospital-corridor](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+Коридор: «Идём к папе» — Stakhiy, scene 1 v3 (TV-series cut), shot S29, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: tracking shot backwards in front of them, then down to the child's level.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital corridor, cool daylight <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Nadezhda leads little Stakhiy by the hand along the hospital corridor; she kneels to straighten his collar and smiles bravely. Staff only as blurred figures.
+
+SPEECH: At about 1 s Nadezhda, gentle, bracing herself, on screen with matching lip movement: «Идём к папе. Только тихонько, ладно?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V30"></a>
+#### 1-V30 · «Кто это ко мне пришёл?» · 8 с · v3
+
+**Эпизод:** 07 Год надежды · **План:** средний → крупный · **В кадре:** Аркадий, Стахий (2) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/b4lC-54Jssq3TA)
+
+**Реплики:** ~1 с Аркадий: «А кто это ко мне пришёл?»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
+
+```text
+«Кто это ко мне пришёл?» — Stakhiy, scene 1 v3 (TV-series cut), shot S30, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot from the door, push in.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Arkady in hospital pyjamas sits on the iron bed, brightens, opens his arms; Stakhiy runs to him and climbs into the hug.
+
+SPEECH: At about 1 s Arkady, joyful, warm, on screen with matching lip movement: «А кто это ко мне пришёл?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V31"></a>
+#### 1-V31 · «Дышать и одним можно» · 11 с · v3
+
+**Эпизод:** 07 Год надежды · **План:** крупный двойной · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/iUJMwlnupMHZLw)
+
+**Реплики:** ~1 с Надежда: «Врач сказал — одно лёгкое придётся удалить. Потом станет легче.» → ~6 с Аркадий: «Ну и ладно. Дышать и одним можно.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Дышать и одним можно» — Stakhiy, scene 1 v3 (TV-series cut), shot S31, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close two-shot at the bedside, cool window light.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+
+ACTION: Nadezhda sits on the edge of the bed, holding his hand, speaks quietly; Arkady answers with a forced brave smile, she smiles through tears.
+
+SPEECH: At about 1 s Nadezhda, quiet, careful, on screen with matching lip movement: «Врач сказал — одно лёгкое придётся удалить. Потом станет легче.» Then at about 6 s Arkady, forced lightness, on screen with matching lip movement: «Ну и ладно. Дышать и одним можно.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V32"></a>
+#### 1-V32 · Год надежды · 7 с · v3
+
+**Эпизод:** 07 Год надежды · **План:** детали · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/iuDC2bcaYY8P3A)
+
+**Примечание:** перегенерирован: в первом дубле читаемый «календарь» и Аркадий без рубашки (в «Отбраковке»).
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+Год надежды — Stakhiy, scene 1 v3 (TV-series cut), shot S32, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: sequence of close details joined by straight cuts.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: A tear-off wall calendar on the ward wall, kept soft and out of focus so no letters or numbers are readable; a hand-less time passage: the window behind it goes from spring green to falling snow. Then Arkady, thinner and pale, asleep in the iron bed, fully dressed in buttoned striped hospital pyjamas up to the collar, blanket to his chest. Cold, quiet, no readable text anywhere.
+
+SPEECH: No speech at all, only natural ambience.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V33"></a>
+#### 1-V33 · «Ты мало мяса ел» · 11 с · v3
+
+**Эпизод:** 08 Зенит · **План:** крупный · **В кадре:** Стахий (3), Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/T8gPltVSrpdMpQ)
+
+**Реплики:** ~1 с Стахий (3): «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать — и ты поправишься.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Ты мало мяса ел» — Stakhiy, scene 1 v3 (TV-series cut), shot S33, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of the child hugging his father in bed.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>.
+
+ACTION: Little Stakhiy, about three, hugs his weakened father in bed and talks to him earnestly, as children do; Arkady strokes his hair.
+
+SPEECH: At about 1 s Stakhiy, three-year-old child voice, sincere, on screen with matching lip movement: «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать — и ты поправишься.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V34"></a>
+#### 1-V34 · «Буду, сынок» · 6 с · v3
+
+**Эпизод:** 08 Зенит · **План:** крупный, реакция · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/Vt-1ts4GkBIAhw)
+
+**Реплики:** ~1 с Аркадий: «Буду, сынок. Обещаю.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Буду, сынок» — Stakhiy, scene 1 v3 (TV-series cut), shot S34, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady, eyes wet.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Arkady smiles at his son with wet eyes, keeps stroking the boy's head (only the hair visible at the frame edge).
+
+SPEECH: At about 1 s Arkady, moved, smiling, on screen with matching lip movement: «Буду, сынок. Обещаю.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V35"></a>
+#### 1-V35 · Подарок · 10 с · v3
+
+**Эпизод:** 08 Зенит · **План:** средний → деталь · **В кадре:** Надежда, Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/yUbGMpxkhFF8hQ)
+
+**Реплики:** ~1 с Надежда: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.»
+
+**Примечание:** на камере мелкая псевдонадпись; Аркадий стоит, а не лежит.
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+Подарок — Stakhiy, scene 1 v3 (TV-series cut), shot S35, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot of Nadezhda, then close on her hands and the box.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+
+ACTION: Nadezhda opens a closed cardboard box and lifts out the camera, holding it in both palms towards Arkady, smiling. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+
+SPEECH: At about 1 s Nadezhda, warm, a little shy, on screen with matching lip movement: «Смотри, что я тебе принесла. Новый «Зенит». Ты ведь такой хотел.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V36"></a>
+#### 1-V36 · «Ради такого можно жить» · 9 с · v3
+
+**Эпизод:** 08 Зенит · **План:** крупный · **В кадре:** Аркадий · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/R9NUTwOvpDtMcQ)
+
+**Реплики:** ~1 с Аркадий: «Надюш… Ради такого фотоаппарата можно дальше жить.»
+
+**Примечание:** на камере мелкая псевдонадпись; Аркадий стоит.
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
+
+```text
+«Ради такого можно жить» — Stakhiy, scene 1 v3 (TV-series cut), shot S36, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of Arkady with the camera.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+
+ACTION: Arkady takes the camera with both hands, turns it, looks at it, then up at his wife and son, his eyes fill with light; he slowly raises it to his eye. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+
+SPEECH: At about 1 s Arkady, quiet, moved, on screen with matching lip movement: «Надюш… Ради такого фотоаппарата можно дальше жить.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V37"></a>
+#### 1-V37 · Щелчок · 6 с · v3
+
+**Эпизод:** 08 Зенит · **План:** субъективный (видоискатель) · **В кадре:** Надежда, Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/5t_un1FxLhyEww)
+
+**Реплики:** ~1 с Надежда: «Выздоравливай. Будем фотографировать.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
+
+```text
+Щелчок — Stakhiy, scene 1 v3 (TV-series cut), shot S37, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: point of view through the camera viewfinder, slightly soft edges, gentle focus pull.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Through the viewfinder: Nadezhda and little Stakhiy by the bed smile into the lens; Nadezhda hugs the boy. One shutter click, then abrupt silence.
+
+SPEECH: At about 1 s Nadezhda, smiling, tender, on screen with matching lip movement: «Выздоравливай. Будем фотографировать.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V38"></a>
+#### 1-V38 · Похороны · 9 с · v3
+
+**Эпизод:** 09 Тишина · **План:** общий → крупный · **В кадре:** Надежда, Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/ul_UElCp39Kl8A)
+
+**Реплики:** ~2 с закадр взрослого Стахия: «Папе было тридцать. Мне — три.»
+
+**Примечание:** в монтаже 0–5 с: дальше лицо Надежды уходит от канона.
+
+**Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
+
+```text
+Похороны — Stakhiy, scene 1 v3 (TV-series cut), shot S38, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: wide establishing shot, then a slow push to a close-up of Nadezhda.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Late autumn cemetery. Nadezhda in dark clothes and a dark headscarf stands still, holding little Stakhiy in a dark coat by the hand; mourners only as backs and out-of-focus figures. Wind in bare branches, no readable inscriptions.
+
+SPEECH: At about 2 s, off-screen adult male narrator (grown-up Stakhiy), calm, low; nobody on screen speaks: «Папе было тридцать. Мне — три.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V39"></a>
+#### 1-V39 · «Мам, а папа где?» · 6 с · v3
+
+**Эпизод:** 09 Тишина · **План:** крупный, низкая точка · **В кадре:** Стахий (3), Надежда · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/e0i8VpnX3FjALg)
+
+**Реплики:** ~1 с Стахий (3): «Мам… А папа где?»
+
+**Примечание:** в монтаже кадрирован на мальчика (у Надежды в кадре летняя одежда).
+
+**Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года) · `<IMAGE_2>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_3>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова)
+
+```text
+«Мам, а папа где?» — Stakhiy, scene 1 v3 (TV-series cut), shot S39, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: low close-up of the child looking up, Nadezhda above him soft.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>.
+
+ACTION: Little Stakhiy looks up at his mother and asks; Nadezhda squeezes his hand, presses her lips together, cannot answer, looks away.
+
+SPEECH: At about 1 s Stakhiy, small child voice, quiet, on screen with matching lip movement: «Мам… А папа где?» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V40"></a>
+#### 1-V40 · Полка: «Это папин» · 11 с · v3
+
+**Эпизод:** 10 Полка · **План:** средний · **В кадре:** Надежда, Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/T3BgIY4uby2T3g)
+
+**Реплики:** ~1 с Надежда: «Смотри. Это папин. Вырастешь — будет твой.»
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
+
+```text
+Полка: «Это папин» — Stakhiy, scene 1 v3 (TV-series cut), shot S40, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: medium shot by the bookshelf, late afternoon light.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+
+ACTION: Nadezhda shows the camera to little Stakhiy, holding it low at her waist, then places it on an open wooden bookshelf at shoulder height in front of the bright window, next to a small photo frame turned with its back to us. The camera stays small in the frame, a dark silhouette against the window. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+
+SPEECH: At about 1 s Nadezhda, soft, steady, on screen with matching lip movement: «Смотри. Это папин. Вырастешь — будет твой.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
+<a id="1-V41"></a>
+#### 1-V41 · Взгляд на «Зенит» · 10 с · v3
+
+**Эпизод:** 10 Полка · **План:** крупный, финал · **В кадре:** Стахий (3) · **Клип:** [mp4 на Яндекс Диске](https://yadi.sk/i/LKQaJtpr0MWk_g)
+
+**Реплики:** ~1 с закадр взрослого Стахия: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.»
+
+**Примечание:** в монтаже верх кадра размыт: на камере проступила псевдонадпись.
+
+**Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
+
+```text
+Взгляд на «Зенит» — Stakhiy, scene 1 v3 (TV-series cut), shot S41, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
+
+STYLE: Photorealistic Russian TV drama series, staged period reconstruction of the late 1980s in the USSR. 35mm film look, soft grain, shallow depth of field, motivated practical light, natural skin texture, expressive but natural acting, living emotions on faces. Vertical 9:16 frame filled edge to edge; no text, subtitles, captions, logos or watermarks.
+
+CAMERA: close-up of the boy looking up, the camera on the shelf a soft dark silhouette against the bright window.
+
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>.
+
+ACTION: Little Stakhiy looks up at the camera on the shelf for a long time, sunlight on his face; slow push in. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
+
+SPEECH: At about 1 s, off-screen adult male narrator (grown-up Stakhiy), calm, low; nobody on screen speaks: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь.» No other words.
+
+AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
+
+RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+```
+
 <a id="scene-1-video"></a>
 ### Видео сцены 1 — две версии
 
@@ -2042,6 +3204,11 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 | [1-G18](#1-G18) Полка: тот же «Зенит» | 03:37–03:52 (15 с) | 10 Полка | [mp4](https://yadi.sk/i/PEuXfdJEUNtfQQ) |
 
 Правки версии Grok: 1-G03 v2 — без силуэта за тюлем в первую секунду; 1-G06 v3 — дед Анатолий внезапно теряет равновесие и падает в мягкое кресло, Надежда и Аркадий бросаются к нему, затем пустое кресло и крафт-бумага (первая формулировка с падением из кадра была отклонена фильтром генератора, v2 — дед просто садится в кресло); 1-G15/1-G16 — переделка без надписей на камере; 1-G18 v4 — камера без надписей и без размытых пятен, в кадре один мальчик. Закадр взрослого Стахия: в 1-G17 и 1-G18 генератор озвучил его женским голосом — картинку и реплики героев оставили, а закадр заменили мужским голосом (тот же текст слово в слово, в те же секунды; голос подобран по закадру 1-G12/1-G13, где он был мужским). Прежние файлы с женским закадром — в «Версии». Все версии, включая забракованные, лежат на Яндекс Диске в подпапках «Версии» эпизодов: [папка «Сцена 1»](https://yadi.sk/d/NWTFvO4oHxfZSQ); прежние монтажи — «Сцена 1/Версии/S1_Grok_montage_03-52_v1.mp4» и «…_v2.mp4».
+
+<a id="scene-1-video-grok-v3"></a>
+#### Версия Grok v3 · «как в сериале»
+
+Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и монтаж 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/Cgb2x5TEYPsI3g). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)». Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
 
 <a id="scene-1-video-wan30"></a>
 #### Версия Wan 3.0
