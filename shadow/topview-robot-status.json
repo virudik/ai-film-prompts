@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T14:50:29Z",
+  "checked_at": "2026-12-08T15:00:40Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1516,
-      "wait_seconds": 40391,
+      "queue_count": 1498,
+      "wait_seconds": 39778,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1017,
-      "wait_seconds": 23110,
+      "queue_count": 996,
+      "wait_seconds": 22497,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 332,
-      "wait_seconds": 5830,
+      "queue_count": 306,
+      "wait_seconds": 5217,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1899,
-      "wait_seconds": 57670,
+      "queue_count": 1879,
+      "wait_seconds": 57056,
       "process_seconds": null
     }
   ],
@@ -148,7 +148,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T14:40:28Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 4,
     "robot_occupied": 4,
     "consistent": true,
