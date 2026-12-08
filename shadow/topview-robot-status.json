@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T09:10:28Z",
+  "checked_at": "2026-12-08T09:20:32Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 39 -> 40"
+      "board c934cec563ea45e1b37d12657821ebd5 count 40 -> 53"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 40,
+      "c934cec563ea45e1b37d12657821ebd5": 53,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -29,8 +29,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
     "pages_scanned": 19,
-    "tasks_seen": 729,
-    "api_requests": 27,
+    "tasks_seen": 735,
+    "api_requests": 32,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 40,
+      "c934cec563ea45e1b37d12657821ebd5": 53,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,7 +51,7 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "last_full_scan_at": "2026-12-08T09:10:28Z"
+    "last_full_scan_at": "2026-12-08T09:20:32Z"
   },
   "slots": {
     "capacity": 6,
@@ -59,9 +59,22 @@
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
-    "active_not_unlimited": 0
+    "active_not_unlimited": 5
   },
   "active_tasks": [
+    {
+      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
+    },
     {
       "task_id": "213621ff64934f969922e45fcc7b4e2c",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -71,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2127,
-      "wait_seconds": 71584,
+      "queue_count": 2117,
+      "wait_seconds": 70973,
       "process_seconds": null
     },
     {
@@ -84,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1779,
-      "wait_seconds": 54304,
+      "queue_count": 1771,
+      "wait_seconds": 53693,
       "process_seconds": null
     },
     {
@@ -97,9 +110,35 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 840,
-      "wait_seconds": 19743,
+      "queue_count": 821,
+      "wait_seconds": 19133,
       "process_seconds": null
+    },
+    {
+      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
+    },
+    {
+      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
     },
     {
       "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
@@ -110,9 +149,35 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1387,
-      "wait_seconds": 37024,
+      "queue_count": 1373,
+      "wait_seconds": 36413,
       "process_seconds": null
+    },
+    {
+      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
+    },
+    {
+      "task_id": "a21e4983eba2472d96f3ac192d146911",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
     },
     {
       "task_id": "a5789bd9acf24856bd53026fcd363508",
@@ -123,8 +188,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2433,
-      "wait_seconds": 88863,
+      "queue_count": 2424,
+      "wait_seconds": 88250,
       "process_seconds": null
     },
     {
@@ -136,15 +201,77 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 135,
-      "wait_seconds": 2463,
+      "queue_count": 112,
+      "wait_seconds": 1850,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the woman's identity, freckles and red hair unchanged. Slow push-in. The mentor woman greets the new participants with an energetic open-arm gesture and a sly spark"
+    },
+    {
+      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow circular orbit. The red-haired young woman places her palm toward the holographic map of Russia, which keeps its exact outline, and a new point lights up with a pla"
+    },
+    {
+      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the red-haired woman's identity unchanged. Slow dolly-in. The AI helper pulses and shows two alternative versions of the simulated landscape, the roads and trees re"
+    },
+    {
+      "task_id": "a21e4983eba2472d96f3ac192d146911",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the identities of the red-haired woman and the elderly mentor unchanged. Slow orbit. The mentor turns his palm, the hologram rotates and opens to show the rooms ins"
+    },
+    {
+      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the woman's identity and copper-red hair unchanged. Smooth tracking shot at a lively, bouncy walking pace. The red sign pulses with a soft warm light as she approac"
+    },
+    {
+      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 09:17:56",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Slow push-in. For the first second she breathes and looks around with a playful s"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:20:16"
+    },
     {
       "task_id": "0c34927bc441477f9ec72113830f864a",
       "scene_id": null,
@@ -260,7 +387,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T08:40:32Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
