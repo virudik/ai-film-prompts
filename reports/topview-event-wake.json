@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T22:05:00Z",
+  "updated_at": "2026-12-08T07:42:36Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3020,6 +3020,61 @@
       "submission_intent_id": null,
       "claim_intent_note": "browser click, launcher_entry не выполнялся",
       "receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json"
+    },
+    {
+      "event_id": "result:c271517a213f4cf193384e5118d39a8c",
+      "issue_number": 1445,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1445 (primary, new_episode); owner_policy_20261205_t1101u (scene 90) and t1144u (7000 same-input retries)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "c6b05eaa-929f-45e1-9904-c8e00643286a",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90E-WAN30-R2",
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "completed_result": {
+        "task_id": "c271517a213f4cf193384e5118d39a8c",
+        "item_id": "S90H-WAN30",
+        "final_status": "success",
+        "provider_gmt_modify": "2026-12-08 07:27:39"
+      },
+      "archive": {
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-08/S90_Wan-3.0_c271517a213f4cf193384e5118d39a8c.mp4",
+        "yandex_public_url": "https://yadi.sk/i/1scbTU7US_4P_g",
+        "site": "https://промты.рудик.рф/videos.html?task=c271517a213f4cf193384e5118d39a8c"
+      },
+      "live_scan": {
+        "at": "2026-12-08T07:35:11Z",
+        "boards": 15,
+        "active_video_tasks": {
+          "S90A-WAN30-R2": "init (213621ff64934f969922e45fcc7b4e2c)",
+          "S90L-WAN30": "init (289129545eb14ff29a50078ac44e2eb8)",
+          "S90K-WAN30": "init (62a35beb460d4515b28dbe86bbc88c5c)",
+          "S90J-WAN30": "init (3b8b51d8cac04921b249600e68f73364)",
+          "S90I-WAN30": "init (bcf02f7360464aa588302e69871a89af)"
+        },
+        "s90e_prompt_matches": [
+          "adaa059e3d68496d91c851318d7fc6a9 fail 7000 (attempt 1)"
+        ],
+        "slot_capacity": 6,
+        "free_slots_global": 1
+      },
+      "lease": {
+        "holder": "grok:c6b05eaa-929f-45e1-9904-c8e00643286a",
+        "acquired_at": "2026-12-08T07:41:46Z",
+        "expires_at": "2026-12-08T08:26:46Z",
+        "commit": "d6af56168"
+      },
+      "execution": {
+        "state": "started",
+        "stage": "intake",
+        "started_at": "2026-12-08T07:42:36Z",
+        "updated_at": "2026-12-08T07:42:36Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
