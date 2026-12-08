@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-07T23:54:02+00:00",
-  "source_head": "20c09054c376f56adaf96c7fc5567432d5c958af",
-  "source_fingerprint": "732b4838b2c6b0aa10a31cc120f390abf72f2ff0759771bc8944031a9f80d5a5",
+  "checked_at": "2026-12-08T00:23:25+00:00",
+  "source_head": "99dabe775ba21bac1ead830c88652db72c3fcada",
+  "source_fingerprint": "fc1506d4264e89901c3d73b8314fc26e3d572ef34ace5e381ba6943e1f3498e6",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -205,7 +205,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "7ffb51998bbdd8911a4db7b8008a6a0064489cfc773cabae1a28b69b1c394982",
+      "sha256": "ff0e3d98059b2602f817a2360e802ef98c15de0d940a14d298ef0cbd6876c8a4",
       "bytes": 30047
     },
     {
@@ -235,8 +235,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "577b569a71a7a1120133a49c29006697458d30841c8f043e207561c480aa46db",
-      "bytes": 8333
+      "sha256": "eb908327e014e7d0037b3e32ae8879fc9876e9dafa9b3ff7d9dc2b370b6081ce",
+      "bytes": 8335
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
