@@ -3,17 +3,43 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-08T15:13:57+00:00",
-  "source_head": "b48ce8de69ebf6378c601f392dcb4187b551447e",
-  "source_fingerprint": "11f5006ef70e3ba04f987e97c2085282b597cbd5793401ec27bbe9fbccb8cf85",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-08T15:14:44+00:00",
+  "source_head": "77f2c99f84598d3a034d392bca473b3f6858d607",
+  "source_fingerprint": "767da4bac9944a8625c97cc155eb27bee1265654471823c9cc3aa1b63482f505",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [
-    "recovery evidence changed: projects/kot-detektiv/HANDOFF.md"
-  ],
-  "selected_work": null,
+  "reasons": [],
+  "selected_work": {
+    "work_id": "KD-WAIT-OWNER",
+    "title": "Кот детектив — ожидание решения владельца",
+    "status": "waiting_for_owner",
+    "last_completed": "22 DRAFT-сцены, 129 промтов с динамичными вариантами; очередь пуста. Состояние сверено по HANDOFF и статусу мастера; художественная приёмка не выставлялась.",
+    "next_action": "Сверить свежие решения о сюжете, варианте промтов и первых сценах. До выбора владельца — ожидание без добавления в очередь и без запусков.",
+    "verified_at": "2026-10-27T14:07:47+00:00",
+    "blockers": [],
+    "evidence": [
+      {
+        "file": "projects/kot-detektiv/HANDOFF.md",
+        "sha256": "2639a881cdac1d6cae5e821cbc54b06c43b066ef26b81194a9b4b33314c69fd7"
+      },
+      {
+        "file": "projects/kot-detektiv/INSTRUCTIONS.md",
+        "sha256": "9940f287b16c620edfde8373d84d052ec495245abefacfdc264c08ba11d9a7c7"
+      }
+    ],
+    "read_next": [
+      "projects/kot-detektiv/HANDOFF.md",
+      "projects/kot-detektiv/INSTRUCTIONS.md",
+      "ops/OWNER-TASKS.md"
+    ],
+    "checkpoint": {
+      "file": "projects/kot-detektiv/reports/current-work-checkpoint.md",
+      "anchor": "# Продолжай — проверенная точка проекта · 27.10.2026",
+      "sha256": "d7c16b81c8ab66063a0291b379dd4c8312ca207cf3d94241e9131f252fd79f73"
+    }
+  },
   "checkpoint_text": "# Продолжай — проверенная точка проекта · 27.10.2026\n\nwork_id: KD-WAIT-OWNER\nПроверено: 2026-10-27T14:07:47.150Z\n22 DRAFT-сцены, 129 промтов с динамичными вариантами; очередь пуста. Состояние сверено по HANDOFF и статусу мастера; художественная приёмка не выставлялась.\nСледующий шаг: Сверить свежие решения о сюжете, варианте промтов и первых сценах. До выбора владельца — ожидание без добавления в очередь и без запусков.\nМеханизм перенесён; отдельный новый чат ещё не принимал смену.\n",
   "invariants": [
     {
@@ -107,7 +133,11 @@
       "anchor": "^## 14\\. Verification before final answer"
     }
   ],
-  "read_next": [],
+  "read_next": [
+    "projects/kot-detektiv/HANDOFF.md",
+    "projects/kot-detektiv/INSTRUCTIONS.md",
+    "ops/OWNER-TASKS.md"
+  ],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
     "Open owner_decisions and agent inbox; do not infer approval from this packet",
@@ -148,8 +178,8 @@
     },
     {
       "file": "SYNC-RUNBOOK.md",
-      "sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
-      "bytes": 98740
+      "sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
+      "bytes": 87906
     },
     {
       "file": "USER-GUIDE.md",
@@ -158,8 +188,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "437c3c1e38e211beb8515f4e0ba5e80e9932f4b4d3a2226c6690fe23345e05e0",
-      "bytes": 5134
+      "sha256": "f825cfbcdbfe8037c45fcd52ba0a1944bf372786fdbda518d445dbb024779beb",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -218,7 +248,7 @@
     },
     {
       "file": "projects/kot-detektiv/work-resume-register.json",
-      "sha256": "1632a731dc8e4e6e2801caae1add79334cb3f2e267871d886218731aa6170e87",
+      "sha256": "3118df30797cc466c3ff79a545e305b379ca1ffe6b6320636a38d10c2b023b88",
       "bytes": 13974
     },
     {
@@ -233,7 +263,7 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "9a5df2df29c92c39d8b8eed7bc2e8be0600e03c23dec67e4c5ab26de0adb4d0d",
+      "sha256": "ff651fb6c1db3356db5b5f08fd85e8bb8426badd5b52bc186791b6c994399a83",
       "bytes": 32910
     },
     {
@@ -242,5 +272,5 @@
       "bytes": 2456288
     }
   ],
-  "packet_bytes": 4738
+  "packet_bytes": 5385
 }

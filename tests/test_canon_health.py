@@ -102,6 +102,19 @@ class CanonHealthTests(unittest.TestCase):
             self.assertIn("shadow/resume-packet.json", files)
             self.assertIn("projects/next/shadow/resume-packet.json", files)
 
+    def test_old_waiting_for_owner_selection_is_a_note(self):
+        with tempfile.TemporaryDirectory() as d:
+            kd = {"selected_work": {"work_id": "KD-WAIT-OWNER", "status": "waiting_for_owner",
+                                    "verified_at": "2026-10-01T00:00:00Z"}}
+            reg = {"projects": [{"id": "kd", "root": "projects/kd"}]}
+            root = repo(d, extra={"projects/projects.json": json.dumps(reg),
+                                  "projects/kd/shadow/resume-packet.json": json.dumps(kd)})
+            res = ch.check(root, NOW)
+            levels = {(p["code"], p["level"]) for p in res["problems"]
+                      if p["file"] == "projects/kd/shadow/resume-packet.json"}
+            self.assertIn(("resume-selected-waiting", "info"), levels)
+            self.assertNotIn(("resume-selected-stale", "warn"), levels)
+
     def test_pages_size_uses_the_publish_mode(self):
         with tempfile.TemporaryDirectory() as d:
             root = repo(d, extra={"ops/pages-deploy.json": json.dumps({"source": "legacy"})})

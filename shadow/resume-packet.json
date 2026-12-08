@@ -3,11 +3,11 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-08T15:13:57+00:00",
-  "source_head": "b48ce8de69ebf6378c601f392dcb4187b551447e",
-  "source_fingerprint": "c1a96a05dc97c788cda8b890a4043b650b606b7677899ae8d9de5f8a725d910a",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-08T15:14:44+00:00",
+  "source_head": "77f2c99f84598d3a034d392bca473b3f6858d607",
+  "source_fingerprint": "dacad4bf0aec4ca68cdbac10bbb1255df1736ed01b09dd8c4f8f6235b0754fa6",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": {
     "receipt_id": "ordinary-continue-20261202-c1b6d86f",
@@ -31,11 +31,35 @@
     },
     "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [
-    "selected checkpoint hash mismatch"
-  ],
-  "selected_work": null,
-  "checkpoint_text": "# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- D7 short takeover: brief generated 30.11 valid=True; all 15/15 invariants present; SHA-256 and byte counts of all 8 canonical sources match current main exactly, including full 2,049,920-byte master. shadow/current-checkpoint read in full; resume-packet state ready; explicit resume_focus preserved. No full-fallback trigger.\n- Project Серёгиус health=ok; instruction-sync health=ok (last checked 01.12); root owner tasks open/taken/needs_owner=0. Supabase owner_decisions has one historical needs_owner record to Grok dated 01.11, no pending/in_progress items. Do not take over Grok's task.\n- Topview telemetry last healthy robot cycle 2026-12-02T14:21:31Z: 0/6 occupied at 2026-12-02T14:21:24Z, API scope all-owned boards + AI Film latest 100 + direct known active. This is a telemetry snapshot, not a current browser scan. Root launch queue last changed 2026-11-26T20:59:50Z; stale for launch decisions. S89C task 5d1f4fc1b4e548a7828892c73b672990 is already submitted; do not repeat. Root queue has unresolved submitting/claimed items without task IDs (including 1-W10, S89F and S89D-R2); preserve and reconcile, never reset/retry. Stikhiy items live in shared root queue; its project queue file is empty. launch_order retained from projects/projects.json.\n- Capability preflight: Browser.list_tabs refused with originating-browser-context-required. No current authenticated Topview UI, complete all-board scan, native input-upload verification or Unlimited0/price0 proof. Therefore no claim, intent or Create; no credits spent. The API snapshot does not authorize a launch.\n- Monitor role: robot remains primary; last verified scheduled cycle health=ok at 2026-12-02T14:21:31Z. Equivalent monitor_role dry-run for ChatGPT is skip (healthy primary inside 180-minute failover), so telemetry is not written and no fake heartbeat is created.\n- Ordinary foreground ownership advanced epoch 7→8 under own root lock; Work foreground and route_generation unchanged. Next safe step: in a real authorized browser context perform full account scan, reconcile every claimed/submitting/unknown task, re-read current root queue and project launch_order; only then follow launcher_entry gates for one already-authorized ready item with verified Unlimited=true and creditsCost=0. Keep this work focused on the existing SEREGIUS-SHIFT-20261113-T611U; no new scene or schedule.\n\nchecked_at: 2026-12-02T14:48:03.628Z\n",
+  "reasons": [],
+  "selected_work": {
+    "work_id": "SEREGIUS-SHIFT-20261113-T611U",
+    "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
+    "status": "waiting_for_slot",
+    "last_completed": "08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.",
+    "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
+    "verified_at": "2026-12-08T15:04:32+00:00",
+    "blockers": [
+      "Topview website UI requires originating browser context; complete all-board scan and Unlimited0/price0 cannot be verified in this chat.",
+      "Root launch queue has unresolved submitting/claimed entries without task IDs; reconcile before any new Create."
+    ],
+    "evidence": [
+      {
+        "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
+        "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6"
+      }
+    ],
+    "read_next": [
+      "ops/LAUNCHER-ENTRY.md",
+      "ops/TOPVIEW-FREE-LAUNCH.md"
+    ],
+    "checkpoint": {
+      "file": "reports/current-work-checkpoint.md",
+      "anchor": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main",
+      "sha256": "9de00de1f6f977c23d02b0cfe47d773027d9e6e21a80b909d46b9621b9156321"
+    }
+  },
+  "checkpoint_text": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Фокус регистра (`work-resume-register.json` → `resume_focus`) прежний: `SEREGIUS-SHIFT-20261113-T611U`. Отдельной записи работы для сцены 90 в регистре нет, новый ID не заводился. Пакет `shadow/resume-packet.json` с 02.12 был `needs_recovery` («selected checkpoint hash mismatch»): при записи 02.12 SHA-256 раздела контрольной точки посчитали вместе с закрывающим разделителем `---`, а проверка (`scripts/resume_state.py`) его отбрасывает. Текст раздела не менялся.\n- Фактическая работа Серёгиуса с 05.12 — сцена 90 «Реклама 2000-х со звёздными войнами» (S90A–S90S), поставлена в очередь 05.12.2026 по поручению владельца t1101u. В очереди `ops/topview-launch-queue.json` (обновлена 07.12.2026 22:05 UTC): 14 элементов сцены 90 `submitted` (S90A–S90L, S90A-WAN30-R2, S90E-WAN30-R2), 7 `waiting_for_slot` (S90M–S90S).\n- Телеметрия `topview-status.json` 08.12.2026 14:40 UTC (17:40 МСК): занято 4 из 6 слотов, все сцена 90, `init`: S90A-WAN30-R2, S90L, S90K, S90E-WAN30-R2. Последняя отправка — S90E-WAN30-R2 08.12.2026 10:47 МСК, один Create, Unlimited, 0 кредитов; квитанция `reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json`.\n- Неразобранные записи очереди без task ID сохраняются: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не сбрасывать и не повторять.\n- Следующий шаг: при освобождении слота сверить свежую очередь и антидубли, затем по разрешённой очереди следующий элемент сцены 90 из S90M–S90S (бесплатный маршрут — `ops/TOPVIEW-FREE-LAUNCH.md`). Уже отправленные части сцены 90 не повторять. Success ≠ approval, приёмка — владельцу.\n\nchecked_at: 2026-12-08T15:04:00+00:00\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -128,7 +152,10 @@
       "anchor": "^## 14\\. Verification before final answer"
     }
   ],
-  "read_next": [],
+  "read_next": [
+    "ops/LAUNCHER-ENTRY.md",
+    "ops/TOPVIEW-FREE-LAUNCH.md"
+  ],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
     "Open owner_decisions and agent inbox; do not infer approval from this packet",
@@ -749,8 +776,8 @@
     },
     {
       "file": "SYNC-RUNBOOK.md",
-      "sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
-      "bytes": 98740
+      "sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
+      "bytes": 87906
     },
     {
       "file": "USER-GUIDE.md",
@@ -759,8 +786,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "437c3c1e38e211beb8515f4e0ba5e80e9932f4b4d3a2226c6690fe23345e05e0",
-      "bytes": 5134
+      "sha256": "f825cfbcdbfe8037c45fcd52ba0a1944bf372786fdbda518d445dbb024779beb",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -784,13 +811,18 @@
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "6ed0695776ace588de1f472a4da5f62bbb83948837d0eb59b77b701728d76c23",
-      "bytes": 12688
+      "sha256": "401dfc8dc03c9bd1d25ca7b768fc3d8d40a3bff392d61b8711cee613a9cfcfaf",
+      "bytes": 15185
     },
     {
       "file": "reports/handoff-receipts.json",
       "sha256": "58551c5b43d201a72f0e6a3d0357952cd029f9cc8fa175af6a35b828834c7f36",
       "bytes": 101271
+    },
+    {
+      "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
+      "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6",
+      "bytes": 2236
     },
     {
       "file": "shadow/current-checkpoint.md",
@@ -799,7 +831,7 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "9a5df2df29c92c39d8b8eed7bc2e8be0600e03c23dec67e4c5ab26de0adb4d0d",
+      "sha256": "ff651fb6c1db3356db5b5f08fd85e8bb8426badd5b52bc186791b6c994399a83",
       "bytes": 32910
     },
     {
@@ -809,9 +841,9 @@
     },
     {
       "file": "work-resume-register.json",
-      "sha256": "89d613a6b30493d368d9b4ffbdd1c90fc9ad879810ea80918db13128c6d1eb92",
-      "bytes": 96626
+      "sha256": "a7223e62d3c061759a6cf92265947fa138e7ae101968ff54bc30d63cef8b8897",
+      "bytes": 96575
     }
   ],
-  "packet_bytes": 6625
+  "packet_bytes": 7379
 }

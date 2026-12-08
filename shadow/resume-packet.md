@@ -2,27 +2,26 @@
 
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project seregius`; разрешением на запуск не является.
 
-Состояние: needs_recovery
-Проверено: 2026-12-08T15:13:57+00:00
-Задача: не определена — 
+Состояние: ready
+Проверено: 2026-12-08T15:14:44+00:00
+Задача: SEREGIUS-SHIFT-20261113-T611U — Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok
 
-Последний подтверждённый этап: нет доказательств
-Следующий шаг: восстановить конкретный пробел
+Последний подтверждённый этап: 08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.
+Следующий шаг: При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.
 
 ## Контрольная точка
 
-# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния
+# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main
 
 work_id: SEREGIUS-SHIFT-20261113-T611U
 
-- D7 short takeover: brief generated 30.11 valid=True; all 15/15 invariants present; SHA-256 and byte counts of all 8 canonical sources match current main exactly, including full 2,049,920-byte master. shadow/current-checkpoint read in full; resume-packet state ready; explicit resume_focus preserved. No full-fallback trigger.
-- Project Серёгиус health=ok; instruction-sync health=ok (last checked 01.12); root owner tasks open/taken/needs_owner=0. Supabase owner_decisions has one historical needs_owner record to Grok dated 01.11, no pending/in_progress items. Do not take over Grok's task.
-- Topview telemetry last healthy robot cycle 2026-12-02T14:21:31Z: 0/6 occupied at 2026-12-02T14:21:24Z, API scope all-owned boards + AI Film latest 100 + direct known active. This is a telemetry snapshot, not a current browser scan. Root launch queue last changed 2026-11-26T20:59:50Z; stale for launch decisions. S89C task 5d1f4fc1b4e548a7828892c73b672990 is already submitted; do not repeat. Root queue has unresolved submitting/claimed items without task IDs (including 1-W10, S89F and S89D-R2); preserve and reconcile, never reset/retry. Stikhiy items live in shared root queue; its project queue file is empty. launch_order retained from projects/projects.json.
-- Capability preflight: Browser.list_tabs refused with originating-browser-context-required. No current authenticated Topview UI, complete all-board scan, native input-upload verification or Unlimited0/price0 proof. Therefore no claim, intent or Create; no credits spent. The API snapshot does not authorize a launch.
-- Monitor role: robot remains primary; last verified scheduled cycle health=ok at 2026-12-02T14:21:31Z. Equivalent monitor_role dry-run for ChatGPT is skip (healthy primary inside 180-minute failover), so telemetry is not written and no fake heartbeat is created.
-- Ordinary foreground ownership advanced epoch 7→8 under own root lock; Work foreground and route_generation unchanged. Next safe step: in a real authorized browser context perform full account scan, reconcile every claimed/submitting/unknown task, re-read current root queue and project launch_order; only then follow launcher_entry gates for one already-authorized ready item with verified Unlimited=true and creditsCost=0. Keep this work focused on the existing SEREGIUS-SHIFT-20261113-T611U; no new scene or schedule.
+- Фокус регистра (`work-resume-register.json` → `resume_focus`) прежний: `SEREGIUS-SHIFT-20261113-T611U`. Отдельной записи работы для сцены 90 в регистре нет, новый ID не заводился. Пакет `shadow/resume-packet.json` с 02.12 был `needs_recovery` («selected checkpoint hash mismatch»): при записи 02.12 SHA-256 раздела контрольной точки посчитали вместе с закрывающим разделителем `---`, а проверка (`scripts/resume_state.py`) его отбрасывает. Текст раздела не менялся.
+- Фактическая работа Серёгиуса с 05.12 — сцена 90 «Реклама 2000-х со звёздными войнами» (S90A–S90S), поставлена в очередь 05.12.2026 по поручению владельца t1101u. В очереди `ops/topview-launch-queue.json` (обновлена 07.12.2026 22:05 UTC): 14 элементов сцены 90 `submitted` (S90A–S90L, S90A-WAN30-R2, S90E-WAN30-R2), 7 `waiting_for_slot` (S90M–S90S).
+- Телеметрия `topview-status.json` 08.12.2026 14:40 UTC (17:40 МСК): занято 4 из 6 слотов, все сцена 90, `init`: S90A-WAN30-R2, S90L, S90K, S90E-WAN30-R2. Последняя отправка — S90E-WAN30-R2 08.12.2026 10:47 МСК, один Create, Unlimited, 0 кредитов; квитанция `reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json`.
+- Неразобранные записи очереди без task ID сохраняются: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не сбрасывать и не повторять.
+- Следующий шаг: при освобождении слота сверить свежую очередь и антидубли, затем по разрешённой очереди следующий элемент сцены 90 из S90M–S90S (бесплатный маршрут — `ops/TOPVIEW-FREE-LAUNCH.md`). Уже отправленные части сцены 90 не повторять. Success ≠ approval, приёмка — владельцу.
 
-checked_at: 2026-12-02T14:48:03.628Z
+checked_at: 2026-12-08T15:04:00+00:00
 
 ## Обязательные правила
 
@@ -44,6 +43,8 @@ checked_at: 2026-12-02T14:48:03.628Z
 
 ## Прочитать под задачу
 
+- `ops/LAUNCHER-ENTRY.md`
+- `ops/TOPVIEW-FREE-LAUNCH.md`
 
 ## Перед действием
 
@@ -62,4 +63,4 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- selected checkpoint hash mismatch
+Нет ошибок локальной проверки. Живые проверки выше обязательны.

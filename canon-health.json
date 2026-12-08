@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T07:42:15Z",
+  "checked_at": "2026-12-08T15:14:16Z",
   "status": "warn",
   "warnings": 1,
-  "info": 7,
+  "info": 8,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
       "level": "info",
       "code": "instruction-size",
-      "text": "SYNC-RUNBOOK.md: 98 КБ, проверить на повторы.",
+      "text": "SYNC-RUNBOOK.md: 87 КБ, проверить на повторы.",
       "file": "SYNC-RUNBOOK.md"
     },
     {
@@ -47,6 +47,12 @@
       "code": "ops-stale",
       "text": "ops/TOPVIEW-EVENT-WAKE.md: проверялся 16.11.2026, больше 14 дней назад.",
       "file": "ops/TOPVIEW-EVENT-WAKE.md"
+    },
+    {
+      "level": "info",
+      "code": "resume-selected-waiting",
+      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 42 дн.",
+      "file": "projects/kot-detektiv/shadow/resume-packet.json"
     },
     {
       "level": "warn",

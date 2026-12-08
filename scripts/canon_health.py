@@ -28,6 +28,8 @@ INSTRUCTION_REMINDER_BYTES = 60_000  # info: look for repetition
 INSTRUCTION_WARN_BYTES = 100_000       # warn: the instruction is actually too large
 NOW_BLOCK_MAX_DAYS = 3
 RESUME_SELECTED_MAX_DAYS = 7
+# Selected work in these statuses waits for the owner on purpose: old date = info note, not warn.
+RESUME_WAITING_STATUSES = {"waiting_for_owner"}
 PAGES_WARN_BYTES = 900_000_000
 OPS_REVIEW_DAYS = 14
 TASK_MAX_DAYS = 3
@@ -247,6 +249,13 @@ def check(root, now):
         label = selected.get("work_id") or selected.get("title") or rel
         if when and now - when > timedelta(days=RESUME_SELECTED_MAX_DAYS):
             age = (now - when).days
+            if str(selected.get("status") or "") in RESUME_WAITING_STATUSES:
+                # Deliberate pause until the owner decides: a note for the weekly cleanup, not a warning.
+                add("info", "resume-selected-waiting",
+                    f"{rel}: выбранная работа «{label}» ждёт решения владельца "
+                    f"(статус {selected.get('status')}), сверка {when:%d.%m.%Y}, {age} дн.",
+                    rel)
+                continue
             add("warn", "resume-selected-stale",
                 f"{rel}: выбранная работа «{label}» от {when:%d.%m.%Y}, старше {RESUME_SELECTED_MAX_DAYS} дней ({age}).",
                 rel)

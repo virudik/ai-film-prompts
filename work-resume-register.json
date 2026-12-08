@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Live task checkpoint register for ChatGPT/Claude 'Продолжай' handoff. No task inferred from historical chats.",
-  "last_updated_at": "2026-12-02T14:48:03.628Z",
+  "last_updated_at": "2026-12-08T15:04:32+00:00",
   "active_work": [
     {
       "work_id": "SEREGIUS-SHIFT-20261113-T611U",
@@ -9,26 +9,27 @@
       "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
       "status": "waiting_for_slot",
       "created_at": "2026-11-13T14:05:00Z",
-      "updated_at": "2026-12-02T14:48:03.628Z",
-      "next_action": "В реальном авторизованном браузере выполнить полный all-board scan; сверить свежую main-очередь, launch_order, все claimed/submitting/unknown и task IDs; только затем разрешённый launcher_entry. Без originating browser context и доказанного Unlimited=true/creditsCost=0 никаких Create. S89C не повторять; SEREGIUS-SHIFT-20261113-T611U остаётся активным фокусом.",
+      "updated_at": "2026-12-08T15:04:32+00:00",
+      "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
       "recovery": {
         "schema_version": 1,
-        "verified_at": "2026-12-02T14:48:03.628Z",
-        "last_completed": "02.12 D7: brief 15/15, all 8 source hashes and bytes verified against main; live robot 0/6 at 14:21:24Z; browser unavailable; no claims or Create.",
-        "next_action": "В реальном авторизованном браузере выполнить полный all-board scan; сверить свежую main-очередь, launch_order, все claimed/submitting/unknown и task IDs; только затем разрешённый launcher_entry. Без originating browser context и доказанного Unlimited=true/creditsCost=0 никаких Create. S89C не повторять; SEREGIUS-SHIFT-20261113-T611U остаётся активным фокусом.",
+        "verified_at": "2026-12-08T15:04:32+00:00",
+        "last_completed": "08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.",
+        "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
         "checkpoint": {
           "file": "reports/current-work-checkpoint.md",
-          "anchor": "# 02.12.2026 — D7 ordinary: приём смены и сверка живого состояния",
-          "sha256": "6de90e642956af418e2b167df42854b763a253c86ef764a403ef98874ba1d921"
+          "anchor": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main",
+          "sha256": "9de00de1f6f977c23d02b0cfe47d773027d9e6e21a80b909d46b9621b9156321"
         },
         "evidence": [
           {
-            "file": "reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json",
-            "sha256": "39b4e2ae5cc99e23b9673aae21ad3d0aa312ceeb8fca0ca8a453be1dbb2916b0"
+            "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
+            "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6"
           }
         ],
         "read_next": [
-          "ops/LAUNCHER-ENTRY.md"
+          "ops/LAUNCHER-ENTRY.md",
+          "ops/TOPVIEW-FREE-LAUNCH.md"
         ],
         "blockers": [
           "Topview website UI requires originating browser context; complete all-board scan and Unlimited0/price0 cannot be verified in this chat.",
