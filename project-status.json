@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-08T07:30:33Z",
+  "synced_at": "2026-12-08T07:50:36Z",
   "revision_date": "08.12.2026",
   "master_declared_last_full_sync": "08.12.2026 · текущая по live Topview/Drive сверке",
-  "canonical_master_sha256": "e6d1247932e055981279d9e1db97be50d360f3401bd307ce084f35962361d2d6",
-  "canonical_revision_sha256": "4e327122ff0640aa835d7af82a5c5dafdfe5fe706c6510222746d8a61ee2cb66",
-  "canonical_master_bytes": 2455386,
+  "canonical_master_sha256": "b1594a4ba0ba80d7aacccd249f6e99a1400c0343217507629c7cda7b2e6849df",
+  "canonical_revision_sha256": "1ba79c14f30d1f01966ab7368980bcb3d90b906bb372013b748514c0c2c6a497",
+  "canonical_master_bytes": 2455664,
   "scenes": 47,
   "prompt_texts": 349,
   "work_items": [
@@ -154,7 +154,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 18.018,
+    "age_hours_at_status_build": 18.353,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -232,7 +232,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 18.018,
+      "age_hours": 18.353,
       "blocking": false
     },
     "topview_task_map": {
@@ -1215,9 +1215,9 @@
   },
   "audit_fingerprint": {
     "revision_date": "08.12.2026",
-    "synced_at": "2026-12-08T07:30:33Z",
-    "canonical_master_sha256": "e6d1247932e055981279d9e1db97be50d360f3401bd307ce084f35962361d2d6",
-    "canonical_revision_sha256": "4e327122ff0640aa835d7af82a5c5dafdfe5fe706c6510222746d8a61ee2cb66",
+    "synced_at": "2026-12-08T07:50:36Z",
+    "canonical_master_sha256": "b1594a4ba0ba80d7aacccd249f6e99a1400c0343217507629c7cda7b2e6849df",
+    "canonical_revision_sha256": "1ba79c14f30d1f01966ab7368980bcb3d90b906bb372013b748514c0c2c6a497",
     "scene_count": 47,
     "prompt_count": 349,
     "scene_ids": [

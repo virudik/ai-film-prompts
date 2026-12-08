@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "Topview operational telemetry",
-  "checked_at": "2026-12-08T07:30:29Z",
+  "checked_at": "2026-12-08T07:50:33Z",
   "timezone": "UTC",
   "canonical_behavior": "Topview slow capacity is 6 concurrent active task slots. One active Topview task occupies one slot even when several tasks belong to the same Scene ID. Canonical slow membership remains unique by Scene ID.",
   "scenes": {
@@ -930,9 +930,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-07T22:01:57Z",
-      "queue_count": 2676,
-      "topview_estimated_wait_seconds": 103509,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 2658,
+      "topview_estimated_wait_seconds": 102306,
+      "checked_at": "2026-12-08T07:50:33Z",
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90 (robot)",
       "active_task_ids": [
@@ -940,13 +940,14 @@
         "289129545eb14ff29a50078ac44e2eb8",
         "3b8b51d8cac04921b249600e68f73364",
         "62a35beb460d4515b28dbe86bbc88c5c",
+        "a5789bd9acf24856bd53026fcd363508",
         "bcf02f7360464aa588302e69871a89af"
       ],
       "completed_at": null,
       "topview_estimated_process_seconds": null
     }
   },
-  "note": "GitHub robot: 5 из 6 слотов занято, новых 0, завершено 1.",
+  "note": "GitHub robot: 6 из 6 слотов занято, новых 1, завершено 0.",
   "ui_contract": {
     "slow_table": "one row per active Topview task/slot; Scene ID may repeat",
     "capacity": 6,
@@ -956,13 +957,13 @@
     "header_timestamp_source": "checked_at",
     "header_timestamp_style": "ordinary text color and weight; no 'синхр.' label",
     "three_view_source": "active_tasks[] normalized once per page load",
-    "three_view_checked_at": "2026-12-08T07:30:29Z",
+    "three_view_checked_at": "2026-12-08T07:50:33Z",
     "scene_summary": "unique Scene IDs with multiplicity; mixed task statuses preserved",
     "queue_source": "exact active_tasks[].queue_count per task"
   },
   "slot_capacity": 6,
-  "occupied_slots": 5,
-  "free_slots": 1,
+  "occupied_slots": 6,
+  "free_slots": 0,
   "active_tasks": [
     {
       "scene_id": 90,
@@ -971,9 +972,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-07T22:01:57Z",
-      "queue_count": 2676,
-      "topview_estimated_wait_seconds": 103509,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 2658,
+      "topview_estimated_wait_seconds": 102306,
+      "checked_at": "2026-12-08T07:50:33Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90 (robot)"
@@ -985,9 +986,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-07T12:07:13Z",
-      "queue_count": 2384,
-      "topview_estimated_wait_seconds": 86229,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 2364,
+      "topview_estimated_wait_seconds": 85025,
+      "checked_at": "2026-12-08T07:50:33Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90L · Wan 3.0 (robot)",
@@ -1000,9 +1001,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-07T02:19:34Z",
-      "queue_count": 1720,
-      "topview_estimated_wait_seconds": 51669,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 1696,
+      "topview_estimated_wait_seconds": 50465,
+      "checked_at": "2026-12-08T07:50:33Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90J · Wan 3.0 (robot)",
@@ -1015,13 +1016,28 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-07T11:50:06Z",
-      "queue_count": 2069,
-      "topview_estimated_wait_seconds": 68948,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 2047,
+      "topview_estimated_wait_seconds": 67746,
+      "checked_at": "2026-12-08T07:50:33Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90K · Wan 3.0 (robot)",
       "part": "K · Wan 3.0"
+    },
+    {
+      "scene_id": 90,
+      "task_id": "a5789bd9acf24856bd53026fcd363508",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "topview_status": "init",
+      "started_at": "2026-12-08T07:47:50Z",
+      "queue_count": 2948,
+      "topview_estimated_wait_seconds": 119585,
+      "checked_at": "2026-12-08T07:50:33Z",
+      "topview_estimated_process_seconds": null,
+      "verified": true,
+      "mapping_confidence": "prompt normalized match with master block 90E · Wan 3.0 (robot)",
+      "part": "E · Wan 3.0"
     },
     {
       "scene_id": 90,
@@ -1030,9 +1046,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-06T16:27:43Z",
-      "queue_count": 1313,
-      "topview_estimated_wait_seconds": 34388,
-      "checked_at": "2026-12-08T07:30:29Z",
+      "queue_count": 1283,
+      "topview_estimated_wait_seconds": 33185,
+      "checked_at": "2026-12-08T07:50:33Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90I · Wan 3.0 (robot)",
@@ -1041,7 +1057,7 @@
   ],
   "scope": "all_owned_board_counts_plus_ai_film_latest_100_plus_direct_known_active",
   "account_observation": {
-    "checked_at": "2026-12-08T07:30:29Z",
+    "checked_at": "2026-12-08T07:50:33Z",
     "complete": true,
     "boards_scanned": 15,
     "video_tasks_scanned": 716,
@@ -1049,13 +1065,14 @@
     "scope": "all_owned_boards_unlimited_video_tasks",
     "scan_mode": "light_board_counts_verified",
     "slot_capacity": 6,
-    "occupied_slots": 5,
-    "free_slots": 1,
+    "occupied_slots": 6,
+    "free_slots": 0,
     "active_task_ids": [
       "213621ff64934f969922e45fcc7b4e2c",
       "289129545eb14ff29a50078ac44e2eb8",
       "3b8b51d8cac04921b249600e68f73364",
       "62a35beb460d4515b28dbe86bbc88c5c",
+      "a5789bd9acf24856bd53026fcd363508",
       "bcf02f7360464aa588302e69871a89af"
     ]
   },
@@ -1148,6 +1165,7 @@
     "bcf02f7360464aa588302e69871a89af": "I · Wan 3.0",
     "3b8b51d8cac04921b249600e68f73364": "J · Wan 3.0",
     "62a35beb460d4515b28dbe86bbc88c5c": "K · Wan 3.0",
-    "289129545eb14ff29a50078ac44e2eb8": "L · Wan 3.0"
+    "289129545eb14ff29a50078ac44e2eb8": "L · Wan 3.0",
+    "a5789bd9acf24856bd53026fcd363508": "E · Wan 3.0"
   }
 }
