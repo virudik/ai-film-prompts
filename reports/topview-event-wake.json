@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:49:00Z",
+  "updated_at": "2026-12-08T16:53:30Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3098,6 +3098,77 @@
       "submission_intent_id": null,
       "claim_intent_note": "browser click, launcher_entry не выполнялся",
       "receipt": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json"
+    },
+    {
+      "event_id": "result:62a35beb460d4515b28dbe86bbc88c5c",
+      "issue_number": 1462,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1462 (primary, new_episode); owner_policy_20261205_t1101u (scene 90)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "f5054d18-559d-46bc-a9a6-9d397c41ab4c",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90M-WAN30",
+      "prepared_items": [
+        "S90M-WAN30",
+        "S90N-WAN30",
+        "S90O-WAN30"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "checked_at": "2026-12-08T16:53:30Z",
+      "completed_result": {
+        "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
+        "item_id": "S90K-WAN30",
+        "final_status": "success",
+        "archive_commit": "d7c424971"
+      },
+      "archive": {
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-08/S90_Wan-3.0_62a35beb460d4515b28dbe86bbc88c5c.mp4",
+        "yandex_public_url": "https://yadi.sk/i/cQrSFGGalspXnw",
+        "site": "https://промты.рудик.рф/videos.html?task=62a35beb460d4515b28dbe86bbc88c5c"
+      },
+      "live_scan": {
+        "at": "2026-12-08T16:53:30Z",
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "active_video_tasks": {
+          "S90A-WAN30-R2": "init (213621ff64934f969922e45fcc7b4e2c)",
+          "S90L-WAN30": "init (289129545eb14ff29a50078ac44e2eb8)",
+          "S90E-WAN30-R2": "init (a5789bd9acf24856bd53026fcd363508)"
+        },
+        "new_video_tasks_after_s90e_r2": 0,
+        "slot_capacity": 6,
+        "free_slots_global": 3
+      },
+      "lease": {
+        "holder": "grok:f5054d18-559d-46bc-a9a6-9d397c41ab4c",
+        "acquired_at": "2026-12-08T16:52:21Z",
+        "expires_at": "2026-12-08T17:22:21Z",
+        "commit": "3652f5488"
+      },
+      "launcher_entry": {
+        "plan": "chosen S90M-WAN30, create_allowed=false",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before each Create. launcher_entry prepares one item at a time; S90N/S90O only after the previous item is submitted."
+      },
+      "reason": "ACK started. S90K (62a35beb460d4515b28dbe86bbc88c5c) success, archived by background autosync (d7c424971). 3 of 6 slots busy. Browser briefs prepared for S90M, S90N, S90O. No Create.",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-08T16:53:30Z",
+        "updated_at": "2026-12-08T16:53:30Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
