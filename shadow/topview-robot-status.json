@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T16:50:35Z",
+  "checked_at": "2026-12-08T17:00:33Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "last full scan 170 min ago"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -26,11 +24,11 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 801
+      "1a6244cf1ae747ef847d949a80d6133c": 804
     },
-    "pages_scanned": 19,
-    "tasks_seen": 754,
-    "api_requests": 24,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 8,
     "detail_failed": []
   },
   "cursor": {
@@ -49,16 +47,16 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 801
+      "1a6244cf1ae747ef847d949a80d6133c": 804
     },
     "last_full_scan_at": "2026-12-08T16:50:35Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 3,
-    "free": 3,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -71,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1462,
-      "wait_seconds": 39666,
+      "queue_count": 1454,
+      "wait_seconds": 39078,
       "process_seconds": null
     },
     {
@@ -84,8 +82,34 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 976,
-      "wait_seconds": 22386,
+      "queue_count": 963,
+      "wait_seconds": 21798,
+      "process_seconds": null
+    },
+    {
+      "task_id": "6db72e80c48b4d0a848434e9497cf785",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-08 16:59:23",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2497,
+      "wait_seconds": 90918,
+      "process_seconds": null
+    },
+    {
+      "task_id": "89a2de9849274d27b273affb1f380193",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-08 17:00:24",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2791,
+      "wait_seconds": 108197,
       "process_seconds": null
     },
     {
@@ -97,12 +121,53 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1845,
-      "wait_seconds": 56945,
+      "queue_count": 1839,
+      "wait_seconds": 56358,
+      "process_seconds": null
+    },
+    {
+      "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-08 16:57:43",
+      "model": "Wan 3.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2192,
+      "wait_seconds": 73637,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-08 16:57:43",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
+    },
+    {
+      "task_id": "6db72e80c48b4d0a848434e9497cf785",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-08 16:59:23",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
+    },
+    {
+      "task_id": "89a2de9849274d27b273affb1f380193",
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "status": "init",
+      "created_at": "2026-12-08 17:00:24",
+      "model": "Wan 3.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on\nOptimized for Wan 3.0 / Seedance 2.5 | Photoreal 2000s Russian TV-commercial parody starri"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
@@ -121,62 +186,6 @@
       "completed_at": "2026-12-08 12:37:17"
     },
     {
-      "task_id": "eb48b8be4a424a6babdef97a751b005e",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:56:39"
-    },
-    {
-      "task_id": "a677ef4a16ed4e8584514f1d1798e5b4",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:39:27"
-    },
-    {
-      "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:25:31"
-    },
-    {
-      "task_id": "61028f89b1b44374bf17b22e25d151d8",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:18:49"
-    },
-    {
-      "task_id": "d2da497ce0394961be7d23e5f0f3a15d",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:13:03"
-    },
-    {
-      "task_id": "a78b5a14d9934a5a8fdc05b3c5988781",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:03:54"
-    },
-    {
-      "task_id": "442bf256d6d94ed69ab0e760b7ba301f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:03:32"
-    },
-    {
-      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:03:05"
-    },
-    {
       "task_id": "bcf02f7360464aa588302e69871a89af",
       "scene_id": 90,
       "mapping": "task_map",
@@ -184,146 +193,51 @@
       "completed_at": "2026-12-08 10:02:57"
     },
     {
-      "task_id": "89aae094b3d741dfb1275ed83af2651d",
-      "scene_id": null,
-      "mapping": "unknown_new",
+      "task_id": "c271517a213f4cf193384e5118d39a8c",
+      "scene_id": 90,
+      "mapping": "task_map",
       "final_status": "success",
-      "completed_at": "2026-12-08 09:44:08"
+      "completed_at": "2026-12-08 07:27:39"
     },
     {
-      "task_id": "282295cf5e9d49ee8b9f809f5900b4e8",
-      "scene_id": null,
-      "mapping": "unknown_new",
+      "task_id": "c6cd02fdae1c400c87094f53dfe975d4",
+      "scene_id": 90,
+      "mapping": "task_map",
       "final_status": "success",
-      "completed_at": "2026-12-08 09:38:13"
-    },
-    {
-      "task_id": "0eee1505d88f4b6fafd27228b97722c1",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:36:21"
-    },
-    {
-      "task_id": "8df8462d3bdd4d4eb943255e999fe723",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:35:36"
-    },
-    {
-      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:35:08"
-    },
-    {
-      "task_id": "356e41b340c24951a568c42bf73e275e",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:32:19"
-    },
-    {
-      "task_id": "d42b0954aaac4792b9fec255e801623d",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:50"
-    },
-    {
-      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:20"
-    },
-    {
-      "task_id": "296bf1eb13e743e08cd5048b0732289b",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:09"
-    },
-    {
-      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:30:46"
-    },
-    {
-      "task_id": "0ef880035e65497ba9d44451d9ff5043",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:24:13"
-    },
-    {
-      "task_id": "917c65a9874c47cdac30cab2be324145",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:23:26"
-    },
-    {
-      "task_id": "a21e4983eba2472d96f3ac192d146911",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:49"
-    },
-    {
-      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:42"
-    },
-    {
-      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:17"
-    },
-    {
-      "task_id": "4c9438f840114e0793c19090a26e4f42",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:07"
-    },
-    {
-      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:20:16"
-    },
-    {
-      "task_id": "0c34927bc441477f9ec72113830f864a",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:37"
-    },
-    {
-      "task_id": "d0e701b3d8e7433eb93e2ab0fb05b54f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:07"
+      "completed_at": "2026-12-07 21:37:50"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T16:40:30Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 3,
-    "robot_occupied": 3,
-    "consistent": true,
+    "robot_occupied": 6,
+    "consistent": false,
     "monitor_may_lag": false,
-    "differences": []
+    "differences": [
+      {
+        "type": "only_in_robot",
+        "task_id": "6db72e80c48b4d0a848434e9497cf785",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "89a2de9849274d27b273affb1f380193",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "occupied_differs",
+        "monitor": 3,
+        "robot": 6
+      }
+    ]
   }
 }
