@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-08T21:43:29+00:00",
-  "source_head": "81846e619566c83fbabf962919b651e7c6122b65",
-  "source_fingerprint": "01c835040981f442f3f2207cea910cc9d0ecb03b9501e2519dab3fabc808f9f8",
+  "checked_at": "2026-12-08T21:53:35+00:00",
+  "source_head": "aa8098ed2a1bbc9c86d6e2b58f23d9884aaa1351",
+  "source_fingerprint": "2b358d7aa3e5662ec1665825b9f295c9d530b3d4a6ecaa776fb8d89b2434d3de",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -203,8 +203,8 @@
     },
     {
       "file": "projects/roscosmos/project-status.json",
-      "sha256": "ece41b1a26ba9dfe1f499e261691e103f4246b7286d9fff9fe2dac0d4cecdf43",
-      "bytes": 21823
+      "sha256": "82fedae6ce19d4af899e365fd1d9eec5d3a24428f9b66bccfad8e4d0459a648a",
+      "bytes": 21825
     },
     {
       "file": "projects/roscosmos/reports/current-work-checkpoint.md",
