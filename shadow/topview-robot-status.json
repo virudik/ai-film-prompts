@@ -3,17 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T08:30:49Z",
+  "checked_at": "2026-12-08T08:40:32Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "board c934cec563ea45e1b37d12657821ebd5 count 0 -> 15"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 0,
+      "c934cec563ea45e1b37d12657821ebd5": 15,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 8,
+    "pages_scanned": 19,
+    "tasks_seen": 723,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -36,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 0,
+      "c934cec563ea45e1b37d12657821ebd5": 15,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "last_full_scan_at": "2026-12-08T08:10:46Z"
+    "last_full_scan_at": "2026-12-08T08:40:32Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -69,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2615,
-      "wait_seconds": 99888,
+      "queue_count": 2243,
+      "wait_seconds": 77860,
       "process_seconds": null
     },
     {
@@ -82,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2318,
-      "wait_seconds": 82608,
+      "queue_count": 1909,
+      "wait_seconds": 60580,
       "process_seconds": null
     },
     {
@@ -95,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1639,
-      "wait_seconds": 48048,
+      "queue_count": 1059,
+      "wait_seconds": 26020,
       "process_seconds": null
     },
     {
@@ -108,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1993,
-      "wait_seconds": 65328,
+      "queue_count": 1533,
+      "wait_seconds": 43300,
       "process_seconds": null
     },
     {
@@ -121,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2908,
-      "wait_seconds": 117167,
+      "queue_count": 2545,
+      "wait_seconds": 95140,
       "process_seconds": null
     },
     {
@@ -134,15 +136,112 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1203,
-      "wait_seconds": 30767,
+      "queue_count": 423,
+      "wait_seconds": 8739,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "1b36c69b6ccd4d1bbf4ca042d22ebd6b",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:06",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep Arina's identity, hair, clothes and background unchanged. Slow push-in. For the first second she breathes and looks around softly, then looks straight at the camera"
+    },
+    {
+      "task_id": "9ba7c5ed875441ffb311b0fd4559f801",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:37",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the identities of Arina and the elderly mentor unchanged. Slow orbit. The mentor turns his palm, the hologram rotates and opens to show the rooms inside, he points "
+    },
+    {
+      "task_id": "3628b4b127f64848b1c80349454ecca8",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:37",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep Arina's identity unchanged. Slow dolly-in. The AI helper pulses and shows two alternative versions of the simulated landscape, the roads and trees rearranging in li"
+    },
+    {
+      "task_id": "e12197e9c8904809928d2d586120d7b6",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:37",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow cinematic drone rise and gentle push forward over the campus; mist drifts over the lake, the sun rises and warms the glass, golden data lines flow along the water t"
+    },
+    {
+      "task_id": "1ea74085f1014c1a84378cb990f414b9",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:37",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep Arina's identity unchanged. Smooth tracking shot behind Arina at walking pace. The red sign pulses with a soft warm light as she approaches, each petal of light on "
+    },
+    {
+      "task_id": "bb1fb2b5b1c842289d6ce775f8bc1549",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 08:34:47",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow circular orbit. Arina places her palm into the holographic map and a new point lights up, then points light up one after another across the regions as the holograph"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "bb1fb2b5b1c842289d6ce775f8bc1549",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:40:06"
+    },
+    {
+      "task_id": "9ba7c5ed875441ffb311b0fd4559f801",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:38:41"
+    },
+    {
+      "task_id": "1b36c69b6ccd4d1bbf4ca042d22ebd6b",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:38:27"
+    },
+    {
+      "task_id": "e12197e9c8904809928d2d586120d7b6",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:38:10"
+    },
+    {
+      "task_id": "3628b4b127f64848b1c80349454ecca8",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:37:55"
+    },
+    {
+      "task_id": "1ea74085f1014c1a84378cb990f414b9",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:37:17"
+    },
     {
       "task_id": "c271517a213f4cf193384e5118d39a8c",
       "scene_id": 90,
@@ -174,7 +273,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T07:50:33Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
