@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**06.12.2026 · 14 сцен к генерации/доработке · 138 полных текстов нескольких версий; сцена 14 «Хакатон» — пустая заготовка, ждёт наполнения, видео не запускать; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**06.12.2026 · 14 сцен к генерации/доработке · 160 полных текстов нескольких версий; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -29,7 +29,7 @@
 | 11 | [OnlyMakers — Из клипа в канал](#scene-11) | Автор игрового канала | Редкий игровой момент превращается в начало собственного канала. |
 | 12 | [DFM — Шинель: тепло не найдено](#scene-12) | Акакий, сотрудник бюро | Адаптация Гоголя для «Бюро отсутствующих»: одна шинель, один отказ и странный финал. |
 | 13 | [ХвостРадар — Белый носок](#scene-13) | Марина, Игорь, Рыжик | Два объявления, две фотографии и один белый носок, по которому люди проверяют совпадение. |
-| 14 | [Хакатон](#scene-14) | ждёт наполнения | Пустая заготовка. Формат: вертикаль 9:16, 1080×1920, от 24 fps, до 60 с, mp4 или mov, аудио от 192 кбит/с. Содержание ещё не заполнено. Видео не запускать |
+| 14 | [Хакатон · «Цифровой Сенеж будущего» («Сенеж 2040»)](#scene-14) | Арина, наставник | Хакатон завершён, финальный ролик собрал Виталик (56,7 с). Промты и референсы по подсценам 01–09, ссылка на финальный ролик. |
 
 ## Сцены в работе
 
@@ -6515,48 +6515,377 @@ Vertical 9:16, gentle hold on the bench and the dog’s left front paw, 4s, for 
 **Перед запуском:** DRAFT. Не запускать или повторно генерировать по карточке. Публикация рабочего материала не означает художественной приёмки, готовности к подаче или отправки заявки.
 
 <a id="scene-14"></a>
-## Сцена 14 — Хакатон
+## Сцена 14 — Хакатон · «Цифровой Сенеж будущего» («Сенеж 2040»)
 
-<!-- scene-meta: {"target_engine":"Grok Imagine / Wan 3.0","production_state":"DRAFT","duration_s":null,"dialogue":{"enabled":false,"language":null},"dependencies":[],"tags":["owner_requested","draft","awaits_fill","not_approved","no_launch","raznoe_scene_14","hackathon"]} -->
+<!-- scene-meta: {"target_engine":"Grok Imagine / Seedance 2.5 / Wan 3.0","production_state":"DRAFT","duration_s":57,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_14","hackathon","final_cut_by_owner"]} -->
 
-**Готовность:** ждёт наполнения. Пустая заготовка полной сцены: слоты ниже готовы к заполнению, содержание не выдумано. Видео и изображения не запускать.
+**Готовность:** хакатон завершён. Финальный ролик собрал сам Виталик. Сцена дополнена актуальными промтами и референсами по подсценам 01–09 (08.12.2026). Новые генерации по этой карточке не запускать.
 
-**Идея и описание:** ждёт наполнения.
+**Финальный ролик:** [«Сенеж.mp4» — папка «4 Финальный ролик» на Яндекс Диске](https://yadi.sk/d/krw-zc7Zcn_WLg). Файл `Нейровидео/Разное/Хакатон/4 Финальный ролик/Сенеж.mp4`: 56,7 с, 1920×1080, 30 кадр/с, звук AAC ≈221 кбит/с; вертикальная картинка 9:16 стоит по центру, по бокам чёрные поля.
 
-**Что происходит:** ждёт наполнения.
+**Идея и описание:** финал хакатона «Первый кубок нейроконтента», тема «Цифровой Сенеж будущего», трек «Новички». Сценарий v5 «Сенеж 2040», 9 кадров.
+
+**Что происходит (логлайн сценария v5):** 2040 год. Студентка Арина приезжает в Сенеж, где технологии, живой наставник и команда со всей страны превращают её идею в общий проект. Через годы она сама выходит в тот же амфитеатр наставницей, и становится видно: Сенеж — это не стены, это люди.
 
 **Формат кадра:** вертикаль 9:16, разрешение 1080×1920, частота кадров от 24 кадр/с (сборка команды — 30 кадр/с), файл mp4 или mov, битрейт аудио от 192 кбит/с.
 
-**Длительность:** до 60 с; точное значение — при наполнении.
+**Длительность:** до 60 с; финальный ролик — 56,7 с.
 
-**Монтажная роль:** ждёт наполнения.
+**Монтажная роль:** один законченный ролик из 9 подсцен и перехода-подлёта 01→02. Финальный монтаж делал Виталик.
 
 **Блоки и дедлайны:** за 3 часа — короткий потенциально виральный ролик; темы объявляют на мероприятии. Промежуточные результаты загружают 150 минут. Дедлайны от старта блока: сценарий — 30 мин; изображения — 40 мин; анимация — 40 мин; сборка финального ролика — 40 мин. За скорость загрузки — дополнительные баллы (0–10). Ролики делаются в трёх потоках: своим генератором (Grok), Wan 3.0 через Topview и Syntx (напарник). По каждому кадру сравнивают версии и берут лучшую для сборки финала жюри. Папки на Яндексе: общие `1 Сценарий`, `2 Изображения`, `3 Анимация`, `4 Финальный ролик`; в `.Грок` и `. Topview` — подпапки блоков 1–3; `.Syntx` — папка напарника (не создавать, не переименовывать и не удалять внутри неё). Результаты Grok и Wan по блокам 1–3 класть и в папку генератора, и в общую папку блока; выбранный клип Syntx — только в общую папку. Имена вида `01_…`, у параллельных версий метка `grok`, `wan` или `syntx`; промт в `.txt` рядом с результатом. Финальный ролик — одна сборка из лучших клипов всех трёх потоков в `4 Финальный ролик`.
 
-**Закадровый текст целиком (для озвучки):** ждёт наполнения.
+**Герои:** Арина — взрослая молодая женщина около 27 лет, медно-рыжие волнистые волосы до плеч, светлые глаза, лёгкие веснушки, кремовый оверсайз-пиджак, бордовая футболка (в 06 и 08 — бордовая водолазка), джинсы, белые кеды; в 06 и 08 — «годы спустя», наставница. Эталон — `02_grok_frame-04-v6.png`, развёртка — `02_grok_ref_geroinya_final.png`. Наставник (M3) — мужчина 70 лет, белые зачёсанные назад волосы, белые усы, тонкие металлические очки, твидовый пиджак; файл `02_ref_nastavnik.png`.
 
-**Подсцены:** список подсцен и их тайминги появится здесь при наполнении. Буквы и номера не назначались заранее.
+**Закадровый текст в финальном ролике (голос Светлана, edge-tts ru-RU-SvetlanaNeural, набор `03_grok_vo_NN_f_edge-svetlana.mp3`):**
 
-**Референсы героев:** ждёт наполнения. Файлы класть в `projects/raznoe/references/` и в `projects/raznoe/references/scenes/scene-14/`, затем указать входы @Image и роли.
+| Время в финале | Подсцена | Текст | Файл |
+|---|---|---|---|
+| ~0,9 с | 01 | «Сенеж. Две тысячи сороковой.» | `03_grok_vo_01_f_edge-svetlana.mp3` |
+| ~11,4 с | 02 | «Цифровой Сенеж. Учитесь. Развивайтесь. Держим связь.» | `03_grok_vo_02_f_edge-svetlana.mp3` |
+| ~16,9 с | 03 | «Технологии подсказывают. Решает человек.» | `03_grok_vo_03_f_edge-svetlana.mp3` |
+| ~22,8 с | 04 | «Сохраняем ценности и передаём опыт мастеров.» | `03_grok_vo_04_f_edge-svetlana.mp3` |
+| ~28,2 с | 05 | «Из разных регионов — одна команда. Один общий проект.» | `03_grok_vo_05_f_edge-svetlana.mp3` |
+| ~33,1 с | 06 | «Годы спустя её проект живёт по всей стране. Теперь она наставник.» | `03_grok_vo_06_f_edge-svetlana.mp3` |
+| ~39,6 с | 07 | «Делаем сильных людей России ещё сильнее.» | `03_grok_vo_09_f_edge-svetlana.mp3` |
+| ~44,7–48,1 с | 08 | «Сенеж — это не стены. Это люди.» — реплика Арины, собственная речь клипа Grok `03_grok_clip-08-15s-v2` | — |
+| 49,8–56,7 с | 09 | без голоса | — |
 
-**Референсы локаций:** ждёт наполнения.
+Закадр 07 из сценария v5 («Развивайтесь сами и развивайте среду вокруг себя.») в финале не звучит.
 
-**Референсы реквизита:** ждёт наполнения.
+**Подсцены и клипы, вошедшие в финальный ролик.** Клипы определены сравнением кадров финала с клипами из `3 Анимация/` (покадровое сравнение; «совпадение» — коэффициент корреляции 0–1). Отбор Виталика — `3 Анимация/Актуальное` и отдельные файлы в корне `3 Анимация/Попытки`; «Новая папка» пуста.
 
-**Рабочий визуальный референс:** пока нет файлов; галерея появится при наполнении.
+| Подсцена | Время в финале | Клип в финале | Генератор · модель | Уверенность |
+|---|---|---|---|---|
+| 01 | 0:00–0:04,6 | `03_topview_clip-01.mp4` | Topview · Seedance 2.5, 5 с | высокая |
+| 01→02 подлёт | 0:04,8–0:11,3 | `03_grok_clip-01to02-podlet.mp4` | Grok | высокая |
+| 02 | 0:11,4–0:16,7 | `03_grok_clip-02-short.mp4` | Grok | вероятная |
+| 03 | 0:16,8–0:22,7 | `03_topview_clip-03-v6-short.mp4` | Topview · Seedance 2.5, 6 с | высокая |
+| 04 | 0:22,8–0:26,4 | `03_grok_clip-04-short.mp4` | Grok | высокая |
+| 05 | 0:26,5–0:33,4 | `03_topview_clip-05-v6-short.mp4` | Topview · Seedance 2.5, 7 с | высокая |
+| 06 | 0:33,5–0:39,4 | `03_topview_clip-06-v6-short.mp4` | Topview · Seedance 2.5, 6 с | высокая |
+| 07 | 0:39,7–0:44,5 | `03_topview_clip-07-v6-short.mp4` | Topview · Seedance 2.5, 5 с | высокая |
+| 08 | 0:44,6–0:49,6 | `03_grok_clip-08-15s-v2.mp4` | Grok | высокая |
+| 09 | 0:49,8–0:56,7 | `03_topview_clip-09-15s.mp4` | Topview · Seedance 2.5, 15 с | высокая |
 
-**Раскадровка, референсы и промты:** [рабочий план-заготовка](projects/raznoe/references/scenes/scene-14/storyboard-and-prompts.md).
+Версии, которые рассматривались как лучшие для 07 (Topview v8 «ладони и искра») и 08 (Topview Wan 3.0 v7 с репликой), в финал Виталика не вошли — они указаны в подсценах как альтернативы.
 
-**Покадровый сценарий:** ждёт наполнения. Таймкоды и описание кадров — в рабочем плане и в этом разделе.
+**Рабочий визуальный референс:** обзор кадров 01–09 v6, эталон и развёртка Арины, наставник, референсы локаций Сенежа. В репозитории — лёгкие превью; по клику открывается полноразмерный оригинал с Яндекс Диска.
 
-**Промты видео · Grok Imagine:** ждёт наполнения. Готовые тексты в стандартных заборах text появятся только вместе с содержанием, без выдуманных промтов.
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/kuoCFkqvg_QBrw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_preview_01-09_v6.png" alt="Обзор кадров 01–09 v6" loading="lazy"></a><figcaption>Обзор кадров 01–09 v6 · <a href="https://yadi.sk/i/kuoCFkqvg_QBrw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Эталон Арины — кадр 04 v6" loading="lazy"></a><figcaption>Эталон Арины — кадр 04 v6 · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_ref_nastavnik.png" alt="Наставник (M3)" loading="lazy"></a><figcaption>Наставник (M3) · <a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/6BOx0MqCgluSiw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SOCH04.png" alt="Участница SOCH04" loading="lazy"></a><figcaption>Участница SOCH04 · <a href="https://yadi.sk/i/6BOx0MqCgluSiw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/meFzO9o5Q5HscQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/P08.png" alt="Участник P08" loading="lazy"></a><figcaption>Участник P08 · <a href="https://yadi.sk/i/meFzO9o5Q5HscQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
 
-**Промты видео · Topview Wan 3.0:** ждёт наполнения. То же правило, что для Grok Imagine.
+**Референсы героев:** Арина — `02_grok_frame-04-v6.png` и `02_grok_ref_geroinya_final.png`; наставник — `02_ref_nastavnik.png`; участники — `SOCH04.png`, `P08.png`. Папки в репозитории: `projects/raznoe/references/scenes/scene-14/`.
 
-**Промты видео · другие модели:** слот готов; модель и текст появятся при наполнении, если понадобятся.
+**Референсы локаций:** [папка «Референсы/Сенеж» на Яндекс Диске](https://yadi.sk/d/dJGaoMbmFUPufA) — SNZ01–SNZ15.
 
-**Блокеры:** нет идеи и описания; нет покадрового сценария и закадра; нет подсцен и длительностей; нет промтов; нет референсов героев, локаций и реквизита; нет разрешения владельца на генерацию изображений или видео. Пока блокеры открыты, запуски запрещены.
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ01_kampus-aerofoto.jpg" alt="SNZ01 — кампус, аэрофото" loading="lazy"></a><figcaption>SNZ01 — кампус, аэрофото · <a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/8tdZpOlb9yEfog" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ02_agora-fasad.jpg" alt="SNZ02 — фасад «Агоры»" loading="lazy"></a><figcaption>SNZ02 — фасад «Агоры» · <a href="https://yadi.sk/i/8tdZpOlb9yEfog" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/3gP_5o1LvO0FrQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ03_flag-ozero.jpg" alt="SNZ03 — флагшток и озеро" loading="lazy"></a><figcaption>SNZ03 — флагшток и озеро · <a href="https://yadi.sk/i/3gP_5o1LvO0FrQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ04_ozero-s-vysoty.jpg" alt="SNZ04 — озеро с высоты" loading="lazy"></a><figcaption>SNZ04 — озеро с высоты · <a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/LzhmoCjeDDPcVw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ05_retseptsia-logotip.jpg" alt="SNZ05 — ресепшен, логотип" loading="lazy"></a><figcaption>SNZ05 — ресепшен, логотип · <a href="https://yadi.sk/i/LzhmoCjeDDPcVw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SK-DMu4JyDfF0A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ06_lobbi-skulptura.jpg" alt="SNZ06 — лобби" loading="lazy"></a><figcaption>SNZ06 — лобби · <a href="https://yadi.sk/i/SK-DMu4JyDfF0A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ08_amfiteatr-agora.jpg" alt="SNZ08 — амфитеатр «Агоры»" loading="lazy"></a><figcaption>SNZ08 — амфитеатр «Агоры» · <a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ09_amfiteatr-godovye-koltsa.jpg" alt="SNZ09 — амфитеатр, годовые кольца" loading="lazy"></a><figcaption>SNZ09 — амфитеатр, годовые кольца · <a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/vsGiM-xpybX10g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ12_navigatsia-lepestki.jpg" alt="SNZ12 — навигация-лепестки" loading="lazy"></a><figcaption>SNZ12 — навигация-лепестки · <a href="https://yadi.sk/i/vsGiM-xpybX10g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ15_auditoria-shkola-merov.jpg" alt="SNZ15 — аудитория" loading="lazy"></a><figcaption>SNZ15 — аудитория · <a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Референсы реквизита:** отдельного реквизита нет; красная вывеска «СЕНЕЖ» и навигация-лепестки — на SNZ02, SNZ05, SNZ12.
+
+**Раскадровка, референсы и промты:** [рабочий план сцены 14](projects/raznoe/references/scenes/scene-14/storyboard-and-prompts.md). Источники промтов: сценарий v5 (`1 Сценарий/01_grok_scenario-v5.md`, раздел 5), файлы промтов видео `01_grok_prompts-video-v5.txt` и `01_grok_prompts-video-v5-15s.txt`, история задач Topview. Откуда взят каждый текст, подписано под его заголовком.
+
+### Подсцены 01–09: картинки, референсы, промты видео и звук
+
+#### Подсцена 01 — Рассвет над Сенежем 2040
+
+**Время в финальном ролике:** 0:00–0:04,6.
+
+**Клип в финале:** Topview `03_topview_clip-01.mp4` — Seedance 2.5, 5 с, 720p, одна стартовая картинка. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом по кадрам 0,999–1,000.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/uMDQgHKpTs8gSw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-01-v3.png" alt="Стартовый кадр 01 v3" loading="lazy"></a><figcaption>Стартовый кадр 01 v3 · <a href="https://yadi.sk/i/uMDQgHKpTs8gSw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ01_kampus-aerofoto.jpg" alt="Референс локации SNZ01 — кампус, аэрофото" loading="lazy"></a><figcaption>Референс локации SNZ01 — кампус, аэрофото · <a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ04_ozero-s-vysoty.jpg" alt="Референс локации SNZ04 — озеро с высоты" loading="lazy"></a><figcaption>Референс локации SNZ04 — озеро с высоты · <a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-01-v3.png`. В сценарии v5 для картинки указаны референсы локации SNZ01 и SNZ04.
+
+**Промт картинки · кадр 01**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. Aerial drone shot at sunrise over the real Senezh campus near Solnechnogorsk in 2040, architecture from the references: a six-petal timber-and-glass Agora building shaped like a gear from above, hotels, pine forest, calm lake with morning mist, warm peach and gold light. Several small sleek white drones in the warm sky, thin lines of golden-white light flow across the lake like streams of data, glowing paths along the alleys, solar glass on rooftops. No close people, large clean sky on top for a title. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 5 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»). Вход: frame01.
+
+```text
+Start from the attached image. Slow cinematic drone rise and gentle push forward over the campus; mist drifts over the lake, the sun rises and warms the glass, golden data lines flow along the water toward the building and pulse once on the six petals, small drones glide across the sky. Majestic calm. Sound: dawn ambience, soft water, faint drone hum, a gentle chime. Vertical 9:16, 5 seconds. No subtitles, logos or watermarks. No jump cuts. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадр ~0,9 с: «Сенеж. Две тысячи сороковой.» — женский голос Светлана (edge-tts, `03_grok_vo_01_f_edge-svetlana.mp3`, папка `3 Анимация/Попытки/Звук`). Совпадение по звуку 0,68.
+
+#### Подсцена 01→02 — Подлёт дрона от кампуса к вывеске «СЕНЕЖ»
+
+**Время в финальном ролике:** 0:04,8–0:11,3.
+
+**Клип в финале:** Grok `03_grok_clip-01to02-podlet.mp4` — переход между кадрами 01 и 02, 10 с. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом 0,95–0,998.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/uMDQgHKpTs8gSw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-01-v3.png" alt="Начало перехода — кадр 01 v3" loading="lazy"></a><figcaption>Начало перехода — кадр 01 v3 · <a href="https://yadi.sk/i/uMDQgHKpTs8gSw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/GqopeKWm5MHhrw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-02-v6.png" alt="Конец перехода — кадр 02 v6" loading="lazy"></a><figcaption>Конец перехода — кадр 02 v6 · <a href="https://yadi.sk/i/GqopeKWm5MHhrw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Переход от кадра 01 (v3) к кадру 02 (v6). Отдельного промта картинки для перехода нет.
+
+**Промт видео · клип в финале · Grok**
+
+Промт, отправленный в Grok для подлёта, не найден ни локально, ни на Яндекс Диске. В блоке «Альтернатива» ниже — точный промт параллельной версии Topview того же перехода (Seedance 2.5, startEndFrame, 10 с), она в финал не вошла.
+
+**Звук:** Отдельного закадра на этом участке не найдено: закадр 02 начинается около 11,4 с.
+
+**Альтернатива (не в финале):** Topview `03_topview_clip-01to02-podlet.mp4` — Seedance 2.5, startEndFrame, 10 с, входы frame01 → frame02v6.
+
+```text
+Transition shot from the first image to the last image: one continuous FPV drone camera move, no cuts, over 10 seconds. Phase 1 (0-3 s): the camera starts high above the Senezh campus at sunrise and begins a smooth descent, mist over the lake, warm light on the glass. Phase 2 (3-6 s): it glides low over the lake surface and then over a line of tall pine trees, golden light, small drones in the sky. Phase 3 (6-8 s): it banks gently and swoops toward the building with the red illuminated sign. Phase 4 (8-10 s): the camera slows and settles at human eye height behind the back of a red-haired young woman in a light blazer and jeans who stands in front of the entrance, the red sign reads exactly СЕНЕЖ, correct and readable, glowing petals of light on the ground. Keep the lettering of the sign unchanged and readable. Sound: dawn ambience, soft whoosh of the drone, gentle chimes. Vertical 9:16, 10 seconds. No subtitles, logos or watermarks. No jump cuts, no morphing.
+```
+
+#### Подсцена 02 — Живая вывеска «СЕНЕЖ»
+
+**Время в финальном ролике:** 0:11,4–0:16,7.
+
+**Клип в финале:** Grok `03_grok_clip-02-short.mp4` — 6 с. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. **Вероятно, но не однозначно:** совпадение с финалом 0,79–0,96, это лучший кандидат из всех версий 02 (следующий — Grok 02-15s, заметно ниже).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/GqopeKWm5MHhrw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-02-v6.png" alt="Стартовый кадр 02 v6" loading="lazy"></a><figcaption>Стартовый кадр 02 v6 · <a href="https://yadi.sk/i/GqopeKWm5MHhrw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины (ref_geroinya_final)" loading="lazy"></a><figcaption>Развёртка героини Арины (ref_geroinya_final) · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/LzhmoCjeDDPcVw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ05_retseptsia-logotip.jpg" alt="Референс SNZ05 — ресепшен, логотип" loading="lazy"></a><figcaption>Референс SNZ05 — ресепшен, логотип · <a href="https://yadi.sk/i/LzhmoCjeDDPcVw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/8tdZpOlb9yEfog" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ02_agora-fasad.jpg" alt="Референс SNZ02 — фасад «Агоры»" loading="lazy"></a><figcaption>Референс SNZ02 — фасад «Агоры» · <a href="https://yadi.sk/i/8tdZpOlb9yEfog" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/vsGiM-xpybX10g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ12_navigatsia-lepestki.jpg" alt="Референс SNZ12 — навигация-лепестки" loading="lazy"></a><figcaption>Референс SNZ12 — навигация-лепестки · <a href="https://yadi.sk/i/vsGiM-xpybX10g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-02-v6.png`. В сценарии v5 для картинки указаны референсы: frame-04-v4 (= frame-04-v6, эталон Арины), ref_geroinya_final, SNZ05, SNZ02, SNZ12.
+
+**Промт картинки · кадр 02**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. @Image1 (frame 04, approved heroine) and @Image2 (sheet ref_geroinya_final) are the absolute visual authority for Arina: adult woman about 27, copper-orange wavy shoulder-length hair, light eyes, light natural freckles across the nose and cheeks, mischievous sparkling look, sly lively half-smile, one eyebrow slightly raised; cream oversized blazer, plain burgundy t-shirt (or turtleneck in frames 06 and 08), jeans or loose light trousers, white sneakers, lanyard badge without text. Do not beautify, age-shift (except the subtle +5 years in frames 06 and 08) or change the face or outfit. Arina walks toward the glass entrance of the Agora building with a lively energetic jaunty stride, tote bag swinging, head slightly turned in three-quarter back view so a mischievous smile and a freckled cheek are visible, copper-red wavy hair bouncing. Above the entrance the large red three-dimensional sign spelling the Cyrillic word СЕНЕЖ (letters С, Е, Н, Е, Ж, sharp and correct, as in the reference), softly glowing. On the stone ground glowing petal-shaped guide paths in soft white-gold light lead her to the doors, small floating augmented-reality arrows of light above them without any text. Morning sun, calm space on top. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Grok, 6 с**
+
+Подготовленный промт из файла `1 Сценарий/01_grok_prompts-video-v5.txt`. Журнала того, что именно было отправлено в Grok для этого клипа, не найдено.
+
+```text
+Start from the attached image, keep Arina's identity and copper-red hair unchanged. Smooth tracking shot behind Arina at a lively, bouncy walking pace. The red sign pulses with a soft warm light as she approaches, each petal of light on the ground lights up under her steps and the AR arrows float ahead of her toward the doors; she glances back over her shoulder with a mischievous sparkle and a sly half-smile, then skips a step; the glass doors slide open. Keep the lettering of the sign unchanged. Sound: footsteps on stone, soft chimes per petal, birds. Vertical 9:16, 6 seconds. Do not generate subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts. Photorealistic, cinematic, stable identity, warm light.
+```
+
+**Звук:** Закадр ~11,4 с: «Цифровой Сенеж. Учитесь. Развивайтесь. Держим связь.» — Светлана (edge-tts, `03_grok_vo_02_f_edge-svetlana.mp3`). Совпадение по звуку 0,75.
+
+#### Подсцена 03 — Голографический класс
+
+**Время в финальном ролике:** 0:16,8–0:22,7.
+
+**Клип в финале:** Topview `03_topview_clip-03-v6-short.mp4` — Seedance 2.5, 6 с, 720p. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом 0,98–1,000.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/ZSYEQQc2SkeZ4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-03-v6.png" alt="Стартовый кадр 03 v6" loading="lazy"></a><figcaption>Стартовый кадр 03 v6 · <a href="https://yadi.sk/i/ZSYEQQc2SkeZ4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Эталон Арины — кадр 04 v6" loading="lazy"></a><figcaption>Эталон Арины — кадр 04 v6 · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SK-DMu4JyDfF0A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ06_lobbi-skulptura.jpg" alt="Референс SNZ06 — лобби" loading="lazy"></a><figcaption>Референс SNZ06 — лобби · <a href="https://yadi.sk/i/SK-DMu4JyDfF0A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ15_auditoria-shkola-merov.jpg" alt="Референс SNZ15 — аудитория" loading="lazy"></a><figcaption>Референс SNZ15 — аудитория · <a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-03-v6.png`, вход задачи Topview — frame03v6. В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final, SNZ06, SNZ15.
+
+**Промт картинки · кадр 03**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. @Image1 (frame 04, approved heroine) and @Image2 (sheet ref_geroinya_final) are the absolute visual authority for Arina: adult woman about 27, copper-orange wavy shoulder-length hair, light eyes, light natural freckles across the nose and cheeks, mischievous sparkling look, sly lively half-smile, one eyebrow slightly raised; cream oversized blazer, plain burgundy t-shirt (or turtleneck in frames 06 and 08), jeans or loose light trousers, white sneakers, lanyard badge without text. Do not beautify, age-shift (except the subtle +5 years in frames 06 and 08) or change the face or outfit. Inside one petal of the Agora: oak slat walls, wooden ceiling, glass wall with morning light, turned into a holographic classroom. Arina stands in the middle, hip slightly cocked, with a cheeky sly half-smile, one eyebrow raised and sparkling bright eyes, flicking with her finger at a floating AI helper: an orb and ribbon of warm white-gold light with no face and no eyes (not a robot) projecting a translucent holographic simulation, a small glowing landscape with roads and trees. Soft holographic windows around with learners from other regions, abstract. Natural hand. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 6 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image, keep the red-haired woman's identity unchanged. Slow dolly-in. The AI helper pulses and shows two alternative versions of the simulated landscape, the roads and trees rearranging in light; the woman raises one eyebrow with a playful smirk, tilts her head, then flicks one option with her finger with confident flair and it settles and glows warm, the other fades; her eyes sparkle and she grins with a decisive cheeky smile; holographic classmates nod in the windows. Sound: soft shimmering tones, one chime at her choice. Vertical 9:16, 6 seconds. No subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадр ~16,9 с: «Технологии подсказывают. Решает человек.» — Светлана (edge-tts, `03_grok_vo_03_f_edge-svetlana.mp3`). Совпадение по звуку 0,93.
+
+**Другие отобранные версии 03 (в `3 Анимация/Актуальное`):** Grok `03_grok_clip-03-short.mp4`, Topview `03_topview_clip-03-15s.mp4`. По кадрам в финал вошла именно Topview v6-short.
+
+#### Подсцена 04 — Наставник и модель
+
+**Время в финальном ролике:** 0:22,8–0:26,4.
+
+**Клип в финале:** Grok `03_grok_clip-04-short.mp4` — 6 с. Лежит в `3 Анимация/Актуальное`. Совпадение с финалом 0,976–0,980.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Стартовый кадр 04 v6 — эталон Арины" loading="lazy"></a><figcaption>Стартовый кадр 04 v6 — эталон Арины · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_ref_nastavnik.png" alt="Наставник (M3)" loading="lazy"></a><figcaption>Наставник (M3) · <a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/3gP_5o1LvO0FrQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ03_flag-ozero.jpg" alt="Референс SNZ03 — флагшток и озеро" loading="lazy"></a><figcaption>Референс SNZ03 — флагшток и озеро · <a href="https://yadi.sk/i/3gP_5o1LvO0FrQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ04_ozero-s-vysoty.jpg" alt="Референс SNZ04 — озеро с высоты" loading="lazy"></a><figcaption>Референс SNZ04 — озеро с высоты · <a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-04-v6.png` (= frame-04-v4, принята как эталон героини). В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final, M3 (наставник, файл `02_ref_nastavnik.png`), SNZ03, SNZ04.
+
+**Промт картинки · кадр 04**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. @Image1 (frame 04, approved heroine) and @Image2 (sheet ref_geroinya_final) are the absolute visual authority for Arina: adult woman about 27, copper-orange wavy shoulder-length hair, light eyes, light natural freckles across the nose and cheeks, mischievous sparkling look, sly lively half-smile, one eyebrow slightly raised; cream oversized blazer, plain burgundy t-shirt (or turtleneck in frames 06 and 08), jeans or loose light trousers, white sneakers, lanyard badge without text. Do not beautify, age-shift (except the subtle +5 years in frames 06 and 08) or change the face or outfit. @Image2 (sheet M3): tall lean man of 70, white combed-back hair, white moustache, thin metal glasses, brown tweed jacket over beige cardigan and light-blue shirt. Lakeside of the Senezh campus at sunrise: paved alley, very tall flagpole with the Russian flag, mist over the lake, timber-and-glass building in the background, drones high in the sky. The mentor holds his open palm up and a translucent warm gold-and-white holographic model of the six-petal campus hovers above it; Arina looks at him with playful sparkling eyes and a sly half-smile, head slightly tilted, one hand pointing energetically at a petal of the model. Medium two-shot, eye level, natural hands. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Grok, 6 с**
+
+Подготовленный промт из файла `1 Сценарий/01_grok_prompts-video-v5.txt`. Журнала того, что именно было отправлено в Grok для этого клипа, не найдено.
+
+```text
+Start from the attached image, keep the identities of the red-haired woman and the elderly mentor unchanged. Slow orbit. The mentor turns his palm, the hologram rotates and opens to show the rooms inside, he points and explains with a calm warm gesture; Arina asks something with a mischievous sparkle, raises one eyebrow and points at a petal with a lively gesture, the mentor smiles, nods and gently moves the model with two fingers, then puts a hand on her shoulder and she laughs. Sunrise light, drones glide in the sky. Sound: lake ambience, soft chimes, warm pad. Vertical 9:16, 6 seconds. Do not generate subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts. Photorealistic, cinematic, stable identity, warm light.
+```
+
+**Звук:** Закадр ~22,8 с: «Сохраняем ценности и передаём опыт мастеров.» — Светлана (edge-tts, `03_grok_vo_04_f_edge-svetlana.mp3`). Совпадение по звуку 0,98.
+
+**Другие отобранные версии 04 (в `3 Анимация/Актуальное`):** Grok `03_grok_clip-04-v7-15s.mp4`, Grok `03_grok_clip-04-v8-15s.mp4`.
+
+#### Подсцена 05 — Карта России (в актуальных границах)
+
+**Время в финальном ролике:** 0:26,5–0:33,4.
+
+**Клип в финале:** Topview `03_topview_clip-05-v6-short.mp4` — Seedance 2.5, 7 с, 720p. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом 0,97–1,000. Обрезанная версия с исправленной картой (`…-mapgood-0.0to4.9`) совпадает только в начале участка.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/uSTZztXO4rTj3w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-05-v6.png" alt="Стартовый кадр 05 v6" loading="lazy"></a><figcaption>Стартовый кадр 05 v6 · <a href="https://yadi.sk/i/uSTZztXO4rTj3w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Эталон Арины — кадр 04 v6" loading="lazy"></a><figcaption>Эталон Арины — кадр 04 v6 · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/6BOx0MqCgluSiw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SOCH04.png" alt="Референс участницы SOCH04" loading="lazy"></a><figcaption>Референс участницы SOCH04 · <a href="https://yadi.sk/i/6BOx0MqCgluSiw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/meFzO9o5Q5HscQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/P08.png" alt="Референс участника P08" loading="lazy"></a><figcaption>Референс участника P08 · <a href="https://yadi.sk/i/meFzO9o5Q5HscQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ09_amfiteatr-godovye-koltsa.jpg" alt="Референс SNZ09 — амфитеатр, годовые кольца" loading="lazy"></a><figcaption>Референс SNZ09 — амфитеатр, годовые кольца · <a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ08_amfiteatr-agora.jpg" alt="Референс SNZ08 — амфитеатр «Агоры»" loading="lazy"></a><figcaption>Референс SNZ08 — амфитеатр «Агоры» · <a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-05-v6.png`, вход задачи Topview — frame05v6. В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final, SOCH04, P08, SNZ09, SNZ08. Карта России в кадре — только в актуальных границах РФ (Крым, Севастополь, ДНР, ЛНР, Запорожская и Херсонская области); генератор просили оставить место пустым, карту накладывали отдельно.
+
+**Промт картинки · кадр 05**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. The round timber amphitheater of the Agora with the ceiling of concentric oak annual rings. Around the middle of the circle stand Arina (copper-red hair, light freckles, cream blazer, plain green t-shirt, jeans, lanyard without text; mischievous sly half-smile, one eyebrow raised, sparkling eyes, hand on her hip), a young man with round glasses and a light-blue shirt, and participants of different ages; around the hall floating holographic windows show participants from different regions waving. Above the circle LEAVE EMPTY airy space with only faint warm bokeh lights: no map, no continents, no shapes (the map is added afterwards in post). Faces readable, natural hands. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 7 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image. Slow circular orbit. The red-haired young woman places her palm toward the holographic map of Russia, which keeps its exact outline, and a new point lights up with a playful wink, then points light up one after another across the regions as the holographic participants wave and place theirs; the live participants cheer, high-fives with holograms, she grins with sparkling eyes; the oak rings of the ceiling pulse with soft gold light. Sound: hall ambience, warm chimes per point, murmur. Vertical 9:16, 7 seconds. No subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts, do not change the shape of the map. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадр ~28,2 с: «Из разных регионов — одна команда. Один общий проект.» — Светлана (edge-tts, `03_grok_vo_05_f_edge-svetlana.mp3`). Совпадение по звуку 0,70.
+
+#### Подсцена 06 — Годы спустя
+
+**Время в финальном ролике:** 0:33,5–0:39,4.
+
+**Клип в финале:** Topview `03_topview_clip-06-v6-short.mp4` — Seedance 2.5, 6 с, 720p. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом 0,98–0,99. На стыке 33,5 с первый кадр участка ближе к Topview `03_topview_clip-06-15s.mp4` (тоже в «Актуальном», первые кадры у версий одинаковые).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/hs96BtnEM0noRg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-06-v6.png" alt="Стартовый кадр 06 v6" loading="lazy"></a><figcaption>Стартовый кадр 06 v6 · <a href="https://yadi.sk/i/hs96BtnEM0noRg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Эталон Арины — кадр 04 v6" loading="lazy"></a><figcaption>Эталон Арины — кадр 04 v6 · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ09_amfiteatr-godovye-koltsa.jpg" alt="Референс SNZ09 — амфитеатр" loading="lazy"></a><figcaption>Референс SNZ09 — амфитеатр · <a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ08_amfiteatr-agora.jpg" alt="Референс SNZ08 — амфитеатр «Агоры»" loading="lazy"></a><figcaption>Референс SNZ08 — амфитеатр «Агоры» · <a href="https://yadi.sk/i/mX8NOiOaM1KASw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-06-v6.png`, вход задачи Topview — frame06v6. В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final, SNZ09, SNZ08. Карта России — в актуальных границах, накладывалась отдельно.
+
+**Промт картинки · кадр 06**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. Same amphitheater, years later. In the center stands the woman from the reference, now about thirty-two, same face and light freckles, copper-red wavy shoulder-length hair, same cream blazer over a burgundy turtleneck, loose light trousers, white sneakers, now a mentor, confident yet playful: sly lively half-smile, one eyebrow slightly raised, sparkling eyes, energetic open-arm gesture welcoming the audience. In front of her, partly from behind, new young participants sit; around the hall holographic windows with new participants from far regions. Behind her LEAVE EMPTY airy space with a faint warm glow: no map (added afterwards in post). No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 6 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image, keep the woman's identity, freckles and red hair unchanged. Slow push-in. The mentor woman greets the new participants with an energetic open-arm gesture and a sly sparkling smile, the glowing holographic map of Russia behind her keeps its exact outline while its points grow into a large glowing network, new participants smile and applaud, holographic listeners nod; she winks. Sound: warm hall ambience, light applause. Vertical 9:16, 6 seconds. No subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts, do not change the shape of the map. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадр ~33,1 с: «Годы спустя её проект живёт по всей стране. Теперь она наставник.» — Светлана (edge-tts, `03_grok_vo_06_f_edge-svetlana.mp3`). Совпадение по звуку 0,90.
+
+#### Подсцена 07 — Остаются люди
+
+**Время в финальном ролике:** 0:39,7–0:44,5.
+
+**Клип в финале:** Topview `03_topview_clip-07-v6-short.mp4` — Seedance 2.5, 5 с, 720p. Лежит в `3 Анимация/Актуальное`. Совпадение с финалом 0,998–1,000. Версия с ладонями и искрой (v8) в финал не вошла.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/Wl4-vNmRnUi-Gg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-07-v6.png" alt="Стартовый кадр 07 v6 — вход клипа в финале" loading="lazy"></a><figcaption>Стартовый кадр 07 v6 — вход клипа в финале · <a href="https://yadi.sk/i/Wl4-vNmRnUi-Gg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/fOsgdATLtU2UNw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-07-v7.png" alt="Кадр 07 v7 — альтернатива" loading="lazy"></a><figcaption>Кадр 07 v7 — альтернатива · <a href="https://yadi.sk/i/fOsgdATLtU2UNw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/qCjalmsL44WLdQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-07-v8-start.png" alt="Кадр 07 v8 — старт (ладони и искра)" loading="lazy"></a><figcaption>Кадр 07 v8 — старт (ладони и искра) · <a href="https://yadi.sk/i/qCjalmsL44WLdQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/-rzNtdxaBFjJ4A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-07-v8-end.png" alt="Кадр 07 v8 — финал (ладони и искра)" loading="lazy"></a><figcaption>Кадр 07 v8 — финал (ладони и искра) · <a href="https://yadi.sk/i/-rzNtdxaBFjJ4A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7Pso02xzzIHb-w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-07-v8-end-a.png" alt="Кадр 07 v8 — финал, вариант a" loading="lazy"></a><figcaption>Кадр 07 v8 — финал, вариант a · <a href="https://yadi.sk/i/7Pso02xzzIHb-w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_ref_nastavnik.png" alt="Наставник (M3)" loading="lazy"></a><figcaption>Наставник (M3) · <a href="https://yadi.sk/i/SIVaEvvmZw-3ng" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ09_amfiteatr-godovye-koltsa.jpg" alt="Референс SNZ09 — амфитеатр" loading="lazy"></a><figcaption>Референс SNZ09 — амфитеатр · <a href="https://yadi.sk/i/U9RnnBGSPNcPAw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ15_auditoria-shkola-merov.jpg" alt="Референс SNZ15 — аудитория" loading="lazy"></a><figcaption>Референс SNZ15 — аудитория · <a href="https://yadi.sk/i/QslmJOtOMo7wig" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка клипа в финале — `02_grok_frame-07-v6.png`, вход задачи Topview — frame07v6. В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final, SNZ09, SNZ15, M3. Поздние кадры 07 v8 (start/end) делались для альтернативы «ладони и искра». Промты картинок 07 v7 и v8 не найдены.
+
+**Промт картинки · кадр 07**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. The oak walls and ceiling of the amphitheater dissolve into millions of warm gold-white particles of light rising upward; only people remain: a diverse group standing together in the middle holding hands (young woman with copper-red wavy hair and light freckles in a cream blazer, laughing joyfully with sparkling eyes; elderly man with white moustache and tweed jacket; young man with round glasses; woman in plain grey hoodie; teenager in plain green hoodie), clothes with no prints, and around them translucent holographic figures of people from other regions in a wide ring reaching toward each other. Sunrise glow, unity and scale. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 5 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image. Slow camera rise. The remaining walls and seats dissolve into drifting particles of light, the people stay and take each other by the hands, the red-haired woman laughs and swings the joined hands with energy, holographic figures in the ring step closer and join hands, the whole circle glows warm gold. Sound: choir of soft chimes, rising music. Vertical 9:16, 5 seconds. No subtitles, logos or watermarks. No sudden costume change, no morphing faces, no extra limbs, no jump cuts. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадр ~39,6 с: «Делаем сильных людей России ещё сильнее.» — Светлана (edge-tts, файл `03_grok_vo_09_f_edge-svetlana.mp3`, по сценарию это финальная фраза). Совпадение по звуку 0,82. Закадр 07 из сценария («Развивайтесь сами и развивайте среду вокруг себя.») в финале не звучит.
+
+**Альтернатива (не в финале):** Topview `03_topview_clip-07-v8-palms-15s.mp4` — Seedance 2.5, startEndFrame, 15 с, входы frame07v8start → frame07v8end. Идея: живые люди и голограммы тянут открытые ладони друг к другу, не касаясь, между ладонями вспыхивает золотая искра. Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+From the first image to the last image, one continuous slow orbit of the camera around the group at the eye level of the people, over 15 seconds, the people always stay in frame. The living people stand in a semicircle, each facing one bright glowing turquoise-gold translucent hologram in its own light ring one step away. First the living people and holograms look at each other and smile, the golden particles in the air drift; then, one pair after another, the living person and the hologram slowly raise open palms toward each other and stop with a small clear gap between the palms, and in the gap a bright golden spark flashes with a soft chime; the red-haired woman Arina in the cream blazer laughs and does the same. Nobody touches anybody, no hugging, no holding hands, hands never overlap, holograms stay in their rings. No speech, no talking. No morphing, no extra limbs, no jump cuts. Sound: soft warm chimes and gentle music, no voices. Vertical 9:16, 15 seconds. No subtitles, logos or watermarks. Photorealistic, cinematic, warm light.
+```
+
+**Альтернатива (не в финале):** Topview `03_topview_clip-07-v7-15s.mp4` — Seedance 2.5, 15 с, вход frame07v7: голограммы остаются далеко на заднем плане, не подходят и не касаются людей. Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image, keep all identities unchanged. Slow camera rise over 15 seconds, one continuous progression without looping. Phase 1: the real people stand in a circle holding hands, the red-haired woman laughs. Phase 2: the walls and seats of the hall slowly dissolve into drifting particles of light. Phase 3: the ceiling dissolves too, warm golden light fills the space. Phase 4: the circle of real living people keeps holding hands, smiling, swinging joined hands gently, the whole circle glows warm gold. The holographic figures stay only far away in the distance as motionless soft silhouettes of light: they do not approach, do not hug, do not touch the people and do not merge with them. No morphing, no extra limbs, no extra people appearing close to the circle, no jump cuts. Sound: choir of soft chimes, rising warm music. Vertical 9:16, 15 seconds. No subtitles, logos or watermarks. Photorealistic, cinematic, warm light.
+```
+
+#### Подсцена 08 — Реплика Арины
+
+**Время в финальном ролике:** 0:44,6–0:49,6.
+
+**Клип в финале:** Grok `03_grok_clip-08-15s-v2.mp4` — 15 с, со своей синхронной речью. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом по кадрам 0,97–0,98; речь в финале совпадает с речью этого клипа (0,66), а не с Topview Wan 3.0 08 v7 (0,45).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/pk6DwTwiKm2HSg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-08-v6.png" alt="Стартовый кадр 08 v6" loading="lazy"></a><figcaption>Стартовый кадр 08 v6 · <a href="https://yadi.sk/i/pk6DwTwiKm2HSg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-04-v6.png" alt="Эталон Арины — кадр 04 v6" loading="lazy"></a><figcaption>Эталон Арины — кадр 04 v6 · <a href="https://yadi.sk/i/7a6yxsuoCe74xg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_ref_geroinya_final.png" alt="Развёртка героини Арины" loading="lazy"></a><figcaption>Развёртка героини Арины · <a href="https://yadi.sk/i/TfIw8y0x8jpOKg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-08-v6.png`. В сценарии v5 для картинки указаны референсы: frame-04-v4, ref_geroinya_final.
+
+**Промт картинки · кадр 08**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. Close frontal portrait of Arina at about thirty-two (same face as the reference: copper-orange wavy shoulder-length hair, light eyes, light natural freckles across nose and cheeks), chest up, centered, looking into the camera with sparkling mischievous eyes, one eyebrow very slightly raised, MOUTH CLOSED, sly charming half-smile, head very slightly tilted, cream blazer over a burgundy turtleneck. Behind her blurred amphitheater with oak annual rings and soft holographic windows. Face large and clear. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Grok, 15 с**
+
+Промт, отправленный в Grok для `03_grok_clip-08-15s-v2`, не найден. Ниже — подготовленный промт кадра 08 на 15 с из файла `1 Сценарий/01_grok_prompts-video-v5-15s.txt` (там он подписан как Wan 3.0); не подтверждено, что Grok получил именно его.
+
+```text
+Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Very slow push-in over the whole 15 seconds. First 3 seconds: she breathes, looks around softly with a playful sparkle in her eyes, a slight smile grows. Then she looks straight at the camera with a sly half-smile and says clearly in Russian, with natural accurate lip-sync, once only: «Сенеж — это не стены. Это люди.» The line takes about 3 seconds, confident warm lively voice of a young woman with a hint of mischief, a clear pause after «стены», a slight eyebrow raise and a nod on «люди». After the line, in silence for the remaining time: she smiles brightly, tilts her head, a quick wink, a warm laugh without words, soft applause rises from the audience off-screen and a warm pulse of light spreads behind her, she looks at the camera confidently until the end. Sound: her voice clear, room tone, applause in the last 6 seconds, no music. Vertical 9:16, 15 seconds. Do not repeat the line, no looping, no subtitles, no logos, no morphing face.
+```
+
+**Звук:** Реплика Арины ~44,7–48,1 с: «Сенеж — это не стены. Это люди.» (ударение «Сене́ж»). Это собственная речь клипа Grok `03_grok_clip-08-15s-v2`, отдельной озвучки поверх нет.
+
+**Альтернатива (не в финале):** Topview `03_topview_clip-08-v7-15s.mp4` — Wan 3.0, 15 с, со звуком, вход frame08v6, с фонетической подсказкой ударения «Сене́ж». Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Very slow push-in over the whole 15 seconds. First 3 seconds: she breathes, looks around softly with a playful sparkle in her eyes, a slight smile grows. Then she looks straight at the camera with a sly half-smile and says clearly in native Russian, with natural accurate lip-sync, once only: «Сене́ж — это не стены́. Это лю́ди.» The first word is the name «Сене́ж», pronounced Se-NYEZH: stress on the second syllable, the first «е» is a clear short «se» as in «сестра» (never «Si-nezh», never «Sinezh»), the second «е» as in «нет», the last sound is a hard «zh». The line takes about 3 seconds, confident warm lively voice of a young woman about thirty with a hint of mischief, a clear pause after «стены», a slight eyebrow raise and a nod on «люди». After the line, in silence for the remaining time: she smiles brightly, tilts her head, a quick wink, a warm laugh without words, soft applause rises from the audience off-screen and a warm pulse of light spreads behind her, she looks at the camera confidently until the end. Sound: her voice clear, room tone, applause in the last 6 seconds, no music. Vertical 9:16, 15 seconds. Do not repeat the line, no looping, no subtitles, no logos, no morphing face.
+```
+
+#### Подсцена 09 — Свет по стране
+
+**Время в финальном ролике:** 0:49,8–0:56,7.
+
+**Клип в финале:** Topview `03_topview_clip-09-15s.mp4` — Seedance 2.5, 15 с, 720p. Лежит в `3 Анимация/Актуальное` и в корне `3 Анимация/Попытки`. Совпадение с финалом 0,999–1,000.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/rNGIiT2c0BdVKA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/02_grok_frame-09-v3.png" alt="Стартовый кадр 09 v3" loading="lazy"></a><figcaption>Стартовый кадр 09 v3 · <a href="https://yadi.sk/i/rNGIiT2c0BdVKA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ01_kampus-aerofoto.jpg" alt="Референс SNZ01 — кампус, аэрофото" loading="lazy"></a><figcaption>Референс SNZ01 — кампус, аэрофото · <a href="https://yadi.sk/i/V70-nSX9eorwUg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-14/SNZ04_ozero-s-vysoty.jpg" alt="Референс SNZ04 — озеро с высоты" loading="lazy"></a><figcaption>Референс SNZ04 — озеро с высоты · <a href="https://yadi.sk/i/Pbp8yS4wIaFQfg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Картинка и референсы:** Стартовая картинка `02_grok_frame-09-v3.png`, вход задачи Topview — frame09. В сценарии v5 для картинки указаны референсы локации SNZ01 и SNZ04.
+
+**Промт картинки · кадр 09**
+
+Промт картинки — из сценария v5 (раздел 5 «Промты»), общая приставка и хвост подставлены. Журнала фактической отправки этого промта в генератор картинок не найдено: рядом с картинками на Яндекс Диске нет `.txt` с промтом, в метаданных PNG промта нет.
+
+```text
+Vertical 9:16 portrait frame, 1080x1920, fill the entire frame edge to edge, no letterbox, no black bars, no borders. Photorealistic cinematic still, 35mm film look, year 2040, warm golden light, timber and glass, no neon, no acid sci-fi. High aerial drone shot at golden sunrise: the six-petal Senezh campus beside the lake in the lower part of the frame, glowing warm; from it a vast network of thin lines of warm gold-white light spreads across the land over forests, rivers and towns to the curved horizon with glowing nodes at the towns. Warm peach sky, large clean space on top for the title, small drones. No on-screen text, no letters (except the real red sign in frame 02), no logos, no watermark, no collage, no duplicated faces.
+```
+
+**Промт видео · клип в финале · Topview Seedance 2.5, 15 с**
+
+Точный текст, отправленный в Topview (история задач доски «Разное»).
+
+```text
+Start from the attached image. Slow pull-back and rise over 15 seconds, one continuous progression without looping. Phase 1: the campus glows warm at sunrise. Phase 2: the network of light slowly spreads outward from the campus. Phase 3: nodes light up one by one toward the horizon, drones glide across the sky. Phase 4: the sun rises higher and the network covers the whole land. Hopeful and calm. Sound: dawn ambience, music resolves. Vertical 9:16, 15 seconds. No subtitles, logos or watermarks. No jump cuts. Photorealistic, cinematic, warm light.
+```
+
+**Звук:** Закадра нет: после ~48 с в финале голос не звучит.
+
+**Чего не хватает:** промты, фактически отправленные в Grok (подлёт 01→02, 02, 04, 08), не найдены; для 02, 04 и 08 приведены подготовленные тексты из файлов промтов, для подлёта промта Grok нет. Журнала отправки промтов картинок в генератор нет — промты картинок взяты из сценария v5. Промты картинок 07 v7 и 07 v8 не найдены.
 
 **Папка на Яндекс Диске:** `Нейровидео/Разное/Хакатон`. Общие блоки: `1 Сценарий`, `2 Изображения`, `3 Анимация`, `4 Финальный ролик`. В `.Грок` и `. Topview` — подпапки блоков 1–3. `.Syntx` — папка напарника, только чтение.
 
-**Перед запуском:** ждёт наполнения. Не запускать генерацию изображений или видео по этой карточке. Публикация заготовки не означает художественной приёмки и не разрешает траты.
+**Папки с материалами на Яндекс Диске:** [вся папка хакатона](https://yadi.sk/d/T183PQerDm-EsA) · [2 Изображения/Актуальное](https://yadi.sk/d/k7bH0X0_IKj6Zw) · [3 Анимация/Актуальное](https://yadi.sk/d/0iZNC5D4UU2zdQ) · [4 Финальный ролик](https://yadi.sk/d/krw-zc7Zcn_WLg).
+
+**Перед запуском:** хакатон завершён, финальный ролик готов. Не запускать генерацию изображений или видео по этой карточке без команды владельца.
