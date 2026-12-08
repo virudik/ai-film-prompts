@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T09:40:29Z",
+  "checked_at": "2026-12-08T09:50:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 68 -> 72"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -28,9 +26,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "pages_scanned": 19,
-    "tasks_seen": 746,
-    "api_requests": 34,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 9,
     "detail_failed": []
   },
   "cursor": {
@@ -58,8 +56,8 @@
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
-    "active_not_unlimited": 1
+    "complete": false,
+    "active_not_unlimited": 0
   },
   "active_tasks": [
     {
@@ -71,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2096,
-      "wait_seconds": 69784,
+      "queue_count": 2088,
+      "wait_seconds": 69189,
       "process_seconds": null
     },
     {
@@ -84,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1744,
-      "wait_seconds": 52504,
+      "queue_count": 1737,
+      "wait_seconds": 51909,
       "process_seconds": null
     },
     {
@@ -97,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 786,
-      "wait_seconds": 17943,
+      "queue_count": 763,
+      "wait_seconds": 17348,
       "process_seconds": null
     },
     {
@@ -110,22 +108,9 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1343,
-      "wait_seconds": 35225,
+      "queue_count": 1330,
+      "wait_seconds": 34628,
       "process_seconds": null
-    },
-    {
-      "task_id": "89aae094b3d741dfb1275ed83af2651d",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:39:53",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
     },
     {
       "task_id": "a5789bd9acf24856bd53026fcd363508",
@@ -136,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2404,
-      "wait_seconds": 87063,
+      "queue_count": 2396,
+      "wait_seconds": 86468,
       "process_seconds": null
     },
     {
@@ -149,291 +134,23 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 52,
-      "wait_seconds": 663,
+      "queue_count": 26,
+      "wait_seconds": 67,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "8df8462d3bdd4d4eb943255e999fe723",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "success",
-      "created_at": "2026-12-08 09:32:12",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Very slow cinematic drone rise and gentle push forward over the campus, over 15 seconds, one continuous progression without looping. Phase 1: mist drifts over the lake a"
-    },
-    {
-      "task_id": "282295cf5e9d49ee8b9f809f5900b4e8",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "success",
-      "created_at": "2026-12-08 09:32:12",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the identities of the red-haired woman and the elderly mentor unchanged. Slow orbit over 15 seconds, one continuous progression without looping. Phase 1: the mentor"
-    },
-    {
-      "task_id": "0eee1505d88f4b6fafd27228b97722c1",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "success",
-      "created_at": "2026-12-08 09:32:12",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity and copper-red hair unchanged. Smooth slow tracking shot at a lively, bouncy walking pace over 15 seconds, one continuous progression without l"
-    },
-    {
-      "task_id": "89aae094b3d741dfb1275ed83af2651d",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:39:53",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Transition shot from the first image to the last image: one continuous FPV drone camera move, no cuts, over 10 seconds. Phase 1 (0-3 s): the camera starts high above the Senezh campus at sunrise and b"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [
     {
-      "task_id": "296bf1eb13e743e08cd5048b0732289b",
+      "task_id": "89aae094b3d741dfb1275ed83af2651d",
       "scene_id": null,
       "final_status": "success",
-      "completed_at": "2026-12-08 09:31:09",
-      "error_code": null
-    },
-    {
-      "task_id": "356e41b340c24951a568c42bf73e275e",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:32:19",
-      "error_code": null
-    },
-    {
-      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:35:08",
-      "error_code": null
-    },
-    {
-      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:20",
-      "error_code": null
-    },
-    {
-      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:30:46",
-      "error_code": null
-    },
-    {
-      "task_id": "d42b0954aaac4792b9fec255e801623d",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:50",
+      "completed_at": "2026-12-08 09:44:08",
       "error_code": null
     }
   ],
   "missing_known_active": [],
   "recent_completions": [
-    {
-      "task_id": "282295cf5e9d49ee8b9f809f5900b4e8",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:38:13"
-    },
-    {
-      "task_id": "0eee1505d88f4b6fafd27228b97722c1",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:36:21"
-    },
-    {
-      "task_id": "8df8462d3bdd4d4eb943255e999fe723",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:35:36"
-    },
-    {
-      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:35:08"
-    },
-    {
-      "task_id": "356e41b340c24951a568c42bf73e275e",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:32:19"
-    },
-    {
-      "task_id": "d42b0954aaac4792b9fec255e801623d",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:50"
-    },
-    {
-      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:20"
-    },
-    {
-      "task_id": "296bf1eb13e743e08cd5048b0732289b",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:31:09"
-    },
-    {
-      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:30:46"
-    },
-    {
-      "task_id": "0ef880035e65497ba9d44451d9ff5043",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:24:13"
-    },
-    {
-      "task_id": "917c65a9874c47cdac30cab2be324145",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:23:26"
-    },
-    {
-      "task_id": "a21e4983eba2472d96f3ac192d146911",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:49"
-    },
-    {
-      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:42"
-    },
-    {
-      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:17"
-    },
-    {
-      "task_id": "4c9438f840114e0793c19090a26e4f42",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:21:07"
-    },
-    {
-      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 09:20:16"
-    },
-    {
-      "task_id": "0c34927bc441477f9ec72113830f864a",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:37"
-    },
-    {
-      "task_id": "d0e701b3d8e7433eb93e2ab0fb05b54f",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:07"
-    },
-    {
-      "task_id": "dd10309a909540a5988adb1573a575d9",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:04"
-    },
-    {
-      "task_id": "10bb28667b0149958becbd15c216e206",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:51:02"
-    },
-    {
-      "task_id": "f6235c9d0855447a82a791c107f51531",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:50:52"
-    },
-    {
-      "task_id": "f36c71bf24434e608297d39ffd19598d",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:50:46"
-    },
-    {
-      "task_id": "bb1fb2b5b1c842289d6ce775f8bc1549",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:40:06"
-    },
-    {
-      "task_id": "9ba7c5ed875441ffb311b0fd4559f801",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:38:41"
-    },
-    {
-      "task_id": "1b36c69b6ccd4d1bbf4ca042d22ebd6b",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:38:27"
-    },
-    {
-      "task_id": "e12197e9c8904809928d2d586120d7b6",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:38:10"
-    },
-    {
-      "task_id": "3628b4b127f64848b1c80349454ecca8",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:37:55"
-    },
-    {
-      "task_id": "1ea74085f1014c1a84378cb990f414b9",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:37:17"
-    },
     {
       "task_id": "c271517a213f4cf193384e5118d39a8c",
       "scene_id": 90,
@@ -447,11 +164,25 @@
       "mapping": "task_map",
       "final_status": "success",
       "completed_at": "2026-12-07 21:37:50"
+    },
+    {
+      "task_id": "4c719d7afb1c4dd6aaac4644c5b755f3",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "success",
+      "completed_at": "2026-12-07 11:50:54"
+    },
+    {
+      "task_id": "adaa059e3d68496d91c851318d7fc6a9",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "fail",
+      "completed_at": "2026-12-07 11:40:36"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T08:40:32Z",
-    "monitor_age_minutes": 60,
+    "monitor_age_minutes": 70,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
