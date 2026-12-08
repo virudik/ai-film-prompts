@@ -304,7 +304,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-08T09:00:37Z",
+      "checked_at": "2026-12-08T09:30:29Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -322,8 +322,8 @@
   },
   "health": "degraded",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-08T09:00:55Z",
-    "completed_at": "2026-12-08T09:00:55Z",
+    "started_at": "2026-12-08T09:30:37Z",
+    "completed_at": "2026-12-08T09:30:37Z",
     "health": "degraded",
     "phases_completed": [
       "topview_scan"
@@ -332,7 +332,7 @@
       "telemetry_publish"
     ],
     "runner": "robot_scheduled_task",
-    "note": "hold: finished_without_scene:0c34927b; finished_without_scene:10bb2866; finished_without_scene:d0e701b3; finished_without_scene:dd10309a; finished_without_scene:f36c71bf; finished_without_scene:f6235c9d"
+    "note": "hold: finished_without_scene:1362ace3; finished_without_scene:4c9438f8; finished_without_scene:5151964c; finished_without_scene:917c65a9; finished_without_scene:a21e4983"
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -391,7 +391,7 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-08T09:00:55Z",
+  "last_completed_cycle_at": "2026-12-08T09:30:37Z",
   "last_successful_cycle_at": "2026-12-08T08:40:47Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
@@ -407,7 +407,7 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-08T09:00:55Z"
+    "robot": "2026-12-08T09:30:37Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
