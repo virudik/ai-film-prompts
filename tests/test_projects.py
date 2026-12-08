@@ -108,7 +108,8 @@ class RegistryTests(unittest.TestCase):
         switcher = (ROOT / "projects.js").read_text(encoding="utf-8")
         self.assertIn("id:'stikhiy',name:'Стахий',emoji:'📷'", switcher)
         status = json.loads((ROOT / candidate["status"]).read_text())
-        self.assertEqual((status["scene_ids"], status["prompt_texts"]), ([1], 53))
+        # 53 промта до v3; 08.12.2026 v3 «как в сериале» добавила 41 шот 1-V01…1-V41 (коммит 2cb173413) → 94.
+        self.assertEqual((status["scene_ids"], status["prompt_texts"]), ([1], 94))
         refs = json.loads((ROOT / candidate["references"]).read_text())
         self.assertEqual((len(refs["characters"]), len(refs["assets"])), (13, 14))
         sheets = {c["id"]: c["model_sheet"]["gallery"] for c in refs["characters"]}

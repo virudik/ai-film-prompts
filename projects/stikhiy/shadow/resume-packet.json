@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-08T15:15:48+00:00",
-  "source_head": "4e6b07653a90332d5437222c96d1e1d7ec55d5a9",
-  "source_fingerprint": "13551871dc4c563d0ada09aafde5d6e1d991b556ccdd7d2473dc2535d5da019b",
+  "checked_at": "2026-12-08T15:27:22+00:00",
+  "source_head": "5ac834be429fcbe0ff359ecb208b800be2e1fa04",
+  "source_fingerprint": "fc061407293f589769aea67b9dc250209e6a04e4b199e29025ba7a4b1c5cab80",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -15,35 +15,26 @@
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
     "status": "awaiting_editorial_review",
-    "last_completed": "Подготовлены четыре референса, 25 базовых и восемь дополнительных промптов, карта русских реплик для Grok и единственный монтаж 03:52.",
-    "next_action": "Grok: 03:52; проверить синхронную русскую речь 06/08/10, записать закадр отдельно, использовать корпус Зенит‑12сд без читаемой маркировки во всех планах; Dot не запускает.",
-    "verified_at": "2026-11-26T22:09:08+00:00",
+    "last_completed": "08.12: сцена 1 v3 «как в сериале» готова — 41 шот 1-V01…1-V41; актуальный монтаж v3.1 04:36 (https://yadi.sk/i/kA3V72DPtKXzwA), прежний v3 сохранён.",
+    "next_action": "Приёмка монтажа v3.1 — за владельцем; без его решения новые генерации и версии не запускать.",
+    "verified_at": "2026-12-08T15:26:58+00:00",
     "blockers": [],
     "evidence": [
       {
-        "file": "projects/stikhiy/references/scenes/scene-1/reference-bindings.json",
-        "sha256": "ee455921736f0ae96eed6d5571ef654900c928cfed502593ba40f88928e301a2"
-      },
-      {
-        "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
-        "sha256": "cbdc46272c04d303949b912e5619be65465ab76bc76dc2808ab0969a1e242113"
-      },
-      {
-        "file": "projects/stikhiy/references/scenes/scene-1/manifest.json",
-        "sha256": "d2976a0f28c4eb39b8688205d9194108778772ed1f898a6442feb133c27ef2a0"
+        "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
+        "sha256": "aa664a63074413369f2adec5c4e660c0be474460e88ae7d612459da9cc45878e"
       }
     ],
     "read_next": [
-      "projects/stikhiy/INSTRUCTIONS.md",
-      "projects/stikhiy/references/scenes/scene-1/production-preflight.md"
+      "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md"
     ],
     "checkpoint": {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "anchor": "# 27.11.2026 — Стахий: подготовка пакета сцены 1",
-      "sha256": "f4537c2a43e42cff25ba0d4004c194c00ed62f4f91c67cd32876d997f1bc9533"
+      "anchor": "# 08.12.2026 — Стахий: сцена 1 v3 «как в сериале» готова, актуальный монтаж v3.1",
+      "sha256": "4b660863b90bd2862aab264780fabc418c1a7c9c1b0714aff0374cc9ce4d1783"
     }
   },
-  "checkpoint_text": "# 27.11.2026 — Стахий: подготовка пакета сцены 1\n\nwork_id: STIKHIY-SCENE1-20261118\n\nФасад и двор, два листа деда Толи с кепкой, сценарий и автономные промпты 9:16 подготовлены. Две разные Ольги: Ольга Чечулина, впоследствии Мазур, — сестра Надежды и Валерия, крёстная Стахия и мама Юлии. Ольга Гусарова, впоследствии Чечулина, — жена Валерия и мама Виктории; пока в сериал не входит, её фото не присылались. На присланных фото с Ольгой — Ольга Мазур; конкретный файл её лица пока не привязан.\n\nВладелец выбрал единственный рабочий монтаж 03:52 с 8 монтажными карточками. Контрольная читка перед запуском — у Grok. Для «Зенита» выбран постановочный корпус 12сд без читаемого индекса и надписей на коробке. Семейную модель не утверждаем; от ожидания фото не зависит рабочий монтаж. Запуск делает Grok.\n",
+  "checkpoint_text": "# 08.12.2026 — Стахий: сцена 1 v3 «как в сериале» готова, актуальный монтаж v3.1\n\nwork_id: STIKHIY-SCENE1-20261118\n\n- Сцена 1 v3 «как в сериале» готова (08.12.2026): 41 шот 1-V01…1-V41, монтаж 04:36. Больше диалогов, динамики и крупных планов; закадровый голос звучит дважды (S38, S41). Сценарий и покадровый план — `projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md`. Коммит 2cb173413.\n- Актуальный монтаж — v3.1: https://yadi.sk/i/kA3V72DPtKXzwA (04:36, 1080×1920). В v3.1 перегенерированы шоты S01, S35, S36, S38, S39, S41, их промты исправлены. Прежний монтаж v3 сохранён: https://yadi.sk/i/Cgb2x5TEYPsI3g. Коммит a499a5e1d.\n- Следующий шаг: приёмка v3.1 — за владельцем. Без его решения новые генерации и новые версии не запускать.\n\nchecked_at: 2026-12-08T15:27:00+00:00\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -137,8 +128,7 @@
     }
   ],
   "read_next": [
-    "projects/stikhiy/INSTRUCTIONS.md",
-    "projects/stikhiy/references/scenes/scene-1/production-preflight.md"
+    "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md"
   ],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
@@ -239,24 +229,14 @@
       "bytes": 8331
     },
     {
-      "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
-      "sha256": "cbdc46272c04d303949b912e5619be65465ab76bc76dc2808ab0969a1e242113",
-      "bytes": 24026
-    },
-    {
-      "file": "projects/stikhiy/references/scenes/scene-1/manifest.json",
-      "sha256": "d2976a0f28c4eb39b8688205d9194108778772ed1f898a6442feb133c27ef2a0",
-      "bytes": 34402
-    },
-    {
-      "file": "projects/stikhiy/references/scenes/scene-1/reference-bindings.json",
-      "sha256": "ee455921736f0ae96eed6d5571ef654900c928cfed502593ba40f88928e301a2",
-      "bytes": 55069
+      "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
+      "sha256": "aa664a63074413369f2adec5c4e660c0be474460e88ae7d612459da9cc45878e",
+      "bytes": 11341
     },
     {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "sha256": "6f9ee8cd2b74b2301ecb9066c0781a07f255a05ed1088e2bce0e905eae747323",
-      "bytes": 5769
+      "sha256": "d8089a432c7708c0b6b09ea498cad21c37569c4e260b19f9ea069ae0ff0c69d5",
+      "bytes": 6907
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
@@ -265,8 +245,8 @@
     },
     {
       "file": "projects/stikhiy/work-resume-register.json",
-      "sha256": "f26d482bc652db060ce060a6e49107d913b032d110c296dfa293845b14344bc2",
-      "bytes": 4145
+      "sha256": "e5b6279f3a8bb3ff51a8c96d70800c6d0030a409308d218f17280db6b21506b8",
+      "bytes": 3457
     },
     {
       "file": "shadow/current-checkpoint.md",
@@ -284,5 +264,5 @@
       "bytes": 2456288
     }
   ],
-  "packet_bytes": 5953
+  "packet_bytes": 5489
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T15:14:16Z",
-  "status": "warn",
-  "warnings": 1,
+  "checked_at": "2026-12-08T15:28:39Z",
+  "status": "ok",
+  "warnings": 0,
   "info": 8,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -53,12 +53,6 @@
       "code": "resume-selected-waiting",
       "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 42 дн.",
       "file": "projects/kot-detektiv/shadow/resume-packet.json"
-    },
-    {
-      "level": "warn",
-      "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 26.11.2026, старше 7 дней (11).",
-      "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
 }

@@ -1,50 +1,41 @@
 {
   "schema_version": 1,
   "project": "stikhiy",
-  "last_updated_at": "2026-11-26T22:09:08+00:00",
+  "last_updated_at": "2026-12-08T15:26:58+00:00",
   "active_work": [
     {
       "work_id": "STIKHIY-SCENE1-20261118",
       "project": "stikhiy",
       "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
       "status": "awaiting_editorial_review",
-      "updated_at": "2026-11-26T22:09:08+00:00",
+      "updated_at": "2026-12-08T15:26:58+00:00",
       "completed": [
         "18.11.2026: создана сцена 1 «Ради этого стоит жить» по файлу «Фильм Стахий.docx»: 188 с, 9:16, 10 авторских эпизодов, A=15×15 с / B=10×30 с с монтажной обрезкой. Сценарные карточки, не READY. Озвучка эпизода 06 перегружена; фото/внешности и факты реконструкции ждут согласования. Очередь и генерации не менялись.",
         "18.11.2026: сцена 1 Стахий —25 автономных DRAFT-промптов (15×15 с /10×30 с),10 отдельных PNG локаций без людей созданы штатным ChatGPT и связаны с каждой подсценой/промптом. Все not_approved, видео не запускались, Topview/платные кредиты не использовались. Владелец позже пришлёт фото людей, после них 3D-модели. Ночной диалог50 слов: проба озвучки и решение о расширении тайминга ещё нужны; исходные188с сохранены."
       ],
-      "next_action": "Grok: 03:52; проверить синхронную русскую речь 06/08/10, записать закадр отдельно, использовать корпус Зенит‑12сд без читаемой маркировки во всех планах; Dot не запускает.",
+      "next_action": "Приёмка монтажа v3.1 — за владельцем; без его решения новые генерации и версии не запускать.",
       "canonical_refs": [
         "projects/stikhiy/video-prompts.md#scene-1",
         "projects/stikhiy/references/scenes/scene-1/source-scenario.md"
       ],
       "recovery": {
         "schema_version": 1,
-        "verified_at": "2026-11-26T22:09:08+00:00",
-        "last_completed": "Подготовлены четыре референса, 25 базовых и восемь дополнительных промптов, карта русских реплик для Grok и единственный монтаж 03:52.",
-        "next_action": "Grok: 03:52; проверить синхронную русскую речь 06/08/10, записать закадр отдельно, использовать корпус Зенит‑12сд без читаемой маркировки во всех планах; Dot не запускает.",
+        "verified_at": "2026-12-08T15:26:58+00:00",
+        "last_completed": "08.12: сцена 1 v3 «как в сериале» готова — 41 шот 1-V01…1-V41; актуальный монтаж v3.1 04:36 (https://yadi.sk/i/kA3V72DPtKXzwA), прежний v3 сохранён.",
+        "next_action": "Приёмка монтажа v3.1 — за владельцем; без его решения новые генерации и версии не запускать.",
         "checkpoint": {
           "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-          "anchor": "# 27.11.2026 — Стахий: подготовка пакета сцены 1",
-          "sha256": "f4537c2a43e42cff25ba0d4004c194c00ed62f4f91c67cd32876d997f1bc9533"
+          "anchor": "# 08.12.2026 — Стахий: сцена 1 v3 «как в сериале» готова, актуальный монтаж v3.1",
+          "sha256": "4b660863b90bd2862aab264780fabc418c1a7c9c1b0714aff0374cc9ce4d1783"
         },
         "evidence": [
           {
-            "file": "projects/stikhiy/references/scenes/scene-1/reference-bindings.json",
-            "sha256": "ee455921736f0ae96eed6d5571ef654900c928cfed502593ba40f88928e301a2"
-          },
-          {
-            "file": "projects/stikhiy/references/scenes/scene-1/continuity-edit-v2.md",
-            "sha256": "cbdc46272c04d303949b912e5619be65465ab76bc76dc2808ab0969a1e242113"
-          },
-          {
-            "file": "projects/stikhiy/references/scenes/scene-1/manifest.json",
-            "sha256": "d2976a0f28c4eb39b8688205d9194108778772ed1f898a6442feb133c27ef2a0"
+            "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
+            "sha256": "aa664a63074413369f2adec5c4e660c0be474460e88ae7d612459da9cc45878e"
           }
         ],
         "read_next": [
-          "projects/stikhiy/INSTRUCTIONS.md",
-          "projects/stikhiy/references/scenes/scene-1/production-preflight.md"
+          "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md"
         ],
         "blockers": []
       }
