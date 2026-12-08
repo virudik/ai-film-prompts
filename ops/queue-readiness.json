@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "26bf8385a0fec7726339138bb6def446de7ee9f89f602b9c8f7f578ee31945b5",
+  "source_queue_sha256": "14b3b02cabdabf3b0adc8ff3ab71462f03769ac384c0c5d1b162ac7a6e79326f",
   "source_task_map_sha256": "57241748463957f84c6c9fbef25e31a0f9dcb474dd2ae3fcee2ab2a770879467",
   "topview_checked_at": "2026-12-08T17:00:33Z",
   "items": [
@@ -39,33 +39,6 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "claimed"
-    },
-    {
-      "id": "S90M-WAN30",
-      "scene_id": 90,
-      "part_label": "90M · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90N-WAN30",
-      "scene_id": 90,
-      "part_label": "90N · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "S90O-WAN30",
-      "scene_id": 90,
-      "part_label": "90O · Wan 3.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "S90P-WAN30",
@@ -195,5 +168,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-08T17:00:39.801086Z"
+  "checked_at": "2026-12-08T17:03:26.800029Z"
 }
