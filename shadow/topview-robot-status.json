@@ -3,20 +3,20 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T10:20:38Z",
+  "checked_at": "2026-12-08T10:30:31Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 79 -> 81",
-      "main board grew by 6, newest page shows only 0 new"
+      "board c934cec563ea45e1b37d12657821ebd5 count 81 -> 82",
+      "main board grew by 17, newest page shows only 0 new"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 81,
+      "c934cec563ea45e1b37d12657821ebd5": 82,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -27,11 +27,11 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 770
+      "1a6244cf1ae747ef847d949a80d6133c": 787
     },
     "pages_scanned": 19,
     "tasks_seen": 752,
-    "api_requests": 29,
+    "api_requests": 28,
     "detail_failed": []
   },
   "cursor": {
@@ -39,7 +39,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 81,
+      "c934cec563ea45e1b37d12657821ebd5": 82,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -50,9 +50,9 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 770
+      "1a6244cf1ae747ef847d949a80d6133c": 787
     },
-    "last_full_scan_at": "2026-12-08T10:20:38Z"
+    "last_full_scan_at": "2026-12-08T10:30:31Z"
   },
   "slots": {
     "capacity": 6,
@@ -60,22 +60,9 @@
     "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
-    "active_not_unlimited": 1
+    "active_not_unlimited": 0
   },
   "active_tasks": [
-    {
-      "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 10:20:38",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
     {
       "task_id": "213621ff64934f969922e45fcc7b4e2c",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -85,8 +72,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1902,
-      "wait_seconds": 59414,
+      "queue_count": 1888,
+      "wait_seconds": 58814,
       "process_seconds": null
     },
     {
@@ -98,8 +85,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1525,
-      "wait_seconds": 42134,
+      "queue_count": 1510,
+      "wait_seconds": 41534,
       "process_seconds": null
     },
     {
@@ -111,8 +98,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 377,
-      "wait_seconds": 7574,
+      "queue_count": 353,
+      "wait_seconds": 6974,
       "process_seconds": null
     },
     {
@@ -124,8 +111,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1034,
-      "wait_seconds": 24854,
+      "queue_count": 1010,
+      "wait_seconds": 24253,
       "process_seconds": null
     },
     {
@@ -137,49 +124,37 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2242,
-      "wait_seconds": 76694,
+      "queue_count": 2227,
+      "wait_seconds": 76093,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "61028f89b1b44374bf17b22e25d151d8",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "success",
-      "created_at": "2026-12-08 10:14:12",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep all identities unchanged. Slow camera rise over 15 seconds, one continuous progression without looping. Phase 1: the real living people stand in the inner circle ho"
-    },
+  "unknown_new": [],
+  "finished_known": [
     {
       "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "init",
-      "created_at": "2026-12-08 10:20:38",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep all identities unchanged. Slow camera rise over 15 seconds, one continuous progression without looping. The real living people are the small group in the middle sta"
-    }
-  ],
-  "finished_known": [
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:25:31",
+      "error_code": null
+    },
     {
       "task_id": "bcf02f7360464aa588302e69871a89af",
       "scene_id": 90,
       "final_status": "success",
       "completed_at": "2026-12-08 10:02:57",
       "error_code": null
-    },
-    {
-      "task_id": "d2da497ce0394961be7d23e5f0f3a15d",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:13:03",
-      "error_code": null
     }
   ],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:25:31"
+    },
     {
       "task_id": "61028f89b1b44374bf17b22e25d151d8",
       "scene_id": null,
@@ -382,18 +357,11 @@
       "mapping": "unknown_new",
       "final_status": "success",
       "completed_at": "2026-12-08 08:50:46"
-    },
-    {
-      "task_id": "bb1fb2b5b1c842289d6ce775f8bc1549",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:40:06"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T10:00:27Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 6,
     "robot_occupied": 5,
     "consistent": false,
