@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T10:00:27Z",
+  "checked_at": "2026-12-08T10:10:26Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 72 -> 77"
+      "board c934cec563ea45e1b37d12657821ebd5 count 77 -> 79"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 77,
+      "c934cec563ea45e1b37d12657821ebd5": 79,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -29,8 +29,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
     "pages_scanned": 19,
-    "tasks_seen": 749,
-    "api_requests": 30,
+    "tasks_seen": 750,
+    "api_requests": 31,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 77,
+      "c934cec563ea45e1b37d12657821ebd5": 79,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,15 +51,15 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "last_full_scan_at": "2026-12-08T10:00:27Z"
+    "last_full_scan_at": "2026-12-08T10:10:26Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 6,
-    "free": 0,
+    "occupied": 5,
+    "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
-    "active_not_unlimited": 3
+    "active_not_unlimited": 1
   },
   "active_tasks": [
     {
@@ -71,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2086,
-      "wait_seconds": 69120,
+      "queue_count": 1995,
+      "wait_seconds": 63951,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1734,
-      "wait_seconds": 51840,
+      "queue_count": 1625,
+      "wait_seconds": 46671,
       "process_seconds": null
     },
     {
@@ -97,35 +97,9 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 745,
-      "wait_seconds": 17280,
+      "queue_count": 558,
+      "wait_seconds": 12111,
       "process_seconds": null
-    },
-    {
-      "task_id": "442bf256d6d94ed69ab0e760b7ba301f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:59:26",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:58:15",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 204
     },
     {
       "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
@@ -136,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1325,
-      "wait_seconds": 34560,
+      "queue_count": 1178,
+      "wait_seconds": 29390,
       "process_seconds": null
     },
     {
@@ -149,69 +123,95 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2393,
-      "wait_seconds": 86400,
+      "queue_count": 2314,
+      "wait_seconds": 81231,
       "process_seconds": null
     },
     {
-      "task_id": "a78b5a14d9934a5a8fdc05b3c5988781",
+      "task_id": "d2da497ce0394961be7d23e5f0f3a15d",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "status": "running",
       "unlimited": false,
-      "created_at": "2026-12-08 09:59:26",
+      "created_at": "2026-12-08 10:08:31",
       "model": null,
       "scene_id": null,
       "mapping": "unknown_new",
       "queue_count": null,
       "wait_seconds": null,
       "process_seconds": 323
-    },
-    {
-      "task_id": "bcf02f7360464aa588302e69871a89af",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "running",
-      "unlimited": true,
-      "created_at": "2026-12-06 16:27:43",
-      "model": "Wan 3.0",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 5400
     }
   ],
   "unknown_new": [
     {
-      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
+      "task_id": "d2da497ce0394961be7d23e5f0f3a15d",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "status": "running",
-      "created_at": "2026-12-08 09:58:15",
+      "created_at": "2026-12-08 10:08:31",
       "model": null,
       "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Very slow push-in over the whole 15 seconds. First 3 seconds: she breathes, looks"
+      "prompt_head": "Start from the attached image, keep all identities unchanged. Slow camera rise over 15 seconds, one continuous progression without looping. Phase 1: the real people stand in a circle holding hands, th"
+    }
+  ],
+  "finished_known": [
+    {
+      "task_id": "442bf256d6d94ed69ab0e760b7ba301f",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:32",
+      "error_code": null
+    },
+    {
+      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:05",
+      "error_code": null
     },
     {
       "task_id": "a78b5a14d9934a5a8fdc05b3c5988781",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:59:26",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity, freckles and red hair unchanged. Very slow, gentle push-in only, no orbit, no fast camera moves, the camera stays smooth and stable for the wh"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:54",
+      "error_code": null
+    },
+    {
+      "task_id": "bcf02f7360464aa588302e69871a89af",
+      "scene_id": 90,
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:02:57",
+      "error_code": null
+    }
+  ],
+  "missing_known_active": [],
+  "recent_completions": [
+    {
+      "task_id": "a78b5a14d9934a5a8fdc05b3c5988781",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:54"
     },
     {
       "task_id": "442bf256d6d94ed69ab0e760b7ba301f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:59:26",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Very slow, gentle push-in only, no orbit, no fast camera moves, the camera stays smooth and stable for the whole 15 seconds so a graphic can be added later. The upper em"
-    }
-  ],
-  "finished_known": [],
-  "missing_known_active": [],
-  "recent_completions": [
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:32"
+    },
+    {
+      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:05"
+    },
+    {
+      "task_id": "bcf02f7360464aa588302e69871a89af",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:02:57"
+    },
     {
       "task_id": "89aae094b3d741dfb1275ed83af2651d",
       "scene_id": null,
@@ -393,49 +393,25 @@
       "mapping": "unknown_new",
       "final_status": "success",
       "completed_at": "2026-12-08 08:38:27"
-    },
-    {
-      "task_id": "e12197e9c8904809928d2d586120d7b6",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:38:10"
-    },
-    {
-      "task_id": "3628b4b127f64848b1c80349454ecca8",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:37:55"
-    },
-    {
-      "task_id": "1ea74085f1014c1a84378cb990f414b9",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:37:17"
-    },
-    {
-      "task_id": "c271517a213f4cf193384e5118d39a8c",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "final_status": "success",
-      "completed_at": "2026-12-08 07:27:39"
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-08T08:40:32Z",
-    "monitor_age_minutes": 80,
+    "monitor_checked_at": "2026-12-08T10:00:27Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 6,
-    "robot_occupied": 6,
+    "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
-        "type": "status_differs",
+        "type": "only_in_monitor",
         "task_id": "bcf02f7360464aa588302e69871a89af",
-        "monitor": "init",
-        "robot": "running"
+        "scene_id": 90
+      },
+      {
+        "type": "occupied_differs",
+        "monitor": 6,
+        "robot": 5
       }
     ]
   }
