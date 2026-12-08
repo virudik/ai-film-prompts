@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-08T15:33:24+00:00",
-  "source_head": "6b62bcc1e4ebdc48ec1e674f059e96996b0b6dde",
-  "source_fingerprint": "c3362de3ab240f6bda471e8af7e4ca562d3ed924e7175ded083fc582de11e887",
+  "checked_at": "2026-12-08T15:53:22+00:00",
+  "source_head": "d5c0ce5e0e1ff3cd0fd9827f117a1ad038cc577b",
+  "source_fingerprint": "9f00eaae35205122fd2e5fd7f2990b85b72639a2733936c329a1f2959b7d163e",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -811,8 +811,8 @@
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "401dfc8dc03c9bd1d25ca7b768fc3d8d40a3bff392d61b8711cee613a9cfcfaf",
-      "bytes": 15185
+      "sha256": "108755717c3e4ad7718a9061004307e7f9a3f33f9497a179e9836db4605f7d0b",
+      "bytes": 11592
     },
     {
       "file": "reports/handoff-receipts.json",
