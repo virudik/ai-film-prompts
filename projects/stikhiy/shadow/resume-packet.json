@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-08T14:13:19+00:00",
-  "source_head": "3d8674dd84a116ce63aa5d833b61049c749a7f57",
-  "source_fingerprint": "6401c63cc626393d24519f94a0e38247a11cf38e12a859594ab7ae0556ca510e",
+  "checked_at": "2026-12-08T14:14:02+00:00",
+  "source_head": "2cb1734130a00ebd331a869de2dfdb67b6441215",
+  "source_fingerprint": "6744818fef2acfd2e32300b2a83a8c54e86c355b6431fc719bf0b7c9d1863db0",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -235,7 +235,7 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "870ceff97e7ee02bdb14a77700403e0b383581f864f493306badb30bed83382c",
+      "sha256": "6ce8b38bec2a5a6e036050577a481685fb361a6189ed4045bcb2a6922b03760d",
       "bytes": 8335
     },
     {
@@ -260,8 +260,8 @@
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
-      "sha256": "372f96066c5eeca579dec6b154c832cd8e0e34c90dd6b44c1e91d33c016a79c1",
-      "bytes": 285729
+      "sha256": "5afa60031d3bfc9d0e90c883848a03418498f59022e441371510724770640610",
+      "bytes": 417484
     },
     {
       "file": "projects/stikhiy/work-resume-register.json",
