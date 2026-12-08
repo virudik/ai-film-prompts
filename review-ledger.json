@@ -19,7 +19,7 @@
     "inserted_into_film=true requires reviewed=true and accepted=true.",
     "For result_received=true, selected_result_task_id identifies the concrete render proposed for review when known; result_url may be null until a stable safe link is available."
   ],
-  "updated_at": "2026-12-08T10:40:47Z",
+  "updated_at": "2026-12-08T12:40:44Z",
   "scenes": {
     "3": {
       "result_received": true,
@@ -1095,7 +1095,7 @@
     },
     "90": {
       "result_received": true,
-      "result_received_at": "2026-12-08T10:02:57Z",
+      "result_received_at": "2026-12-08T12:37:17Z",
       "reviewed": null,
       "reviewed_at": null,
       "accepted": null,
@@ -1103,7 +1103,7 @@
       "inserted_into_film": null,
       "montage_note": null,
       "last_human_update_at": null,
-      "selected_result_task_id": "bcf02f7360464aa588302e69871a89af",
+      "selected_result_task_id": "3b8b51d8cac04921b249600e68f73364",
       "result_url": null
     }
   }
