@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T09:20:32Z",
+  "checked_at": "2026-12-08T09:30:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 40 -> 53"
+      "board c934cec563ea45e1b37d12657821ebd5 count 53 -> 68"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 53,
+      "c934cec563ea45e1b37d12657821ebd5": 68,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -29,8 +29,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
     "pages_scanned": 19,
-    "tasks_seen": 735,
-    "api_requests": 32,
+    "tasks_seen": 742,
+    "api_requests": 38,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 53,
+      "c934cec563ea45e1b37d12657821ebd5": 68,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,7 +51,7 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 764
     },
-    "last_full_scan_at": "2026-12-08T09:20:32Z"
+    "last_full_scan_at": "2026-12-08T09:30:29Z"
   },
   "slots": {
     "capacity": 6,
@@ -59,22 +59,9 @@
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
-    "active_not_unlimited": 5
+    "active_not_unlimited": 6
   },
   "active_tasks": [
-    {
-      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
     {
       "task_id": "213621ff64934f969922e45fcc7b4e2c",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -84,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2117,
-      "wait_seconds": 70973,
+      "queue_count": 2100,
+      "wait_seconds": 70386,
       "process_seconds": null
     },
     {
@@ -97,9 +84,48 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1771,
-      "wait_seconds": 53693,
+      "queue_count": 1752,
+      "wait_seconds": 53106,
       "process_seconds": null
+    },
+    {
+      "task_id": "296bf1eb13e743e08cd5048b0732289b",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
+    },
+    {
+      "task_id": "356e41b340c24951a568c42bf73e275e",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
+    },
+    {
+      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 323
     },
     {
       "task_id": "3b8b51d8cac04921b249600e68f73364",
@@ -110,29 +136,16 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 821,
-      "wait_seconds": 19133,
+      "queue_count": 799,
+      "wait_seconds": 18546,
       "process_seconds": null
     },
     {
-      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "status": "running",
       "unlimited": false,
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:17:56",
+      "created_at": "2026-12-08 09:27:09",
       "model": null,
       "scene_id": null,
       "mapping": "unknown_new",
@@ -149,29 +162,16 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1373,
-      "wait_seconds": 36413,
+      "queue_count": 1353,
+      "wait_seconds": 35825,
       "process_seconds": null
     },
     {
-      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "status": "running",
       "unlimited": false,
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 323
-    },
-    {
-      "task_id": "a21e4983eba2472d96f3ac192d146911",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "unlimited": false,
-      "created_at": "2026-12-08 09:17:56",
+      "created_at": "2026-12-08 09:27:09",
       "model": null,
       "scene_id": null,
       "mapping": "unknown_new",
@@ -188,8 +188,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2424,
-      "wait_seconds": 88250,
+      "queue_count": 2407,
+      "wait_seconds": 87665,
       "process_seconds": null
     },
     {
@@ -201,70 +201,170 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 112,
-      "wait_seconds": 1850,
+      "queue_count": 77,
+      "wait_seconds": 1265,
       "process_seconds": null
+    },
+    {
+      "task_id": "d42b0954aaac4792b9fec255e801623d",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "unlimited": false,
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 204
     }
   ],
   "unknown_new": [
     {
-      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "task_id": "0ef880035e65497ba9d44451d9ff5043",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:17:56",
+      "status": "success",
+      "created_at": "2026-12-08 09:20:57",
       "model": null,
       "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity, freckles and red hair unchanged. Slow push-in. The mentor woman greets the new participants with an energetic open-arm gesture and a sly spark"
+      "prompt_head": "Start from the attached image. Slow camera rise. The remaining walls and seats dissolve into drifting particles of light, the people stay and take each other by the hands, the red-haired woman laughs "
     },
+    {
+      "task_id": "356e41b340c24951a568c42bf73e275e",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow pull-back and rise over 15 seconds, one continuous progression without looping. Phase 1: the campus glows warm at sunrise. Phase 2: the network of light slowly spre"
+    },
+    {
+      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the red-haired woman's identity unchanged. Slow dolly-in over 15 seconds, one continuous progression without looping. Phase 1: the AI helper pulses and shows two al"
+    },
+    {
+      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow camera rise over 15 seconds, one continuous progression without looping. Phase 1: the remaining walls and seats begin to dissolve into drifting particles of light. "
+    },
+    {
+      "task_id": "d42b0954aaac4792b9fec255e801623d",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Very slow push-in over the whole 15 seconds. First 3 seconds: she breathes, looks"
+    },
+    {
+      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep the woman's identity, freckles and red hair unchanged. Very slow push-in over 15 seconds, one continuous progression without looping. Phase 1: the mentor woman gree"
+    },
+    {
+      "task_id": "296bf1eb13e743e08cd5048b0732289b",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "running",
+      "created_at": "2026-12-08 09:27:09",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image. Slow circular orbit over 15 seconds, one continuous progression without looping. Phase 1: the red-haired young woman raises her palm toward the holographic map of Russia"
+    }
+  ],
+  "finished_known": [
     {
       "task_id": "1362ace33ff9446eb41880af9d6cabd4",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image. Slow circular orbit. The red-haired young woman places her palm toward the holographic map of Russia, which keeps its exact outline, and a new point lights up with a pla"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:17",
+      "error_code": null
     },
     {
-      "task_id": "917c65a9874c47cdac30cab2be324145",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the red-haired woman's identity unchanged. Slow dolly-in. The AI helper pulses and shows two alternative versions of the simulated landscape, the roads and trees re"
-    },
-    {
-      "task_id": "a21e4983eba2472d96f3ac192d146911",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the identities of the red-haired woman and the elderly mentor unchanged. Slow orbit. The mentor turns his palm, the hologram rotates and opens to show the rooms ins"
+      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:07",
+      "error_code": null
     },
     {
       "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "running",
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity and copper-red hair unchanged. Smooth tracking shot at a lively, bouncy walking pace. The red sign pulses with a soft warm light as she approac"
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:42",
+      "error_code": null
     },
     {
-      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "success",
-      "created_at": "2026-12-08 09:17:56",
-      "model": null,
-      "unlimited": false,
-      "prompt_head": "Start from the attached image, keep the woman's identity, copper-red hair, freckles, clothes and background unchanged. Slow push-in. For the first second she breathes and looks around with a playful s"
+      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:23:26",
+      "error_code": null
+    },
+    {
+      "task_id": "a21e4983eba2472d96f3ac192d146911",
+      "scene_id": null,
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:49",
+      "error_code": null
     }
   ],
-  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "0ef880035e65497ba9d44451d9ff5043",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:24:13"
+    },
+    {
+      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:23:26"
+    },
+    {
+      "task_id": "a21e4983eba2472d96f3ac192d146911",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:49"
+    },
+    {
+      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:42"
+    },
+    {
+      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:17"
+    },
+    {
+      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:07"
+    },
     {
       "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
       "scene_id": null,
@@ -387,7 +487,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T08:40:32Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
