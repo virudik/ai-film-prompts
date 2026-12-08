@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:c6b05eaa-929f-45e1-9904-c8e00643286a",
-  "task": "Wake #1445: launch S90E-WAN30-R2 (browser, Unlimited 0)",
-  "acquired_at": "2026-12-08T07:41:46Z",
-  "expires_at": null,
-  "released_at": "2026-12-08T07:49:00Z",
+  "state": "held",
+  "holder": "grok:f5054d18-559d-46bc-a9a6-9d397c41ab4c",
+  "task": "Wake #1462 ACK + briefs S90M/N/O",
+  "acquired_at": "2026-12-08T16:52:21Z",
+  "expires_at": "2026-12-08T17:22:21Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
