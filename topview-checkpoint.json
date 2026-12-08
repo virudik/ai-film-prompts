@@ -1,23 +1,26 @@
 {
   "schema_version": 1,
   "purpose": "Stable commit marker written LAST after topview-status.json and topview-task-map.json have both been verified. Integration tests trigger on this file, not on intermediate telemetry commits.",
-  "committed_at": "2026-12-08T16:40:35.419Z",
-  "checked_at": "2026-12-08T16:40:30Z",
-  "occupied_slots": 3,
+  "committed_at": "2026-12-08T17:00:39.166Z",
+  "checked_at": "2026-12-08T17:00:33Z",
+  "occupied_slots": 6,
   "active_task_ids": [
     "213621ff64934f969922e45fcc7b4e2c",
     "289129545eb14ff29a50078ac44e2eb8",
-    "a5789bd9acf24856bd53026fcd363508"
+    "6db72e80c48b4d0a848434e9497cf785",
+    "89a2de9849274d27b273affb1f380193",
+    "a5789bd9acf24856bd53026fcd363508",
+    "fe601a3f173a446ea184ea1383eb67bd"
   ],
   "active_scene_ids": [
     90
   ],
-  "task_map_updated_at": "2026-12-08T16:40:30Z",
-  "task_map_last_scan_at": "2026-12-08T16:40:30Z",
+  "task_map_updated_at": "2026-12-08T17:00:33Z",
+  "task_map_last_scan_at": "2026-12-08T17:00:33Z",
   "canonical_validation": {
-    "verified_at": "2026-12-08T16:40:34Z",
+    "verified_at": "2026-12-08T17:00:37Z",
     "health": "ok",
-    "canonical_master_sha256": "a2c9f27e743f41702082488dc7dbdaebe7944823eb02137c53a319196b682d9a",
+    "canonical_master_sha256": "a8d8d0f9f681fa9152a0e02d7077da112883a52b853c177ee9f72653e0136940",
     "all_project_checks_true": true
   }
 }
