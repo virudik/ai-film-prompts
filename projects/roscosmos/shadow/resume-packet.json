@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-08T15:13:57+00:00",
-  "source_head": "b48ce8de69ebf6378c601f392dcb4187b551447e",
-  "source_fingerprint": "0747430c27eac79ea8cee0fbe962fd7486e32fe6a6a6d3ed338eb4d15e94d906",
+  "checked_at": "2026-12-08T15:15:29+00:00",
+  "source_head": "a8f251cdc1bdc2b3d57eee31b925932fc879b675",
+  "source_fingerprint": "69ea876622d170b04ac65820f3c62503e87604972e838f369587cc625bf59389",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -148,8 +148,8 @@
     },
     {
       "file": "SYNC-RUNBOOK.md",
-      "sha256": "e2b1b06cefd6065cf311863244e7826164101147a628c478cdef00ae5edd19aa",
-      "bytes": 98740
+      "sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
+      "bytes": 87906
     },
     {
       "file": "USER-GUIDE.md",
@@ -158,8 +158,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "437c3c1e38e211beb8515f4e0ba5e80e9932f4b4d3a2226c6690fe23345e05e0",
-      "bytes": 5134
+      "sha256": "f825cfbcdbfe8037c45fcd52ba0a1944bf372786fdbda518d445dbb024779beb",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -233,7 +233,7 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "9a5df2df29c92c39d8b8eed7bc2e8be0600e03c23dec67e4c5ab26de0adb4d0d",
+      "sha256": "ff651fb6c1db3356db5b5f08fd85e8bb8426badd5b52bc186791b6c994399a83",
       "bytes": 32910
     },
     {
