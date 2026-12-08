@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T17:03:00Z",
+  "updated_at": "2026-12-08T23:32:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3190,6 +3190,49 @@
       "credit_balance_after": {
         "remainCredit": 63.75,
         "checked_at": "2026-12-08T17:03:00Z"
+      }
+    },
+    {
+      "event_id": "result:289129545eb14ff29a50078ac44e2eb8",
+      "issue_number": 1470,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1470 (primary); owner_policy_20261205_t1101u (scene 90)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "ca0ed12b-6658-48e8-bd87-d0bc47ed7f6a",
+      "route_generation": 7,
+      "outcome": "launched",
+      "retryable": false,
+      "item_id": "S90P-WAN30",
+      "task_ids": [
+        "d47ee66c8e1049c7853d7a9f16cd80bc"
+      ],
+      "new_submissions": 1,
+      "credits_spent": 0,
+      "checked_at": "2026-12-08T23:32:00Z",
+      "completed_result": {
+        "task_id": "289129545eb14ff29a50078ac44e2eb8",
+        "item_id": "S90L-WAN30",
+        "final_status": "success",
+        "archive_commit": "a873f6a9d"
+      },
+      "receipt": "reports/topview-queue-2026-12-09/S90P-WAN30-20261208T232854Z.json",
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true
+      },
+      "reason": "S90P-WAN30 submitted in the browser with one Create at 2026-12-09 02:28:53 Europe/Moscow (Unlimited). Task id d47ee66c8e1049c7853d7a9f16cd80bc (init, 261208_0065_video_edit_8523, provider gmtCreate 2026-12-08 23:28:54, creditsCost=0, useUnlimitMode=true, 3 references). browser click, launcher_entry не выполнялся. Account balance 63.75. S90L archived by background autosync (a873f6a9d). Next eligible item: S90Q-WAN30.",
+      "execution": {
+        "state": "completed",
+        "stage": "launched",
+        "started_at": "2026-12-08T23:32:00Z",
+        "updated_at": "2026-12-08T23:32:00Z",
+        "completed_at": "2026-12-08T23:32:00Z"
       }
     }
   ],

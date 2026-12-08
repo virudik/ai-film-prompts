@@ -1,0 +1,50 @@
+{
+  "item_id": "S90P-WAN30",
+  "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+  "submitted_at": "2026-12-08T23:28:54Z",
+  "submitted_at_local": "2026-12-09 02:28:53 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-08 23:28:54",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 3,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261208_0065_video_edit_8523",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 references/scenes/scene-90/characters/S90-char-anakin.png",
+    "@Image2 references/scenes/scene-90/characters/S90-char-watto.png",
+    "@Image3 references/scenes/scene-90/S90P-sprite-anakin.png"
+  ],
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-08T23:32:00Z",
+    "credit_log_entry": {
+      "date": "2026-12-08 23:28:54",
+      "costCredit": 12.0,
+      "taskType": "ai_video",
+      "keyName": "MCP",
+      "taskId": "5f5e6461305249a5a49ef3174192fe02"
+    },
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Account balance 63.75 unchanged vs earlier 63.75. Credit log lists 12.00 at the same second with a different task id; the same 12.00 log pattern appears for S90M/N/O (16:57:43, 16:59:23, 17:00:24 UTC) which were Unlimited. Browser agent UI showed 63.73 (difference 0.02, not 12)."
+  },
+  "source": "Browser Create 2026-12-09 02:28:53 Europe/Moscow (Unlimited). claim/intent not run. Task id not shown in UI. Matched by read-only My First Board video scan: only video task created after 2026-12-08T17:01Z, provider gmtCreate 2026-12-08 23:28:54, Wan 3.0 / 30 s, references anakin, watto, S90P-sprite-anakin. browser click, launcher_entry не выполнялся.",
+  "reconciled_at": "2026-12-08T23:32:00Z",
+  "wake_issue": 1470
+}
