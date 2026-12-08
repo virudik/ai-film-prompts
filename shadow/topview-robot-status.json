@@ -3,20 +3,20 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-08T10:30:31Z",
+  "checked_at": "2026-12-08T10:40:47Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 81 -> 82",
-      "main board grew by 17, newest page shows only 0 new"
+      "board c934cec563ea45e1b37d12657821ebd5 count 82 -> 83",
+      "main board grew by 14, newest page shows only 0 new"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 82,
+      "c934cec563ea45e1b37d12657821ebd5": 83,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -27,11 +27,11 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 787
+      "1a6244cf1ae747ef847d949a80d6133c": 801
     },
     "pages_scanned": 19,
-    "tasks_seen": 752,
-    "api_requests": 28,
+    "tasks_seen": 753,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -39,7 +39,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 82,
+      "c934cec563ea45e1b37d12657821ebd5": 83,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -50,9 +50,9 @@
       "29d5b28f0e744b9eb6bfbee47efb6ff9": 37,
       "dde2634b5fb54e789bb22dd4c95a75b6": 23,
       "caa5d8898f14442ea37c3278d156b3fe": 59,
-      "1a6244cf1ae747ef847d949a80d6133c": 787
+      "1a6244cf1ae747ef847d949a80d6133c": 801
     },
-    "last_full_scan_at": "2026-12-08T10:30:31Z"
+    "last_full_scan_at": "2026-12-08T10:40:47Z"
   },
   "slots": {
     "capacity": 6,
@@ -72,8 +72,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1888,
-      "wait_seconds": 58814,
+      "queue_count": 1875,
+      "wait_seconds": 58197,
       "process_seconds": null
     },
     {
@@ -85,8 +85,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1510,
-      "wait_seconds": 41534,
+      "queue_count": 1495,
+      "wait_seconds": 40916,
       "process_seconds": null
     },
     {
@@ -98,8 +98,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 353,
-      "wait_seconds": 6974,
+      "queue_count": 324,
+      "wait_seconds": 6356,
       "process_seconds": null
     },
     {
@@ -111,8 +111,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1010,
-      "wait_seconds": 24253,
+      "queue_count": 990,
+      "wait_seconds": 23637,
       "process_seconds": null
     },
     {
@@ -124,20 +124,23 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2227,
-      "wait_seconds": 76093,
+      "queue_count": 2216,
+      "wait_seconds": 75475,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
-  "finished_known": [
+  "unknown_new": [
     {
-      "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:25:31",
-      "error_code": null
-    },
+      "task_id": "a677ef4a16ed4e8584514f1d1798e5b4",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "success",
+      "created_at": "2026-12-08 10:34:36",
+      "model": null,
+      "unlimited": false,
+      "prompt_head": "Start from the attached image, keep all identities unchanged. The camera stays at the height of the people for the whole clip: a slow, gentle horizontal orbit around the group at eye level, no crane, "
+    }
+  ],
+  "finished_known": [
     {
       "task_id": "bcf02f7360464aa588302e69871a89af",
       "scene_id": 90,
@@ -148,6 +151,13 @@
   ],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "a677ef4a16ed4e8584514f1d1798e5b4",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:39:27"
+    },
     {
       "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
       "scene_id": null,
@@ -350,18 +360,11 @@
       "mapping": "unknown_new",
       "final_status": "success",
       "completed_at": "2026-12-08 08:50:52"
-    },
-    {
-      "task_id": "f36c71bf24434e608297d39ffd19598d",
-      "scene_id": null,
-      "mapping": "unknown_new",
-      "final_status": "success",
-      "completed_at": "2026-12-08 08:50:46"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-08T10:00:27Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 6,
     "robot_occupied": 5,
     "consistent": false,
