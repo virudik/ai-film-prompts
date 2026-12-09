@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:adb190dd-5de2-472f-8a68-75aea129d71e",
-  "task": "Wake #1481 receipts S90Q/R + R3 for S90A/S90E",
-  "acquired_at": "2026-12-09T09:26:32Z",
-  "expires_at": null,
-  "released_at": "2026-12-09T09:28:18Z",
+  "state": "held",
+  "holder": "grok:9dc3f40a-89c0-43b2-8f54-ca73a742937d",
+  "task": "Wake #1492 ACK + browser brief S90A-WAN30-R3",
+  "acquired_at": "2026-12-09T18:52:39Z",
+  "expires_at": "2026-12-09T19:37:39Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
