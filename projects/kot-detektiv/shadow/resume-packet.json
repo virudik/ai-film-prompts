@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-09T23:13:25+00:00",
-  "source_head": "0a5e6ac31bc89fab6fce64e71ee9bed5d9641594",
-  "source_fingerprint": "e64f76756fa414db0074980b2fc1439aa5ae90486194de79222d4277e1333d6d",
+  "checked_at": "2026-12-09T23:25:55+00:00",
+  "source_head": "254e5573e35877e866a65e1c533a1c9a78d317e1",
+  "source_fingerprint": "70f3c5eeeeddea199bf1c7e568147e86a402749e3c4fae7179f37dbf349da982",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -163,8 +163,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
-      "bytes": 32851
+      "sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
+      "bytes": 33509
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -188,8 +188,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "ca255d5f800dbcb67055684fd3321bc47341fd90e37a23c1fbe2bb8ad5b4725c",
-      "bytes": 5134
+      "sha256": "b461524af85cdd232f11119ce4d9ddbeb42277cee912d82b89027d52ca4073bb",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -203,8 +203,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "b49e4e7777128cfbf61941b51ac71709fd4472dd483bedde829fa92a69c69317",
-      "bytes": 30045
+      "sha256": "f789d12b1eb1cd7ea226c42589ff0a68fac19aad000af084ba3212080e61b642",
+      "bytes": 30046
     },
     {
       "file": "projects/README.md",
@@ -258,12 +258,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
-      "bytes": 32851
+      "sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
+      "bytes": 33509
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "03c3ab1cac174b1153c2bdd317fd3b8980fa6d2ebbd78a0b584db963a842f3f3",
+      "sha256": "0f874d0171027b483cd8d79765af4027ecaa1cdb0102a3408f7c1cb58c48864a",
       "bytes": 32910
     },
     {
