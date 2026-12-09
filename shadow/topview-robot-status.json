@@ -3,11 +3,13 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-09T07:10:25Z",
+  "checked_at": "2026-12-09T07:20:31Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "last full scan 179 min ago"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 805
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 8,
+    "pages_scanned": 19,
+    "tasks_seen": 758,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 805
     },
-    "last_full_scan_at": "2026-12-09T04:20:53Z"
+    "last_full_scan_at": "2026-12-09T07:20:31Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -69,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 307,
-      "wait_seconds": 5996,
+      "queue_count": 272,
+      "wait_seconds": 5380,
       "process_seconds": null
     },
     {
@@ -82,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1864,
-      "wait_seconds": 57836,
+      "queue_count": 1839,
+      "wait_seconds": 57220,
       "process_seconds": null
     },
     {
@@ -95,8 +97,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2191,
-      "wait_seconds": 75116,
+      "queue_count": 2171,
+      "wait_seconds": 74499,
       "process_seconds": null
     },
     {
@@ -108,8 +110,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 967,
-      "wait_seconds": 23276,
+      "queue_count": 937,
+      "wait_seconds": 22659,
       "process_seconds": null
     },
     {
@@ -121,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2490,
-      "wait_seconds": 92396,
+      "queue_count": 2472,
+      "wait_seconds": 91780,
       "process_seconds": null
     },
     {
@@ -134,8 +136,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1468,
-      "wait_seconds": 40556,
+      "queue_count": 1442,
+      "wait_seconds": 39938,
       "process_seconds": null
     }
   ],
@@ -165,6 +167,62 @@
       "completed_at": "2026-12-08 12:37:17"
     },
     {
+      "task_id": "eb48b8be4a424a6babdef97a751b005e",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:56:39"
+    },
+    {
+      "task_id": "a677ef4a16ed4e8584514f1d1798e5b4",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:39:27"
+    },
+    {
+      "task_id": "1a60dfc251194fcfb7d3ce055cb36f95",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:25:31"
+    },
+    {
+      "task_id": "61028f89b1b44374bf17b22e25d151d8",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:18:49"
+    },
+    {
+      "task_id": "d2da497ce0394961be7d23e5f0f3a15d",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:13:03"
+    },
+    {
+      "task_id": "a78b5a14d9934a5a8fdc05b3c5988781",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:54"
+    },
+    {
+      "task_id": "442bf256d6d94ed69ab0e760b7ba301f",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:32"
+    },
+    {
+      "task_id": "582f8742ae4b480bbd6674d18a6c8a80",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 10:03:05"
+    },
+    {
       "task_id": "bcf02f7360464aa588302e69871a89af",
       "scene_id": 90,
       "mapping": "task_map",
@@ -172,16 +230,135 @@
       "completed_at": "2026-12-08 10:02:57"
     },
     {
-      "task_id": "c271517a213f4cf193384e5118d39a8c",
-      "scene_id": 90,
-      "mapping": "task_map",
+      "task_id": "89aae094b3d741dfb1275ed83af2651d",
+      "scene_id": null,
+      "mapping": "unknown_new",
       "final_status": "success",
-      "completed_at": "2026-12-08 07:27:39"
+      "completed_at": "2026-12-08 09:44:08"
+    },
+    {
+      "task_id": "282295cf5e9d49ee8b9f809f5900b4e8",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:38:13"
+    },
+    {
+      "task_id": "0eee1505d88f4b6fafd27228b97722c1",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:36:21"
+    },
+    {
+      "task_id": "8df8462d3bdd4d4eb943255e999fe723",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:35:36"
+    },
+    {
+      "task_id": "3ae98287b75547fdb1ed1c82f7c031ec",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:35:08"
+    },
+    {
+      "task_id": "356e41b340c24951a568c42bf73e275e",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:32:19"
+    },
+    {
+      "task_id": "d42b0954aaac4792b9fec255e801623d",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:31:50"
+    },
+    {
+      "task_id": "5ed914f81eee4ba2853c04bfc0a1fb96",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:31:20"
+    },
+    {
+      "task_id": "296bf1eb13e743e08cd5048b0732289b",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:31:09"
+    },
+    {
+      "task_id": "a4d1fc5c479545c1bea633d5744ebe6f",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:30:46"
+    },
+    {
+      "task_id": "0ef880035e65497ba9d44451d9ff5043",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:24:13"
+    },
+    {
+      "task_id": "917c65a9874c47cdac30cab2be324145",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:23:26"
+    },
+    {
+      "task_id": "a21e4983eba2472d96f3ac192d146911",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:49"
+    },
+    {
+      "task_id": "5151964c4fbb4ab28d06acaaaa8e8c6f",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:42"
+    },
+    {
+      "task_id": "1362ace33ff9446eb41880af9d6cabd4",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:17"
+    },
+    {
+      "task_id": "4c9438f840114e0793c19090a26e4f42",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:21:07"
+    },
+    {
+      "task_id": "64d4ffa388aa429a9522ec6e0613c0a1",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 09:20:16"
+    },
+    {
+      "task_id": "0c34927bc441477f9ec72113830f864a",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-08 08:51:37"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-09T06:20:52Z",
-    "monitor_age_minutes": 50,
+    "monitor_age_minutes": 60,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
