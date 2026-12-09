@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-09T10:00:29Z",
+  "checked_at": "2026-12-09T10:10:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2915,
-      "wait_seconds": 116803,
+      "queue_count": 2906,
+      "wait_seconds": 116202,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1651,
-      "wait_seconds": 47683,
+      "queue_count": 1642,
+      "wait_seconds": 47082,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2014,
-      "wait_seconds": 64963,
+      "queue_count": 2005,
+      "wait_seconds": 64361,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2329,
-      "wait_seconds": 82243,
+      "queue_count": 2320,
+      "wait_seconds": 81642,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2625,
-      "wait_seconds": 99522,
+      "queue_count": 2616,
+      "wait_seconds": 98921,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1205,
-      "wait_seconds": 30402,
+      "queue_count": 1190,
+      "wait_seconds": 29800,
       "process_seconds": null
     }
   ],
@@ -177,18 +177,11 @@
       "mapping": "task_map",
       "final_status": "success",
       "completed_at": "2026-12-08 12:37:17"
-    },
-    {
-      "task_id": "bcf02f7360464aa588302e69871a89af",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "final_status": "success",
-      "completed_at": "2026-12-08 10:02:57"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-09T09:30:57Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
