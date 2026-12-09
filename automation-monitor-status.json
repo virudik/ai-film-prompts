@@ -548,7 +548,6 @@
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
-      "S90A-WAN30-R3",
       "S90E-WAN30-R3",
       "S90S-WAN30",
       "S28-A10-20261023",
@@ -564,9 +563,9 @@
     ],
     "last_event_id": "result:fe601a3f173a446ea184ea1383eb67bd",
     "receipt_present": true,
-    "handler_outcome": "started",
-    "execution_stage": "browser_brief_ready",
-    "execution_updated_at": "2026-12-09T18:53:30Z",
+    "handler_outcome": "launched",
+    "execution_stage": "launched",
+    "execution_updated_at": "2026-12-09T19:10:30Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -574,6 +573,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-09T19:10:29Z"
+    "checked_at": "2026-12-09T19:20:33Z"
   }
 }
