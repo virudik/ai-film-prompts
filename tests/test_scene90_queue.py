@@ -13,12 +13,15 @@ import queue_readiness as qr  # noqa: E402
 LETTERS = 'ABCDEFGHIJKLMNOPQRS'
 IDS = [f'S90{c}-WAN30' for c in LETTERS]
 R2 = ['S90A-WAN30-R2', 'S90E-WAN30-R2']
-# Live front order: A–L, then authorized 7000 retries, then M–S (t1144u).
-FRONT = IDS[:12] + R2 + IDS[12:]
+# Owner 09.12.2026 12:25 МСК: third same-input attempts, placed right before S90S-WAN30.
+R3 = ['S90A-WAN30-R3', 'S90E-WAN30-R3']
+# Live front order: A–L, then authorized 7000 retries, then M–S (t1144u); R3 right before S.
+FRONT = IDS[:12] + R2 + IDS[12:18] + R3 + IDS[18:]
 BOARD = '1a6244cf1ae747ef847d949a80d6133c'
 # 08.12.2026 19:57–20:00 МСК S90M, S90N, S90O отправлены в браузере (wake #1462); ждут слота P–S.
 # 09.12.2026 02:28 МСК S90P отправлена в браузере (wake #1470); ждут слота Q–S.
-WAITING = IDS[16:]
+# 09.12.2026 12:23 МСК S90Q и S90R отправлены в браузере (wake #1481); ждут слота A-R3, E-R3, S.
+WAITING = R3 + IDS[18:]
 
 
 def sha(data):
@@ -34,7 +37,7 @@ class Scene90QueueTests(unittest.TestCase):
         self.assertEqual(list(self.items), FRONT)
         prios = [self.items[i]['priority'] for i in FRONT]
         self.assertEqual(prios, sorted(prios))
-        self.assertEqual(len(set(prios)), 21)
+        self.assertEqual(len(set(prios)), 23)
         self.assertEqual(FRONT[FRONT.index('S90L-WAN30') + 1:FRONT.index('S90L-WAN30') + 3], R2)
 
     def test_launch_settings(self):
@@ -63,6 +66,8 @@ class Scene90QueueTests(unittest.TestCase):
             'S90N-WAN30': '6db72e80c48b4d0a848434e9497cf785',
             'S90O-WAN30': '89a2de9849274d27b273affb1f380193',
             'S90P-WAN30': 'd47ee66c8e1049c7853d7a9f16cd80bc',
+            'S90Q-WAN30': 'df07d827699542cca018abfa505943a8',
+            'S90R-WAN30': '1ecdf6b917e148c2a0796d74f59a1994',
         }
         for iid, tid in submitted.items():
             item = self.items[iid]
@@ -131,9 +136,10 @@ class Scene90QueueTests(unittest.TestCase):
         chosen = qr.launch_candidates(ROOT)['chosen']
         self.assertTrue(chosen)
         self.assertEqual(chosen[:len(WAITING)], WAITING)  # Q–S
-        self.assertEqual(chosen[0], 'S90Q-WAN30')
+        self.assertEqual(chosen[0], 'S90A-WAN30-R3')
+        self.assertLess(chosen.index('S90E-WAN30-R3'), chosen.index('S90S-WAN30'))
         self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A10-20261023'))
-        self.assertLess(chosen.index('S90Q-WAN30'), chosen.index('S28-A11-20261023'))
+        self.assertLess(chosen.index('S90A-WAN30-R3'), chosen.index('S28-A11-20261023'))
         order = qr.t601_order(self.queue)
         self.assertLess(order.index('S90L-WAN30'), order.index('S90A-WAN30-R2'))
         self.assertLess(order.index('S90A-WAN30-R2'), order.index('S90E-WAN30-R2'))

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:20:00Z",
+  "updated_at": "2026-12-09T09:28:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3245,15 +3245,18 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "e66e5269-f6fe-41a6-a57c-b3ee9f0bb735",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90Q-WAN30",
       "prepared_items": [
         "S90Q-WAN30",
         "S90R-WAN30"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "df07d827699542cca018abfa505943a8",
+        "1ecdf6b917e148c2a0796d74f59a1994"
+      ],
+      "new_submissions": 2,
       "credits_spent": 0,
       "owner_command": {
         "standing_command_id": "t1101u-20261205",
@@ -3261,7 +3264,7 @@
         "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
         "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
       },
-      "checked_at": "2026-12-09T09:20:00Z",
+      "checked_at": "2026-12-09T09:28:00Z",
       "completed_results": [
         {
           "task_id": "213621ff64934f969922e45fcc7b4e2c",
@@ -3271,7 +3274,7 @@
           "error": "IPInfringementSuspect media[2] (reference_image)",
           "attempt": 2,
           "finished_at": "2026-12-09T08:50:56Z",
-          "next": "no R3; do not auto-retry"
+          "next": "R3 разрешён владельцем 09.12 12:25 МСК"
         },
         {
           "task_id": "a5789bd9acf24856bd53026fcd363508",
@@ -3281,7 +3284,7 @@
           "error": "IPInfringementSuspect media[1] (reference_image)",
           "attempt": 2,
           "finished_at": "2026-12-09T08:51:28Z",
-          "next": "no R3; do not auto-retry"
+          "next": "R3 разрешён владельцем 09.12 12:25 МСК"
         }
       ],
       "live_scan": {
@@ -3318,12 +3321,53 @@
         "intent": null,
         "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before each Create. launcher_entry prepares one item at a time; S90R only after S90Q is submitted."
       },
-      "reason": "ACK started. S90A-R2 (213621ff…) and S90E-R2 (a5789bd9…) both fail 7000 on attempt 2; no R3. 4 of 6 slots busy (S90M/N/O/P init), 2 free. Anti-duplicate for S90Q/S90R clean on all 15 boards. Browser briefs prepared for S90Q and S90R. No Create.",
+      "reason": "S90Q-WAN30 and S90R-WAN30 submitted in the browser with one Create each at 12:23:04 and 12:23:57 Europe/Moscow (Unlimited). Task ids: S90Q df07d827699542cca018abfa505943a8 (init, 261209_0001_video_edit_1026, provider gmtCreate 2026-12-09 09:23:06), S90R 1ecdf6b917e148c2a0796d74f59a1994 (init, 261209_0002_video_edit_3463, provider gmtCreate 2026-12-09 09:23:58); creditsCost=0, useUnlimitMode=true, 3 references each. browser click, launcher_entry не выполнялся. Account balance 63.75 unchanged. Slots 6/6. S90A-R2 and S90E-R2 fail 7000 on attempt 2: R3 разрешён владельцем 09.12 12:25 МСК; S90A-WAN30-R3 and S90E-WAN30-R3 queued before S90S-WAN30.",
       "execution": {
-        "state": "started",
-        "stage": "browser_brief_ready",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-09T09:20:00Z",
-        "updated_at": "2026-12-09T09:20:00Z"
+        "updated_at": "2026-12-09T09:28:00Z",
+        "completed_at": "2026-12-09T09:28:00Z"
+      },
+      "submitted_items": {
+        "S90Q-WAN30": "df07d827699542cca018abfa505943a8",
+        "S90R-WAN30": "1ecdf6b917e148c2a0796d74f59a1994"
+      },
+      "receipts": {
+        "S90Q-WAN30": "reports/topview-queue-2026-12-09/S90Q-WAN30-20261209T092306Z.json",
+        "S90R-WAN30": "reports/topview-queue-2026-12-09/S90R-WAN30-20261209T092358Z.json"
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-09T09:27:13Z"
+      },
+      "post_launch_scan": {
+        "at": "2026-12-09T09:27:13Z",
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "active_video_tasks": {
+          "S90M-WAN30": "init (fe601a3f173a446ea184ea1383eb67bd)",
+          "S90N-WAN30": "init (6db72e80c48b4d0a848434e9497cf785)",
+          "S90O-WAN30": "init (89a2de9849274d27b273affb1f380193)",
+          "S90P-WAN30": "init (d47ee66c8e1049c7853d7a9f16cd80bc)",
+          "S90Q-WAN30": "init (df07d827699542cca018abfa505943a8)",
+          "S90R-WAN30": "init (1ecdf6b917e148c2a0796d74f59a1994)"
+        },
+        "duplicates": "none: S90Q and S90R each exactly once on My First Board; no tasks today on the other 14 boards",
+        "slot_capacity": 6,
+        "free_slots_global": 0
+      },
+      "queued_next": {
+        "items": [
+          "S90A-WAN30-R3",
+          "S90E-WAN30-R3",
+          "S90S-WAN30"
+        ],
+        "note": "Owner 09.12.2026 12:25 МСК allowed third same-input attempts for 90A and 90E; R3 items placed before S90S."
       }
     }
   ],
