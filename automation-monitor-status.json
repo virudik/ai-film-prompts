@@ -560,11 +560,11 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "result:289129545eb14ff29a50078ac44e2eb8",
-    "receipt_present": true,
-    "handler_outcome": "launched",
-    "execution_stage": "launched",
-    "execution_updated_at": "2026-12-08T23:32:00Z",
+    "last_event_id": "result:a5789bd9acf24856bd53026fcd363508",
+    "receipt_present": false,
+    "handler_outcome": null,
+    "execution_stage": null,
+    "execution_updated_at": null,
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -572,6 +572,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-09T09:00:49Z"
+    "checked_at": "2026-12-09T09:10:32Z"
   }
 }
