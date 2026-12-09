@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "75ac523b471e38282a5d22a098a7d8d983c786292f2f66295e88f95633f1223e",
+  "source_queue_sha256": "bb3d427efd8b3594d1d389943c44ccdadc47a602843810390852991d2f5c0841",
   "source_task_map_sha256": "d9107851d03f0579eca8253a17110e92157b88ea1e4e0b881f03061f1c268bcd",
   "topview_checked_at": "2026-12-09T09:00:43Z",
   "items": [
@@ -41,18 +41,18 @@
       "queue_state": "claimed"
     },
     {
-      "id": "S90Q-WAN30",
+      "id": "S90A-WAN30-R3",
       "scene_id": 90,
-      "part_label": "90Q · Wan 3.0",
+      "part_label": "90A · Wan 3.0",
       "code": "ready",
       "ready": true,
       "text": "Готова по входам, ждёт свободный слот",
       "queue_state": "waiting_for_slot"
     },
     {
-      "id": "S90R-WAN30",
+      "id": "S90E-WAN30-R3",
       "scene_id": 90,
-      "part_label": "90R · Wan 3.0",
+      "part_label": "90E · Wan 3.0",
       "code": "ready",
       "ready": true,
       "text": "Готова по входам, ждёт свободный слот",
@@ -159,5 +159,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-09T09:00:51.052699Z"
+  "checked_at": "2026-12-09T09:28:53.655851Z"
 }
