@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-09T18:20:32Z",
+  "checked_at": "2026-12-09T18:30:33Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2441,
-      "wait_seconds": 86800,
+      "queue_count": 2432,
+      "wait_seconds": 86400,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 805,
-      "wait_seconds": 17679,
+      "queue_count": 783,
+      "wait_seconds": 17280,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1353,
-      "wait_seconds": 34959,
+      "queue_count": 1339,
+      "wait_seconds": 34560,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1761,
-      "wait_seconds": 52239,
+      "queue_count": 1751,
+      "wait_seconds": 51840,
       "process_seconds": null
     },
     {
@@ -121,22 +121,22 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2128,
-      "wait_seconds": 69519,
+      "queue_count": 2119,
+      "wait_seconds": 69120,
       "process_seconds": null
     },
     {
       "task_id": "fe601a3f173a446ea184ea1383eb67bd",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
+      "status": "running",
       "unlimited": true,
       "created_at": "2026-12-08 16:57:43",
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 44,
-      "wait_seconds": 398,
-      "process_seconds": null
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 5400
     }
   ],
   "unknown_new": [],
@@ -166,12 +166,19 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-09T17:30:34Z",
-    "monitor_age_minutes": 50,
+    "monitor_checked_at": "2026-12-09T18:20:32Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 6,
     "robot_occupied": 6,
-    "consistent": true,
+    "consistent": false,
     "monitor_may_lag": false,
-    "differences": []
+    "differences": [
+      {
+        "type": "status_differs",
+        "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+        "monitor": "init",
+        "robot": "running"
+      }
+    ]
   }
 }
