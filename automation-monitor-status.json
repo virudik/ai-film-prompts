@@ -318,7 +318,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-09T18:40:36Z",
+      "checked_at": "2026-12-09T19:10:25Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -336,8 +336,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-09T18:40:41Z",
-    "completed_at": "2026-12-09T18:40:41Z",
+    "started_at": "2026-12-09T19:10:29Z",
+    "completed_at": "2026-12-09T19:10:29Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -349,7 +349,7 @@
     ],
     "phases_missing": [],
     "runner": "robot_scheduled_task",
-    "note": "GitHub robot: 5 из 6 слотов занято, новых 0, завершено 1."
+    "note": "GitHub robot: 6 из 6 слотов занято, новых 1, завершено 0."
   },
   "first_scheduled_cycle_verification": {
     "status": "completed",
@@ -408,8 +408,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-09T18:40:41Z",
-  "last_successful_cycle_at": "2026-12-09T18:40:41Z",
+  "last_completed_cycle_at": "2026-12-09T19:10:29Z",
+  "last_successful_cycle_at": "2026-12-09T19:10:29Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -424,13 +424,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-09T18:40:41Z"
+    "robot": "2026-12-09T19:10:29Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-09T18:40:41Z"
+    "robot": "2026-12-09T19:10:29Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -539,12 +539,12 @@
     }
   },
   "launcher_health": {
-    "state": "reconciliation_required",
-    "unresolved": true,
-    "episode": "48d21ba3",
-    "unresolved_since": "2026-12-09T18:40:41Z",
-    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "state": "capacity_full",
+    "unresolved": false,
+    "episode": "4b863443",
+    "unresolved_since": null,
+    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "free_slots_global": 0,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
@@ -574,6 +574,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-09T19:00:37Z"
+    "checked_at": "2026-12-09T19:10:29Z"
   }
 }
