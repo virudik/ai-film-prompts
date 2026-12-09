@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-09T12:40:28Z",
+  "checked_at": "2026-12-09T12:50:32Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -70,7 +70,7 @@
       "scene_id": 90,
       "mapping": "task_map",
       "queue_count": 2772,
-      "wait_seconds": 107204,
+      "wait_seconds": 106600,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1451,
-      "wait_seconds": 38084,
+      "queue_count": 1439,
+      "wait_seconds": 37480,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1827,
-      "wait_seconds": 55363,
+      "queue_count": 1819,
+      "wait_seconds": 54760,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2165,
-      "wait_seconds": 72643,
+      "queue_count": 2164,
+      "wait_seconds": 72040,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2481,
-      "wait_seconds": 89923,
+      "queue_count": 2480,
+      "wait_seconds": 89320,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 923,
-      "wait_seconds": 20802,
+      "queue_count": 907,
+      "wait_seconds": 20199,
       "process_seconds": null
     }
   ],
@@ -174,7 +174,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-09T12:10:29Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
