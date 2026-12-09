@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T23:32:00Z",
+  "updated_at": "2026-12-09T09:20:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3233,6 +3233,97 @@
         "started_at": "2026-12-08T23:32:00Z",
         "updated_at": "2026-12-08T23:32:00Z",
         "completed_at": "2026-12-08T23:32:00Z"
+      }
+    },
+    {
+      "event_id": "result:a5789bd9acf24856bd53026fcd363508",
+      "issue_number": 1481,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1481 (primary, new_episode); owner_policy_20261205_t1101u (scene 90)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "e66e5269-f6fe-41a6-a57c-b3ee9f0bb735",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90Q-WAN30",
+      "prepared_items": [
+        "S90Q-WAN30",
+        "S90R-WAN30"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "checked_at": "2026-12-09T09:20:00Z",
+      "completed_results": [
+        {
+          "task_id": "213621ff64934f969922e45fcc7b4e2c",
+          "item_id": "S90A-WAN30-R2",
+          "final_status": "fail",
+          "error_code": "7000",
+          "error": "IPInfringementSuspect media[2] (reference_image)",
+          "attempt": 2,
+          "finished_at": "2026-12-09T08:50:56Z",
+          "next": "no R3; do not auto-retry"
+        },
+        {
+          "task_id": "a5789bd9acf24856bd53026fcd363508",
+          "item_id": "S90E-WAN30-R2",
+          "final_status": "fail",
+          "error_code": "7000",
+          "error": "IPInfringementSuspect media[1] (reference_image)",
+          "attempt": 2,
+          "finished_at": "2026-12-09T08:51:28Z",
+          "next": "no R3; do not auto-retry"
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-09T09:19:54Z",
+        "first_scan_at": "2026-12-09T09:09:19Z",
+        "boards_checked": 15,
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "active_video_tasks": {
+          "S90M-WAN30": "init (fe601a3f173a446ea184ea1383eb67bd)",
+          "S90N-WAN30": "init (6db72e80c48b4d0a848434e9497cf785)",
+          "S90O-WAN30": "init (89a2de9849274d27b273affb1f380193)",
+          "S90P-WAN30": "init (d47ee66c8e1049c7853d7a9f16cd80bc)"
+        },
+        "finished_since_last_wake": {
+          "S90A-WAN30-R2": "fail 7000 (213621ff64934f969922e45fcc7b4e2c)",
+          "S90E-WAN30-R2": "fail 7000 (a5789bd9acf24856bd53026fcd363508)"
+        },
+        "anti_duplicate": {
+          "S90Q-WAN30": "no matching task on any board",
+          "S90R-WAN30": "no matching task on any board"
+        },
+        "slot_capacity": 6,
+        "free_slots_global": 2
+      },
+      "lease": {
+        "holder": "grok:e66e5269-f6fe-41a6-a57c-b3ee9f0bb735",
+        "acquired_at": "2026-12-09T09:12:19Z",
+        "expires_at": "2026-12-09T09:42:19Z",
+        "commit": "5a94fbb68"
+      },
+      "launcher_entry": {
+        "plan": "not run (request file for launcher_entry needs actor/preflight; browser agent runs plan -> claim -> intent -> verify right before each Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before each Create. launcher_entry prepares one item at a time; S90R only after S90Q is submitted."
+      },
+      "reason": "ACK started. S90A-R2 (213621ff…) and S90E-R2 (a5789bd9…) both fail 7000 on attempt 2; no R3. 4 of 6 slots busy (S90M/N/O/P init), 2 free. Anti-duplicate for S90Q/S90R clean on all 15 boards. Browser briefs prepared for S90Q and S90R. No Create.",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-09T09:20:00Z",
+        "updated_at": "2026-12-09T09:20:00Z"
       }
     }
   ],
