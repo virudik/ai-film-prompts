@@ -1,0 +1,67 @@
+{
+  "item_id": "S90A-WAN30-R3",
+  "attempt": 3,
+  "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a",
+  "submitted_at": "2026-12-09T19:07:31Z",
+  "submitted_at_local": "2026-12-09 22:07:30 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-09 19:07:31",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 4,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261209_0003_video_edit_6951",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+    "@Image2 references/scenes/scene-90/characters/S90-char-vader.png",
+    "@Image3 references/scenes/scene-90/characters/S90-char-trooper.png",
+    "@Image4 references/scenes/scene-90/S90A-tide-vader.png"
+  ],
+  "prompt": {
+    "chars": 6279,
+    "sha256": "c8c1abf8cf5d1dfc19d182c206b23f2f381308d639735a49cb77c3deb6983122",
+    "provider_note": "Provider returns @ImageN as <<<ImageN>>> with an extra space before '='; otherwise identical to the canonical prompt."
+  },
+  "previous_attempts": [
+    {
+      "item_id": "S90A-WAN30",
+      "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
+      "attempt": 1,
+      "outcome": "fail",
+      "error_code": "7000"
+    },
+    {
+      "item_id": "S90A-WAN30-R2",
+      "task_id": "213621ff64934f969922e45fcc7b4e2c",
+      "attempt": 2,
+      "outcome": "fail",
+      "error_code": "7000"
+    }
+  ],
+  "owner_retry_authorization": "Виталик 09.12.2026 12:25 МСК: «Да, перезапусти 90A и 90E третий раз как есть»",
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-09T19:08:30Z",
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Account balance 63.75 unchanged before and after (browser agent and MCP topview_get_credit)."
+  },
+  "source": "Browser Create 2026-12-09 22:07:30 Europe/Moscow МСК (Unlimited). claim/intent not run. Task id not shown in UI. Matched by read-only My First Board scan (22:08 МСК): only task newer than S90R (createdAfter 2026-12-09 09:24 UTC → total 1), provider gmtCreate 2026-12-09 19:07:31 UTC, custom name 261209_0003_video_edit_6951, Wan 3.0 / 30 s / 720p / 16:9, sound on, 4 references in brief order (Masha R / Vader / trooper / tide-vader), prompt = S90A canonical. browser click, launcher_entry не выполнялся.",
+  "reconciled_at": "2026-12-09T19:10:30Z",
+  "wake_issue": 1492
+}
