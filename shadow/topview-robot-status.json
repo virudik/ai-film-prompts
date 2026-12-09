@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-09T08:50:31Z",
+  "checked_at": "2026-12-09T09:00:43Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -53,26 +53,13 @@
   },
   "slots": {
     "capacity": 6,
-    "occupied": 6,
-    "free": 0,
+    "occupied": 4,
+    "free": 2,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
-    {
-      "task_id": "213621ff64934f969922e45fcc7b4e2c",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "unlimited": true,
-      "created_at": "2026-12-07 22:01:57",
-      "model": "Wan 3.0",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "queue_count": 20,
-      "wait_seconds": 0,
-      "process_seconds": null
-    },
     {
       "task_id": "6db72e80c48b4d0a848434e9497cf785",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -82,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1755,
-      "wait_seconds": 51840,
+      "queue_count": 1747,
+      "wait_seconds": 51268,
       "process_seconds": null
     },
     {
@@ -95,21 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2099,
-      "wait_seconds": 69120,
-      "process_seconds": null
-    },
-    {
-      "task_id": "a5789bd9acf24856bd53026fcd363508",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "init",
-      "unlimited": true,
-      "created_at": "2026-12-08 07:47:50",
-      "model": "Wan 3.0",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "queue_count": 760,
-      "wait_seconds": 17280,
+      "queue_count": 2090,
+      "wait_seconds": 68547,
       "process_seconds": null
     },
     {
@@ -121,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2407,
-      "wait_seconds": 86400,
+      "queue_count": 2398,
+      "wait_seconds": 85826,
       "process_seconds": null
     },
     {
@@ -134,15 +108,44 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1339,
-      "wait_seconds": 34560,
+      "queue_count": 1325,
+      "wait_seconds": 33986,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [],
+  "finished_known": [
+    {
+      "task_id": "213621ff64934f969922e45fcc7b4e2c",
+      "scene_id": 90,
+      "final_status": "fail",
+      "completed_at": "2026-12-09 08:50:56",
+      "error_code": "7000"
+    },
+    {
+      "task_id": "a5789bd9acf24856bd53026fcd363508",
+      "scene_id": 90,
+      "final_status": "fail",
+      "completed_at": "2026-12-09 08:51:28",
+      "error_code": "7000"
+    }
+  ],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "a5789bd9acf24856bd53026fcd363508",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "fail",
+      "completed_at": "2026-12-09 08:51:28"
+    },
+    {
+      "task_id": "213621ff64934f969922e45fcc7b4e2c",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "fail",
+      "completed_at": "2026-12-09 08:50:56"
+    },
     {
       "task_id": "289129545eb14ff29a50078ac44e2eb8",
       "scene_id": 90,
@@ -174,11 +177,27 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-09T08:20:25Z",
-    "monitor_age_minutes": 30,
+    "monitor_age_minutes": 40,
     "monitor_occupied": 6,
-    "robot_occupied": 6,
-    "consistent": true,
+    "robot_occupied": 4,
+    "consistent": false,
     "monitor_may_lag": false,
-    "differences": []
+    "differences": [
+      {
+        "type": "only_in_monitor",
+        "task_id": "213621ff64934f969922e45fcc7b4e2c",
+        "scene_id": 90
+      },
+      {
+        "type": "only_in_monitor",
+        "task_id": "a5789bd9acf24856bd53026fcd363508",
+        "scene_id": 90
+      },
+      {
+        "type": "occupied_differs",
+        "monitor": 6,
+        "robot": 4
+      }
+    ]
   }
 }
