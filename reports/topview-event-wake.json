@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:28:00Z",
+  "updated_at": "2026-12-09T18:53:30Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3368,6 +3368,110 @@
           "S90S-WAN30"
         ],
         "note": "Owner 09.12.2026 12:25 МСК allowed third same-input attempts for 90A and 90E; R3 items placed before S90S."
+      }
+    },
+    {
+      "event_id": "result:fe601a3f173a446ea184ea1383eb67bd",
+      "issue_number": 1492,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1492 (primary, new_episode); owner_policy_20261205_t1101u (scene 90); owner 09.12.2026 12:25 МСК (S90A/S90E third same-input attempts)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "9dc3f40a-89c0-43b2-8f54-ca73a742937d",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90A-WAN30-R3",
+      "prepared_items": [
+        "S90A-WAN30-R3"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "owner_retry_authorization": {
+        "decision_id": "owner-20261209-1225msk",
+        "at": "2026-12-09T09:25:00Z",
+        "at_local": "2026-12-09 12:25 Europe/Moscow",
+        "quote": "Да, перезапусти 90A и 90E третий раз как есть",
+        "items": [
+          "S90A-WAN30-R3",
+          "S90E-WAN30-R3"
+        ]
+      },
+      "checked_at": "2026-12-09T18:53:30Z",
+      "completed_results": [
+        {
+          "task_id": "fe601a3f173a446ea184ea1383eb67bd",
+          "item_id": "S90M-WAN30",
+          "final_status": "success",
+          "finished_at": "2026-12-09T18:38:19Z",
+          "next": "freed one slot; next eligible S90A-WAN30-R3"
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-09T18:52:58Z",
+        "first_scan_at": "2026-12-09T18:50:21Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks, topview_get_board_task, topview_get_credit)",
+        "boards_checked": 15,
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "newest_main_board_task": "S90R-WAN30 1ecdf6b917e148c2a0796d74f59a1994 (init, gmtCreate 2026-12-09 09:23:58); no newer task",
+        "active_video_tasks": {
+          "S90N-WAN30": "init (6db72e80c48b4d0a848434e9497cf785)",
+          "S90O-WAN30": "init (89a2de9849274d27b273affb1f380193)",
+          "S90P-WAN30": "init (d47ee66c8e1049c7853d7a9f16cd80bc)",
+          "S90Q-WAN30": "init (df07d827699542cca018abfa505943a8)",
+          "S90R-WAN30": "init (1ecdf6b917e148c2a0796d74f59a1994)"
+        },
+        "other_boards": "14 other boards: newest video tasks success or no video tasks; no active video tasks",
+        "finished_since_last_wake": {
+          "S90M-WAN30": "success (fe601a3f173a446ea184ea1383eb67bd), completed 2026-12-09 18:38:19 UTC"
+        },
+        "anti_duplicate": {
+          "S90A-WAN30-R3": "no active or successful S90A task: only attempt 1 ea7f9250a0aa4237a493dfb5fb4f7a7d (fail 7000) and attempt 2 213621ff64934f969922e45fcc7b4e2c (fail 7000, completed 2026-12-09 08:50:56 UTC); no S90A task after them on My First Board, nothing new on other boards"
+        },
+        "robot_shadow_corroboration": "shadow/topview-robot-status.json checked_at 2026-12-09T18:50:33Z: occupied 5, free 1, active = S90N/O/P/Q/R",
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-09T18:52:58Z"
+      },
+      "lease": {
+        "holder": "grok:9dc3f40a-89c0-43b2-8f54-ca73a742937d",
+        "acquired_at": "2026-12-09T18:52:39Z",
+        "expires_at": "2026-12-09T19:37:39Z",
+        "commit": "9912f6a96"
+      },
+      "launcher_entry": {
+        "plan": "not run (request file for launcher_entry needs actor/preflight; browser agent runs plan -> claim -> intent -> verify right before the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before Create."
+      },
+      "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90A-WAN30-R3.md (box, not in repo)",
+      "reason": "ACK started. S90M (fe601a3f…) success freed one slot: 5 of 6 busy (S90N/O/P/Q/R init), 1 free. Anti-duplicate for S90A clean: only two failed attempts (ea7f9250…, 213621ff…). Third same-input attempt S90A-WAN30-R3 authorized by owner 09.12 12:25 МСК. Browser brief prepared for S90A-WAN30-R3. Balance 63.75. No Create.",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-09T18:53:30Z",
+        "updated_at": "2026-12-09T18:53:30Z"
+      },
+      "queued_next": {
+        "items": [
+          "S90A-WAN30-R3",
+          "S90E-WAN30-R3",
+          "S90S-WAN30"
+        ],
+        "note": "This wake prepares S90A-WAN30-R3 only (one free slot)."
       }
     }
   ],
