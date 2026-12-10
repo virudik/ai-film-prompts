@@ -567,9 +567,9 @@
     ],
     "last_event_id": "result:d47ee66c8e1049c7853d7a9f16cd80bc",
     "receipt_present": true,
-    "handler_outcome": null,
-    "execution_stage": null,
-    "execution_updated_at": null,
+    "handler_outcome": "launched",
+    "execution_stage": "launched",
+    "execution_updated_at": "2026-12-10T14:32:00Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -577,6 +577,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-10T14:30:33Z"
+    "checked_at": "2026-12-10T14:40:34Z"
   }
 }
