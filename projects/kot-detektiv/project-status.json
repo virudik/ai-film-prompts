@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/kot-detektiv/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-09T22:22:16Z",
+  "synced_at": "2026-12-10T01:32:16Z",
   "revision_date": "17.11.2026",
   "master_declared_last_full_sync": "23.10.2026 · в сценах 1–21 добавлена вкладка «⚡ Динамичная» (старые промты сохранены без изменений)",
   "canonical_master_sha256": "e819fcb3f142db2d50c33aa8c80e6a8b7874609ed0c294ef54474549ce1e218c",
@@ -43,21 +43,21 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-09T16:46:20.928Z",
+    "snapshot_at": "2026-12-09T23:25:40.061Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 5.599,
+    "age_hours_at_status_build": 2.11,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
         "drive_copy_checked_at": "2026-12-09T16:46:20.928Z",
         "drive_copy_modified_at": "2026-12-07T13:29:20.185Z",
-        "github_blob": "2101cfd3a274eefa58a7cd177f7e9ec698690430",
-        "mirror_sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
+        "github_blob": "f26a9fa11b9c76838d4ed35f9ae55a84908b1078",
+        "mirror_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -125,7 +125,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 5.599,
+      "age_hours": 2.11,
       "blocking": false
     },
     "topview_task_map": {
@@ -548,7 +548,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "17.11.2026",
-    "synced_at": "2026-12-09T22:22:16Z",
+    "synced_at": "2026-12-10T01:32:16Z",
     "canonical_master_sha256": "e819fcb3f142db2d50c33aa8c80e6a8b7874609ed0c294ef54474549ce1e218c",
     "canonical_revision_sha256": "f82362e4fe1b888014891095974edbdec87d1f79a918cc5fb3c045a1619c9fac",
     "scene_count": 22,
