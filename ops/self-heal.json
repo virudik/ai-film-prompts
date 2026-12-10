@@ -1,29 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "escalated",
+  "status": "fixing",
   "problems": {
-    "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/48638141105",
-      "since": "2026-12-10T20:19:14Z",
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-12-10T20:30:37Z, а в main уже 2026-12-10T21:02:16Z (отставание 31 мин).",
+      "since": "2026-12-10T21:19:16Z",
       "fixes": 1,
-      "last_fix_at": "2026-12-10T20:19:14Z",
-      "escalated_at": "2026-12-10T20:49:13Z"
+      "last_fix_at": "2026-12-10T21:19:16Z",
+      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-10T10:49:27Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Сайт всё ещё отстаёт: Сайт показывает статус от 2026-12-10T09:20:30Z, а в main уже 2026-12-10T10:42:13Z (отставание 81 мин). Снова пересобрал сайт на GitHub Pages (попытка 5, каждый час, пока сайт не догонит)."
-    },
-    {
-      "at": "2026-12-10T11:19:12Z",
-      "kind": "resolved",
-      "key": "pages-lag",
-      "text": "Прошло: Сайт показывает статус от 2026-12-10T09:20:30Z, а в main уже 2026-12-10T10:42:13Z (отставание 81 мин)."
-    },
     {
       "at": "2026-12-10T11:49:13Z",
       "kind": "fixed",
@@ -131,7 +119,19 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-10T19:40:42Z, а в main уже 2026-12-10T20:12:13Z (отставание 31 мин)."
+    },
+    {
+      "at": "2026-12-10T21:19:16Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-12-10T20:30:37Z, а в main уже 2026-12-10T21:02:16Z (отставание 31 мин). Сделал: пересобрал сайт на GitHub Pages."
+    },
+    {
+      "at": "2026-12-10T21:19:16Z",
+      "kind": "resolved",
+      "key": "run-failed-canon-health",
+      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/48638141105"
     }
   ],
-  "changed_at": "2026-12-10T20:49:13Z"
+  "changed_at": "2026-12-10T21:19:16Z"
 }
