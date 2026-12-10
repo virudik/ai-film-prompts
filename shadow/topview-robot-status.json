@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-10T19:30:28Z",
+  "checked_at": "2026-12-10T19:40:35Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1307,
-      "wait_seconds": 33186,
+      "queue_count": 1298,
+      "wait_seconds": 32578,
       "process_seconds": null
     },
     {
@@ -83,7 +83,7 @@
       "scene_id": 90,
       "mapping": "task_map",
       "queue_count": 2382,
-      "wait_seconds": 85025,
+      "wait_seconds": 84417,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2076,
-      "wait_seconds": 67746,
+      "queue_count": 2071,
+      "wait_seconds": 67137,
       "process_seconds": null
     },
     {
@@ -109,7 +109,7 @@
       "scene_id": 90,
       "mapping": "task_map",
       "queue_count": 2683,
-      "wait_seconds": 102306,
+      "wait_seconds": 101696,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 734,
-      "wait_seconds": 15905,
+      "queue_count": 715,
+      "wait_seconds": 15296,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1723,
-      "wait_seconds": 50465,
+      "queue_count": 1715,
+      "wait_seconds": 49855,
       "process_seconds": null
     }
   ],
@@ -167,7 +167,7 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-10T18:50:28Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 6,
     "robot_occupied": 6,
     "consistent": true,
