@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-10T14:24:36+00:00",
-  "source_head": "c74446d7c15d2ff7795700453cb7beaecc3e15c2",
-  "source_fingerprint": "0f69a41fc8eaa33e3dbaf5c52ec596b6349f595ee6927a1ed769afb1ecebddfa",
+  "checked_at": "2026-12-10T14:28:24+00:00",
+  "source_head": "23ad3d20ba662ba7fb6480c3045e482daa92026c",
+  "source_fingerprint": "90d7b60add5a9daa682d7b7858f25a1c77ab14ec8788fcd47e3b97e2beb5af53",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 141,
+    "existing_task_count": 142,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -309,6 +309,10 @@
       {
         "item_id": "S90S-WAN30",
         "task_id": "21014d1befef4d5ab73052bcc789a02d"
+      },
+      {
+        "item_id": "S90O-WAN30-R2",
+        "task_id": "9c54a0e6edb24d20851509b103776bc8"
       },
       {
         "item_id": "S51G",
@@ -837,8 +841,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "f7832ca5d5efe9952c7c59ee0c5d93ad71b85b5c9fb86f0b110a03eb3eb85756",
-      "bytes": 380260
+      "sha256": "f117a50ecc687291f2f8863186ef8d926b19a71db8fb6db4a59ac29cb3659725",
+      "bytes": 380857
     },
     {
       "file": "project-status.json",
