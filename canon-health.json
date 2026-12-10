@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T14:17:39Z",
+  "checked_at": "2026-12-10T14:29:53Z",
   "status": "warn",
-  "warnings": 1,
+  "warnings": 2,
   "info": 11,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -71,6 +71,12 @@
       "code": "ops-stale",
       "text": "ops/TOPVIEW-VIDEO-ARCHIVE.md: проверялся 26.11.2026, больше 14 дней назад.",
       "file": "ops/TOPVIEW-VIDEO-ARCHIVE.md"
+    },
+    {
+      "level": "warn",
+      "code": "service-file-size",
+      "text": "reports/topview-event-wake.json: 200 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "file": "reports/topview-event-wake.json"
     },
     {
       "level": "info",
