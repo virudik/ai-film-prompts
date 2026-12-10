@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:rosseti-queue15",
   "task": "Разное сцена 15: ссылки на 12 клипов Grok и статус Topview",
   "acquired_at": "2026-12-10T20:53:19Z",
-  "expires_at": "2026-12-10T21:23:19Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-10T20:53:38Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
