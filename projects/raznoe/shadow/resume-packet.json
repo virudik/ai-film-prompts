@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-10T22:33:08+00:00",
-  "source_head": "56297c6702bdea6ceff29a3a6dfa54160bb4e09e",
-  "source_fingerprint": "9813104c93c851073d85979c8d92bccfd55cc588ed49951f490d5e7e13ad0d36",
+  "checked_at": "2026-12-10T22:33:23+00:00",
+  "source_head": "3fd211a5c0357eb94f7d5cacccb2c5b4666fdd5f",
+  "source_fingerprint": "ba8473913085448a7fed67d99a106878da0d8cbf40ef87d41c7d520fc721ec85",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,7 +32,6 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
-    "project master/status mismatch: raznoe",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -225,7 +224,7 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "e7cf24a4d9fa65c32c6c66e48d327f8c5c59b963f48db825c064fd1dc28cfb41",
+      "sha256": "33c699624cba1e7d0a4e5bcf8d88c492517191b57664d6f0f1603d136382e640",
       "bytes": 14493
     },
     {
@@ -264,5 +263,5 @@
       "bytes": 2461296
     }
   ],
-  "packet_bytes": 3947
+  "packet_bytes": 3906
 }
