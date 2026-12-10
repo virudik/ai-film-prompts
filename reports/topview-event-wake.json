@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T19:10:30Z",
+  "updated_at": "2026-12-10T04:38:30Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3505,6 +3505,114 @@
         "task_creditsCost": 0,
         "task_useUnlimitMode": true,
         "checked_at": "2026-12-09T19:08:30Z"
+      }
+    },
+    {
+      "event_id": "result:6db72e80c48b4d0a848434e9497cf785",
+      "issue_number": 1503,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1503 (primary, new_episode); owner_policy_20261205_t1101u (scene 90); owner 09.12.2026 12:25 МСК (S90A/S90E third same-input attempts)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "29a4b068-003c-475a-82bc-7af5eff091ae",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90E-WAN30-R3",
+      "prepared_items": [
+        "S90E-WAN30-R3"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "owner_retry_authorization": {
+        "decision_id": "owner-20261209-1225msk",
+        "at": "2026-12-09T09:25:00Z",
+        "at_local": "2026-12-09 12:25 Europe/Moscow",
+        "quote": "Да, перезапусти 90A и 90E третий раз как есть",
+        "items": [
+          "S90A-WAN30-R3",
+          "S90E-WAN30-R3"
+        ]
+      },
+      "checked_at": "2026-12-10T04:36:57Z",
+      "completed_results": [
+        {
+          "task_id": "6db72e80c48b4d0a848434e9497cf785",
+          "item_id": "S90N-WAN30",
+          "final_status": "success",
+          "finished_at": "2026-12-10T04:24:25Z",
+          "next": "freed one slot; next eligible S90E-WAN30-R3"
+        }
+      ],
+      "archive": {
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-10/S90_Wan-3.0_6db72e80c48b4d0a848434e9497cf785.mp4",
+        "site": "https://промты.рудик.рф/videos.html?task=6db72e80c48b4d0a848434e9497cf785",
+        "via": "video-autosync (feed + run.sh), archive commit d17260596"
+      },
+      "live_scan": {
+        "at": "2026-12-10T04:36:57Z",
+        "first_scan_at": "2026-12-10T04:32:21Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks, topview_get_board_task, topview_get_credit)",
+        "boards_checked": 15,
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "newest_main_board_task": "S90A-WAN30-R3 ed86e4d768a54d0fb36a1a0f1bc3ef7a (init, gmtCreate 2026-12-09 19:07:31 UTC); tasks created after it: 0",
+        "active_video_tasks": {
+          "S90O-WAN30": "init (89a2de9849274d27b273affb1f380193)",
+          "S90P-WAN30": "init (d47ee66c8e1049c7853d7a9f16cd80bc)",
+          "S90Q-WAN30": "init (df07d827699542cca018abfa505943a8)",
+          "S90R-WAN30": "init (1ecdf6b917e148c2a0796d74f59a1994)",
+          "S90A-WAN30-R3": "init (ed86e4d768a54d0fb36a1a0f1bc3ef7a)"
+        },
+        "other_boards": "14 other boards: task counts unchanged vs robot shadow scan 2026-12-10T04:30:35Z; no active video tasks",
+        "finished_since_last_wake": {
+          "S90N-WAN30": "success (6db72e80c48b4d0a848434e9497cf785), completed 2026-12-10 04:24:25 UTC"
+        },
+        "anti_duplicate": {
+          "S90E-WAN30-R3": "no active or successful S90E task: only attempt 1 adaa059e3d68496d91c851318d7fc6a9 (fail 7000) and attempt 2 a5789bd9acf24856bd53026fcd363508 (fail 7000, completed 2026-12-09 08:51:28 UTC); nothing new on My First Board after S90A-WAN30-R3"
+        },
+        "robot_shadow_corroboration": "shadow/topview-robot-status.json checked_at 2026-12-10T04:30:35Z: occupied 5, free 1, active = S90O/P/Q/R + S90A-R3; finished S90N success",
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-10T04:36:00Z"
+      },
+      "lease": {
+        "holder": "grok:29a4b068-003c-475a-82bc-7af5eff091ae",
+        "acquired_at": "2026-12-10T04:37:04Z",
+        "expires_at": "2026-12-10T05:22:04Z",
+        "commit": "f0b46f6c7"
+      },
+      "launcher_entry": {
+        "plan": "not run (request file for launcher_entry needs actor/preflight; browser agent runs plan -> claim -> intent -> verify right before the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s). Browser agent runs plan -> claim -> intent -> verify right before Create."
+      },
+      "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90E-WAN30-R3.md (box, not in repo)",
+      "reason": "ACK started. S90N (6db72e80…) success freed one slot: 5 of 6 busy (S90O/P/Q/R + S90A-R3 init), 1 free. Anti-duplicate for S90E clean: only two failed attempts (adaa059e…, a5789bd9…). Third same-input attempt S90E-WAN30-R3 authorized by owner 09.12 12:25 МСК. Browser brief prepared for S90E-WAN30-R3. Balance 63.75. No Create.",
+      "execution": {
+        "state": "started",
+        "stage": "browser_brief_ready",
+        "started_at": "2026-12-10T04:38:30Z",
+        "updated_at": "2026-12-10T04:38:30Z"
+      },
+      "queued_next": {
+        "items": [
+          "S90E-WAN30-R3",
+          "S90S-WAN30"
+        ],
+        "note": "This wake prepares S90E-WAN30-R3 only (one free slot); S90S-WAN30 follows."
       }
     }
   ],
