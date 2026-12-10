@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:30:00Z",
+  "updated_at": "2026-12-10T14:32:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3769,14 +3769,16 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "e3531dd5-d1fd-4ae9-b05c-c0e56cc7f99b",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90O-WAN30-R2",
       "prepared_items": [
         "S90O-WAN30-R2"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "9c54a0e6edb24d20851509b103776bc8"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
       "checked_at": "2026-12-10T14:30:00Z",
       "completed_results": [
@@ -3832,22 +3834,44 @@
         "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight and intent immediately before one Create in the same uninterrupted execution (scan <=120 s)."
       },
       "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90O-WAN30-R2.md (box, not in repo)",
-      "reason": "Slot freed by S90P-WAN30 (success, archived to Yandex). S90S-WAN30 took the other slot via browser at 17:20:55 MSK. Next: S90O-WAN30-R2 (same-input retry after 7000, queued under standing owner rule t1144u). Preparation only: no Create, no credits.",
+      "reason": "S90O-WAN30-R2 (same-input retry after 7000, attempt 2) submitted in the browser with one Create at 17:27:05 Europe/Moscow (Unlimited). Task 9c54a0e6… (init, custom name 261210_0003_video_edit_2315, provider gmtCreate 14:27:06 UTC); creditsCost=0, useUnlimitMode=true, 3 references in brief order, prompt = S90O canonical. Balance 63.75 unchanged. Slots 6/6.",
       "execution": {
-        "state": "in_progress",
-        "stage": "prepared",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-10T14:21:34Z",
-        "updated_at": "2026-12-10T14:30:00Z",
-        "completed_at": null
+        "updated_at": "2026-12-10T14:32:00Z",
+        "completed_at": "2026-12-10T14:32:00Z"
       },
       "queued_next": {
         "items": [
-          "S90O-WAN30-R2"
+          "S28-A10-20261023"
         ],
-        "note": "After S90O-WAN30-R2: S28-A10-20261023, S28-A11-20261023."
+        "note": "Next launch only after a new wake (slots 6/6)."
       },
       "claim_id": null,
-      "submission_intent_id": null
+      "submission_intent_id": null,
+      "submitted_items": {
+        "S90O-WAN30-R2": "9c54a0e6edb24d20851509b103776bc8"
+      },
+      "receipts": {
+        "S90O-WAN30-R2": "reports/topview-queue-2026-12-10/S90O-WAN30-R2-20261210T142706Z.json"
+      },
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "post_launch_scan": {
+        "at": "2026-12-10T14:28:00Z",
+        "source": "Topview MCP read-only",
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "newest_main_board_task": "S90O-WAN30-R2 9c54a0e6edb24d20851509b103776bc8 (init, gmtCreate 2026-12-10 14:27:06 UTC)",
+        "duplicates": "none: only one task newer than S90S-WAN30",
+        "slot_capacity": 6,
+        "free_slots_global": 0
+      },
+      "credit_check_after": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-10T14:28:00Z"
+      }
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",

@@ -1,0 +1,60 @@
+{
+  "item_id": "S90O-WAN30-R2",
+  "attempt": 2,
+  "task_id": "9c54a0e6edb24d20851509b103776bc8",
+  "submitted_at": "2026-12-10T14:27:06Z",
+  "submitted_at_local": "2026-12-10 17:27:05 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-10 14:27:06",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 3,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261210_0003_video_edit_2315",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 references/scenes/scene-90/characters/S90-char-chewbacca.png",
+    "@Image2 references/scenes/scene-90/characters/S90-char-c3po.png",
+    "@Image3 references/scenes/scene-90/S90O-snickers-chewbacca.png"
+  ],
+  "prompt": {
+    "chars": 4528,
+    "sha256": "d86aa18969b49a7729d7826ce9694765ce6b033d8f2de9c82563a644e08c9db8",
+    "provider_chars": 4546,
+    "provider_note": "After reversing the provider substitution @ImageN -> <<<ImageN>>> the submitted text equals the canonical prompt exactly."
+  },
+  "previous_attempts": [
+    {
+      "item_id": "S90O-WAN30",
+      "task_id": "89a2de9849274d27b273affb1f380193",
+      "attempt": 1,
+      "outcome": "fail",
+      "error_code": "7000"
+    }
+  ],
+  "owner_retry_authorization": "Standing owner rule t1144u (07.12.2026): fail 7000 -> same-input retry as is; confirmed via parent 10.12.2026.",
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-10T14:28:00Z",
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Balance 63.75 unchanged."
+  },
+  "source": "Browser Create 2026-12-10 17:27:05 Europe/Moscow (Unlimited, toast 'Успешно создано задач: 1', 3 references). claim/intent not run. Task id not shown in UI. Matched by read-only My First Board scan (MCP): tasks created after 2026-12-10T04:00Z → 3, newest 9c54a0e6edb24d20851509b103776bc8, provider gmtCreate 14:27:06 UTC, Wan 3.0 / 30 s / 720p / 16:9, 3 input images, prompt = S90O canonical. browser click, launcher_entry не выполнялся.",
+  "reconciled_at": "2026-12-10T14:32:00Z",
+  "wake_issue": 1515
+}
