@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-09T21:42:18Z",
+  "synced_at": "2026-12-10T00:42:29Z",
   "revision_date": "08.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
   "canonical_master_sha256": "028f994e4474aec0a286d14f3db3c127a0cb6f992eef007c7b511b9fe351bf19",
@@ -22,21 +22,21 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-09T16:46:20.928Z",
+    "snapshot_at": "2026-12-09T23:25:40.061Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 4.933,
+    "age_hours_at_status_build": 1.28,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
         "drive_copy_checked_at": "2026-12-09T16:46:20.928Z",
         "drive_copy_modified_at": "2026-12-07T13:29:20.185Z",
-        "github_blob": "2101cfd3a274eefa58a7cd177f7e9ec698690430",
-        "mirror_sha256": "11709380f97694017e2e2455a22eda9c0a3b315f0cf4abf96f9f72cbc47ddaa6",
+        "github_blob": "f26a9fa11b9c76838d4ed35f9ae55a84908b1078",
+        "mirror_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -104,7 +104,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 4.933,
+      "age_hours": 1.28,
       "blocking": false
     },
     "topview_task_map": {
@@ -138,7 +138,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "08.12.2026",
-    "synced_at": "2026-12-09T21:42:18Z",
+    "synced_at": "2026-12-10T00:42:29Z",
     "canonical_master_sha256": "028f994e4474aec0a286d14f3db3c127a0cb6f992eef007c7b511b9fe351bf19",
     "canonical_revision_sha256": "c6182ad060752a8e44a48129aeb4755ea026efd8d46ec493b61b478013216aa1",
     "scene_count": 1,
