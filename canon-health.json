@@ -1,11 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T04:37:35Z",
-  "status": "ok",
-  "warnings": 0,
+  "checked_at": "2026-12-10T14:17:39Z",
+  "status": "warn",
+  "warnings": 1,
   "info": 11,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
+    {
+      "level": "warn",
+      "code": "handoff-now-stale",
+      "text": "Верхний блок хендофа от 07.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -69,7 +75,7 @@
     {
       "level": "info",
       "code": "resume-selected-waiting",
-      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 43 дн.",
+      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 44 дн.",
       "file": "projects/kot-detektiv/shadow/resume-packet.json"
     }
   ]
