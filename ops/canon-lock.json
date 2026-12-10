@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:b50a5227-abf8-49ae-9d24-61e1ee220dbe",
-  "task": "Wake #1503 receipt S90E-WAN30-R3",
-  "acquired_at": "2026-12-10T04:42:10Z",
-  "expires_at": null,
-  "released_at": "2026-12-10T04:42:56Z",
+  "state": "held",
+  "holder": "grok:92ed73eb-c7c6-4618-b4ef-54e27279fcd5",
+  "task": "Wake #1514 ACK + S90S brief",
+  "acquired_at": "2026-12-10T14:16:59Z",
+  "expires_at": "2026-12-10T14:47:03Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
