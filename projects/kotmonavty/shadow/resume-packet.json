@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-10T05:23:16+00:00",
-  "source_head": "c139174767647efd7ebb64c86e427e518bb35a24",
-  "source_fingerprint": "c8e799bec755ea43d9d8f2e633adfdf11a767ae42c809e5169cf362ecdc3d910",
+  "checked_at": "2026-12-10T05:43:40+00:00",
+  "source_head": "eb999d47b1a4f9b8b76709fa6cb510c771f4a758",
+  "source_fingerprint": "71f17884ae99b335a1030f6e6076935fb91058b03ed96194c861785229deb657",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -190,7 +190,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "fadd8e8209d51b1a2455848b41b388c2fa6907ced4e3f79ee6860e8ff5e579cb",
+      "sha256": "42aa19dbc45637236d00a3c420aff8c60bba18676cb0eae0efd3fd53e9ee85db",
       "bytes": 30046
     },
     {
