@@ -286,6 +286,7 @@ def t980_front(queue):
 
     t980u, 27.11.2026 01:27 MSK: Stakhiy scene 1 Wan 3.0 parts.
     t1101u, 05.12.2026: scene 90 S90A…S90S, ahead of remaining t601u dances (S28-A10/A11).
+    pt1336u, 10.12.2026 ~23:11 MSK: Raznoe scene 15 (Rosseti) 15-S01…15-S12-SEED20, next in Seedance, ahead of S28-A10/A11.
     t1144u, 07.12.2026: same-input 7000 retries S90A-WAN30-R2 and S90E-WAN30-R2 are inserted in that front order immediately after S90L-WAN30.
     Only the order changes. Readiness, dependencies, music consent and Unlimited 0 still apply.
     """
@@ -293,6 +294,7 @@ def t980_front(queue):
     for key in (
         'owner_policy_20261127_t980u',
         'owner_policy_20261205_t1101u',
+        'owner_policy_20261210_pt1336u',
     ):
         policy = queue.get(key) if isinstance(queue, dict) else None
         if not isinstance(policy, dict) or policy.get('effect') != 'explicit_front_order_prepend':

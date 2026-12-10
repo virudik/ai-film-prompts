@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "f117a50ecc687291f2f8863186ef8d926b19a71db8fb6db4a59ac29cb3659725",
+  "source_queue_sha256": "4b744cec80303307fc07d648c94d451c50c177c791ad8fe88862039c6102063a",
   "source_task_map_sha256": "e687267c5a79fe7c30c9ef65dd94f715e15f21970a3847b1def7f97f3aa3e3fc",
   "topview_checked_at": "2026-12-10T19:40:35Z",
   "items": [
@@ -39,6 +39,114 @@
       "ready": false,
       "text": "Входы найдены; требуется снять записанный блокер после проверки",
       "queue_state": "claimed"
+    },
+    {
+      "id": "15-S01-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш01 «Посёлок, 23:30» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S02-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш02 «Великан падает» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S03-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш03 «Темнота» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S04-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш04 «Звонок в РЭС» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S05-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш05 «Тревога в гараже» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S06-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш06 «Сквозь метель» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S07-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш07 «Пильщик» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S08-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш08 «Наверх» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S09-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш09 «Без семи двенадцать» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S10-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш10 «Подавайте» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S11-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш11 «Куранты» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "15-S12-SEED20",
+      "scene_id": 15,
+      "part_label": "15 · Ш12 «Дома» · Seedance 2.0",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "S28-A10-20261023",
@@ -132,5 +240,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-10T19:40:43.255478Z"
+  "checked_at": "2026-12-10T20:16:27.014131Z"
 }
