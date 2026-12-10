@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:43:00Z",
+  "updated_at": "2026-12-10T14:20:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3648,6 +3648,101 @@
         "task_useUnlimitMode": true,
         "checked_at": "2026-12-10T04:43:00Z"
       }
+    },
+    {
+      "event_id": "result:89a2de9849274d27b273affb1f380193",
+      "issue_number": 1514,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1514 (primary, new_episode); owner_policy_20261205_t1101u (scene 90 order)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "92ed73eb-c7c6-4618-b4ef-54e27279fcd5",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90S-WAN30",
+      "prepared_items": [
+        "S90S-WAN30"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "owner_command": {
+        "standing_command_id": "t1101u-20261205",
+        "at": "2026-12-05T17:41:53Z",
+        "quote": "Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так",
+        "scope": "Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene. Paid MCP forbidden."
+      },
+      "checked_at": "2026-12-10T14:20:00Z",
+      "completed_results": [
+        {
+          "task_id": "89a2de9849274d27b273affb1f380193",
+          "item_id": "S90O-WAN30",
+          "final_status": "fail",
+          "error_code": "7000",
+          "error_detail": "IPInfringementSuspect: Output data is suspected of being involved in IP infringement (credits refunded)",
+          "finished_at": "2026-12-10T14:09:24Z",
+          "next": "freed one slot; no video to archive; S90O-WAN30 is attempt 1 of up to 3 and has no queue retry item yet (needs owner decision / queue entry); next eligible by queue order S90S-WAN30"
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-10T14:19:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks, topview_get_board_task, topview_get_credit) + shadow/topview-robot-status.json checked_at 2026-12-10T14:10:37Z",
+        "boards_checked": 15,
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "newest_main_board_task": "S90E-WAN30-R3 9856f28497a543448c57091b6876f001 (init, gmtCreate 2026-12-10 04:41:01 UTC); tasks created after it: 0",
+        "active_video_tasks": {
+          "S90P-WAN30": "running (d47ee66c8e1049c7853d7a9f16cd80bc)",
+          "S90Q-WAN30": "init (df07d827699542cca018abfa505943a8)",
+          "S90R-WAN30": "init (1ecdf6b917e148c2a0796d74f59a1994)",
+          "S90A-WAN30-R3": "init (ed86e4d768a54d0fb36a1a0f1bc3ef7a)",
+          "S90E-WAN30-R3": "init (9856f28497a543448c57091b6876f001)"
+        },
+        "other_boards": "board task counts unchanged vs robot shadow scan 2026-12-10T14:10:37Z; no active video tasks outside My First Board",
+        "finished_since_last_wake": {
+          "S90O-WAN30": "fail 7000 (89a2de9849274d27b273affb1f380193), completed 2026-12-10 14:09:24 UTC"
+        },
+        "anti_duplicate": {
+          "S90S-WAN30": "no task for S90S on My First Board: tasks created since 2026-12-09 08:00 UTC are only S90Q, S90R, S90A-R3, S90E-R3; queue item task_id=null, claim=null"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-10T14:12:00Z"
+      },
+      "lease": {
+        "holder": "grok:92ed73eb-c7c6-4618-b4ef-54e27279fcd5",
+        "acquired_at": "2026-12-10T14:17:03Z",
+        "expires_at": "2026-12-10T14:47:03Z",
+        "commit": "d6a3fa5cc"
+      },
+      "launcher_entry": {
+        "plan": "not run (browser agent runs plan -> claim -> intent -> verify right before the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s)."
+      },
+      "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90S-WAN30.md (box, not in repo)",
+      "reason": "Slot freed by S90O-WAN30 (fail 7000, no video). Free 1 of 6. Preparation only: no Create, no credits. Next by queue order after S90E-WAN30-R3 is S90S-WAN30; browser brief ready.",
+      "execution": {
+        "state": "in_progress",
+        "stage": "prepared",
+        "started_at": "2026-12-10T14:17:03Z",
+        "updated_at": "2026-12-10T14:20:00Z",
+        "completed_at": null
+      },
+      "queued_next": {
+        "items": [
+          "S90S-WAN30"
+        ],
+        "note": "After S90S-WAN30: S28-A10-20261023, S28-A11-20261023."
+      },
+      "claim_id": null,
+      "submission_intent_id": null
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",
