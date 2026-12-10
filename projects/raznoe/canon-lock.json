@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
+  "state": "held",
   "holder": "grok:rosseti-queue15",
-  "task": "Разное сцена 15: промты Topview 720p, якоря 15-S01…S12",
-  "acquired_at": "2026-12-10T20:15:08Z",
-  "expires_at": null,
-  "released_at": "2026-12-10T20:17:08Z",
+  "task": "Разное сцена 15: ссылки на 12 клипов Grok и статус Topview",
+  "acquired_at": "2026-12-10T20:53:19Z",
+  "expires_at": "2026-12-10T21:23:19Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
