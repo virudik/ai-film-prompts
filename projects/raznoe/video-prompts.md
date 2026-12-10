@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**06.12.2026 · 14 сцен к генерации/доработке · 160 полных текстов нескольких версий; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**10.12.2026 · 15 сцен к генерации/доработке · 173 полных текстов нескольких версий; сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -30,6 +30,7 @@
 | 12 | [DFM — Шинель: тепло не найдено](#scene-12) | Акакий, сотрудник бюро | Адаптация Гоголя для «Бюро отсутствующих»: одна шинель, один отказ и странный финал. |
 | 13 | [ХвостРадар — Белый носок](#scene-13) | Марина, Игорь, Рыжик | Два объявления, две фотографии и один белый носок, по которому люди проверяют совпадение. |
 | 14 | [Хакатон · «Цифровой Сенеж будущего» («Сенеж 2040»)](#scene-14) | Арина, наставник | Хакатон завершён, финальный ролик собрал Виталик (56,7 с). Промты и референсы по подсценам 01–09, ссылка на финальный ролик. |
+| 15 | [Россети · «Свет к курантам»](#scene-15) | Андрей (электромонтёр), бригада, пильщик, семья | Идея — Стас. Новогодний ролик 3:00: ель обрывает линию за полчаса до Нового года, бригада «Россети Центр» возвращает свет к курантам. DRAFT, видео не запускалось. |
 
 ## Сцены в работе
 
@@ -6889,3 +6890,644 @@ Start from the attached image. Slow pull-back and rise over 15 seconds, one cont
 **Папки с материалами на Яндекс Диске:** [вся папка хакатона](https://yadi.sk/d/T183PQerDm-EsA) · [2 Изображения/Актуальное](https://yadi.sk/d/k7bH0X0_IKj6Zw) · [3 Анимация/Актуальное](https://yadi.sk/d/0iZNC5D4UU2zdQ) · [4 Финальный ролик](https://yadi.sk/d/krw-zc7Zcn_WLg).
 
 **Перед запуском:** хакатон завершён, финальный ролик готов. Не запускать генерацию изображений или видео по этой карточке без команды владельца.
+
+<a id="scene-15"></a>
+## Сцена 15 — Россети · «Свет к курантам»
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 / Wan 3.0","production_state":"DRAFT","duration_s":180,"dialogue":{"enabled":false,"language":null},"dependencies":[],"tags":["owner_requested","raznoe_scene_15","rosseti","new_year","idea_stas","not_approved","no_launch","landscape_16_9"]} -->
+
+**Готовность:** DRAFT от 10.12.2026. Сценарий, закадровый текст, референсы и промты готовы. Видео не запускалось, и без отдельной команды Виталика запускать его нельзя.
+
+**Идея:** Идея — Стас. Новогодний ролик о героической профессии энергетика, 2–3 минуты, без диалогов, только музыка, много крупных планов и эмоций. Семья в деревенском доме за полчаса до Нового года, авария на линии, звонок в РЭС, выезд бригады на двух машинах (бригадная с будкой и автовышка), ремонт на морозе под тикающие часы, звонок на подстанцию, ток «бежит» по проводу, в домах загорается свет, куранты и салют, и тихий финал: монтёр приходит домой к спящей семье. Во втором разговоре Стас заменил беспилотник на упавшее дерево (военную тему убрали), добавил пильщика, просеку, красные каски с правильным белым логотипом и внешность героя.
+
+**Логлайн:** За полчаса до Нового года в метель огромная ель за просекой падает на провода, и деревня остаётся без света. Бригада «Россети Центр» пробивается через мороз −20 °C и сугробы, пильщик освобождает линию, монтёр Андрей на вышке меняет разбитые изоляторы, и свет возвращается под бой курантов. Праздник для всех состоялся, а Андрей приходит домой, когда всё уже закончилось, и тихо укрывает одеялом спящую дочку.
+
+**Формат кадра:** горизонталь 16:9, 1080p, 24 кадр/с. 12 шотов по 15 с, всего 3:00; внутри шота планы по 3–5 с. Длину Виталик сокращает на монтаже: Стас разрешил от 30 с до 3 минут.
+
+**Движки:** в шотах нет речи, поэтому все 12 идут в Seedance 2.0 по 15 с. Для Ш10 есть запасной вариант с одной репликой: он идёт в Wan 3.0.
+
+**Музыка и звук:** реплик нет. Сначала тёплая тема, с Ш04 её сменяет напряжённый пульс с тиканьем часов. В Ш11 звучат куранты, салют и тема полным оркестром, в Ш12 — тихое фортепиано.
+
+**Обязательные условия:**
+- Беспилотника, взрыва и военной темы нет: причина аварии — упавшая ель (решение Стаса во втором разговоре).
+- У всех монтёров красные каски. На каске только белый логотип «Россети Центр»: круг, название справа от круга, не под ним. Старый логотип не использовать.
+- Алкоголя в кадре нет.
+- Новогоднее обращение президента не генерируем. В кадре телевизора только Спасская башня и куранты, саму трансляцию вставляют на монтаже, если её разрешит заказчик.
+- Реплик нет, поэтому все шоты идут в Seedance. Для Ш10 есть запасной вариант с одной репликой в Wan 3.0.
+- Мороз −20 °C: пар изо рта, иней на одежде и усах, хруст снега.
+
+**Персонажи**
+
+**Андрей, электромонтёр, главный герой.** 40 лет, рост 190 см, вес 80 кг, славянская внешность, светлая кожа, тёмный брюнет, голубые глаза, усы и лёгкая щетина. Форма — костюм электромонтёра «Россети Центр» по брендбуку (B01), красная каска с белым логотипом «Россети Центр» (B05), синяя страховочная обвязка. Дома у него жена и годовалая дочка.
+
+**Бригада:** водитель (форма B03), второй монтёр на земле, он же страхующий; ещё двое монтёров в будке. **Пильщик** в чёрно-жёлтом костюме для работы бензопилой (B02), тоже в красной каске. **Диспетчер РЭС** и **дежурный подстанции** в синей форме (B03). **Семья в доме:** мама, папа, бабушка, дедушка, мальчик и девочка лет семи.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/jpDbTG0qBaz8Gw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G02_pilshchik-sheet-v2.jpg" alt="G02 — пильщик, развёртка" loading="lazy"></a><figcaption>G02 — пильщик, развёртка · <a href="https://yadi.sk/i/jpDbTG0qBaz8Gw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/4Ai6581CQqieOw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg" alt="B01 — форма электромонтёра (брендбук)" loading="lazy"></a><figcaption>B01 — форма электромонтёра (брендбук) · <a href="https://yadi.sk/i/4Ai6581CQqieOw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/s--j4bNe8FG4UA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B02_forma-pilshchik.jpg" alt="B02 — форма пильщика (брендбук)" loading="lazy"></a><figcaption>B02 — форма пильщика (брендбук) · <a href="https://yadi.sk/i/s--j4bNe8FG4UA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/IJ0nPR97Uc_tBw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B03_forma-voditel.jpg" alt="B03 — форма водителя и диспетчера (брендбук)" loading="lazy"></a><figcaption>B03 — форма водителя и диспетчера (брендбук) · <a href="https://yadi.sk/i/IJ0nPR97Uc_tBw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Логотип:** на касках белый вариант (B05), на машинах и в диспетчерской синий (B04).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/y1tR_EOsRD-pYQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg" alt="B05 — логотип «Россети Центр», белый (на каски)" loading="lazy"></a><figcaption>B05 — логотип «Россети Центр», белый (на каски) · <a href="https://yadi.sk/i/y1tR_EOsRD-pYQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/xIWlnGZSqF0bxA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy.jpg" alt="B04 — логотип «Россети Центр», синий" loading="lazy"></a><figcaption>B04 — логотип «Россети Центр», синий · <a href="https://yadi.sk/i/xIWlnGZSqF0bxA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Локации и техника:** деревня с просекой и ЛЭП, дом семьи, диспетчерская РЭС, гараж, лесная дорога, опора с упавшей елью, подстанция, детская в доме Андрея. Техника: бригадная машина с будкой (тип ГАЗ «Садко») и автовышка.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G03_proseka-el-na-provodah-v2.jpg" alt="G03 — просека, ель на проводах" loading="lazy"></a><figcaption>G03 — просека, ель на проводах · <a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg" alt="G04 — дом, семья за столом, 23:30" loading="lazy"></a><figcaption>G04 — дом, семья за столом, 23:30 · <a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G05_dispetcher-res-v1.jpg" alt="G05 — диспетчерская РЭС" loading="lazy"></a><figcaption>G05 — диспетчерская РЭС · <a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G06_brigada-mashiny-metel-v1.jpg" alt="G06 — бригадная машина и автовышка" loading="lazy"></a><figcaption>G06 — бригадная машина и автовышка · <a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/Fnhdl2jTxFvEiw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G07_doma-dochka-krovatka-v1.jpg" alt="G07 — финал, детская" loading="lazy"></a><figcaption>G07 — финал, детская · <a href="https://yadi.sk/i/Fnhdl2jTxFvEiw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/j11FoZ03hnrr9A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G08_geroy-spinoy-salut-v1.jpg" alt="G08 — Андрей со спины, салют" loading="lazy"></a><figcaption>G08 — Андрей со спины, салют · <a href="https://yadi.sk/i/j11FoZ03hnrr9A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Реальные референсы** (открытые источники, лицензии подписаны): <div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/_B5-3XfJ3PIGEw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R07_rosseti-truck-jac-moscow.jpg" alt="R07 — машина «Россети» (Wikimedia Commons, CC0)" loading="lazy"></a><figcaption>R07 — машина «Россети» (Wikimedia Commons, CC0) · <a href="https://yadi.sk/i/_B5-3XfJ3PIGEw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/BqVkd9RAH_1pVw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R08_avtovyshka-blokha.jpg" alt="R08 — автовышка (Wikimedia Commons, CC BY-SA 4.0, Alex Blokha)" loading="lazy"></a><figcaption>R08 — автовышка (Wikimedia Commons, CC BY-SA 4.0, Alex Blokha) · <a href="https://yadi.sk/i/BqVkd9RAH_1pVw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/yHfE17wlnnZ2JA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R09_izolyator-farfor.jpg" alt="R09 — фарфоровый штыревой изолятор (Wikimedia Commons, CC0, GennadyL)" loading="lazy"></a><figcaption>R09 — фарфоровый штыревой изолятор (Wikimedia Commons, CC0, GennadyL) · <a href="https://yadi.sk/i/yHfE17wlnnZ2JA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/F4j0hNp82gOFxw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R11_lep-zima-luusalmi.jpg" alt="R11 — ЛЭП зимой (Wikimedia Commons, CC BY-SA 4.0, RealBogKon)" loading="lazy"></a><figcaption>R11 — ЛЭП зимой (Wikimedia Commons, CC BY-SA 4.0, RealBogKon) · <a href="https://yadi.sk/i/F4j0hNp82gOFxw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+Ещё 13 реальных фото с зимними восстановительными работами взяты из официального Telegram-канала «Россети Центр» и пресс-центра mrsk-1.ru: бригадная машина, ночная работа в люльке, форма спереди и со спины. На сайт они не выкладываются, лежат только в [папке референсов на Яндекс Диске](https://yadi.sk/d/Q7c7d-6rg4o97g), там же список источников.
+
+**Закадровый текст и титры** (по замыслу ролик без слов, закадр по желанию заказчика):
+
+| Где | Что | Текст |
+|---|---|---|
+| Ш01, ~0:02 | титр | «31 декабря. 23:30» |
+| Ш09, ~2:07 | титр | «23:53» |
+| Ш11, ~2:40 | закадр (опционально) | «Пока страна встречает Новый год, энергетики на линии.» |
+| Ш12, ~2:55 | закадр (опционально) | «Чтобы свет был в каждом доме. С Новым годом!» |
+| Ш12, 3:00 | плашка | Белый логотип «Россети Центр» на синем фоне |
+
+**Раскадровка:**
+
+| Шот | Время | Название | Движок | Референсы |
+|---|---|---|---|---|
+| Ш01 | 0:00–0:15 | Посёлок, 23:30 | Seedance 2.0 · 15 с | @G04, @G03 |
+| Ш02 | 0:15–0:30 | Великан падает | Seedance 2.0 · 15 с | @G03, @T07, @T08 |
+| Ш03 | 0:30–0:45 | Темнота | Seedance 2.0 · 15 с | @G04 |
+| Ш04 | 0:45–1:00 | Звонок в РЭС | Seedance 2.0 · 15 с | @G05, @B03, @B04 |
+| Ш05 | 1:00–1:15 | Тревога в гараже | Seedance 2.0 · 15 с | @G01, @G06, @B01, @B05, @T01 |
+| Ш06 | 1:15–1:30 | Сквозь метель | Seedance 2.0 · 15 с | @G06, @G01, @T04 |
+| Ш07 | 1:30–1:45 | Пильщик | Seedance 2.0 · 15 с | @G02, @G03, @B02 |
+| Ш08 | 1:45–2:00 | Наверх | Seedance 2.0 · 15 с | @G01, @G06, @T02, @R08, @R09 |
+| Ш09 | 2:00–2:15 | Без семи двенадцать | Seedance 2.0 · 15 с | @G01, @T09, @G04 |
+| Ш10 | 2:15–2:30 | Подавайте | Seedance 2.0 · 15 с (вариант с речью — Wan 3.0) | @G05, @G01, @T11 |
+| Ш11 | 2:30–2:45 | Куранты | Seedance 2.0 · 15 с | @G04, @G08, @G01 |
+| Ш12 | 2:45–3:00 | Дома | Seedance 2.0 · 15 с | @G07, @G01 |
+
+**Раскадровка, референсы и промты картинок:** [рабочий план сцены 15](projects/raznoe/references/scenes/scene-15/storyboard-and-prompts.md). Папка на Яндекс Диске: `Нейровидео/Разное/Россети` (`1 Сценарий`, `2 Референсы`).
+
+### Шоты Ш01–Ш12: действие, звук и промты видео
+
+#### Ш01 — Посёлок, 23:30 · 0:00–0:15
+
+**Действие:** Снежный посёлок в лесу за полчаса до Нового года. С высоты видна просека с ЛЭП, которая тянется к домам. Камера опускается к окну, за окном семья за праздничным столом: мама, папа, бабушка, дедушка, мальчик и девочка лет семи, справа ёлка, у стены телевизор с «Огоньком», на стене часы 23:30. Титр монтажа: «31 декабря · 23:30».
+
+**Звук:** Тихая метель, далёкий лай собаки, тёплая музыка-тема (челеста, струнные), приглушённый звук праздничного концерта из ТВ, детский смех.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg" alt="G04 — дом, семья за столом, 23:30" loading="lazy"></a><figcaption>G04 — дом, семья за столом, 23:30 · <a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G03_proseka-el-na-provodah-v2.jpg" alt="G03 — просека, ель на проводах" loading="lazy"></a><figcaption>G03 — просека, ель на проводах · <a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш01 «Посёлок, 23:30» (0:00–0:15 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G04 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30. File: G04_dom-semya-stol-v2.jpg
+@G03 — location: forest clearing, giant spruce fallen on the wires beside a standing concrete pole. File: G03_proseka-el-na-provodah-v2.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:05] Slow aerial drift high over a small snowy Russian village at night, warm windows, lit streets, a straight forest clearing with a line of concrete power poles runs from the dark forest into the village.
+[0:05–0:09] Smooth descent toward one wooden house, snow falling past the lens, a lit window with paper snowflakes.
+[0:09–0:15] Cut inside, camera at the end of the festive table (match @G04): the family of six laughs, the boy and girl play with a toy truck by the glowing fir tree on the right, the TV shows a colourful festive concert, the wall clock shows 23:30.
+
+END STATE: Warm, cosy, all lights on.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: soft blizzard, distant dog bark, warm celesta-and-strings theme, muffled TV concert, children laughing. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш02 — Великан падает · 0:15–0:30
+
+**Действие:** Лес за просекой, метель. Огромная старая ель, которая растёт сразу за расчищенной полосой, трещит под тяжестью снега, корни выворачиваются, ель падает поперёк проводов рядом с бетонной опорой. Фарфоровые изоляторы лопаются, провод рвётся и падает в снег, короткая вспышка — и линия гаснет. Опора стоит.
+
+**Звук:** Нарастающий скрип ствола, треск корней, глухой удар, звон лопнувшего фарфора, хлёсткий щелчок провода, короткий электрический треск, затем тишина и вой ветра.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G03_proseka-el-na-provodah-v2.jpg" alt="G03 — просека, ель на проводах" loading="lazy"></a><figcaption>G03 — просека, ель на проводах · <a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш02 «Великан падает» (0:15–0:30 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G03 — location: forest clearing, giant spruce fallen on the wires beside a standing concrete pole. File: G03_proseka-el-na-provodah-v2.jpg
+@T07 — real photo: trees bent onto wires under snow (Rosseti Centr Telegram). File: T07_derevya-na-provodah.jpg
+@T08 — real photo: concrete pole in winter (Rosseti Centr Telegram). File: T08_betonnaya-opora-zima.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Low wide shot in the blizzard: a power-line clearing through snowy spruce forest, one giant old spruce just outside the cleared strip sways, snow pours from its branches, the trunk creaks.
+[0:04–0:09] Its root plate tears out of the snow and the giant spruce topples slowly across the three wires right beside a standing concrete pole (match @G03).
+[0:09–0:12] Close-up on the crossarm: a white porcelain insulator shatters, a wire snaps and whips down into the snow, one short blue flash.
+[0:12–0:15] The flash dies, the wires lie in the snow under the spruce; in the far distance the village lights blink out.
+
+END STATE: The pole still stands upright; the spruce lies across the wires; darkness.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: creaking trunk, roots tearing, heavy thud, porcelain shattering, whip-crack of a snapping wire, one short electric crackle, then wind. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш03 — Темнота · 0:30–0:45
+
+**Действие:** Дома сначала гаснет телевизор, потом свет во всём доме. Дети замирают у ёлки, лица семьи видны в слабом свете телефонов и луны из окна. Общий план посёлка: улицы и дома гаснут одна за другой за три секунды.
+
+**Звук:** Щелчок, обрыв звука концерта, общий вздох, тишина, тиканье настенных часов, ветер за окном.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg" alt="G04 — дом, семья за столом, 23:30" loading="lazy"></a><figcaption>G04 — дом, семья за столом, 23:30 · <a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш03 «Темнота» (0:30–0:45 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G04 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30. File: G04_dom-semya-stol-v2.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] Same room as @G04: the TV picture collapses to black.
+[0:03–0:06] Every light and the tree garland go out; only cold moonlight from the window.
+[0:06–0:10] Close faces: the boy and girl freeze by the dark tree, the grandmother lifts a glowing phone, faces outlined by phone light.
+[0:10–0:15] Exterior aerial of the same village: street lamps and windows go dark street by street, one after another within three seconds, until only snow and moonlight remain.
+
+END STATE: Village in darkness, snow falling.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: click, the TV sound cuts out, a collective gasp, silence, ticking wall clock, wind. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш04 — Звонок в РЭС · 0:45–1:00
+
+**Действие:** Диспетчерская РЭС «Россети Центр». Звонит телефон, дежурный диспетчер в синей форме поднимает трубку. На огромном экране во всю стену карта сети, мигает красная зона отключения. Он слушает, кивает, кладёт трубку и сразу набирает бригаду.
+
+**Звук:** Резкий звонок телефона, гул аппаратуры, сигнал тревоги на экране, короткие гудки набора; напряжённая пульсирующая музыка начинается здесь.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G05_dispetcher-res-v1.jpg" alt="G05 — диспетчерская РЭС" loading="lazy"></a><figcaption>G05 — диспетчерская РЭС · <a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/IJ0nPR97Uc_tBw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B03_forma-voditel.jpg" alt="B03 — форма водителя и диспетчера (брендбук)" loading="lazy"></a><figcaption>B03 — форма водителя и диспетчера (брендбук) · <a href="https://yadi.sk/i/IJ0nPR97Uc_tBw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/xIWlnGZSqF0bxA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy.jpg" alt="B04 — логотип «Россети Центр», синий" loading="lazy"></a><figcaption>B04 — логотип «Россети Центр», синий · <a href="https://yadi.sk/i/xIWlnGZSqF0bxA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш04 «Звонок в РЭС» (0:45–1:00 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G05 — location: Rosseti Centr RES dispatch room with video wall. File: G05_dispetcher-res-v1.jpg
+@B03 — brandbook drawing of the driver/dispatcher blue-grey suit. File: B03_forma-voditel.jpg
+@B04 — official Rosseti Centr logo, blue. File: B04_logo-rosseti-centr-siniy.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Dark modern dispatch room (match @G05), the desk phone rings, the dispatcher in the blue Rosseti uniform picks up.
+[0:04–0:09] Over his shoulder: the wall-wide video map, one zone starts blinking red.
+[0:09–0:12] Close-up: he listens, nods once, eyes on the red zone.
+[0:12–0:15] He puts the receiver down and immediately presses a speed-dial button on a second phone, determined.
+
+END STATE: Red zone blinking on the wall.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: sharp phone ring, equipment hum, alert tone, dial beeps; tense pulsing music begins. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш05 — Тревога в гараже · 1:00–1:15
+
+**Действие:** Большой производственный гараж. Бригада на бегу натягивает спецодежду, застёгивается на ходу, надевает красные каски, запрыгивает в бригадную машину с будкой: водитель за руль, трое в будку, Андрей последним. Рядом заводится автовышка. Ворота открываются в метель, обе машины выезжают.
+
+**Звук:** Сигнал вызова, топот, шорох курток, щелчки застёжек, хлопки дверей, рёв дизелей, открывающиеся ворота и порыв ветра со снегом.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G06_brigada-mashiny-metel-v1.jpg" alt="G06 — бригадная машина и автовышка" loading="lazy"></a><figcaption>G06 — бригадная машина и автовышка · <a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/4Ai6581CQqieOw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg" alt="B01 — форма электромонтёра (брендбук)" loading="lazy"></a><figcaption>B01 — форма электромонтёра (брендбук) · <a href="https://yadi.sk/i/4Ai6581CQqieOw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/y1tR_EOsRD-pYQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg" alt="B05 — логотип «Россети Центр», белый (на каски)" loading="lazy"></a><figcaption>B05 — логотип «Россети Центр», белый (на каски) · <a href="https://yadi.sk/i/y1tR_EOsRD-pYQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш05 «Тревога в гараже» (1:00–1:15 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@G06 — vehicles: white Rosseti crew-box truck and bucket truck in a blizzard. File: G06_brigada-mashiny-metel-v1.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+@T01 — real photo: Rosseti crew-box truck on snowy track (Rosseti Centr Telegram). File: T01_brigadnaya-mashina-gaz-budka.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Large industrial garage under sodium lights: linemen run toward a white crew-box truck with the Rosseti livery (match @G06, @T01), pulling on the blue-and-red jackets from @B01 while running.
+[0:04–0:08] Close: Andrey (match @G01 identity: 40, very tall, lean, dark brunette, blue eyes, dark moustache and stubble) zips his jacket on the move and puts on the red helmet with the white logo.
+[0:08–0:11] The driver jumps behind the wheel, three linemen climb into the rear crew box, Andrey last, the door slams.
+[0:11–0:15] Garage gate rolls up into a blizzard; the crew truck and a white bucket truck pull out energetically into the snow, orange beacons spinning.
+
+END STATE: Both trucks leaving into the snowstorm.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: alarm tone, running boots, jacket rustle, zips and buckles, doors slamming, diesel engines roar, gate rolling up, gust of snow. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш06 — Сквозь метель · 1:15–1:30
+
+**Действие:** Машины пробиваются по бездорожью и сугробам вдоль лесной ЛЭП. Камера сбоку, из-под колёс, лицо водителя, машину трясёт. Мимо проплывают бетонные опоры. В будке Андрей надевает синюю страховочную обвязку для работы на высоте. Часы на приборной панели: 23:41.
+
+**Звук:** Рёв мотора, хруст снега под колёсами, удары подвески, скрип будки, звяканье карабинов; пульсирующая музыка нарастает.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G06_brigada-mashiny-metel-v1.jpg" alt="G06 — бригадная машина и автовышка" loading="lazy"></a><figcaption>G06 — бригадная машина и автовышка · <a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш06 «Сквозь метель» (1:15–1:30 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G06 — vehicles: white Rosseti crew-box truck and bucket truck in a blizzard. File: G06_brigada-mashiny-metel-v1.jpg
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@T04 — real photo: brigade walking through deep snow (Rosseti Centr Telegram). File: T04_brigada-po-snegu.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Low side tracking shot: the white crew-box truck ploughs through deep snow on a forest track (match @G06), snow spraying, concrete power poles passing in the background.
+[0:04–0:07] Camera low at the wheel: tyre chews through a drift.
+[0:07–0:10] Inside the cab: the driver's tense face lit by the dashboard, the truck shakes, dashboard clock reads 23:41.
+[0:10–0:15] Inside the swaying rear crew box: Andrey buckles a blue fall-protection harness over his blue-and-red suit, checks the carabiners, looks up, focused.
+
+END STATE: Trucks approaching the dark clearing.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: engine roar, snow crunching under tyres, suspension thumps, crew box rattling, carabiners clinking; pulsing music builds. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш07 — Пильщик · 1:30–1:45
+
+**Действие:** Приезд на место. Фары выхватывают ель на проводах у опоры. Пильщик в чёрно-жёлтой форме распиливает ствол бензопилой на куски, монтёры оттаскивают чурки и вытаскивают провод из-под дерева.
+
+**Звук:** Глушатся моторы, хлопки дверей, заводится бензопила, визг цепи по дереву, падающие чурки, тяжёлое дыхание.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/jpDbTG0qBaz8Gw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G02_pilshchik-sheet-v2.jpg" alt="G02 — пильщик, развёртка" loading="lazy"></a><figcaption>G02 — пильщик, развёртка · <a href="https://yadi.sk/i/jpDbTG0qBaz8Gw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G03_proseka-el-na-provodah-v2.jpg" alt="G03 — просека, ель на проводах" loading="lazy"></a><figcaption>G03 — просека, ель на проводах · <a href="https://yadi.sk/i/aJS_P9XwiQgwnQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/s--j4bNe8FG4UA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/B02_forma-pilshchik.jpg" alt="B02 — форма пильщика (брендбук)" loading="lazy"></a><figcaption>B02 — форма пильщика (брендбук) · <a href="https://yadi.sk/i/s--j4bNe8FG4UA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш07 «Пильщик» (1:30–1:45 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G02 — chainsaw operator identity and wardrobe sheet. File: G02_pilshchik-sheet-v2.jpg
+@G03 — location: forest clearing, giant spruce fallen on the wires beside a standing concrete pole. File: G03_proseka-el-na-provodah-v2.jpg
+@B02 — brandbook drawing of the Rosseti chainsaw-operator suit. File: B02_forma-pilshchik.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The trucks stop; headlights sweep across the clearing and reveal the giant spruce lying across the wires beside the standing pole (match @G03).
+[0:03–0:09] The chainsaw operator (match @G02: black suit with yellow quilted yoke, red helmet) starts the saw and cuts the trunk into sections, sawdust and snow flying in the headlights.
+[0:09–0:15] Two linemen in blue-and-red suits drag the cut logs aside and pull the black wire out from under the trunk, lifting it free from the snow.
+
+END STATE: The wire freed, logs aside.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: engines off, doors, chainsaw starts and bites into wood, logs thudding, heavy breathing. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш08 — Наверх · 1:45–2:00
+
+**Действие:** Автовышка выставляет упоры. Андрей запрыгивает в люльку, пристёгивается, ему подают инструмент, люлька поднимается к траверсе. Он снимает разбитые фарфоровые изоляторы 35 кВ, спускает их вниз на верёвке, поднимает новые и ставит.
+
+**Звук:** Гидравлика упоров, гул стрелы, щелчок карабина, ветер на высоте, звон фарфора о металл.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G06_brigada-mashiny-metel-v1.jpg" alt="G06 — бригадная машина и автовышка" loading="lazy"></a><figcaption>G06 — бригадная машина и автовышка · <a href="https://yadi.sk/i/liwB_ZH07Crj4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/BqVkd9RAH_1pVw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R08_avtovyshka-blokha.jpg" alt="R08 — автовышка (Wikimedia Commons, CC BY-SA 4.0, Alex Blokha)" loading="lazy"></a><figcaption>R08 — автовышка (Wikimedia Commons, CC BY-SA 4.0, Alex Blokha) · <a href="https://yadi.sk/i/BqVkd9RAH_1pVw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/yHfE17wlnnZ2JA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/R09_izolyator-farfor.jpg" alt="R09 — фарфоровый штыревой изолятор (Wikimedia Commons, CC0, GennadyL)" loading="lazy"></a><figcaption>R09 — фарфоровый штыревой изолятор (Wikimedia Commons, CC0, GennadyL) · <a href="https://yadi.sk/i/yHfE17wlnnZ2JA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш08 «Наверх» (1:45–2:00 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@G06 — vehicles: white Rosseti crew-box truck and bucket truck in a blizzard. File: G06_brigada-mashiny-metel-v1.jpg
+@T02 — real photo: night work in a bucket (Rosseti Centr Telegram). File: T02_noch-lyulka-avtovyshki.jpg
+@R08 — real photo: truck-mounted aerial platform (Wikimedia Commons). File: R08_avtovyshka-blokha.jpg
+@R09 — real photo: porcelain pin insulator (Wikimedia Commons). File: R09_izolyator-farfor.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The bucket truck lowers its outriggers into the snow, hydraulic hiss.
+[0:03–0:06] Andrey steps into the basket, clips his harness lanyard to the anchor, a colleague hands up a tool bag.
+[0:06–0:10] The basket rises through the snowfall to the pole crossarm (night work like @T02).
+[0:10–0:15] At the crossarm he removes a shattered white porcelain pin insulator (like @R09), lowers it on a rope, pulls up a new one and screws it onto the pin.
+
+END STATE: New insulators in place.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: outrigger hydraulics, boom hum, carabiner click, high wind, porcelain clinking on steel. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш09 — Без семи двенадцать · 2:00–2:15
+
+**Действие:** Крупные планы работы: руки в перчатках в снегу крутят и обжимают провод, вяжут его к изолятору, металл гнётся. Иней на усах, снежинки тают на щеке, глаза Андрея. Часы на руке 23:50. Монтаж-перебивка: в тёмном доме бабушка смотрит на часы — без семи двенадцать.
+
+**Звук:** Скрип проволоки, хруст снега на перчатках, дыхание крупно, тиканье часов, музыка на пике напряжения.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg" alt="G04 — дом, семья за столом, 23:30" loading="lazy"></a><figcaption>G04 — дом, семья за столом, 23:30 · <a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш09 «Без семи двенадцать» (2:00–2:15 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@T09 — real photo: gloved hand in snow (Rosseti Centr Telegram). File: T09_perchatka-v-snegu.jpg
+@G04 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30. File: G04_dom-semya-stol-v2.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Extreme close-up: snow-covered gloved hands (like @T09) twist the wire and bind it to the new insulator, metal bending.
+[0:04–0:07] Macro: frost on Andrey's dark moustache, a snowflake melts on his cheek, steam of breath, his blue eyes focused (identity @G01).
+[0:07–0:09] His wristwatch under the cuff: 23:50.
+[0:09–0:12] Cut to the dark house (@G04 room in moonlight): the grandmother looks at the wall clock by phone light — 23:53.
+[0:12–0:15] Back up the pole: the last twist is crimped tight, Andrey gives a thumbs-up downward.
+
+END STATE: Repair complete.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: wire squeaking, snow crunching on gloves, close breathing, clock ticking, music at peak tension. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш10 — Подавайте · 2:15–2:30
+
+**Действие:** Люлька опускается. Страхующий монтёр на земле звонит в РЭС, диспетчер кивает и звонит на подстанцию. Дежурный подстанции встаёт и поворачивает ключ-переключатель. Камера мчится вдоль провода: по нему бежит светящийся импульс тока от подстанции через лес к посёлку.
+
+**Звук:** Гудок вызова, щелчок ключа, нарастающий гул трансформатора, электрический «звон» вдоль провода, удар музыки.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G05_dispetcher-res-v1.jpg" alt="G05 — диспетчерская РЭС" loading="lazy"></a><figcaption>G05 — диспетчерская РЭС · <a href="https://yadi.sk/i/K_DeRfZQrFR9Ww" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш10 «Подавайте» (2:15–2:30 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G05 — location: Rosseti Centr RES dispatch room with video wall. File: G05_dispetcher-res-v1.jpg
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@T11 — real photo: wires at night in snowfall (Rosseti Centr Telegram). File: T11_provoda-noch-sneg.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The basket descends; the ground safety lineman lifts a phone to his ear and nods.
+[0:03–0:06] The dispatcher (@G05) nods, presses a direct line to the substation.
+[0:06–0:09] At a modern substation control panel, a duty operator in the blue uniform stands and turns the switch key firmly.
+[0:09–0:15] FPV camera races along the power wire at night over the snowy forest clearing; a bright bluish-white pulse of electricity runs along the wire ahead of the camera (subtle glow, not sparks), from the substation toward the dark village on the horizon.
+
+END STATE: The pulse reaches the village.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: call tone, key-switch clunk, rising transformer hum, a singing electric tone along the wire, music hit. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+**Вариант с репликой · Wan 3.0 · 15 с** (если Виталик решит дать одну фразу; картинка та же, что в промте выше):
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on
+Optimized for Wan 3.0 | Same picture timeline as Ш10, with ONE short Russian line.
+
+SPEECH (Russian, male, calm, tired, through frosty breath, at 0:01–0:03, the ground safety lineman into the phone):
+«Диспетчер, на линии всё. Подавайте.»
+No other speech. Lip-sync on the speaking lineman only.
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G05 — location: Rosseti Centr RES dispatch room with video wall. File: G05_dispetcher-res-v1.jpg
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@T11 — real photo: wires at night in snowfall (Rosseti Centr Telegram). File: T11_provoda-noch-sneg.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The basket descends; the ground safety lineman lifts a phone to his ear and nods.
+[0:03–0:06] The dispatcher (@G05) nods, presses a direct line to the substation.
+[0:06–0:09] At a modern substation control panel, a duty operator in the blue uniform stands and turns the switch key firmly.
+[0:09–0:15] FPV camera races along the power wire at night over the snowy forest clearing; a bright bluish-white pulse of electricity runs along the wire ahead of the camera (subtle glow, not sparks), from the substation toward the dark village on the horizon.
+
+END STATE: The pulse reaches the village.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: call tone, key-switch clunk, rising transformer hum, a singing electric tone along the wire, music hit. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш11 — Куранты · 2:30–2:45
+
+**Действие:** В доме вспыхивает свет и ёлка, включается телевизор (на экране Спасская башня, бой курантов — сама трансляция вставляется на монтаже). Дети прыгают от радости. Общий план: посёлок загорается улица за улицей, каток с катающимися людьми, большой экран, салют. Андрей со спины, «РОССЕТИ» на спине, смотрит на починенную опору, над лесом салют.
+
+**Звук:** Щелчок, свет, бой курантов, восторженные крики детей, салют, финальная тема в полный оркестр.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg" alt="G04 — дом, семья за столом, 23:30" loading="lazy"></a><figcaption>G04 — дом, семья за столом, 23:30 · <a href="https://yadi.sk/i/jBh3nsbe7M7i8g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/j11FoZ03hnrr9A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G08_geroy-spinoy-salut-v1.jpg" alt="G08 — Андрей со спины, салют" loading="lazy"></a><figcaption>G08 — Андрей со спины, салют · <a href="https://yadi.sk/i/j11FoZ03hnrr9A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш11 «Куранты» (2:30–2:45 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G04 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30. File: G04_dom-semya-stol-v2.jpg
+@G08 — hero from behind at the repaired pole, fireworks over the village. File: G08_geroy-spinoy-salut-v1.jpg
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The house room (@G04) bursts back to light, the fir-tree garland flashes on, the TV turns on showing the Kremlin Spasskaya clock tower at midnight.
+[0:03–0:06] The boy and girl jump and hug their grandparents, everyone cheering (no drinks).
+[0:06–0:10] Aerial over the village: streets and houses light up one after another, a bright skating rink with skaters and a big LED screen glowing blue, first fireworks.
+[0:10–0:15] Andrey seen from behind in the clearing (match @G08): «РОССЕТИ» on his back, red helmet, he looks up at the repaired pole as fireworks bloom over the village beyond the forest.
+
+END STATE: Fireworks, the line alive.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: click, lights, Kremlin chimes, kids cheering, fireworks, full orchestral theme. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+#### Ш12 — Дома · 2:45–3:00
+
+**Действие:** Затемнение и проявка: глубокая ночь. Андрей тихо входит домой, кладёт красную каску на столик в прихожей, проходит через гостиную (ёлка светится, телевизор выключен), заходит в детскую, целует спящую годовалую дочку и укрывает её одеяльцем. Жена уже спит. Он гасит ночник и ложится в свете уличного фонаря. Финальная плашка — логотип «Россети Центр».
+
+**Звук:** Тишина дома, скрип половиц, тиканье часов, дыхание спящих, тихая фортепианная версия темы; в конце — один мягкий аккорд под логотип.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/Fnhdl2jTxFvEiw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G07_doma-dochka-krovatka-v1.jpg" alt="G07 — финал, детская" loading="lazy"></a><figcaption>G07 — финал, детская · <a href="https://yadi.sk/i/Fnhdl2jTxFvEiw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg" alt="G01 — Андрей, развёртка героя" loading="lazy"></a><figcaption>G01 — Андрей, развёртка героя · <a href="https://yadi.sk/i/deEBRsX48REcpw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 1080p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш12 «Дома» (2:45–3:00 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; brand drawings @B01–@B05 always win on wardrobe and logo):
+@G07 — location: bedroom, crib, sleeping wife, night-light, street lamp. File: G07_doma-dochka-krovatka-v1.jpg
+@G01 — hero Andrey identity and wardrobe sheet (front, back, face). File: G01_geroy-andrey-montyor-sheet-v1.jpg
+@B01 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back). File: B01_forma-elektromontyor.jpg
+@B05 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets. File: B05_logo-rosseti-centr-belyy.jpg
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @B01 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @B05 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- The chainsaw operator wears the black-and-yellow quilted chainsaw suit from @B02 and the same red helmet. The driver and the dispatcher wear the blue-and-grey suit from @B03.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] Fade from black: a dim hallway, Andrey (identity @G01, helmet in hand, frost melting on his jacket) quietly places the red helmet on a small hallway table.
+[0:03–0:06] He walks through a living room: the fir tree glows softly, the TV is off, festive leftovers on the table.
+[0:06–0:11] In the bedroom (match @G07): he leans over the wooden crib, kisses his sleeping one-year-old daughter on the forehead and tucks the small blanket over her; his wife sleeps in the big bed.
+[0:11–0:15] He switches off the warm night-light and lies down; only the cold glow of the street lamp and falling snow through the window. Hold.
+
+END STATE: Quiet bedroom in streetlight. (Logo card added in editing.)
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: quiet house, creaking floorboards, clock ticking, sleeping breath, soft piano version of the theme. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
