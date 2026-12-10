@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:e3531dd5-d1fd-4ae9-b05c-c0e56cc7f99b",
-  "task": "Wake #1515 ACK + S90O-R2 brief",
-  "acquired_at": "2026-12-10T14:21:34Z",
-  "expires_at": null,
-  "released_at": "2026-12-10T14:25:06Z",
+  "state": "held",
+  "holder": "grok:83c9fabb-5789-40d6-bf22-badfed856889",
+  "task": "S90O-R2 receipt #1515",
+  "acquired_at": "2026-12-10T14:27:54Z",
+  "expires_at": "2026-12-10T14:47:54Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
