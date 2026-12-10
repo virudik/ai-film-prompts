@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-10T14:28:24+00:00",
-  "source_head": "23ad3d20ba662ba7fb6480c3045e482daa92026c",
-  "source_fingerprint": "90d7b60add5a9daa682d7b7858f25a1c77ab14ec8788fcd47e3b97e2beb5af53",
+  "checked_at": "2026-12-10T14:33:40+00:00",
+  "source_head": "108350c3087d94c46de0a3f09d1a5dff64c8d653",
+  "source_fingerprint": "cabc3e2a318c49d0417d18fd9394480ca7c223b5a07f9ab64aeb8b83c897aca0",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -846,7 +846,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "b7c2f3f07700b06200c4a4f1fc449a41d737a462d254a92d2499445208da1f00",
+      "sha256": "5ca29f5ae013e2ece548191855e11fb7acd5b4c37afb326b868c409fd4f68e57",
       "bytes": 30048
     },
     {
@@ -871,13 +871,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "8a9588ac173d5ea9dd06300218ed1e085ce9c97cbc94d68c80f88b9c2e409ec0",
+      "sha256": "090627e7e471708af0102fb8ae3afdab0aac56163f2ed5877190c747dbe5ca8a",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "fbe8ac8bab273b49ed29e95aa5f3e75125114f43baec12190340e4d9d9c9867b",
-      "bytes": 2460740
+      "sha256": "45c63756345dd681e05d4fe384fc94f32692f3955aef64edb3c34451b95e9f82",
+      "bytes": 2461296
     },
     {
       "file": "work-resume-register.json",
