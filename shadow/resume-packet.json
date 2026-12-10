@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-10T20:12:59+00:00",
-  "source_head": "a7b50bfead15d7aaaa14107139277c5a7b1324c4",
-  "source_fingerprint": "da6778e1331d4bb30ded45e42a7c31d6ef9b0a10bf1a818168259489ebbdaca4",
+  "checked_at": "2026-12-10T20:17:14+00:00",
+  "source_head": "97899db8b067228e87243ee0dd42cbc9abd5fb12",
+  "source_fingerprint": "ff24996490102b96d0957f59c3bb4b958cb43ce841fe3c7d7798f91d8a0278f5",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -765,21 +765,21 @@
     ],
     "next_candidates": [
       {
-        "item_id": "S28-A10-20261023",
+        "item_id": "15-S01-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
         "submit_authorized": false
       },
       {
-        "item_id": "S28-A11-20261023",
+        "item_id": "15-S02-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
         "submit_authorized": false
       },
       {
-        "item_id": "S62-SEED20-P1-R2-20261108",
+        "item_id": "15-S03-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -841,8 +841,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "f117a50ecc687291f2f8863186ef8d926b19a71db8fb6db4a59ac29cb3659725",
-      "bytes": 380857
+      "sha256": "4b744cec80303307fc07d648c94d451c50c177c791ad8fe88862039c6102063a",
+      "bytes": 424098
     },
     {
       "file": "project-status.json",

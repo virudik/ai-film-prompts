@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-10T20:12:59+00:00",
-  "source_head": "a7b50bfead15d7aaaa14107139277c5a7b1324c4",
-  "source_fingerprint": "8f610a8b54421f42f8e7b30651b81c7c21c7640a47692ce3ebe361a2ae4c5754",
+  "checked_at": "2026-12-10T20:17:14+00:00",
+  "source_head": "97899db8b067228e87243ee0dd42cbc9abd5fb12",
+  "source_fingerprint": "da13c4502c9c46b8f8133268e42227a20ca7147f5abdabd2d0b93f5d4c2fb4c7",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -245,8 +245,8 @@
     },
     {
       "file": "projects/projects.json",
-      "sha256": "5111101095722794c6fb1c9a78cdab3615bdd5e9d467bba561435ae0742faa3b",
-      "bytes": 11095
+      "sha256": "21305c3f0ff76c3660fef97fbdb21b80ab7f84af825a5dc376a2d9c64c104391",
+      "bytes": 11990
     },
     {
       "file": "shadow/current-checkpoint.md",
