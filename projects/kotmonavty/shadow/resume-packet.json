@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-10T11:03:25+00:00",
-  "source_head": "c9f92641a530e1cb7a382053d4e5ae9ad975651c",
-  "source_fingerprint": "ee8a8d197cd6b6eb23aa30af44ed69c9e8edcfc885fb44e3bb617fc2111c6aaf",
+  "checked_at": "2026-12-10T11:23:25+00:00",
+  "source_head": "1e2b93dfae6fd84aa3c08586dddd3a14084a344b",
+  "source_fingerprint": "f8a449d19def3427c3f14034788b8ae06c7e9c3a77ce8dbf7b0a81d08e42b5af",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -215,8 +215,8 @@
     },
     {
       "file": "projects/kotmonavty/project-status.json",
-      "sha256": "6ef173339989b1d4f150f264ebb6c8e69399c4caa400b802ae42cf0fa4fe470c",
-      "bytes": 17154
+      "sha256": "26cb391661fc0a075ffe800a51873d9f7cb96fb437ca58a42217c3c793a86f7a",
+      "bytes": 17156
     },
     {
       "file": "projects/kotmonavty/reports/KM04-WAN30-20261030.json",
