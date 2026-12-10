@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-10T06:53:24+00:00",
-  "source_head": "cfa94a8c789b9c511f95257b797a495f649f0270",
-  "source_fingerprint": "47a4b7a90d0bd88ecacd746a9b9df576b1fef4e0fcef9ed26b95bfb861ff55fa",
+  "checked_at": "2026-12-10T07:03:23+00:00",
+  "source_head": "21464d1a68ce6905c28e2b7770fdfded4fffcd36",
+  "source_fingerprint": "832af5d196ba32e6b8cb5a88899cf8ff51cd0918f626de6520b02c39c73d6885",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -195,8 +195,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "749a830c7485ed2cfcbb13fc1f3369103bbb6b06ccb610e93101100ad9cdde2e",
-      "bytes": 30046
+      "sha256": "83dd7cc27db4660c61a6cc26154849e81ed548f7bbfb81c8f3c37b3d1198e197",
+      "bytes": 30044
     },
     {
       "file": "projects/README.md",
