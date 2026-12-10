@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-09T19:10:30Z",
+  "updated_at": "2026-12-10T04:43:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -2889,8 +2889,8 @@
       "request_file": "references/scenes/scene-90/launch/S90E-WAN30-request.json",
       "id": "S90E-WAN30-R3",
       "priority": 0.90182,
-      "state": "waiting_for_slot",
-      "task_id": null,
+      "state": "submitted",
+      "task_id": "9856f28497a543448c57091b6876f001",
       "credits_cost": 0,
       "claim": null,
       "blocker": null,
@@ -2932,7 +2932,19 @@
           "receipt": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json"
         }
       ],
-      "reconciliation": {}
+      "reconciliation": {
+        "at": "2026-12-10T04:43:00Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261210_0001_video_edit_6244",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-10T04:41:01Z",
+      "receipt": "reports/topview-queue-2026-12-10/S90E-WAN30-R3-20261210T044101Z.json"
     },
     {
       "id": "S90S-WAN30",

@@ -1,0 +1,66 @@
+{
+  "item_id": "S90E-WAN30-R3",
+  "attempt": 3,
+  "task_id": "9856f28497a543448c57091b6876f001",
+  "submitted_at": "2026-12-10T04:41:01Z",
+  "submitted_at_local": "2026-12-10 07:41:00 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-10 04:41:01",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 3,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261210_0001_video_edit_6244",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 references/scenes/scene-90/characters/S90-char-vader.png",
+    "@Image2 references/scenes/scene-90/characters/S90-char-admiral.png",
+    "@Image3 references/scenes/scene-90/S90E-rondo-vader.png"
+  ],
+  "prompt": {
+    "chars": 5171,
+    "sha256": "4b17cb42fd81180602548d02939216b987ecf6d537b4756a7c45ddc41c2d694b",
+    "provider_note": "Provider returns @ImageN as <<<ImageN>>> with an extra space before '='; otherwise identical to the canonical prompt."
+  },
+  "previous_attempts": [
+    {
+      "item_id": "S90E-WAN30",
+      "task_id": "adaa059e3d68496d91c851318d7fc6a9",
+      "attempt": 1,
+      "outcome": "fail",
+      "error_code": "7000"
+    },
+    {
+      "item_id": "S90E-WAN30-R2",
+      "task_id": "a5789bd9acf24856bd53026fcd363508",
+      "attempt": 2,
+      "outcome": "fail",
+      "error_code": "7000"
+    }
+  ],
+  "owner_retry_authorization": "Виталик 09.12.2026 12:25 МСК: «Да, перезапусти 90A и 90E третий раз как есть»",
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-10T04:43:00Z",
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Account balance 63.75 unchanged before and after (browser agent and MCP topview_get_credit)."
+  },
+  "source": "Browser Create 2026-12-10 07:41:00 Europe/Moscow МСК (Unlimited). claim/intent not run. Task id not shown in UI. Matched by read-only My First Board scan (MCP): tasks created after S90A-WAN30-R3 (createdAfter 2026-12-09 19:07:32 UTC) → total 1, task 9856f28497a543448c57091b6876f001, provider gmtCreate 2026-12-10 04:41:01 UTC, custom name 261210_0001_video_edit_6244, Wan 3.0 / 30 s / 720p / 16:9, sound on, 3 references in brief order (Vader / admiral / rondo-vader), prompt = S90E canonical. browser click, launcher_entry не выполнялся.",
+  "reconciled_at": "2026-12-10T04:43:00Z",
+  "wake_issue": 1503
+}

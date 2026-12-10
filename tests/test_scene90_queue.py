@@ -22,7 +22,8 @@ BOARD = '1a6244cf1ae747ef847d949a80d6133c'
 # 09.12.2026 02:28 МСК S90P отправлена в браузере (wake #1470); ждут слота Q–S.
 # 09.12.2026 12:23 МСК S90Q и S90R отправлены в браузере (wake #1481); ждут слота A-R3, E-R3, S.
 # 09.12.2026 22:07 МСК S90A-WAN30-R3 отправлена в браузере (wake #1492); ждут слота E-R3, S.
-WAITING = ['S90E-WAN30-R3', 'S90S-WAN30']
+# 10.12.2026 07:41 МСК S90E-WAN30-R3 отправлена в браузере (wake #1503); ждёт слота S.
+WAITING = ['S90S-WAN30']
 
 
 def sha(data):
@@ -70,6 +71,7 @@ class Scene90QueueTests(unittest.TestCase):
             'S90Q-WAN30': 'df07d827699542cca018abfa505943a8',
             'S90R-WAN30': '1ecdf6b917e148c2a0796d74f59a1994',
             'S90A-WAN30-R3': 'ed86e4d768a54d0fb36a1a0f1bc3ef7a',
+            'S90E-WAN30-R3': '9856f28497a543448c57091b6876f001',
         }
         for iid, tid in submitted.items():
             item = self.items[iid]
@@ -138,10 +140,9 @@ class Scene90QueueTests(unittest.TestCase):
         chosen = qr.launch_candidates(ROOT)['chosen']
         self.assertTrue(chosen)
         self.assertEqual(chosen[:len(WAITING)], WAITING)  # Q–S
-        self.assertEqual(chosen[0], 'S90E-WAN30-R3')
-        self.assertLess(chosen.index('S90E-WAN30-R3'), chosen.index('S90S-WAN30'))
+        self.assertEqual(chosen[0], 'S90S-WAN30')
         self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A10-20261023'))
-        self.assertLess(chosen.index('S90E-WAN30-R3'), chosen.index('S28-A11-20261023'))
+        self.assertLess(chosen.index('S90S-WAN30'), chosen.index('S28-A11-20261023'))
         order = qr.t601_order(self.queue)
         self.assertLess(order.index('S90L-WAN30'), order.index('S90A-WAN30-R2'))
         self.assertLess(order.index('S90A-WAN30-R2'), order.index('S90E-WAN30-R2'))
