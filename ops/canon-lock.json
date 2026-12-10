@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:83c9fabb-5789-40d6-bf22-badfed856889",
-  "task": "S90O-R2 receipt #1515",
-  "acquired_at": "2026-12-10T14:27:54Z",
-  "expires_at": null,
-  "released_at": "2026-12-10T14:28:18Z",
+  "state": "held",
+  "holder": "grok:rosseti-scene15",
+  "task": "t1326u: Разное, сцена 15 Россети «Свет к курантам»",
+  "acquired_at": "2026-12-10T15:56:30Z",
+  "expires_at": "2026-12-10T16:56:30Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
