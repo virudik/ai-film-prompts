@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:rosseti-montage",
   "task": "Разное сцена 15: монтаж Grok v1 на сайт",
   "acquired_at": "2026-12-10T21:00:42Z",
-  "expires_at": "2026-12-10T21:30:42Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-10T21:01:06Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
