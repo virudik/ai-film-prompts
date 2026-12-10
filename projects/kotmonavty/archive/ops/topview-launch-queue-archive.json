@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "description": "Finished launch-queue items moved verbatim at the weekly cleanup; newest first. History only: never relaunch from here.",
+  "items": [
+    {
+      "id": "KM04-WAN30-20261030",
+      "scene_id": 4,
+      "prompt_id": "KM4-WAN30",
+      "canonical_block_label": "4 · Wan 3.0 · 30 с",
+      "prompt_source_path": "projects/kotmonavty/video-prompts.md",
+      "priority": 3,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "selected_model": "Wan 3.0",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "payment_mode": "credits",
+      "max_credits": 12,
+      "max_new_submissions": 0,
+      "attempts_used": 1,
+      "canonical_prompt_sha256": "d72310d4199558bc16dd03569dde0a720955844d28b7fedec4025914e4d58a22",
+      "board_id": "86c6cb46bf76400f93fea9c82d8e9b0f",
+      "board_name": "Котмонавты",
+      "authorization": "owner_paid_authorizations entry 30Oct2026 scenes4+9",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/kotmonavty/references/luchik.jpg",
+          "sha256": "0ce4cf58ef98552c9b745e3371689a7c50577526747e026b782043aa2eccdec6",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/kotmonavty/references/ryzhik.jpg",
+          "sha256": "9a62895d1f84a5e39ba90eccf7b587f496c84f544906d97498ce854b15bca13d",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/kotmonavty/references/scenes/scene-4/KM04-compass-alarm.png",
+          "sha256": "6149b24c300832f027305691e91bc5fc27f02e77423e6cf043c6e72986b34873",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/kotmonavty/references/development/KM-bar-compass.png",
+          "sha256": "e952c516fe33697cd27fbe11da5ffbad2023d912eaad0bf1b245cd4eedecc900",
+          "input_status": "available",
+          "required": true
+        }
+      ],
+      "depends_on_completed": [],
+      "depends_on_submitted": [],
+      "task_id": "4dc7da2c6bff41b3a8161a6cc427aaa7",
+      "claim": null,
+      "automatic_retry": false,
+      "submission_claim": {
+        "run_id": "chatgpt-work-20261030-km04-paid-wan30",
+        "claimed_at": "2026-10-29T22:44:09.432Z",
+        "holder": "chatgpt",
+        "route": "paid_web_gui",
+        "max_credits": 12,
+        "input_verification": "Canonical input SHA and dimensions checked before upload; all4 UI images complete, natural dimensions/order and visual thumbnails match. Browser blob download failed twice, no claim of readback byte hashes.",
+        "full_prompt_ui_match": true
+      },
+      "submitted_at": "2026-10-29T22:44:32Z",
+      "credits_cost": 12,
+      "receipt": "projects/kotmonavty/reports/KM04-WAN30-20261030.json"
+    },
+    {
+      "id": "KM09-WAN30-20261030",
+      "scene_id": 9,
+      "prompt_id": "KM9-WAN30",
+      "canonical_block_label": "9 · Wan 3.0 · 30 с",
+      "prompt_source_path": "projects/kotmonavty/video-prompts.md",
+      "priority": 4,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "selected_model": "Wan 3.0",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "payment_mode": "credits",
+      "max_credits": 12,
+      "max_new_submissions": 0,
+      "attempts_used": 1,
+      "canonical_prompt_sha256": "c9e083ead8a4c85495e250bb95a4b14979273cb5491a08697409971e33760d01",
+      "board_id": "86c6cb46bf76400f93fea9c82d8e9b0f",
+      "board_name": "Котмонавты",
+      "authorization": "owner_paid_authorizations entry 30Oct2026 scenes4+9",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/kotmonavty/references/luchik.jpg",
+          "sha256": "0ce4cf58ef98552c9b745e3371689a7c50577526747e026b782043aa2eccdec6",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/kotmonavty/references/ryzhik.jpg",
+          "sha256": "9a62895d1f84a5e39ba90eccf7b587f496c84f544906d97498ce854b15bca13d",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/kotmonavty/references/scenes/scene-9/KM09-zero-gravity-milk.png",
+          "sha256": "5807845254f9d5eb2112cee654bf0f7dafe745a5e5cd2fba4ef56cb15a8cae58",
+          "input_status": "available",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/kotmonavty/references/ship-interior-cockpit.png",
+          "sha256": "6f0cb5dbf7b3f77b8899d1e542e5ab605e15f89999741286759fb80e03464f00",
+          "input_status": "available",
+          "required": true
+        }
+      ],
+      "depends_on_completed": [],
+      "depends_on_submitted": [],
+      "task_id": "16d53ab1a84e4091b8867b7ed5cc8f4c",
+      "claim": null,
+      "automatic_retry": false,
+      "submission_claim": {
+        "run_id": "chatgpt-work-20261030-km09-paid-wan30",
+        "claimed_at": "2026-10-29T22:51:02.360Z",
+        "holder": "chatgpt",
+        "route": "paid_web_gui",
+        "max_credits": 12,
+        "full_prompt_ui_match": true,
+        "input_verification": "Canonical source SHA checked; UI four images complete with correct natural dimensions, order and visual thumbnails. Browser blob readback unavailable, not claiming uploaded byte hashes."
+      },
+      "submitted_at": "2026-10-29T22:51:18Z",
+      "credits_cost": 12,
+      "receipt": "projects/kotmonavty/reports/KM09-WAN30-20261030.json",
+      "normalized_prompt_sha256": "76ac2b6674ac8a1ed45c48e0deabce5beeef3b037097413ded277d458befa1e5",
+      "provider_status": "running"
+    }
+  ]
+}

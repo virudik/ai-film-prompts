@@ -170,9 +170,17 @@ def check(root, now):
     active = set(map(int, st.get("scene_ids") or []))
     final = re.compile(r"^(submitted|completed|held_owner_site|superseded|cancelled)")
     if active:
+        # Root-queue items of another project (item "project", e.g. raznoe scene 15, t980u/pt1336u)
+        # are checked against that project's master status, not the Seregius one.
+        def _active_for(item):
+            pid = item.get("project")
+            if not pid or pid == "seregius":
+                return active
+            pst = read_json(root, f"projects/{pid}/project-status.json") or {}
+            return set(map(int, pst.get("scene_ids") or [])) or active
         gone = sorted({int(i["scene_id"]) for i in q.get("items", [])
                        if str(i.get("scene_id", "")).isdigit() and not final.match(str(i.get("state", "")))
-                       and int(i["scene_id"]) not in active})
+                       and int(i["scene_id"]) not in _active_for(i)})
         if gone:
             add("warn", "queue-scene-gone", "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): "
                 + ", ".join(map(str, gone)) + ". Их элементы очереди закрыть.", "ops/topview-launch-queue.json")
