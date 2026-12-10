@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-10T14:13:38+00:00",
-  "source_head": "1f41724c15c415ead52a7f4c0f0b7f611d2756b9",
-  "source_fingerprint": "8c8d4fa67b6f8563a928e0624fbd6820a3658c92771e01500fb37ca9a96ccf2a",
+  "checked_at": "2026-12-10T14:23:19+00:00",
+  "source_head": "793b07ac3e15bc5f967729d75b5af9522cb3e30f",
+  "source_fingerprint": "d43d995013574aada795ef9c3fd9b8a40090b724793f2b1511688b30027c660f",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -173,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "18ec06efeb489f65cec1b2a7ff5ef2b0c2ddabc5ac1b1063568f7eb041344676",
+      "sha256": "b7c2f3f07700b06200c4a4f1fc449a41d737a462d254a92d2499445208da1f00",
       "bytes": 30048
     },
     {
@@ -233,13 +233,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "1626051c2bf67a2b15aed5e376ccddc960ec05b41fcf8bd8728f1eb60d6b46ac",
+      "sha256": "8a9588ac173d5ea9dd06300218ed1e085ce9c97cbc94d68c80f88b9c2e409ec0",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "4905c0e736b47c898461f020eee73f73fff06e77128373d78b26cb014795532c",
-      "bytes": 2460428
+      "sha256": "fbe8ac8bab273b49ed29e95aa5f3e75125114f43baec12190340e4d9d9c9867b",
+      "bytes": 2460740
     }
   ],
   "packet_bytes": 4713
