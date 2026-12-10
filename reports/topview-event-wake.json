@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:20:00Z",
+  "updated_at": "2026-12-10T14:30:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3659,14 +3659,16 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "92ed73eb-c7c6-4618-b4ef-54e27279fcd5",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "S90S-WAN30",
       "prepared_items": [
         "S90S-WAN30"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "21014d1befef4d5ab73052bcc789a02d"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
       "owner_command": {
         "standing_command_id": "t1101u-20261205",
@@ -3727,19 +3729,122 @@
         "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight of the current form and intent immediately before one Create in the same uninterrupted execution (scan <=120 s)."
       },
       "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90S-WAN30.md (box, not in repo)",
-      "reason": "Slot freed by S90O-WAN30 (fail 7000, no video). Free 1 of 6. Preparation only: no Create, no credits. Next by queue order after S90E-WAN30-R3 is S90S-WAN30; browser brief ready.",
+      "reason": "S90S-WAN30 submitted in the browser with one Create at 17:20:55 Europe/Moscow (Unlimited). Task 21014d1befef4d5ab73052bcc789a02d (init, custom name 261210_0002_video_edit_5989, provider gmtCreate 2026-12-10 14:20:56 UTC); creditsCost=0, useUnlimitMode=true, 2 references in brief order, prompt = S90S canonical. Balance 63.75 unchanged.",
+      "execution": {
+        "state": "completed",
+        "stage": "launched",
+        "started_at": "2026-12-10T14:17:03Z",
+        "updated_at": "2026-12-10T14:30:00Z",
+        "completed_at": "2026-12-10T14:30:00Z"
+      },
+      "queued_next": {
+        "items": [
+          "S90O-WAN30-R2"
+        ],
+        "note": "After S90S-WAN30: S90O-WAN30-R2 (7000 same-input retry), then S28-A10-20261023, S28-A11-20261023."
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "submitted_items": {
+        "S90S-WAN30": "21014d1befef4d5ab73052bcc789a02d"
+      },
+      "receipts": {
+        "S90S-WAN30": "reports/topview-queue-2026-12-10/S90S-WAN30-20261210T142056Z.json"
+      },
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "receipt_credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-10T14:27:00Z"
+      }
+    },
+    {
+      "event_id": "result:d47ee66c8e1049c7853d7a9f16cd80bc",
+      "issue_number": 1515,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1515 (primary, new_episode); owner_policy_20261205_t1101u (scene 90 order); standing owner rule t1144u (7000 same-input retry)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "e3531dd5-d1fd-4ae9-b05c-c0e56cc7f99b",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": "S90O-WAN30-R2",
+      "prepared_items": [
+        "S90O-WAN30-R2"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "checked_at": "2026-12-10T14:30:00Z",
+      "completed_results": [
+        {
+          "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+          "item_id": "S90P-WAN30",
+          "final_status": "success",
+          "finished_at": "2026-12-10T14:19:35Z",
+          "next": "freed one slot (observed 14:20:28Z, free 2 incl. S90S slot taken by browser Create at 14:20:56Z)"
+        }
+      ],
+      "archive": {
+        "yandex_path": "Нейровидео/Серёгиус/Реклама 2000-х со Звёздными войнами/. Topview/2026-12-10/S90_Wan-3.0_d47ee66c8e1049c7853d7a9f16cd80bc.mp4",
+        "yandex_public_key": "https://yadi.sk/d/Khp3rjwmrFetiQ",
+        "site": "https://промты.рудик.рф/videos.html?task=d47ee66c8e1049c7853d7a9f16cd80bc",
+        "via": "video-autosync (feed + run.sh), archive commit 793b07ac3",
+        "md5": "dbf037b7223bc63dcda31aad05afcfa7",
+        "size_bytes": 78638616
+      },
+      "live_scan": {
+        "at": "2026-12-10T14:26:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks, topview_get_board_task, topview_get_credit)",
+        "main_board_id": "1a6244cf1ae747ef847d949a80d6133c",
+        "newest_main_board_task": "S90S-WAN30 21014d1befef4d5ab73052bcc789a02d (init, gmtCreate 2026-12-10 14:20:56 UTC)",
+        "active_video_tasks": {
+          "S90Q-WAN30": "init (df07d827699542cca018abfa505943a8)",
+          "S90R-WAN30": "init (1ecdf6b917e148c2a0796d74f59a1994)",
+          "S90A-WAN30-R3": "init (ed86e4d768a54d0fb36a1a0f1bc3ef7a)",
+          "S90E-WAN30-R3": "init (9856f28497a543448c57091b6876f001)",
+          "S90S-WAN30": "init (21014d1befef4d5ab73052bcc789a02d)"
+        },
+        "anti_duplicate": {
+          "S90O-WAN30-R2": "no active or successful S90O task: only attempt 1 89a2de9849274d27b273affb1f380193 (fail 7000); nothing new on My First Board after S90S"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-10T14:27:00Z"
+      },
+      "lease": {
+        "holder": "grok:e3531dd5-d1fd-4ae9-b05c-c0e56cc7f99b",
+        "acquired_at": "2026-12-10T14:21:34Z",
+        "expires_at": "2026-12-10T14:51:34Z",
+        "commit": "c9e8564df"
+      },
+      "launcher_entry": {
+        "plan": "not run (browser agent runs plan -> claim -> intent -> verify right before the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight and intent immediately before one Create in the same uninterrupted execution (scan <=120 s)."
+      },
+      "browser_brief": "/workspace/s90-launch-brief/BROWSER-BRIEF-S90O-WAN30-R2.md (box, not in repo)",
+      "reason": "Slot freed by S90P-WAN30 (success, archived to Yandex). S90S-WAN30 took the other slot via browser at 17:20:55 MSK. Next: S90O-WAN30-R2 (same-input retry after 7000, queued under standing owner rule t1144u). Preparation only: no Create, no credits.",
       "execution": {
         "state": "in_progress",
         "stage": "prepared",
-        "started_at": "2026-12-10T14:17:03Z",
-        "updated_at": "2026-12-10T14:20:00Z",
+        "started_at": "2026-12-10T14:21:34Z",
+        "updated_at": "2026-12-10T14:30:00Z",
         "completed_at": null
       },
       "queued_next": {
         "items": [
-          "S90S-WAN30"
+          "S90O-WAN30-R2"
         ],
-        "note": "After S90S-WAN30: S28-A10-20261023, S28-A11-20261023."
+        "note": "After S90O-WAN30-R2: S28-A10-20261023, S28-A11-20261023."
       },
       "claim_id": null,
       "submission_intent_id": null

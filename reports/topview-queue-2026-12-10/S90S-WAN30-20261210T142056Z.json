@@ -1,0 +1,49 @@
+{
+  "item_id": "S90S-WAN30",
+  "attempt": 1,
+  "task_id": "21014d1befef4d5ab73052bcc789a02d",
+  "submitted_at": "2026-12-10T14:20:56Z",
+  "submitted_at_local": "2026-12-10 17:20:55 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-10 14:20:56",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "settlement_status": "unknown",
+  "max_new_submissions_authorized": 1,
+  "max_new_submissions_consumed": 1,
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "input_image_count": 2,
+  "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+  "board_name": "My First Board",
+  "custom_name": "261210_0002_video_edit_5989",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 references/scenes/scene-90/characters/S90-char-trooper.png",
+    "@Image2 references/scenes/scene-90/S90S-dirol-troopers.png"
+  ],
+  "prompt": {
+    "chars": 5005,
+    "sha256": "240e343e1bdaa17ad750b71e31358c6eadfc911048035e46477885b725c08da5",
+    "provider_chars": 5017,
+    "provider_note": "Provider returns @ImageN as <<<ImageN>>> with an extra space before '='; after reversing that substitution the text equals the canonical prompt exactly."
+  },
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-10T14:27:00Z",
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Balance 63.75 unchanged (MCP topview_get_credit)."
+  },
+  "source": "Browser Create 2026-12-10 17:20:55 Europe/Moscow (Unlimited, price 0, 2 references). claim/intent not run. Task id not shown in UI. Matched by read-only My First Board scan (MCP): tasks created after S90E-WAN30-R3 (createdAfter 2026-12-10T04:00Z) → exactly 2, newest 21014d1befef4d5ab73052bcc789a02d, provider gmtCreate 2026-12-10 14:20:56 UTC, Wan 3.0 / 30 s / 720p / 16:9, 2 input images, prompt = S90S canonical. browser click, launcher_entry не выполнялся.",
+  "reconciled_at": "2026-12-10T14:30:00Z",
+  "wake_issue": 1514
+}
