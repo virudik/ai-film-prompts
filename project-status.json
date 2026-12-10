@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-10T18:50:32Z",
+  "synced_at": "2026-12-10T19:22:15Z",
   "revision_date": "10.12.2026",
   "master_declared_last_full_sync": "10.12.2026 · текущая по live Topview/Drive сверке",
   "canonical_master_sha256": "45c63756345dd681e05d4fe384fc94f32692f3955aef64edb3c34451b95e9f82",
@@ -154,7 +154,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.601,
+    "age_hours_at_status_build": 1.13,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -232,7 +232,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.601,
+      "age_hours": 1.13,
       "blocking": false
     },
     "topview_task_map": {
@@ -1215,7 +1215,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "10.12.2026",
-    "synced_at": "2026-12-10T18:50:32Z",
+    "synced_at": "2026-12-10T19:22:15Z",
     "canonical_master_sha256": "45c63756345dd681e05d4fe384fc94f32692f3955aef64edb3c34451b95e9f82",
     "canonical_revision_sha256": "b6b5fc6ebccb6b58bd569198b3e7cd6e737f48bfe6d0dd8233b4f409270df9b0",
     "scene_count": 47,
