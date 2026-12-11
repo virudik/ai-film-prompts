@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-11T00:26:00Z",
+  "updated_at": "2026-12-11T09:00:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -3237,6 +3237,106 @@
       }
     },
     {
+      "id": "15v3-S01-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S01",
+      "part": "Ш01 v3",
+      "canonical_block_label": "15 v3 · Ш01 «Посёлок, 23:30» · Seedance 2.0",
+      "canonical_prompt_sha256": "06f64261806a79a2c071781f403c24f0a9dfa109cea619f406fc0df882360118",
+      "priority": 0.20011,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "blocked_inputs_and_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg",
+          "required": true,
+          "role": "G04",
+          "sha256": "807a9315eb22b72f994291c6457cf9e6b0f871a61518a7a521da3c4a802c1f3e"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/G03_proseka-lep-opory-v3.jpg",
+          "required": true,
+          "role": "G03v3",
+          "input_status": "missing",
+          "sha256": null,
+          "note": "planned redraw (not drawn yet); generate and upload before launch"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика; нет нарисованных референсов G03v3",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S01",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S01-SEED20",
+      "version": "v3"
+    },
+    {
       "id": "15-S02-SEED20",
       "scene_id": 15,
       "prompt_id": "15-S02",
@@ -3244,8 +3344,8 @@
       "canonical_block_label": "15 · Ш02 «Великан падает» · Seedance 2.0",
       "canonical_prompt_sha256": "d2001b8d6548ca726398be22a633fa73f0b7bef2480c679105c93faf466e2119",
       "priority": 0.2002,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -3330,7 +3430,107 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S02-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S02-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S02",
+      "part": "Ш02 v3",
+      "canonical_block_label": "15 v3 · Ш02 «Провод рвётся» · Seedance 2.0",
+      "canonical_prompt_sha256": "93db1863db840762f79d75aa89865f561c3cf12fa99ce39653a8a027a56443fd",
+      "priority": 0.20021,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "inputs_available_awaiting_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/L03_opora-vysokovoltnoj-lep.jpg",
+          "required": true,
+          "role": "L03",
+          "sha256": "ebf9b34849d9fc4f2dcfc994e479e2158ef8e249ae15c15db354d1895f49f27e"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg",
+          "required": true,
+          "role": "L04",
+          "sha256": "1d345392f27401fe3225d7e199d03c539cab072adf3d58c70a8390d0aaee2ba5"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S02",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S02-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S03-SEED20",
@@ -3429,8 +3629,8 @@
       "canonical_block_label": "15 · Ш04 «Звонок в РЭС» · Seedance 2.0",
       "canonical_prompt_sha256": "3ad0bbd559601de848a8343f874c18c7a0967955673f75b4004f9fc74f19e197",
       "priority": 0.2004,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -3522,7 +3722,114 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S04-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S04-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S04",
+      "part": "Ш04 v3",
+      "canonical_block_label": "15 v3 · Ш04 «Звонок в РЭС (ЦУС)» · Seedance 2.0",
+      "canonical_prompt_sha256": "52e726894f22c8ce18e4ff560602f7fce782ecf559bba38f51dc9b4fda3c2aa9",
+      "priority": 0.20041,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "inputs_available_awaiting_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G05_dispetcher-res-v1.jpg",
+          "required": true,
+          "role": "G05",
+          "sha256": "240af48ec7b672c5752cc7db32314c33f1f2f1d3e037c9404120cbeb5a7f92d1"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/B03_forma-voditel.jpg",
+          "required": true,
+          "role": "B03",
+          "sha256": "3f4631f322c415eded941a0c0cd9a307d7f0597426d285705d9cea8b65383287"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy.jpg",
+          "required": true,
+          "role": "B04",
+          "sha256": "067cec947d3fa09b56b6e1b6621afe6b1ceeac800a024a520a441b986bf5f036"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S04",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S04-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S05-SEED20",
@@ -3731,8 +4038,8 @@
       "canonical_block_label": "15 · Ш07 «Пильщик» · Seedance 2.0",
       "canonical_prompt_sha256": "5646f4d4f2a2f94f35a00637d27c85b073bb51738b2933db13f08a4bd12004b9",
       "priority": 0.2007,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -3824,7 +4131,107 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S07-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S07-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S07",
+      "part": "Ш07 v3",
+      "canonical_block_label": "15 v3 · Ш07 «Место обрыва» · Seedance 2.0",
+      "canonical_prompt_sha256": "43e9a7693b1588101daeae78b1442dac717614543dbee1cee5b80865e5325f1a",
+      "priority": 0.20071,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "inputs_available_awaiting_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg",
+          "required": true,
+          "role": "L01",
+          "sha256": "475055d20569097c9fec979b8bd133c7451e0fb419a3f9e3a07290b492452fc6"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/L10_brigadnyj-avto.jpg",
+          "required": true,
+          "role": "L10",
+          "sha256": "d4cebb696da44a372d3957974814644fc0f4dca552e55390ede62badf3af3ded"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S07",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S07-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S08-SEED20",
@@ -3834,8 +4241,8 @@
       "canonical_block_label": "15 · Ш08 «Наверх» · Seedance 2.0",
       "canonical_prompt_sha256": "ca91d56467bcbd895f2bb8bdba47a6c2d69f46817dfb3afa6aad167418548e6c",
       "priority": 0.2008,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -3934,7 +4341,114 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S08-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S08-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S08",
+      "part": "Ш08 v3",
+      "canonical_block_label": "15 v3 · Ш08 «Наверх» · Seedance 2.0",
+      "canonical_prompt_sha256": "7798f97232270a9a6787a20c3521e2cc64c87d4cbd426b146820e8872f931dd1",
+      "priority": 0.20081,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "inputs_available_awaiting_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg",
+          "required": true,
+          "role": "G01",
+          "sha256": "4ccef4958ee529cec842886714b529bdbf0cea0d0273dc6b7b6d55d6a82d56cc"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg",
+          "required": true,
+          "role": "L01",
+          "sha256": "475055d20569097c9fec979b8bd133c7451e0fb419a3f9e3a07290b492452fc6"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg",
+          "required": true,
+          "role": "L04",
+          "sha256": "1d345392f27401fe3225d7e199d03c539cab072adf3d58c70a8390d0aaee2ba5"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S08",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S08-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S09-SEED20",
@@ -4040,8 +4554,8 @@
       "canonical_block_label": "15 · Ш10 «Подавайте» · Seedance 2.0",
       "canonical_prompt_sha256": "63d464269f6621e60f0db1e9fb3efb17560593eebedfda0eea519cf5c52c52cb",
       "priority": 0.201,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -4133,7 +4647,114 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S10-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S10-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S10",
+      "part": "Ш10 v3",
+      "canonical_block_label": "15 v3 · Ш10 «Подавайте (ЦУС)» · Seedance 2.0",
+      "canonical_prompt_sha256": "d9a7b6a345b5d6592e7b6b8ea466cb85246f1c9e0bdfaf29d612b98ebb4fd25d",
+      "priority": 0.20101,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "inputs_available_awaiting_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G05_dispetcher-res-v1.jpg",
+          "required": true,
+          "role": "G05",
+          "sha256": "240af48ec7b672c5752cc7db32314c33f1f2f1d3e037c9404120cbeb5a7f92d1"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg",
+          "required": true,
+          "role": "G01",
+          "sha256": "4ccef4958ee529cec842886714b529bdbf0cea0d0273dc6b7b6d55d6a82d56cc"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/R11_lep-zima-luusalmi.jpg",
+          "required": true,
+          "role": "R11",
+          "sha256": "9c250917eb1f60598a87836017fe921ad84d93ea53b0c8eceee7c50c3b854037"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S10",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S10-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S11-SEED20",
@@ -4143,8 +4764,8 @@
       "canonical_block_label": "15 · Ш11 «Куранты» · Seedance 2.0",
       "canonical_prompt_sha256": "703a37b29147adac1b4dc88868cecf89de80af2e70a741231334c1dc2cda4d54",
       "priority": 0.2011,
-      "state": "waiting_for_slot",
-      "launch_readiness": "authorized_inputs_available",
+      "state": "superseded_by_15v3_hold",
+      "launch_readiness": "held_version_with_tree_kept_for_history",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
       "mode": "omni_reference",
@@ -4236,7 +4857,116 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "previous_state_before_v3_hold": "waiting_for_slot",
+      "hold_note": "11.12.2026 (правки Стаса через Виталика): версия с упавшей елью не запускается, заменена элементом 15v3-S11-SEED20. Элемент и промт сохранены. Чтобы вернуть, поставить state=waiting_for_slot и убрать hold_note."
+    },
+    {
+      "id": "15v3-S11-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S11",
+      "part": "Ш11 v3",
+      "canonical_block_label": "15 v3 · Ш11 «Куранты» · Seedance 2.0",
+      "canonical_prompt_sha256": "a0fae85a2c12c1c0cf27f25c55190e2d490701714fa092fe5a8af210f66d6547",
+      "priority": 0.20111,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "blocked_inputs_and_owner_decision",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G04_dom-semya-stol-v2.jpg",
+          "required": true,
+          "role": "G04",
+          "sha256": "807a9315eb22b72f994291c6457cf9e6b0f871a61518a7a521da3c4a802c1f3e"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/G08_geroy-spinoy-lep-salut-v3.jpg",
+          "required": true,
+          "role": "G08v3",
+          "input_status": "missing",
+          "sha256": null,
+          "note": "planned redraw (not drawn yet); generate and upload before launch"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg",
+          "required": true,
+          "role": "G01",
+          "sha256": "4ccef4958ee529cec842886714b529bdbf0cea0d0273dc6b7b6d55d6a82d56cc"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Версия 3 (правки Стаса, 11.12.2026): ждёт решения Виталика; нет нарисованных референсов G08v3",
+      "authorization": "Ожидает решения Виталика: генерацию v3 не запускать без его команды. Режим как у родителя: Seedance 2.0, 15 с, 720p, Unlimited, 0 кредитов, платный запасной вариант запрещён.",
+      "owner_source": "stas_via_vitalik_20261211",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S11",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S11-SEED20",
+      "version": "v3"
     },
     {
       "id": "15-S12-SEED20",

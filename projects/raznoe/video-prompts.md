@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**10.12.2026 · 15 сцен к генерации/доработке · 173 полных текстов нескольких версий; сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**10.12.2026 · 15 сцен к генерации/доработке · 180 полных текстов нескольких версий (в том числе 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -6899,6 +6899,8 @@ Start from the attached image. Slow pull-back and rise over 15 seconds, one cont
 
 **Готовность:** DRAFT от 10.12.2026. Сценарий, закадровый текст, референсы и промты готовы. 10.12.2026 Виталик поставил сцену в очередь Topview следующей: 12 частей `15-S01…15-S12-SEED20`, Seedance 2.0, 15 с, 720p, 16:9, только Unlimited за 0 кредитов. Параллельно Grok Bot сделал свою версию (Grok Imagine), ссылки ниже.
 
+**Версия 3 (11.12.2026):** по правкам Стаса причина аварии теперь обрыв промёрзшего изношенного сталеалюминиевого провода у изолятора на высоковольтной ЛЭП, а не упавшая ель; в ЦУС на экранах придуманные электросхемы. Новые промты и список затронутых шотов см. [в конце сцены](#scene-15-v3). Версия с елью (v1, v2) сохранена без изменений.
+
 **Идея:** Идея — Стас. Новогодний ролик о героической профессии энергетика, 2–3 минуты, без диалогов, только музыка, много крупных планов и эмоций. Семья в деревенском доме за полчаса до Нового года, авария на линии, звонок в РЭС, выезд бригады на двух машинах (бригадная с будкой и автовышка), ремонт на морозе под тикающие часы, звонок на подстанцию, ток «бежит» по проводу, в домах загорается свет, куранты и салют, и тихий финал: монтёр приходит домой к спящей семье. Во втором разговоре Стас заменил беспилотник на упавшее дерево (военную тему убрали), добавил пильщика, просеку, красные каски с правильным белым логотипом и внешность героя.
 
 **Версия Grok (Grok Imagine, 10.12.2026):** готово 12 клипов по 15 с, 16:9, со звуком, без речи. Ш01–Ш04 и Ш07 в 1080p (по стартовому кадру), остальные в 720p (стартовый кадр плюс референсы Андрея и логотипа). Смотреть: [Ш01](https://yadi.sk/i/0eagn0Te0PuqFQ), [Ш02](https://yadi.sk/i/YiT6-YwObe16vw), [Ш03](https://yadi.sk/i/qQq_iaSNtgvp9w), [Ш04](https://yadi.sk/i/P7qwrdJGfHE-5g), [Ш05](https://yadi.sk/i/Jop5eftFuW1RIQ), [Ш06](https://yadi.sk/i/4osfqqFtNwAmyg), [Ш07](https://yadi.sk/i/aJqDRvNxJAYrEg), [Ш08](https://yadi.sk/i/VCjsoAB_3fbMAw), [Ш09](https://yadi.sk/i/tae0mnzdDDnQ3A), [Ш10](https://yadi.sk/i/7CAOQFdhPmN2vA), [Ш11](https://yadi.sk/i/n4PJh_64ND8mkg), [Ш12](https://yadi.sk/i/XNIHx7S5VFiFQg). Все ролики есть и на [странице роликов](videos.html?project=raznoe), исходники лежат на Яндекс Диске в `Нейровидео/Разное/Россети/.Грок/2026-12-10`. Здесь новые версии после правок Виталика от 10.12.2026 (Ш01 v3, Ш03 v2, Ш04 v2, Ш05 v2, Ш06 v2, Ш07 v3, Ш08 v3, Ш09 v3, Ш10 v3, Ш11 v3, Ш12 v2; Ш02 без изменений). Прежние дубли лежат в `3 Анимация/Попытки`.
@@ -7545,4 +7547,327 @@ LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, or
 AUDIO: quiet house, creaking floorboards, clock ticking, sleeping breath, soft piano version of the theme. No speech.
 
 NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow.
+```
+
+<a id="scene-15-v3"></a>
+
+### Версия 3 (правки Стаса от 11.12.2026): обрыв провода у изолятора, высоковольтная ЛЭП, схемы в ЦУС
+
+**Статус:** DRAFT, ждёт решения Виталика. Версия с упавшей елью (v1 и v2, всё выше) остаётся целой: ничего не удалено и не перезаписано. Новые промты лежат отдельно, под якорями `15v3-S01…15v3-S11`, в очереди Topview их элементы `15v3-Sxx-SEED20` с состоянием `blocked_owner_decision`.
+
+**Три правки Стаса (пересланы Виталиком 11.12.2026, ~10:59–11:04 МСК):**
+1. «Я добавил фото, для зрелищности высоковольтная ЛЭП будет». Фото забраны из его папки на Яндекс Диске, лёгкие копии лежат в `references/scenes/scene-15/` (L01, L03, L04, L10), оригиналы и остальные фото (люди, форма, машины, ЦУС) только на Яндексе: `Нейровидео/Разное/Россети/2 Референсы/Фото от Стаса 11.12.2026`.
+2. «Там где ЦУС (колл центр) пусть ИИшка придумает свои электросхемы сетей сам, рандомно». На видеостене и мониторах ЦУС (Ш04 и Ш10) модель рисует разные электросхемы сама, без привязки к одной схеме и без читаемого текста.
+3. «Поломка пусть случилась не от упавшего дерева, а из-за промёрзшего изношенного сталеалюминиевого провода: обрыв в месте крепления изолятора». Дерево и пильщик в этой версии не нужны.
+
+**Что затронуто в 12 шотах:**
+
+| Шот | Статус в v3 | Что меняется |
+|---|---|---|
+| Ш01 | не обязателен | Ель в кадре не показывается. Старый запуск Seedance (task `f7c86896e52b476cb9928d70da3d1e8f`) идёт со старым G03; промт `15v3-S01` с ЛЭП на решётчатых опорах нужен, только если в результате видны ель или бетонные опоры |
+| Ш02 | переделать | «Великан падает» → «Провод рвётся»: обрыв промёрзшего сталеалюминиевого провода в зажиме у гирлянды изоляторов, вспышка, опора стоит |
+| Ш03 | без изменений | Темнота в доме и посёлке |
+| Ш04 | промт + желательно | ЦУС: на видеостене разные придуманные электросхемы (в клипе Grok v2 там карты сети, они уже подходят, пересъёмка по желанию) |
+| Ш05, Ш06 | без изменений | Гараж и дорога |
+| Ш07 | переделать | «Пильщик» → «Место обрыва»: свет фар и фонарей находит оборванный провод на опоре, раскатывают новый провод |
+| Ш08 | переделать | Автовышка у решётчатой опоры, Андрей вяжет новый участок провода в зажим у изолятора вместо замены разбитых изоляторов |
+| Ш09 | без изменений | Крупные планы: скрутка провода у изолятора подходят и к новой причине |
+| Ш10 | промт | ЦУС: придуманные электросхемы, FPV-пролёт вдоль высоковольтной ЛЭП (в клипе Grok v2 уже решётчатые опоры) |
+| Ш11 | частично | Только последние 5 с: Андрей смотрит на починенную решётчатую опору, а не на бетонный столб |
+| Ш12 | без изменений | Дом |
+
+**Референсы v3:** новые — L01, L03, L04, L10 (фото Стаса, лёгкие копии), планируются к рисованию G03 v3 (просека с высоковольтной ЛЭП) и G08 v3 (Андрей со спины у починенной опоры). Старые G03 и G08 с елью и бетонным столбом остаются на месте.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/qC8kwErmAz5e4g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg" alt="L01 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage" loading="lazy"></a><figcaption>L01 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage · <a href="https://yadi.sk/i/qC8kwErmAz5e4g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/NiVMGPePlUPjTA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L03_opora-vysokovoltnoj-lep.jpg" alt="L03 — real photo: high-voltage steel lattice tower with glass insulator strings and a lineman in" loading="lazy"></a><figcaption>L03 — real photo: high-voltage steel lattice tower with glass insulator strings and a lineman in · <a href="https://yadi.sk/i/NiVMGPePlUPjTA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/jGX3CLIczIuA2Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg" alt="L04 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire cla" loading="lazy"></a><figcaption>L04 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire cla · <a href="https://yadi.sk/i/jGX3CLIczIuA2Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/QuoXqp4kIr-3hg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L10_brigadnyj-avto.jpg" alt="L10 — real photo: white Rosseti crew-box truck on a snowy forest track" loading="lazy"></a><figcaption>L10 — real photo: white Rosseti crew-box truck on a snowy forest track · <a href="https://yadi.sk/i/QuoXqp4kIr-3hg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+#### Промты версии 3 (Seedance 2.0)
+
+<a id="15v3-S01"></a>
+##### Ш01 v3 — Посёлок, 23:30 · 0:00–0:15 · 15v3-S01 (вместо 15-S01)
+
+**Действие:** Тот же посёлок и дом, но линия за просекой — высоковольтная ЛЭП на стальных решётчатых опорах (по фото Стаса), без упавшей ели. Ролик Ш01 по очереди Topview уже запущен (task f7c86896e52b476cb9928d70da3d1e8f) со старым G03; этот вариант нужен, только если в готовом результате видна ель или бетонные опоры.
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш01 «Посёлок, 23:30» (0:00–0:15 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30 (G04).
+@Image2 — location: forest clearing with a line of tall steel lattice high-voltage towers, intact wires, village glow in the distance (G03 v3, to be drawn).
+@Image3 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image4 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image3 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image4 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Cause of the outage (v3, Stas 11.12.2026): NOT a fallen tree. A severely frozen, worn steel-aluminium (AC) conductor snaps at the point where it is clamped to the insulator string on a high-voltage steel lattice tower. No tree falls on the line anywhere in the film, no chainsaw, no logs.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:05] Slow aerial drift high over a small snowy Russian village at night, warm windows, lit streets, a straight forest clearing with a line of tall steel lattice high-voltage towers (match @Image2) runs from the dark forest toward the village.
+[0:05–0:09] Smooth descent toward one wooden house, snow falling past the lens, a lit window with paper snowflakes.
+[0:09–0:15] Cut inside, camera at the end of the festive table (match @Image1): the family of six laughs, the boy and girl play with a toy truck by the glowing fir tree on the right, the TV shows a colourful festive concert, the wall clock shows 23:30.
+
+END STATE: Warm, cosy, all lights on.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: soft blizzard, distant dog bark, warm celesta-and-strings theme, muffled TV concert, children laughing. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, fallen tree, tree on the wires, spruce lying across a power line, chainsaw, sawn logs, shattered insulator, wooden or concrete pole instead of a steel lattice tower.
+```
+
+<a id="15v3-S02"></a>
+##### Ш02 v3 — Провод рвётся · 0:15–0:30 · 15v3-S02 (вместо 15-S02)
+
+**Действие:** Метель, высоковольтная ЛЭП на стальных решётчатых опорах. Промёрзший, изношенный сталеалюминиевый провод в наледи не выдерживает и рвётся в месте крепления к гирлянде изоляторов: пряди расходятся, короткая вспышка, оборванный провод падает вдоль опоры в снег, вдали гаснут огни посёлка. Опора стоит, дерева в кадре нет.
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш02 «Провод рвётся» (v3) (0:15–0:30 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — real photo: high-voltage steel lattice tower with glass insulator strings and a lineman in the basket of a bucket truck (L03, Stas 11.12.2026).
+@Image2 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire clamps, red-and-white insulating pole (L04, Stas 11.12.2026).
+@Image3 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image4 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image3 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image4 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Cause of the outage (v3, Stas 11.12.2026): NOT a fallen tree. A severely frozen, worn steel-aluminium (AC) conductor snaps at the point where it is clamped to the insulator string on a high-voltage steel lattice tower. No tree falls on the line anywhere in the film, no chainsaw, no logs.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Low wide shot in the blizzard: a power-line clearing through snowy spruce forest, a line of tall steel lattice high-voltage towers (match @Image1), thick hoarfrost and an ice crust on the wires, the wires hum and sag in the wind, snow drifts across the lens, frost crackles.
+[0:04–0:08] Close-up on the tower crossarm (match @Image2): a string of glass insulators and the old steel-aluminium conductor held by the clamp at the end of the string; the grey twisted strands are worn and frozen, ice cracks off, single strands visibly fray at the clamp.
+[0:08–0:12] The worn frozen wire tears apart exactly at the clamp: the strands burst one after another, the loose end whips down along the tower, one short blue-white flash and an arc at the insulator string, the insulator itself stays whole.
+[0:12–0:15] The flash dies; the broken wire swings and settles into the snow beside the tower; in the far distance the village lights blink out. The tower stays standing; there is no tree anywhere.
+
+END STATE: The tower still stands; the broken wire hangs from its clamp or lies in the snow; darkness.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: wind, ice cracking off the wires, a singing high-voltage hum, strands snapping one after another, whip-crack of the breaking wire, one short electric crackle, then wind. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, fallen tree, tree on the wires, spruce lying across a power line, chainsaw, sawn logs, shattered insulator, wooden or concrete pole instead of a steel lattice tower.
+```
+
+<a id="15v3-S04"></a>
+##### Ш04 v3 — Звонок в РЭС (ЦУС) · 0:45–1:00 · 15v3-S04 (вместо 15-S04)
+
+**Действие:** То же действие, но на видеостене и мониторах диспетчерской (ЦУС) ИИ сам придумывает разные электросхемы сетей: случайные шины, выключатели, трансформаторы, цветные линии фидеров; одна секция мигает красным. Жёсткой привязки к конкретной схеме нет, читаемого текста нет.
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш04 «Звонок в РЭС» (0:45–1:00 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — location: Rosseti Centr RES dispatch room with video wall (G05).
+@Image2 — brandbook drawing of the driver/dispatcher blue-grey suit (B03).
+@Image3 — official Rosseti Centr logo, blue (B04).
+@Image4 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image5 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image4 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image5 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Control-centre (ЦУС / RES dispatch) screens: the AI invents its own, different electrical network single-line schemes on every screen and on the video wall: random busbars, breakers, transformer symbols, coloured feeder lines, one section blinking red. Abstract and different each time, never one fixed diagram, no readable text.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:04] Dark modern dispatch room (match @Image1), the desk phone rings, the dispatcher in the blue Rosseti uniform picks up.
+[0:04–0:09] Over his shoulder: the wall-wide video wall and the desk monitors show freely invented electrical network single-line schemes (random busbars, breakers, transformer symbols, coloured feeder lines, a different diagram on every screen); one section starts blinking red.
+[0:09–0:12] Close-up: he listens, nods once, eyes on the red zone.
+[0:12–0:15] He puts the receiver down and immediately presses a speed-dial button on a second phone, determined.
+
+END STATE: Red zone blinking on the wall.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: sharp phone ring, equipment hum, alert tone, dial beeps; tense pulsing music begins. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, readable text on the monitors, real geographic street map, one fixed diagram.
+```
+
+<a id="15v3-S07"></a>
+##### Ш07 v3 — Место обрыва · 1:30–1:45 · 15v3-S07 (вместо 15-S07)
+
+**Действие:** Приезд на место. Фары и налобные фонари выхватывают опору, луч поднимается к траверсе и находит оборванный провод: размочаленный конец висит у гирлянды изоляторов. Монтёры вытаскивают провод из снега, осматривают изношенные пряди, раскатывают новый сталеалюминиевый провод. Пильщик больше не нужен, потому что дерева нет (решение по персонажу — за Виталиком).
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш07 «Место обрыва» (v3) (1:30–1:45 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage steel lattice tower, wires and glass insulator strings (L01, Stas 11.12.2026).
+@Image2 — real photo: white Rosseti crew-box truck on a snowy forest track (L10, Stas 11.12.2026).
+@Image3 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image4 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image3 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image4 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Cause of the outage (v3, Stas 11.12.2026): NOT a fallen tree. A severely frozen, worn steel-aluminium (AC) conductor snaps at the point where it is clamped to the insulator string on a high-voltage steel lattice tower. No tree falls on the line anywhere in the film, no chainsaw, no logs.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The crew-box truck and the white bucket truck stop at the foot of a tall steel lattice tower, headlights and orange beacons sweep across the snowy clearing (match @Image1, @Image2).
+[0:03–0:08] Linemen with headlamps look up; the beams climb the tower to the crossarm and find the broken wire: its frayed grey end hangs from the clamp of an insulator string, ice-crusted, swinging in the wind.
+[0:08–0:12] Close: two linemen drag the loose wire end out of the snow and turn the frayed, worn strands in their gloved hands, inspecting the break; a drum of new steel-aluminium wire is rolled out onto the snow.
+[0:12–0:15] The ground lineman gives a signal, points up at the crossarm and radios; Andrey puts on his helmet and heads for the bucket truck.
+
+END STATE: The break is located; new wire is laid out beside the tower.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: engines off, doors slamming, crunching snow, wind in the lattice steel, ice dropping, a radio click, heavy breathing. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, fallen tree, tree on the wires, spruce lying across a power line, chainsaw, sawn logs, shattered insulator, wooden or concrete pole instead of a steel lattice tower.
+```
+
+<a id="15v3-S08"></a>
+##### Ш08 v3 — Наверх · 1:45–2:00 · 15v3-S08 (вместо 15-S08)
+
+**Действие:** Автовышка выставляет упоры рядом с решётчатой опорой, Андрей поднимается в люльке к траверсе с гирляндами стеклянных изоляторов, вырезает изношенный участок и вяжет новый кусок сталеалюминиевого провода в зажим у изолятора. Вместо замены разбитых фарфоровых изоляторов.
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш08 «Наверх» (1:45–2:00 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — hero Andrey identity and wardrobe sheet (front, back, face) (G01).
+@Image2 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage steel lattice tower, wires and glass insulator strings (L01, Stas 11.12.2026).
+@Image3 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire clamps, red-and-white insulating pole (L04, Stas 11.12.2026).
+@Image4 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image5 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image4 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image5 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Cause of the outage (v3, Stas 11.12.2026): NOT a fallen tree. A severely frozen, worn steel-aluminium (AC) conductor snaps at the point where it is clamped to the insulator string on a high-voltage steel lattice tower. No tree falls on the line anywhere in the film, no chainsaw, no logs.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The bucket truck lowers its outriggers into the snow beside the steel lattice tower, hydraulic hiss (match @Image2).
+[0:03–0:06] Andrey (identity @Image1) steps into the basket, clips his harness lanyard to the anchor, a colleague hands up a tool bag and a coil of new steel-aluminium wire.
+[0:06–0:10] The basket rises through the snowfall along the tower to the crossarm with the glass insulator strings (match @Image3); the old wire hangs frayed from its clamp.
+[0:10–0:15] With the red-and-white insulating pole and clamps he cuts away the worn frozen section, joins in the new wire section and fixes it into the clamp at the end of the insulator string, tightening the bolts.
+
+END STATE: The new wire section is fixed in the insulator clamp and hangs taut.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: outrigger hydraulics, boom hum, carabiner click, high wind, clank of clamps, ratchet and bolts. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, fallen tree, tree on the wires, spruce lying across a power line, chainsaw, sawn logs, shattered insulator, wooden or concrete pole instead of a steel lattice tower.
+```
+
+<a id="15v3-S10"></a>
+##### Ш10 v3 — Подавайте (ЦУС) · 2:15–2:30 · 15v3-S10 (вместо 15-S10)
+
+**Действие:** В ЦУС на видеостене и мониторах ИИ сам придумывает разные электросхемы сетей; FPV-пролёт идёт вдоль высоковольтной ЛЭП между решётчатыми опорами. Вариант с репликой в Wan 3.0 остаётся прежним (старый).
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш10 «Подавайте» (2:15–2:30 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — location: Rosseti Centr RES dispatch room with video wall (G05).
+@Image2 — hero Andrey identity and wardrobe sheet (front, back, face) (G01).
+@Image3 — real photo: winter power line in a snowy forest (Wikimedia Commons) (R11).
+@Image4 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image5 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image4 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image5 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Control-centre (ЦУС / RES dispatch) screens: the AI invents its own, different electrical network single-line schemes on every screen and on the video wall: random busbars, breakers, transformer symbols, coloured feeder lines, one section blinking red. Abstract and different each time, never one fixed diagram, no readable text.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The basket descends; the ground safety lineman lifts a phone to his ear and nods.
+[0:03–0:06] The dispatcher (@Image1) nods; behind him the video wall and monitors show freely invented, different electrical network single-line schemes; he presses a direct line to the substation.
+[0:06–0:09] At a modern substation control panel, a duty operator in the blue uniform stands and turns the switch key firmly.
+[0:09–0:15] FPV camera races along the repaired high-voltage line between tall steel lattice towers at night over the snowy forest clearing; a bright bluish-white pulse of electricity runs along the wire ahead of the camera (subtle glow, not sparks), from the substation toward the dark village on the horizon.
+
+END STATE: The pulse reaches the village.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: call tone, key-switch clunk, rising transformer hum, a singing electric tone along the wire, music hit. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, readable text on the monitors, real geographic street map, one fixed diagram.
+```
+
+<a id="15v3-S11"></a>
+##### Ш11 v3 — Куранты · 2:30–2:45 · 15v3-S11 (вместо 15-S11)
+
+**Действие:** Только последние 5 с (0:10–0:15) меняются: Андрей со спины смотрит на починенную высоковольтную опору, а не на бетонный столб. Остальное (дом, ТВ, посёлок) без изменений. Для ролика v3 достаточно перегенерировать эти 5 с и подклеить к готовому Ш11.
+
+**Промт видео · Seedance 2.0 · 15 с**
+
+```text
+Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech
+Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш11 «Куранты» (2:30–2:45 of the 3:00 film)
+
+REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
+@Image1 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30 (G04).
+@Image2 — hero from behind at the repaired steel lattice tower, fireworks over the village (G08 v3, to be drawn).
+@Image3 — hero Andrey identity and wardrobe sheet (front, back, face) (G01).
+@Image4 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
+@Image5 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).
+
+GLOBAL LOCKS (apply to every shot):
+- Photorealistic live-action commercial, maximum realism and detail, 35mm anamorphic film look, landscape 16:9, fill the frame edge to edge, no letterbox, no black bars.
+- Russia, deep winter night, minus 20 C: breath vapour (steam) from every mouth, frost on fabric, eyebrows and moustache, falling snow, crunching snow.
+- Rosseti brand lock: every lineman wears the Rosseti Centr arc-flash suit from @Image4 (royal-blue jacket, red shoulder yokes and red upper sleeves, red collar, grey reflective stripe, white chest badge with the round blue logo, large white letters «РОССЕТИ» on the back under the reflective stripe; blue trousers with dark-grey knee pads). EVERY lineman wears a RED safety helmet with the WHITE Rosseti Centr logo from @Image5 on the front: a white circle with radiating lines and the name «РОССЕТИ / ЦЕНТР» to the RIGHT of the circle, never under it. No old or other logos anywhere.
+- Cause of the outage (v3, Stas 11.12.2026): NOT a fallen tree. A severely frozen, worn steel-aluminium (AC) conductor snaps at the point where it is clamped to the insulator string on a high-voltage steel lattice tower. No tree falls on the line anywhere in the film, no chainsaw, no logs.
+- The driver and the dispatcher wear the blue-and-grey suit from the Rosseti brandbook.
+- No drones, no military, no explosions, no weapons. No alcohol on the table or in hands. No recognizable real public figures; any TV broadcast shows only the Kremlin clock tower or abstract festive graphics.
+- No spoken words, no subtitles, no captions, no watermark, no extra text except the «РОССЕТИ» back print and the logos described.
+
+TIMELINE (hard cuts between beats are allowed, each plan 3–5 s):
+[0:00–0:03] The house room (@Image1) bursts back to light, the fir-tree garland flashes on, the TV turns on showing the Kremlin Spasskaya clock tower at midnight.
+[0:03–0:06] The boy and girl jump and hug their grandparents, everyone cheering (no drinks).
+[0:06–0:10] Aerial over the village: streets and houses light up one after another, a bright skating rink with skaters and a big LED screen glowing blue, first fireworks.
+[0:10–0:15] Andrey seen from behind in the clearing (match @Image2): «РОССЕТИ» on his back, red helmet, he looks up at the repaired high-voltage steel lattice tower, the new wire taut on its glass insulator strings, as fireworks bloom over the village beyond the forest.
+
+END STATE: Fireworks, the line alive.
+
+CAMERA: cinematic, motivated movement, many close-ups and emotions, no shaky-cam except inside moving vehicles.
+LIGHTING: night; cold blue moonlight and snow, warm practical lights indoors, orange beacons and white headlights outside.
+AUDIO: click, lights, Kremlin chimes, kids cheering, fireworks, full orchestral theme. No speech.
+
+NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, logo with the name under the circle, orange or white helmets, yellow helmets, readable random text, subtitles, watermark, letterbox, black bars, plastic skin, extra fingers, duplicated people, warped vehicles, floating wires, sparks shower like fireworks on the line, slow-motion slideshow, fallen tree, tree on the wires, spruce lying across a power line, chainsaw, sawn logs, shattered insulator, wooden or concrete pole instead of a steel lattice tower.
 ```
