@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:rosseti-v3-stas-20261211b",
   "task": "Россети v3: очередь (t1360u), G08 v3",
   "acquired_at": "2026-12-11T09:10:19Z",
-  "expires_at": "2026-12-11T09:50:19Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-11T09:10:49Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
