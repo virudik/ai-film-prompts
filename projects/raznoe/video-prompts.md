@@ -7553,7 +7553,7 @@ NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, l
 
 ### Версия 3 (правки Стаса от 11.12.2026): обрыв провода у изолятора, высоковольтная ЛЭП, схемы в ЦУС
 
-**Статус:** DRAFT, ждёт решения Виталика. Версия с упавшей елью (v1 и v2, всё выше) остаётся целой: ничего не удалено и не перезаписано. Новые промты лежат отдельно, под якорями `15v3-S01…15v3-S11`, в очереди Topview их элементы `15v3-Sxx-SEED20` с состоянием `blocked_owner_decision`.
+**Статус:** DRAFT, план одобрен Виталиком (t1360u). Версия с упавшей елью (v1 и v2, всё выше) остаётся целой: ничего не удалено и не перезаписано. Новые промты лежат отдельно, под якорями `15v3-S01…15v3-S11`. Виталик ответил «Ок» (t1360u, 11.12.2026 12:08 МСК): элементы очереди Topview `15v3-S02/S04/S07/S08/S10/S11-SEED20` переведены в `waiting_for_slot`; `15v3-S01-SEED20` удерживается до результата уже запущенной `15-S01`.
 
 **Три правки Стаса (пересланы Виталиком 11.12.2026, ~10:59–11:04 МСК):**
 1. «Я добавил фото, для зрелищности высоковольтная ЛЭП будет». Фото забраны из его папки на Яндекс Диске, лёгкие копии лежат в `references/scenes/scene-15/` (L01, L03, L04, L10), оригиналы и остальные фото (люди, форма, машины, ЦУС) только на Яндексе: `Нейровидео/Разное/Россети/2 Референсы/Фото от Стаса 11.12.2026`.
@@ -7579,6 +7579,8 @@ NEGATIVE: drone, explosion, military, weapons, alcohol, champagne, wrong logo, l
 **Референсы v3:** новые — L01, L03, L04, L10 (фото Стаса, лёгкие копии), планируются к рисованию G03 v3 (просека с высоковольтной ЛЭП) и G08 v3 (Андрей со спины у починенной опоры). Старые G03 и G08 с елью и бетонным столбом остаются на месте.
 
 <div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/qC8kwErmAz5e4g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg" alt="L01 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage" loading="lazy"></a><figcaption>L01 — real photo: white Ural bucket truck with the boom raised to the crossarm of a high-voltage · <a href="https://yadi.sk/i/qC8kwErmAz5e4g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/NiVMGPePlUPjTA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L03_opora-vysokovoltnoj-lep.jpg" alt="L03 — real photo: high-voltage steel lattice tower with glass insulator strings and a lineman in" loading="lazy"></a><figcaption>L03 — real photo: high-voltage steel lattice tower with glass insulator strings and a lineman in · <a href="https://yadi.sk/i/NiVMGPePlUPjTA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/jGX3CLIczIuA2Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg" alt="L04 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire cla" loading="lazy"></a><figcaption>L04 — real photo: lineman in the basket at the tower crossarm, glass insulator strings, wire cla · <a href="https://yadi.sk/i/jGX3CLIczIuA2Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/QuoXqp4kIr-3hg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/L10_brigadnyj-avto.jpg" alt="L10 — real photo: white Rosseti crew-box truck on a snowy forest track" loading="lazy"></a><figcaption>L10 — real photo: white Rosseti crew-box truck on a snowy forest track · <a href="https://yadi.sk/i/QuoXqp4kIr-3hg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/2kPEGfYo3W2_fg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/G08_geroy-spinoy-lep-salut-v3.jpg" alt="G08 v3 — Андрей со спины у починенной решётчатой опоры, салют" loading="lazy"></a><figcaption>G08 v3 — Андрей со спины у починенной решётчатой опоры, салют · <a href="https://yadi.sk/i/2kPEGfYo3W2_fg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
 
 #### Промты версии 3 (Seedance 2.0)
 
@@ -7843,7 +7845,7 @@ Optimized for Seedance 2.0 | Rosseti New Year commercial «Свет к кура�
 
 REFERENCES / AUTHORITY ORDER (each image only for its named role; the brandbook drawings and logos always win on wardrobe and logo):
 @Image1 — location: village house, family New Year table, tree on the right, TV, wall clock 23:30 (G04).
-@Image2 — hero from behind at the repaired steel lattice tower, fireworks over the village (G08 v3, to be drawn).
+@Image2 — hero from behind at the repaired steel lattice tower, fireworks over the village (G08 v3).
 @Image3 — hero Andrey identity and wardrobe sheet (front, back, face) (G01).
 @Image4 — brandbook drawing of the Rosseti Centr lineman arc-flash suit (front/back) (B01).
 @Image5 — official Rosseti Centr logo, white — the ONLY logo allowed on red helmets (B05).

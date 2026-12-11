@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "93ae9ae113b3dd86a1e8594a3a49b28790dde011313e8e03d1df3ce10d1a19b5",
+  "source_queue_sha256": "8fcff4262b93cc3f2bc715c5fbe220519a30f43371295fbd914fe401166ebc77",
   "source_task_map_sha256": "5410ee20240c4752b1c795563096b4d8a02f17d75e95ba144b55ff6816bb38db",
   "topview_checked_at": "2026-12-11T08:20:30Z",
   "items": [
@@ -53,10 +53,10 @@
       "id": "15v3-S02-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш02 «Провод рвётся» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S03-SEED20",
@@ -71,10 +71,10 @@
       "id": "15v3-S04-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш04 «Звонок в РЭС (ЦУС)» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S05-SEED20",
@@ -98,19 +98,19 @@
       "id": "15v3-S07-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш07 «Место обрыва» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15v3-S08-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш08 «Наверх» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S09-SEED20",
@@ -125,19 +125,19 @@
       "id": "15v3-S10-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш10 «Подавайте (ЦУС)» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15v3-S11-SEED20",
       "scene_id": 15,
       "part_label": "15 v3 · Ш11 «Куранты» · Seedance 2.0",
-      "code": "blocked_owner_decision",
-      "ready": false,
-      "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
-      "queue_state": "blocked_owner_decision"
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S12-SEED20",
@@ -240,5 +240,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-11T09:02:15.770918Z"
+  "checked_at": "2026-12-11T09:10:38.782098Z"
 }
