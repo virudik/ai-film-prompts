@@ -3600,7 +3600,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy.jpg",
           "required": true,
           "role": "B04",
-          "sha256": "067cec947d3fa09b56b6e1b6621afe6b1ceeac800a024a520a441b986bf5f036"
+          "sha256": "067cec947d3fa09b56b6e1b6621afe6b1ceeac800a024a520a441b986bf5f036",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy__pad-white-1280x720.jpg",
+            "sha256": "d40f7ffc1281b5000cccd9d230fedbd8cf4550b0b9f13ded411da73fe46edeab",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 118453,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B04_logo-rosseti-centr-siniy.jpg",
+            "source_sha256": "067cec947d3fa09b56b6e1b6621afe6b1ceeac800a024a520a441b986bf5f036",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background white (RGB 255,255,255), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Original B04 has aspect 1280/404 = 3.17 > 2.50, the same Topview Seedance 2.0 upload limit that rejected B05 for 15-S01 («Максимум: 2.50, текущее: 3.17»). Prepared in advance for wake #1549.",
+            "use_for": "Upload this file instead of the original B04 in the B04 slot of 15v3-S04-SEED20 (and any other 15/15v3 part that uses B04). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T19:30:00Z"
+          }
         },
         {
           "slot": "@Image4",
