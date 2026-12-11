@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-11T09:10:38Z",
+  "synced_at": "2026-12-11T09:53:43Z",
   "revision_date": "11.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
-  "canonical_master_sha256": "a568797b10c4766a74fb61b276d331d5826021d98b41273ba98eb1f4d2249f2a",
-  "canonical_revision_sha256": "fe5a1fec5f85062ee88ce426ded13e98f30507259d3c14e9b0408f77d7355e41",
-  "canonical_master_bytes": 980419,
+  "canonical_master_sha256": "8aa6b12e04d58f96a3e22e044885657a32794aad52ef977b917fdb89f7a9f202",
+  "canonical_revision_sha256": "a68ade8376a3cd23916325d5e3366eea4d3f844679f0e4726a62207b35af2667",
+  "canonical_master_bytes": 981941,
   "scenes": 15,
   "prompt_texts": 180,
   "work_items": [],
@@ -40,7 +40,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 14.936,
+    "age_hours_at_status_build": 15.654,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -118,7 +118,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 14.936,
+      "age_hours": 15.654,
       "blocking": false
     },
     "topview_task_map": {
@@ -421,9 +421,9 @@
   },
   "audit_fingerprint": {
     "revision_date": "11.12.2026",
-    "synced_at": "2026-12-11T09:10:38Z",
-    "canonical_master_sha256": "a568797b10c4766a74fb61b276d331d5826021d98b41273ba98eb1f4d2249f2a",
-    "canonical_revision_sha256": "fe5a1fec5f85062ee88ce426ded13e98f30507259d3c14e9b0408f77d7355e41",
+    "synced_at": "2026-12-11T09:53:43Z",
+    "canonical_master_sha256": "8aa6b12e04d58f96a3e22e044885657a32794aad52ef977b917fdb89f7a9f202",
+    "canonical_revision_sha256": "a68ade8376a3cd23916325d5e3366eea4d3f844679f0e4726a62207b35af2667",
     "scene_count": 15,
     "prompt_count": 180,
     "scene_ids": [
