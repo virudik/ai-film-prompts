@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:rosseti-v4-audit-20261211a",
-  "task": "Россети: сверка трёх расшифровок",
-  "acquired_at": "2026-12-11T11:12:07Z",
-  "expires_at": null,
-  "released_at": "2026-12-11T11:12:14Z",
+  "state": "held",
+  "holder": "grok:rosseti-v5-20261211a",
+  "task": "Россети v5: Ш05/Ш06 по фото Стаса, макро Ш09, рубильник Ш10, сверка",
+  "acquired_at": "2026-12-11T11:48:05Z",
+  "expires_at": "2026-12-11T12:28:05Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
