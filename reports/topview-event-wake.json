@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:55:00Z",
+  "updated_at": "2026-12-11T10:05:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3993,17 +3993,20 @@
       "run_id": null,
       "run_id_unavailable_reason": "not exposed",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
-      "item_id": null,
+      "outcome": "launched",
+      "retryable": false,
+      "item_id": "15v3-S02-SEED20",
       "prepared_items": [
         "15v3-S02-SEED20",
         "15-S03-SEED20"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "e8dd0030ccae49bab0d86ae123d5603b",
+        "b846717a5e754a4498e81e5e110b9d5d"
+      ],
+      "new_submissions": 2,
       "credits_spent": 0,
-      "checked_at": "2026-12-11T09:55:00Z",
+      "checked_at": "2026-12-11T10:05:00Z",
       "completed_results": [
         {
           "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a",
@@ -4064,12 +4067,52 @@
         "input_risk": "B05 original aspect 3.17 > 2.50: upload B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
         "browser_brief": "/workspace/wake-1537/BROWSER-BRIEF-15v3-S02-15-S03.md (box, not in repo)"
       },
-      "reason": "Wake #1537 accepted by grok (primary). Server side prepared: no ready videos to lay out; two free slots; next by owner order 15v3-S02-SEED20 then 15-S03-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "reason": "15v3-S02-SEED20 submitted in the browser with one Create at 2026-12-11 12:58:12 Europe/Moscow (task e8dd0030ccae49bab0d86ae123d5603b, init, custom name 261211_0002_video_edit_3492) and 15-S03-SEED20 at 13:01:12 Europe/Moscow (task b846717a5e754a4498e81e5e110b9d5d, init, custom name 261211_0003_video_edit_6079), board «Разное», Seedance 2.0, 15 s, 720p, 16:9, Unlimited, creditsCost=0, useUnlimitMode=true; B05 = pad-blue 1280x720 derivative. Balance 63.75 unchanged. No ready videos to lay out; S90A-WAN30-R3 and S90R-WAN30 failed with 7000. browser click, launcher_entry не выполнялся.",
       "execution": {
-        "state": "started",
-        "stage": "prepared_awaiting_browser_launch",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-11T09:50:10Z",
-        "updated_at": "2026-12-11T09:55:00Z"
+        "updated_at": "2026-12-11T10:05:00Z",
+        "completed_at": "2026-12-11T10:05:00Z"
+      },
+      "submitted_items": {
+        "15v3-S02-SEED20": "e8dd0030ccae49bab0d86ae123d5603b",
+        "15-S03-SEED20": "b846717a5e754a4498e81e5e110b9d5d"
+      },
+      "receipts": {
+        "15v3-S02-SEED20": "reports/topview-queue-2026-12-11/15v3-S02-SEED20-20261211T095812Z.json",
+        "15-S03-SEED20": "reports/topview-queue-2026-12-11/15-S03-SEED20-20261211T100112Z.json"
+      },
+      "receipt_credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-11T10:03:00Z"
+      },
+      "post_launch_scan": {
+        "at": "2026-12-11T10:03:00Z",
+        "source": "Topview MCP read-only",
+        "board_task_counts": "Разное 87→89 (+2), My First Board 811 unchanged, other boards unchanged",
+        "active_video_tasks": {
+          "S90E-WAN30-R3": "init (9856f284…)",
+          "S90S-WAN30": "init (21014d1b…)",
+          "S90O-WAN30-R2": "init (9c54a0e6…)",
+          "15-S01-SEED20": "init (f7c86896…)",
+          "15v3-S02-SEED20": "init (e8dd0030…)",
+          "15-S03-SEED20": "init (b846717a…)"
+        },
+        "occupied_slots": 6,
+        "free_slots_global": 0,
+        "wake_1538": "issue #1538 (slots:7fd2bf66:184, observed 10:00:45Z, free 1) was raised between the two Creates: robot saw 15v3-S02 but not yet 15-S03 (created 10:01:12Z). Now 6/6, no launch for #1538."
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "queued_next": {
+        "items": [
+          "15v3-S04-SEED20"
+        ],
+        "note": "Next by owner pt1336u / v3 order after 15-S03: 15v3-S04-SEED20. 15v3-S01 stays on hold."
       }
     }
   ],

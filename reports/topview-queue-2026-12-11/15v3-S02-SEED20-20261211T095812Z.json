@@ -1,0 +1,49 @@
+{
+  "item_id": "15v3-S02-SEED20",
+  "project": "raznoe",
+  "scene_id": 15,
+  "attempt": 1,
+  "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
+  "submitted_at": "2026-12-11T09:58:12Z",
+  "submitted_at_local": "2026-12-11 12:58:12 Europe/Moscow (browser click)",
+  "provider_gmt_create": "2026-12-11 09:58:12",
+  "status": "init",
+  "queued": true,
+  "create_click_count": 1,
+  "useUnlimitMode": true,
+  "creditsCost": 0,
+  "model": "Seedance 2.0",
+  "model_id": "seedance-2.0-style",
+  "duration_seconds": 15,
+  "resolution": 720,
+  "aspect_ratio": "16:9",
+  "quantity": 1,
+  "mode": "omni_reference",
+  "native_audio": true,
+  "sound_provider": "on",
+  "input_image_count": 4,
+  "board_id": "c934cec563ea45e1b37d12657821ebd5",
+  "board_name": "Разное",
+  "custom_name": "261211_0002_video_edit_3492",
+  "claim_id": null,
+  "submission_intent_id": null,
+  "claim_intent_note": "browser click, launcher_entry не выполнялся",
+  "reference_order": [
+    "@Image1 projects/raznoe/references/scenes/scene-15/L03_opora-vysokovoltnoj-lep.jpg",
+    "@Image2 projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg",
+    "@Image3 projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+    "@Image4 projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg (upload_derivative of B05)"
+  ],
+  "prompt": {
+    "canonical_sha256": "93db1863db840762f79d75aa89865f561c3cf12fa99ce39653a8a027a56443fd",
+    "provider_note": "Provider returns @ImageN as <<<ImageN>>>; content matches the canonical prompt of this item (title line and reference roles verified)."
+  },
+  "credit_check": {
+    "account_remainCredit": 63.75,
+    "checked_at": "2026-12-11T10:03:00Z",
+    "note": "Board task: creditsCost=0, useUnlimitMode=true. Balance 63.75 unchanged."
+  },
+  "source": "Browser Create on board «Разное» (Unlimited, price 0). Task matched by read-only MCP scan of board «Разное» (created since 2026-12-11): prompt identifies the item.",
+  "reconciled_at": "2026-12-11T10:05:00Z",
+  "wake_issue": 1537
+}

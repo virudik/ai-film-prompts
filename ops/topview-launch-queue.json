@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-11T09:15:00Z",
+  "updated_at": "2026-12-11T10:05:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -3345,7 +3345,7 @@
       "canonical_block_label": "15 v3 · Ш02 «Провод рвётся» · Seedance 2.0",
       "canonical_prompt_sha256": "93db1863db840762f79d75aa89865f561c3cf12fa99ce39653a8a027a56443fd",
       "priority": 0.20021,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3416,7 +3416,7 @@
           }
         }
       ],
-      "task_id": null,
+      "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
       "claim": null,
       "blocker": null,
       "authorization": "Владелец t1360u 11.12.2026 12:08 МСК: «Ок» на план версии 3 (правки Стаса: обрыв провода у изолятора, высоковольтная ЛЭП, схемы ЦУС). Seedance 2.0, 15 с, 720p, только Unlimited 0 кредитов, платный запасной вариант запрещён, один Create на часть, без автоповторов.",
@@ -3433,7 +3433,20 @@
       },
       "story_not_music": true,
       "supersedes": "15-S02-SEED20",
-      "version": "v3"
+      "version": "v3",
+      "submitted_at": "2026-12-11T09:58:12Z",
+      "receipt": "reports/topview-queue-2026-12-11/15v3-S02-SEED20-20261211T095812Z.json",
+      "reconciliation": {
+        "at": "2026-12-11T10:05:00Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261211_0002_video_edit_3492",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15-S03-SEED20",
@@ -3443,7 +3456,7 @@
       "canonical_block_label": "15 · Ш03 «Темнота» · Seedance 2.0",
       "canonical_prompt_sha256": "2e7bb80f12c96c2367a7cba07d3a26594ff64117558b22328bde41d76f77f92a",
       "priority": 0.2003,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3507,7 +3520,7 @@
           }
         }
       ],
-      "task_id": null,
+      "task_id": "b846717a5e754a4498e81e5e110b9d5d",
       "claim": null,
       "blocker": null,
       "authorization": "Owner pt1336u 10.12.2026 ~23:11 MSK: «Следующими в сиденс в очередь ставь сцену россетей. И своим генератором тоже делай её.» Seedance 2.0, 15 s, 720p, 16:9, website Unlimited 0 credits only (read-only MCP estimate 10.12: unlimitedAvailable=true, payable 0). One Create per part, no auto-retry; Topview error 7000 → same inputs as is. Paid fallback forbidden.",
@@ -3522,7 +3535,20 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-11T10:01:12Z",
+      "receipt": "reports/topview-queue-2026-12-11/15-S03-SEED20-20261211T100112Z.json",
+      "reconciliation": {
+        "at": "2026-12-11T10:05:00Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261211_0003_video_edit_6079",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15v3-S04-SEED20",
