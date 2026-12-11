@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-11T09:43:01+00:00",
-  "source_head": "6ef6d95d33e26858e23bb3563bb8f1f56ace790b",
-  "source_fingerprint": "b664a4b8ab11e06949b94393b711b7d5caa90c86dfbb246654a2bbdf4ee1293a",
+  "checked_at": "2026-12-11T10:03:02+00:00",
+  "source_head": "0844155bf51d4329d802c87d54af53b54f3bfda2",
+  "source_fingerprint": "7153c848f0e6775dbfcb1a685c1af4bdb96ef52a082c297d677d799346b69e13",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 143,
+    "existing_task_count": 145,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -317,6 +317,14 @@
       {
         "item_id": "15-S01-SEED20",
         "task_id": "f7c86896e52b476cb9928d70da3d1e8f"
+      },
+      {
+        "item_id": "15v3-S02-SEED20",
+        "task_id": "e8dd0030ccae49bab0d86ae123d5603b"
+      },
+      {
+        "item_id": "15-S03-SEED20",
+        "task_id": "b846717a5e754a4498e81e5e110b9d5d"
       },
       {
         "item_id": "S51G",
@@ -769,21 +777,21 @@
     ],
     "next_candidates": [
       {
-        "item_id": "15v3-S02-SEED20",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
-        "item_id": "15-S03-SEED20",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "15v3-S04-SEED20",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "15-S05-SEED20",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "15-S06-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -845,12 +853,12 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "8fcff4262b93cc3f2bc715c5fbe220519a30f43371295fbd914fe401166ebc77",
-      "bytes": 367195
+      "sha256": "f791cefd9b3153b3618e3f21c5497974b58397361f37373f8d62348303ed8baa",
+      "bytes": 368363
     },
     {
       "file": "project-status.json",
-      "sha256": "d50bb875647678ed50bfc47e7607ad4659ebcf0584a5d1d5aa0fc1a51f22f191",
+      "sha256": "c5ac1885b323dfbf29559f415e71092df3bd701b48790b73e2fd7680f484bdb3",
       "bytes": 30047
     },
     {
