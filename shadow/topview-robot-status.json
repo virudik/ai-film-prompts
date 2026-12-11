@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-11T10:00:45Z",
+  "checked_at": "2026-12-11T10:10:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 87 -> 88"
+      "board c934cec563ea45e1b37d12657821ebd5 count 88 -> 89"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 88,
+      "c934cec563ea45e1b37d12657821ebd5": 89,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -29,8 +29,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
     "pages_scanned": 19,
-    "tasks_seen": 766,
-    "api_requests": 26,
+    "tasks_seen": 767,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 88,
+      "c934cec563ea45e1b37d12657821ebd5": 89,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,12 +51,12 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-11T10:00:45Z"
+    "last_full_scan_at": "2026-12-11T10:10:29Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 5,
-    "free": 1,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
@@ -71,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1685,
-      "wait_seconds": 50544,
+      "queue_count": 1673,
+      "wait_seconds": 49972,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1262,
-      "wait_seconds": 33263,
+      "queue_count": 1246,
+      "wait_seconds": 32692,
       "process_seconds": null
     },
     {
@@ -97,8 +97,21 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 2043,
-      "wait_seconds": 67823,
+      "queue_count": 2033,
+      "wait_seconds": 67252,
+      "process_seconds": null
+    },
+    {
+      "task_id": "b846717a5e754a4498e81e5e110b9d5d",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-11 10:01:12",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "queue_count": 4230,
+      "wait_seconds": 196852,
       "process_seconds": null
     },
     {
@@ -109,9 +122,9 @@
       "created_at": "2026-12-11 09:58:12",
       "model": "Seedance 2.0",
       "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 3516,
-      "wait_seconds": 154223,
+      "mapping": "launch_queue",
+      "queue_count": 3509,
+      "wait_seconds": 153652,
       "process_seconds": null
     },
     {
@@ -123,22 +136,12 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2795,
-      "wait_seconds": 111022,
+      "queue_count": 2788,
+      "wait_seconds": 110452,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "init",
-      "created_at": "2026-12-11 09:58:12",
-      "model": "Seedance 2.0",
-      "unlimited": true,
-      "prompt_head": "Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech\nOptimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш0"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
@@ -179,18 +182,24 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-11T09:40:26Z",
-    "monitor_age_minutes": 20,
+    "monitor_checked_at": "2026-12-11T10:00:45Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 3,
-    "robot_occupied": 5,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
+        "task_id": "b846717a5e754a4498e81e5e110b9d5d",
+        "scene_id": null,
+        "mapping": "launch_queue"
+      },
+      {
+        "type": "only_in_robot",
         "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
         "scene_id": null,
-        "mapping": "unknown_new"
+        "mapping": "launch_queue"
       },
       {
         "type": "only_in_robot",
@@ -201,7 +210,7 @@
       {
         "type": "occupied_differs",
         "monitor": 3,
-        "robot": 5
+        "robot": 6
       }
     ]
   }
