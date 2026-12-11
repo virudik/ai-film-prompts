@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:26:00Z",
+  "updated_at": "2026-12-11T09:55:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3982,6 +3982,94 @@
           "15-S02-SEED20"
         ],
         "note": "Next by owner pt1336u order: 15-S02-SEED20 … 15-S12-SEED20, then S28-A10-20261023, S28-A11-20261023."
+      }
+    },
+    {
+      "event_id": "result:ed86e4d768a54d0fb36a1a0f1bc3ef7a",
+      "issue_number": 1537,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1537 (primary, new_episode); owner_policy_20261210_pt1336u (Разное сцена 15 «Россети» next); Россети v3 (t1360u)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": null,
+      "prepared_items": [
+        "15v3-S02-SEED20",
+        "15-S03-SEED20"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "checked_at": "2026-12-11T09:55:00Z",
+      "completed_results": [
+        {
+          "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a",
+          "item_id": "S90A-WAN30-R3",
+          "final_status": "fail",
+          "error_code": "7000",
+          "finished_at": "2026-12-11T09:39:27Z",
+          "next": "3rd attempt failed with 7000 IPInfringementSuspect: per t1144u max 2–3 attempts, a 4th needs a new owner decision; report to owner. Nothing to archive."
+        },
+        {
+          "task_id": "1ecdf6b917e148c2a0796d74f59a1994",
+          "item_id": "S90R-WAN30",
+          "final_status": "fail",
+          "error_code": "7000",
+          "finished_at": "2026-12-11T09:39:01Z",
+          "next": "attempt 1 failed with 7000; no retry item in queue, not launched in this wake (needs enqueue by owner/plan). Nothing to archive."
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-11T09:48:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks, topview_get_credit) + shadow/topview-robot-status.json checked_at 2026-12-11T09:40:26Z",
+        "boards_checked": 15,
+        "board_task_counts": "all 15 boards equal to robot shadow scan (Разное 87, My First Board 811)",
+        "active_video_tasks": {
+          "S90E-WAN30-R3": "init (9856f28497a543448c57091b6876f001)",
+          "S90S-WAN30": "init (21014d1befef4d5ab73052bcc789a02d)",
+          "S90O-WAN30-R2": "init (9c54a0e6edb24d20851509b103776bc8)",
+          "15-S01-SEED20": "init (f7c86896e52b476cb9928d70da3d1e8f), queue 2818, wait ~31 h"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 4,
+        "free_slots_global": 2,
+        "anti_duplicate": "15v3-S02-SEED20 and 15-S03-SEED20: no Topview task, queue state=waiting_for_slot, task_id=null, claim=null"
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-11T09:48:00Z"
+      },
+      "archive": {
+        "new_ready_videos": 0,
+        "autosync_pending": "{\"needs_topview_detail\": []}",
+        "autosync_run": "{\"ok\": true, \"new\": 0, \"box_pending\": 28}",
+        "note": "no new success results since S90Q (df07d827): nothing to feed/upload; 15-S01 not finished, tree check pending"
+      },
+      "launcher_entry": {
+        "plan": "not run (browser agent runs the single Create per part)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight and intent immediately before one Create."
+      },
+      "launch_plan": {
+        "next_two": [
+          "15v3-S02-SEED20",
+          "15-S03-SEED20"
+        ],
+        "board": "Разное c934cec563ea45e1b37d12657821ebd5",
+        "model": "Seedance 2.0 omni reference, 15s, 720p, 16:9, Unlimited 0 credits",
+        "input_risk": "B05 original aspect 3.17 > 2.50: upload B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+        "browser_brief": "/workspace/wake-1537/BROWSER-BRIEF-15v3-S02-15-S03.md (box, not in repo)"
+      },
+      "reason": "Wake #1537 accepted by grok (primary). Server side prepared: no ready videos to lay out; two free slots; next by owner order 15v3-S02-SEED20 then 15-S03-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "execution": {
+        "state": "started",
+        "stage": "prepared_awaiting_browser_launch",
+        "started_at": "2026-12-11T09:50:10Z",
+        "updated_at": "2026-12-11T09:55:00Z"
       }
     }
   ],
