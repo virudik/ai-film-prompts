@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-11T09:10:37Z",
+  "updated_at": "2026-12-11T09:40:26Z",
   "purpose": "Minimal Topview task state: active task IDs per Scene plus a bounded processed-task journal for deduplication. Detailed attempt/queue/ETA history is intentionally not persistent.",
   "authority": "Operational telemetry/dedup only. Google Drive video-prompts.md remains canonical for Scene IDs, editorial state and slow membership.",
   "rules": [
@@ -16,11 +16,9 @@
   ],
   "active_by_scene": {
     "90": [
-      "1ecdf6b917e148c2a0796d74f59a1994",
       "21014d1befef4d5ab73052bcc789a02d",
       "9856f28497a543448c57091b6876f001",
-      "9c54a0e6edb24d20851509b103776bc8",
-      "ed86e4d768a54d0fb36a1a0f1bc3ef7a"
+      "9c54a0e6edb24d20851509b103776bc8"
     ]
   },
   "processed_tasks": [
@@ -1247,6 +1245,19 @@
       "final_status": "success",
       "finished_at": "2026-12-11T00:02:39Z",
       "part": "Q · Wan 3.0"
+    },
+    {
+      "task_id": "1ecdf6b917e148c2a0796d74f59a1994",
+      "scene_id": 90,
+      "final_status": "fail",
+      "finished_at": "2026-12-11T09:39:01Z",
+      "part": "R · Wan 3.0"
+    },
+    {
+      "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a",
+      "scene_id": 90,
+      "final_status": "fail",
+      "finished_at": "2026-12-11T09:39:27Z"
     }
   ],
   "retention": {
@@ -1255,12 +1266,12 @@
     "scan_rule": "On each run, query every task already in active_by_scene first, then paginate all Board video-task pages needed to cover the overlap/checkpoint window; pinned tasks must not hide newer tasks. Deduplicate with active IDs + processed_tasks. Advance last_scan_at only after refresh + discovery + classification succeeds.",
     "slot_note": "Slot occupancy is derived only from current active_by_scene task IDs; processed_tasks never consume slots."
   },
-  "last_scan_at": "2026-12-11T09:10:37Z",
+  "last_scan_at": "2026-12-11T09:40:26Z",
   "scan_overlap_hours": 6,
   "slot_capacity": 6,
   "scan_cursor": {
     "strategy": "fast_path_all_owned_board_counts_plus_project_latest_page_and_direct_active",
-    "last_successful_scan_at": "2026-12-11T09:10:37Z",
+    "last_successful_scan_at": "2026-12-11T09:40:26Z",
     "last_full_board_pages_checked": 4,
     "last_board_total_seen": 612,
     "overlap_hours": 6,
@@ -1269,7 +1280,7 @@
     "total_video_tasks": 765,
     "board_id": "1a6244cf1ae747ef847d949a80d6133c",
     "media_type": "video",
-    "overlap_from": "2026-12-11T03:10:37.000Z",
+    "overlap_from": "2026-12-11T03:40:26.000Z",
     "unknown_recent_tasks": 0,
     "boards_scanned": 15,
     "project_board_total_video_tasks": 399,
