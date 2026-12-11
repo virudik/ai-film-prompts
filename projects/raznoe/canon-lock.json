@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:rosseti-v3-stas-20261211c",
-  "task": "Россети v3: монтаж Grok v3 на сайт",
-  "acquired_at": "2026-12-11T09:53:31Z",
-  "expires_at": null,
-  "released_at": "2026-12-11T09:53:46Z",
+  "state": "held",
+  "holder": "grok:rosseti-v4-sh01-20261211a",
+  "task": "Россети v4: Ш01 с решётчатыми опорами, монтаж Grok v4 на сайт",
+  "acquired_at": "2026-12-11T11:01:51Z",
+  "expires_at": "2026-12-11T11:41:51Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
