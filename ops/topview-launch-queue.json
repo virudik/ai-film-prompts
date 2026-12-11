@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-10T20:25:00Z",
+  "updated_at": "2026-12-11T00:26:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -3134,7 +3134,7 @@
       "canonical_block_label": "15 · Ш01 «Посёлок, 23:30» · Seedance 2.0",
       "canonical_prompt_sha256": "a19f8f129e76ec84ae439cc86cf9a7b58855ed47dff7df50181f3988a820e8c1",
       "priority": 0.2001,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3183,10 +3183,30 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z",
+            "used_in_submission": true
+          }
         }
       ],
-      "task_id": null,
+      "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
       "claim": null,
       "blocker": null,
       "authorization": "Owner pt1336u 10.12.2026 ~23:11 MSK: «Следующими в сиденс в очередь ставь сцену россетей. И своим генератором тоже делай её.» Seedance 2.0, 15 s, 720p, 16:9, website Unlimited 0 credits only (read-only MCP estimate 10.12: unlimitedAvailable=true, payable 0). One Create per part, no auto-retry; Topview error 7000 → same inputs as is. Paid fallback forbidden.",
@@ -3201,7 +3221,20 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-11T00:23:35Z",
+      "receipt": "reports/topview-queue-2026-12-11/15-S01-SEED20-20261211T002335Z.json",
+      "reconciliation": {
+        "at": "2026-12-11T00:26:00Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261211_0001_video_edit_1094",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15-S02-SEED20",
@@ -3260,7 +3293,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3330,7 +3382,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3414,7 +3485,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3491,7 +3581,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         },
         {
           "slot": "@Image5",
@@ -3575,7 +3684,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3659,7 +3787,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3750,7 +3897,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3827,7 +3993,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3911,7 +4096,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -3995,7 +4199,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,
@@ -4072,7 +4295,26 @@
           "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
           "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
           "required": true,
-          "role": "B05"
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
         }
       ],
       "task_id": null,

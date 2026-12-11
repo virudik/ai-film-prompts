@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:17:00Z",
+  "updated_at": "2026-12-11T00:26:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -3883,16 +3883,18 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "45f7de8b-6593-41f4-b12f-d3db9edf2844",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "15-S01-SEED20",
       "prepared_items": [
         "15-S01-SEED20"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "f7c86896e52b476cb9928d70da3d1e8f"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
-      "checked_at": "2026-12-11T00:17:00Z",
+      "checked_at": "2026-12-11T00:26:00Z",
       "completed_results": [
         {
           "task_id": "df07d827699542cca018abfa505943a8",
@@ -3950,14 +3952,36 @@
       },
       "browser_brief": "/workspace/wake-1526/BROWSER-BRIEF-15-S01-SEED20.md (box, not in repo)",
       "input_risk": {
-        "B05_logo-rosseti-centr-belyy.jpg": "1280x404, aspect 3.17 > 2.50 (Seedance 2.0 upload limit recorded in ops/TOPVIEW-FREE-LAUNCH.md): upload may be rejected. Padded 1280x720 transport candidates prepared on box (/workspace/wake-1526/upload-candidates/), not in queue; substituting needs a decision."
+        "B05": "Resolved for this launch by pad-blue 1280x720 derivative projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg; recorded as upload_derivative on B05 in 15-S01…15-S12 queue items."
       },
-      "reason": "ACK started for #1526. Layout: S90Q-WAN30 success archived to Yandex. Next by queue: 15-S01-SEED20 (owner pt1336u 10.12 ~23:11 MSK put Разное scene 15 before S28-A10/A11); S90S-WAN30 already submitted on 10.12 (#1514). Browser brief prepared, Create not clicked.",
+      "reason": "15-S01-SEED20 submitted in the browser with one Create at 2026-12-11 03:23:35 Europe/Moscow on board «Разное» (Unlimited). Task f7c86896e52b476cb9928d70da3d1e8f (init, custom name 261211_0001_video_edit_1094, provider gmtCreate 2026-12-11 00:23:35 UTC); creditsCost=0, useUnlimitMode=true, sound=on, 4 references; original B05 rejected by UI (aspect 3.17 > 2.50), @Image4 = pad-blue 1280x720 derivative. Prompt = 15-S01 canonical. Balance 63.75 unchanged. browser click, launcher_entry не выполнялся. S90S-WAN30 was already submitted 10.12 (#1514).",
       "execution": {
-        "state": "started",
-        "stage": "browser_preflight_prepared",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-11T00:16:09Z",
-        "updated_at": "2026-12-11T00:17:00Z"
+        "updated_at": "2026-12-11T00:26:00Z",
+        "completed_at": "2026-12-11T00:26:00Z"
+      },
+      "submitted_items": {
+        "15-S01-SEED20": "f7c86896e52b476cb9928d70da3d1e8f"
+      },
+      "receipts": {
+        "15-S01-SEED20": "reports/topview-queue-2026-12-11/15-S01-SEED20-20261211T002335Z.json"
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "receipt_credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-11T00:26:00Z"
+      },
+      "queued_next": {
+        "items": [
+          "15-S02-SEED20"
+        ],
+        "note": "Next by owner pt1336u order: 15-S02-SEED20 … 15-S12-SEED20, then S28-A10-20261023, S28-A11-20261023."
       }
     }
   ],
