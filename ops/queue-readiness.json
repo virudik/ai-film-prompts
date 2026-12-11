@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "8fcff4262b93cc3f2bc715c5fbe220519a30f43371295fbd914fe401166ebc77",
+  "source_queue_sha256": "f791cefd9b3153b3618e3f21c5497974b58397361f37373f8d62348303ed8baa",
   "source_task_map_sha256": "61c6bd8344b1d5bcdecd441d819711d7b7eaeae909139c4a46bad177232b731e",
   "topview_checked_at": "2026-12-11T10:00:45Z",
   "items": [
@@ -48,24 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15v3-S02-SEED20",
-      "scene_id": 15,
-      "part_label": "15 v3 · Ш02 «Провод рвётся» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "15-S03-SEED20",
-      "scene_id": 15,
-      "part_label": "15 · Ш03 «Темнота» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15v3-S04-SEED20",
@@ -240,5 +222,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-11T10:01:10.812070Z"
+  "checked_at": "2026-12-11T10:03:06.848931Z"
 }
