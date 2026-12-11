@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-11T00:13:12+00:00",
-  "source_head": "1ec1fee7b57f9018f3fb85d8f81a796651cd907e",
-  "source_fingerprint": "d42c76c2b3de602a548d7c472d1a321bca351d199dcf0f056e7b1775780f95bb",
+  "checked_at": "2026-12-11T00:26:04+00:00",
+  "source_head": "3582f6c736a28b3ebbd764f3e97ce09c4ca8c396",
+  "source_fingerprint": "fc547f1132d362bc0787bf192273dfff516429c5ba3165dca81f7fa8066576c5",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 142,
+    "existing_task_count": 143,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -313,6 +313,10 @@
       {
         "item_id": "S90O-WAN30-R2",
         "task_id": "9c54a0e6edb24d20851509b103776bc8"
+      },
+      {
+        "item_id": "15-S01-SEED20",
+        "task_id": "f7c86896e52b476cb9928d70da3d1e8f"
       },
       {
         "item_id": "S51G",
@@ -765,13 +769,6 @@
     ],
     "next_candidates": [
       {
-        "item_id": "15-S01-SEED20",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "15-S02-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
@@ -780,6 +777,13 @@
       },
       {
         "item_id": "15-S03-SEED20",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "15-S04-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -841,8 +845,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "454317f608927f7f60425b0d8a10d0b399587c33671a973c11b21ca7d669d413",
-      "bytes": 342293
+      "sha256": "065c5eea6253479a70e581445fab0b55edb1796e54680745a06bd431639ae1ae",
+      "bytes": 360292
     },
     {
       "file": "project-status.json",
