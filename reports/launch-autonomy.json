@@ -1,40 +1,64 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-10T21:11:13Z",
+  "checked_at": "2026-12-11T22:15:11Z",
   "window_hours": 24,
   "verdict": "historical_free_slots_unverified",
   "launches": [
     {
-      "item": "S90E-WAN30-R3",
-      "scene_id": 90,
-      "task_id": "9856f28497a543448c57091b6876f001",
+      "item": "15-S01-SEED20",
+      "scene_id": 15,
+      "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
       "claimed_at": null,
-      "submitted_at": "2026-12-10T04:41:01Z",
-      "observed_at": "2026-12-10T04:41:01Z",
+      "submitted_at": "2026-12-11T00:23:35Z",
+      "observed_at": "2026-12-11T00:23:35Z",
       "time_basis": "submitted_at",
       "run_id": null,
       "source": "unknown",
       "source_evidence": "missing_or_unbound_trigger_evidence"
     },
     {
-      "item": "S90S-WAN30",
-      "scene_id": 90,
-      "task_id": "21014d1befef4d5ab73052bcc789a02d",
+      "item": "15v3-S02-SEED20",
+      "scene_id": 15,
+      "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
       "claimed_at": null,
-      "submitted_at": "2026-12-10T14:20:56Z",
-      "observed_at": "2026-12-10T14:20:56Z",
+      "submitted_at": "2026-12-11T09:58:12Z",
+      "observed_at": "2026-12-11T09:58:12Z",
       "time_basis": "submitted_at",
       "run_id": null,
       "source": "unknown",
       "source_evidence": "missing_or_unbound_trigger_evidence"
     },
     {
-      "item": "S90O-WAN30-R2",
-      "scene_id": 90,
-      "task_id": "9c54a0e6edb24d20851509b103776bc8",
+      "item": "15-S03-SEED20",
+      "scene_id": 15,
+      "task_id": "b846717a5e754a4498e81e5e110b9d5d",
       "claimed_at": null,
-      "submitted_at": "2026-12-10T14:27:06Z",
-      "observed_at": "2026-12-10T14:27:06Z",
+      "submitted_at": "2026-12-11T10:01:12Z",
+      "observed_at": "2026-12-11T10:01:12Z",
+      "time_basis": "submitted_at",
+      "run_id": null,
+      "source": "unknown",
+      "source_evidence": "missing_or_unbound_trigger_evidence"
+    },
+    {
+      "item": "15v3-S04-SEED20",
+      "scene_id": 15,
+      "task_id": "f8b12a60fae9412a80c51652c5e07241",
+      "claimed_at": null,
+      "submitted_at": "2026-12-11T19:29:11Z",
+      "observed_at": "2026-12-11T19:29:11Z",
+      "time_basis": "submitted_at",
+      "run_id": null,
+      "source": "unknown",
+      "source_evidence": "missing_or_unbound_trigger_evidence"
+    },
+    {
+      "item": "15-S05-SEED20",
+      "scene_id": 15,
+      "task_id": "a573f3254f1741119c1ad9c6793b38ff",
+      "claimed_at": null,
+      "submitted_at": "2026-12-11T19:49:03Z",
+      "observed_at": "2026-12-11T19:49:03Z",
       "time_basis": "submitted_at",
       "run_id": null,
       "source": "unknown",
@@ -45,48 +69,128 @@
   "launches_by_chat": 0,
   "launches_by_webhook": 0,
   "launches_by_manual_run_now": 0,
-  "launches_unknown_source": 3,
+  "launches_unknown_source": 5,
   "historical_opportunity_verified": false,
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-10T14:20:33Z",
-      "occupied": 4,
+      "at": "2026-12-11T14:41:50Z",
+      "occupied": 3,
       "capacity": 6
     },
     {
-      "at": "2026-12-10T14:10:43Z",
+      "at": "2026-12-11T13:40:55Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T12:50:34Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T12:00:41Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T11:01:20Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T10:10:41Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T10:01:10Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T09:40:32Z",
+      "occupied": 3,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T09:10:53Z",
       "occupied": 5,
       "capacity": 6
     },
     {
-      "at": "2026-12-10T04:30:43Z",
+      "at": "2026-12-11T08:20:39Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T07:30:41Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T06:40:38Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T05:40:56Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T04:43:22Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T03:51:10Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T03:00:37Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T02:10:37Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T01:20:38Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T00:30:44Z",
+      "occupied": 5,
+      "capacity": 6
+    },
+    {
+      "at": "2026-12-11T00:10:41Z",
       "occupied": 5,
       "capacity": 6
     }
   ],
-  "ready_items_waiting": 17,
+  "ready_items_waiting": 12,
   "launcher_health": {
     "state": "capacity_full",
     "unresolved": false,
-    "episode": "4ad5b66f",
+    "episode": "62127f0b",
     "unresolved_since": null,
     "reason": "no_free_global_slot; launcher_health_not_proven",
     "free_slots_global": 0,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
-      "15-S01-SEED20",
-      "15-S02-SEED20",
-      "15-S03-SEED20",
-      "15-S04-SEED20",
-      "15-S05-SEED20",
       "15-S06-SEED20",
-      "15-S07-SEED20",
-      "15-S08-SEED20",
+      "15v3-S07-SEED20",
+      "15v3-S08-SEED20",
       "15-S09-SEED20",
-      "15-S10-SEED20",
-      "15-S11-SEED20",
+      "15v3-S10-SEED20",
+      "15v3-S11-SEED20",
       "15-S12-SEED20",
       "S28-A10-20261023",
       "S28-A11-20261023",
@@ -99,11 +203,11 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "result:d47ee66c8e1049c7853d7a9f16cd80bc",
+    "last_event_id": "slots:70aadd62:185",
     "receipt_present": true,
     "handler_outcome": "launched",
     "execution_stage": "launched",
-    "execution_updated_at": "2026-12-10T14:32:00Z",
+    "execution_updated_at": "2026-12-11T19:53:00Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -111,7 +215,7 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-10T21:10:37Z"
+    "checked_at": "2026-12-11T21:53:25Z"
   },
   "launcher_observation_stale": false,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
