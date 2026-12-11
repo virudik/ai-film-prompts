@@ -1,36 +1,9 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "escalated",
-  "problems": {
-    "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/48759884335",
-      "since": "2026-12-11T10:19:17Z",
-      "fixes": 1,
-      "last_fix_at": "2026-12-11T10:19:17Z",
-      "escalated_at": "2026-12-11T10:49:13Z"
-    },
-    "pages-lag": {
-      "text": "Сайт показывает статус от 2026-12-11T10:01:06Z, а в main уже 2026-12-11T10:42:15Z (отставание 41 мин).",
-      "since": "2026-12-11T10:49:13Z",
-      "fixes": 1,
-      "last_fix_at": "2026-12-11T10:49:13Z",
-      "escalated_at": null
-    }
-  },
+  "status": "ok",
+  "problems": {},
   "log": [
-    {
-      "at": "2026-12-11T01:49:15Z",
-      "kind": "resolved",
-      "key": "pages-lag",
-      "text": "Прошло: Сайт показывает статус от 2026-12-11T00:10:39Z, а в main уже 2026-12-11T01:02:17Z (отставание 51 мин)."
-    },
-    {
-      "at": "2026-12-11T02:04:00Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Нашёл: Сайт показывает статус от 2026-12-11T01:02:17Z, а в main уже 2026-12-11T01:52:16Z (отставание 49 мин). Сделал: пересобрал сайт на GitHub Pages."
-    },
     {
       "at": "2026-12-11T02:19:11Z",
       "kind": "resolved",
@@ -138,7 +111,19 @@
       "kind": "fixed",
       "key": "pages-lag",
       "text": "Нашёл: Сайт показывает статус от 2026-12-11T10:01:06Z, а в main уже 2026-12-11T10:42:15Z (отставание 41 мин). Сделал: пересобрал сайт на GitHub Pages."
+    },
+    {
+      "at": "2026-12-11T11:19:13Z",
+      "kind": "resolved",
+      "key": "run-failed-canon-health",
+      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/48759884335"
+    },
+    {
+      "at": "2026-12-11T11:19:13Z",
+      "kind": "resolved",
+      "key": "pages-lag",
+      "text": "Прошло: Сайт показывает статус от 2026-12-11T10:01:06Z, а в main уже 2026-12-11T10:42:15Z (отставание 41 мин)."
     }
   ],
-  "changed_at": "2026-12-11T10:49:13Z"
+  "changed_at": "2026-12-11T11:19:13Z"
 }
