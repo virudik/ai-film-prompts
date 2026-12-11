@@ -330,7 +330,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-11T10:00:45Z",
+      "checked_at": "2026-12-11T10:10:29Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -348,8 +348,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-11T10:01:06Z",
-    "completed_at": "2026-12-11T10:01:06Z",
+    "started_at": "2026-12-11T10:10:36Z",
+    "completed_at": "2026-12-11T10:10:36Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -420,8 +420,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-11T10:01:06Z",
-  "last_successful_cycle_at": "2026-12-11T10:01:06Z",
+  "last_completed_cycle_at": "2026-12-11T10:10:36Z",
+  "last_successful_cycle_at": "2026-12-11T10:10:36Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -436,13 +436,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-11T10:01:06Z"
+    "robot": "2026-12-11T10:10:36Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-11T10:01:06Z"
+    "robot": "2026-12-11T10:10:36Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -551,17 +551,15 @@
     }
   },
   "launcher_health": {
-    "state": "reconciliation_required",
-    "unresolved": true,
-    "episode": "7fd2bf66",
-    "unresolved_since": "2026-12-11T10:01:06Z",
-    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "state": "capacity_full",
+    "unresolved": false,
+    "episode": "a3d63be9",
+    "unresolved_since": null,
+    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "free_slots_global": 0,
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
-      "15v3-S02-SEED20",
-      "15-S03-SEED20",
       "15v3-S04-SEED20",
       "15-S05-SEED20",
       "15-S06-SEED20",
@@ -582,11 +580,11 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "result:ed86e4d768a54d0fb36a1a0f1bc3ef7a",
-    "receipt_present": true,
-    "handler_outcome": "started",
-    "execution_stage": "prepared_awaiting_browser_launch",
-    "execution_updated_at": "2026-12-11T09:55:00Z",
+    "last_event_id": "slots:7fd2bf66:184",
+    "receipt_present": false,
+    "handler_outcome": null,
+    "execution_stage": null,
+    "execution_updated_at": null,
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -594,6 +592,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-11T10:01:06Z"
+    "checked_at": "2026-12-11T10:10:36Z"
   }
 }
