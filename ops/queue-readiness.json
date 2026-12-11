@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "5073c5a180dd6cc6f25bcbca4ea4cabc5c5dbb04fbb097386829b1ee3443c45c",
+  "source_queue_sha256": "36418dd3453c45104eb4d4909388e16b4963019e3f8125c4a9d41af9c1ca8242",
   "source_task_map_sha256": "b45077f71a0b682a4b67e89f62064d835b1955718460ae17a2e7ef9e25ded187",
   "topview_checked_at": "2026-12-11T19:50:33Z",
   "items": [
@@ -48,15 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15-S05-SEED20",
-      "scene_id": 15,
-      "part_label": "15 · Ш05 «Тревога в гараже» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S06-SEED20",
@@ -213,5 +204,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-11T19:50:51.655852Z"
+  "checked_at": "2026-12-11T19:51:39.347639Z"
 }
