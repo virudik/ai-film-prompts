@@ -326,7 +326,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-11T08:20:30Z",
+      "checked_at": "2026-12-11T09:10:37Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -344,8 +344,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-11T08:20:36Z",
-    "completed_at": "2026-12-11T08:20:36Z",
+    "started_at": "2026-12-11T09:10:45Z",
+    "completed_at": "2026-12-11T09:10:45Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -416,8 +416,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-11T08:20:36Z",
-  "last_successful_cycle_at": "2026-12-11T08:20:36Z",
+  "last_completed_cycle_at": "2026-12-11T09:10:45Z",
+  "last_successful_cycle_at": "2026-12-11T09:10:45Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -432,13 +432,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-11T08:20:36Z"
+    "robot": "2026-12-11T09:10:45Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-11T08:20:36Z"
+    "robot": "2026-12-11T09:10:45Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -556,10 +556,16 @@
     "actionable_items": [
       "S49B",
       "S28-A3-20261023",
+      "15v3-S02-SEED20",
       "15-S03-SEED20",
+      "15v3-S04-SEED20",
       "15-S05-SEED20",
       "15-S06-SEED20",
+      "15v3-S07-SEED20",
+      "15v3-S08-SEED20",
       "15-S09-SEED20",
+      "15v3-S10-SEED20",
+      "15v3-S11-SEED20",
       "15-S12-SEED20",
       "S28-A10-20261023",
       "S28-A11-20261023",
@@ -584,6 +590,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-11T09:00:40Z"
+    "checked_at": "2026-12-11T09:10:45Z"
   }
 }
