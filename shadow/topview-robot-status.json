@@ -3,17 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-11T19:20:43Z",
+  "checked_at": "2026-12-11T19:30:37Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "board c934cec563ea45e1b37d12657821ebd5 count 89 -> 90"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 89,
+      "c934cec563ea45e1b37d12657821ebd5": 90,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 8,
+    "pages_scanned": 19,
+    "tasks_seen": 768,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -36,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 10,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 89,
+      "c934cec563ea45e1b37d12657821ebd5": 90,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -49,30 +51,17 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-11T18:50:26Z"
+    "last_full_scan_at": "2026-12-11T19:30:37Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 5,
     "free": 1,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
-    {
-      "task_id": "21014d1befef4d5ab73052bcc789a02d",
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "status": "running",
-      "unlimited": true,
-      "created_at": "2026-12-10 14:20:56",
-      "model": "Wan 3.0",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "queue_count": null,
-      "wait_seconds": null,
-      "process_seconds": 5400
-    },
     {
       "task_id": "9c54a0e6edb24d20851509b103776bc8",
       "board_id": "1a6244cf1ae747ef847d949a80d6133c",
@@ -82,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 772,
-      "wait_seconds": 17280,
+      "queue_count": 1304,
+      "wait_seconds": 34290,
       "process_seconds": null
     },
     {
@@ -95,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3398,
-      "wait_seconds": 146880,
+      "queue_count": 3678,
+      "wait_seconds": 163889,
       "process_seconds": null
     },
     {
@@ -108,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2677,
-      "wait_seconds": 103680,
+      "queue_count": 2957,
+      "wait_seconds": 120689,
       "process_seconds": null
     },
     {
@@ -121,23 +110,53 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1907,
-      "wait_seconds": 60480,
+      "queue_count": 2221,
+      "wait_seconds": 77488,
+      "process_seconds": null
+    },
+    {
+      "task_id": "f8b12a60fae9412a80c51652c5e07241",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-11 19:29:11",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 4400,
+      "wait_seconds": 207088,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "f8b12a60fae9412a80c51652c5e07241",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-11 19:29:11",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Mode: omni reference | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | FPS: 24 | Native audio: on, NO speech\nOptimized for Seedance 2.0 | Rosseti New Year commercial «Свет к курантам», shot Ш0"
+    }
+  ],
   "finished_known": [
     {
-      "task_id": "9856f28497a543448c57091b6876f001",
+      "task_id": "21014d1befef4d5ab73052bcc789a02d",
       "scene_id": 90,
-      "final_status": "fail",
-      "completed_at": "2026-12-11 19:17:56",
-      "error_code": "7000"
+      "final_status": "success",
+      "completed_at": "2026-12-11 19:26:24",
+      "error_code": null
     }
   ],
   "missing_known_active": [],
   "recent_completions": [
+    {
+      "task_id": "21014d1befef4d5ab73052bcc789a02d",
+      "scene_id": 90,
+      "mapping": "task_map",
+      "final_status": "success",
+      "completed_at": "2026-12-11 19:26:24"
+    },
     {
       "task_id": "9856f28497a543448c57091b6876f001",
       "scene_id": 90,
@@ -168,16 +187,16 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-11T19:10:29Z",
+    "monitor_checked_at": "2026-12-11T19:20:43Z",
     "monitor_age_minutes": 10,
-    "monitor_occupied": 3,
+    "monitor_occupied": 2,
     "robot_occupied": 5,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_monitor",
-        "task_id": "9856f28497a543448c57091b6876f001",
+        "task_id": "21014d1befef4d5ab73052bcc789a02d",
         "scene_id": 90
       },
       {
@@ -199,14 +218,14 @@
         "mapping": "launch_queue"
       },
       {
-        "type": "status_differs",
-        "task_id": "21014d1befef4d5ab73052bcc789a02d",
-        "monitor": "init",
-        "robot": "running"
+        "type": "only_in_robot",
+        "task_id": "f8b12a60fae9412a80c51652c5e07241",
+        "scene_id": null,
+        "mapping": "unknown_new"
       },
       {
         "type": "occupied_differs",
-        "monitor": 3,
+        "monitor": 2,
         "robot": 5
       }
     ]
