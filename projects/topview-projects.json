@@ -1,10 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T00:10:31Z",
+  "checked_at": "2026-12-11T00:30:34Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
-  "active": [],
+  "active": [
+    {
+      "project": "raznoe",
+      "scene_id": 15,
+      "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
+      "model": "Seedance 2.0",
+      "status": "init",
+      "started_at": "2026-12-11T00:23:35Z",
+      "queue_count": 3396,
+      "wait_seconds": 145200,
+      "label": "15",
+      "part": null,
+      "confidence": "prompt normalized match with project raznoe master block 15 (robot)"
+    }
+  ],
   "recent": [
     {
       "project": "stikhiy",
