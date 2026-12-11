@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-11T19:35:00Z",
+  "updated_at": "2026-12-11T19:53:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -3695,7 +3695,7 @@
       "canonical_block_label": "15 · Ш05 «Тревога в гараже» · Seedance 2.0",
       "canonical_prompt_sha256": "cfa741b689042e8897578e542342cacabcac5c3335592f095a57e2589e0f5fba",
       "priority": 0.2005,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3773,7 +3773,7 @@
           "role": "R07"
         }
       ],
-      "task_id": null,
+      "task_id": "a573f3254f1741119c1ad9c6793b38ff",
       "claim": null,
       "blocker": null,
       "authorization": "Owner pt1336u 10.12.2026 ~23:11 MSK: «Следующими в сиденс в очередь ставь сцену россетей. И своим генератором тоже делай её.» Seedance 2.0, 15 s, 720p, 16:9, website Unlimited 0 credits only (read-only MCP estimate 10.12: unlimitedAvailable=true, payable 0). One Create per part, no auto-retry; Topview error 7000 → same inputs as is. Paid fallback forbidden.",
@@ -3788,7 +3788,20 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-11T19:49:03Z",
+      "receipt": "reports/topview-queue-2026-12-11/15-S05-SEED20-20261211T194903Z.json",
+      "reconciliation": {
+        "at": "2026-12-11T19:53:00Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261211_0005_video_edit_2749",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15-S06-SEED20",

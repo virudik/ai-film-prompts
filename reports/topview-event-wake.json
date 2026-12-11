@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:46:00Z",
+  "updated_at": "2026-12-11T19:53:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4250,16 +4250,18 @@
       "run_id": null,
       "run_id_unavailable_reason": "not exposed",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": null,
       "prepared_items": [
         "15-S05-SEED20"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "a573f3254f1741119c1ad9c6793b38ff"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
-      "checked_at": "2026-12-11T19:46:00Z",
+      "checked_at": "2026-12-11T19:53:00Z",
       "completed_results": [],
       "live_scan": {
         "at": "2026-12-11T19:44:00Z",
@@ -4281,7 +4283,7 @@
       },
       "credit_check": {
         "account_remainCredit": 63.75,
-        "checked_at": "2026-12-11T19:44:00Z"
+        "checked_at": "2026-12-11T19:53:00Z"
       },
       "archive": {
         "new_ready_videos": 0,
@@ -4304,12 +4306,50 @@
         "input_risk": "B05 original aspect 3.17 > 2.50: upload the registered upload_derivative B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg (already in the queue item); all other refs have aspect <= 1.78",
         "browser_brief": "box, not in repo"
       },
-      "reason": "Wake #1550 accepted by grok (primary). Server side prepared: no ready videos to lay out; one free slot (5/6); next by owner order 15-S05-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "reason": "15-S05-SEED20 submitted in the browser with one Create at 2026-12-11 22:49:02 Europe/Moscow (task a573f3254f1741119c1ad9c6793b38ff, init, custom name 261211_0005_video_edit_2749), board «Разное», Seedance 2.0 omni reference, 15 s, 720p, 16:9, sound on, 5 references (B05 padded derivative), Unlimited, creditsCost=0, useUnlimitMode=true. Balance 63.75 unchanged. No new results to lay out. browser click, launcher_entry не выполнялся.",
       "execution": {
-        "state": "started",
-        "stage": "prepared_awaiting_browser_launch",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-11T19:46:00Z",
-        "updated_at": "2026-12-11T19:46:00Z"
+        "updated_at": "2026-12-11T19:53:00Z",
+        "completed_at": "2026-12-11T19:53:00Z"
+      },
+      "submitted_items": {
+        "15-S05-SEED20": "a573f3254f1741119c1ad9c6793b38ff"
+      },
+      "receipts": {
+        "15-S05-SEED20": "reports/topview-queue-2026-12-11/15-S05-SEED20-20261211T194903Z.json"
+      },
+      "receipt_credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-11T19:53:00Z"
+      },
+      "post_launch_scan": {
+        "at": "2026-12-11T19:53:00Z",
+        "source": "Topview MCP read-only",
+        "board_task_counts": "Разное 90→91 (+1), My First Board 811 unchanged, other boards unchanged",
+        "active_video_tasks": {
+          "S90O-WAN30-R2": "init (9c54a0e6…)",
+          "15-S01-SEED20": "init (f7c86896…)",
+          "15v3-S02-SEED20": "init (e8dd0030…)",
+          "15-S03-SEED20": "init (b846717a…)",
+          "15v3-S04-SEED20": "init (f8b12a60…)",
+          "15-S05-SEED20": "init (a573f325…)"
+        },
+        "occupied_slots": 6,
+        "free_slots_global": 0,
+        "note": "All 6 slots occupied; nothing finished during the launch, nothing to lay out."
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "queued_next": {
+        "items": [
+          "15-S06-SEED20"
+        ],
+        "note": "Next by owner pt1336u / v3 order after 15-S05: 15-S06-SEED20, then 15v3-S07-SEED20. 15v3-S01 stays on hold."
       }
     }
   ],
