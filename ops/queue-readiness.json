@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "f791cefd9b3153b3618e3f21c5497974b58397361f37373f8d62348303ed8baa",
+  "source_queue_sha256": "1ab06bacccad033c220968a1e607ff459977e677d0f29cb1d15093c71141f2bc",
   "source_task_map_sha256": "0d97b015a3c95fe1a326c0579f8ee1e96b1858e0ec2d9cbba1be7d92de4a8c36",
   "topview_checked_at": "2026-12-11T19:20:43Z",
   "items": [
@@ -222,5 +222,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-11T19:20:55.522863Z"
+  "checked_at": "2026-12-11T19:26:18.553624Z"
 }
