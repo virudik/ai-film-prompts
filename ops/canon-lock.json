@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
+  "state": "held",
   "holder": "grok:wake-1537-1d0e",
-  "task": "Wake #1537: ACK + подготовка 15v3-S02/15-S03 к запуску",
-  "acquired_at": "2026-12-11T09:50:10Z",
-  "expires_at": null,
-  "released_at": "2026-12-11T09:50:39Z",
+  "task": "Wake #1537: квитанция запуска 15v3-S02/15-S03",
+  "acquired_at": "2026-12-11T10:02:33Z",
+  "expires_at": "2026-12-11T10:32:33Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
