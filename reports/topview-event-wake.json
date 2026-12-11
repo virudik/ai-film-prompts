@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:35:00Z",
+  "updated_at": "2026-12-11T19:46:00Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4239,6 +4239,77 @@
           "15-S05-SEED20"
         ],
         "note": "Next by owner pt1336u / v3 order after 15v3-S04: 15-S05-SEED20, then 15-S06-SEED20. 15v3-S01 stays on hold."
+      }
+    },
+    {
+      "event_id": "slots:70aadd62:185",
+      "issue_number": 1550,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1550 (primary, new_episode); owner_policy_20261210_pt1336u (Разное сцена 15 «Россети» next); Россети v3 (t1360u)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": null,
+      "prepared_items": [
+        "15-S05-SEED20"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "checked_at": "2026-12-11T19:46:00Z",
+      "completed_results": [],
+      "live_scan": {
+        "at": "2026-12-11T19:44:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_get_board_task for each active task, topview_get_credit) + reports of wake #1549",
+        "boards_checked": 15,
+        "board_task_counts": "all boards equal to the scan of wake #1549 except Разное 90 (+1 = 15v3-S04 from wake #1549) and My First Board 811",
+        "active_video_tasks": {
+          "S90O-WAN30-R2": "init (9c54a0e6edb24d20851509b103776bc8)",
+          "15-S01-SEED20": "init (f7c86896e52b476cb9928d70da3d1e8f)",
+          "15v3-S02-SEED20": "init (e8dd0030ccae49bab0d86ae123d5603b)",
+          "15-S03-SEED20": "init (b846717a5e754a4498e81e5e110b9d5d)",
+          "15v3-S04-SEED20": "init (f8b12a60fae9412a80c51652c5e07241)"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1,
+        "note": "The robot telemetry does not count the four «Разное» tasks; the live scan gives 5/6, matching the wake signal free_slots_global=1.",
+        "anti_duplicate": "15-S05-SEED20: no Topview task, queue state=waiting_for_slot, task_id=null, claim=null"
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-11T19:44:00Z"
+      },
+      "archive": {
+        "new_ready_videos": 0,
+        "autosync_pending": "{\"needs_topview_detail\": []}",
+        "autosync_run": "{\"ok\": true, \"new\": 0, \"box_pending\": 28}",
+        "note": "no new success results since S90S (published by autosync 22:33 MSK): nothing to feed/upload"
+      },
+      "launcher_entry": {
+        "plan": "not run (browser agent runs the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight and intent immediately before one Create."
+      },
+      "launch_plan": {
+        "next": [
+          "15-S05-SEED20"
+        ],
+        "board": "Разное c934cec563ea45e1b37d12657821ebd5",
+        "model": "Seedance 2.0 omni reference, 15s, 720p, 16:9, Unlimited 0 credits",
+        "input_risk": "B05 original aspect 3.17 > 2.50: upload the registered upload_derivative B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg (already in the queue item); all other refs have aspect <= 1.78",
+        "browser_brief": "box, not in repo"
+      },
+      "reason": "Wake #1550 accepted by grok (primary). Server side prepared: no ready videos to lay out; one free slot (5/6); next by owner order 15-S05-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "execution": {
+        "state": "started",
+        "stage": "prepared_awaiting_browser_launch",
+        "started_at": "2026-12-11T19:46:00Z",
+        "updated_at": "2026-12-11T19:46:00Z"
       }
     }
   ],
