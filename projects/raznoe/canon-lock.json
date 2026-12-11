@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:rosseti-v3-stas-20261211b",
-  "task": "Россети v3: очередь (t1360u), G08 v3",
-  "acquired_at": "2026-12-11T09:10:19Z",
-  "expires_at": null,
-  "released_at": "2026-12-11T09:10:49Z",
+  "state": "held",
+  "holder": "grok:rosseti-v3-stas-20261211c",
+  "task": "Россети v3: монтаж Grok v3 на сайт",
+  "acquired_at": "2026-12-11T09:53:31Z",
+  "expires_at": "2026-12-11T10:23:31Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
