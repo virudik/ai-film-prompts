@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-11T14:00:30Z",
+  "checked_at": "2026-12-11T14:10:38Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1353,
-      "wait_seconds": 36176,
+      "queue_count": 1345,
+      "wait_seconds": 35566,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 814,
-      "wait_seconds": 18895,
+      "queue_count": 796,
+      "wait_seconds": 18286,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 1759,
-      "wait_seconds": 53456,
+      "queue_count": 1752,
+      "wait_seconds": 52845,
       "process_seconds": null
     },
     {
@@ -109,7 +109,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 3999,
-      "wait_seconds": 183055,
+      "wait_seconds": 182445,
       "process_seconds": null
     },
     {
@@ -122,7 +122,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 3278,
-      "wait_seconds": 139855,
+      "wait_seconds": 139246,
       "process_seconds": null
     },
     {
@@ -135,7 +135,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 2555,
-      "wait_seconds": 96655,
+      "wait_seconds": 96044,
       "process_seconds": null
     }
   ],
@@ -170,18 +170,11 @@
       "mapping": "task_map",
       "final_status": "success",
       "completed_at": "2026-12-10 14:19:35"
-    },
-    {
-      "task_id": "89a2de9849274d27b273affb1f380193",
-      "scene_id": 90,
-      "mapping": "task_map",
-      "final_status": "fail",
-      "completed_at": "2026-12-10 14:09:24"
     }
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-11T13:40:42Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 3,
     "robot_occupied": 6,
     "consistent": false,
