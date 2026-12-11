@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "1ab06bacccad033c220968a1e607ff459977e677d0f29cb1d15093c71141f2bc",
+  "source_queue_sha256": "5073c5a180dd6cc6f25bcbca4ea4cabc5c5dbb04fbb097386829b1ee3443c45c",
   "source_task_map_sha256": "16dacbb22e71c7e97fe4f18471ee300e9c4637d54417425b523e3b83203ea3aa",
   "topview_checked_at": "2026-12-11T19:30:37Z",
   "items": [
@@ -48,15 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15v3-S04-SEED20",
-      "scene_id": 15,
-      "part_label": "15 v3 · Ш04 «Звонок в РЭС (ЦУС)» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S05-SEED20",
@@ -222,5 +213,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-11T19:31:05.803835Z"
+  "checked_at": "2026-12-11T19:31:23.802731Z"
 }
