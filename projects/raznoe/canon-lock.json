@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:rosseti-v4-audit-20261211a",
   "task": "Россети: сверка трёх расшифровок",
   "acquired_at": "2026-12-11T11:12:07Z",
-  "expires_at": "2026-12-11T11:32:07Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-11T11:12:14Z",
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
