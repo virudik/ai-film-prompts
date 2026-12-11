@@ -1,23 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "fixing",
+  "status": "escalated",
   "problems": {
     "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/48861681576",
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/48862606637",
       "since": "2026-12-11T19:49:14Z",
       "fixes": 1,
       "last_fix_at": "2026-12-11T19:49:14Z",
-      "escalated_at": null
+      "escalated_at": "2026-12-11T20:19:10Z"
     }
   },
   "log": [
-    {
-      "at": "2026-12-11T10:49:13Z",
-      "kind": "escalated",
-      "key": "run-failed-canon-health",
-      "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/48759884335 Передал агенту (задача в списке под очередью)."
-    },
     {
       "at": "2026-12-11T10:49:13Z",
       "kind": "fixed",
@@ -131,7 +125,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-11T17:52:17Z, а в main уже 2026-12-11T19:10:33Z (отставание 78 мин)."
+    },
+    {
+      "at": "2026-12-11T20:19:10Z",
+      "kind": "escalated",
+      "key": "run-failed-canon-health",
+      "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/48862606637 Передал агенту (задача в списке под очередью)."
     }
   ],
-  "changed_at": "2026-12-11T19:49:14Z"
+  "changed_at": "2026-12-11T20:19:10Z"
 }
