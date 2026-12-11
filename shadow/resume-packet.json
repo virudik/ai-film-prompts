@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-11T19:26:15+00:00",
-  "source_head": "7239e146c7c76944fa4e1010566dd7b3eeee2b21",
-  "source_fingerprint": "84f09f1e29f418fa87436aae2f0f5ed866a7f58d01fa133aefb18286e99fb567",
+  "checked_at": "2026-12-11T19:31:32+00:00",
+  "source_head": "9dbc8853316c189226220b831686ffc635c2d166",
+  "source_fingerprint": "a499a8cef5fae45deea707057dc57aa402032a30299542f5a23c5f4a1e035242",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 145,
+    "existing_task_count": 146,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -325,6 +325,10 @@
       {
         "item_id": "15-S03-SEED20",
         "task_id": "b846717a5e754a4498e81e5e110b9d5d"
+      },
+      {
+        "item_id": "15v3-S04-SEED20",
+        "task_id": "f8b12a60fae9412a80c51652c5e07241"
       },
       {
         "item_id": "S51G",
@@ -777,13 +781,6 @@
     ],
     "next_candidates": [
       {
-        "item_id": "15v3-S04-SEED20",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "15-S05-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
@@ -792,6 +789,13 @@
       },
       {
         "item_id": "15-S06-SEED20",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "15v3-S07-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -853,12 +857,12 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "1ab06bacccad033c220968a1e607ff459977e677d0f29cb1d15093c71141f2bc",
-      "bytes": 369778
+      "sha256": "5073c5a180dd6cc6f25bcbca4ea4cabc5c5dbb04fbb097386829b1ee3443c45c",
+      "bytes": 370363
     },
     {
       "file": "project-status.json",
-      "sha256": "df3f9446b68ab225fa76cc3a5cda881ba8cebf41a931aa3054f13cdc30bc9d5b",
+      "sha256": "a1ded9e402ef3fa198dd162789666eac531f9815f0497d376d570594f449bb56",
       "bytes": 30047
     },
     {
@@ -883,13 +887,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "69d55bad82ec91c512f54ef21d4279b93c521438196e28fba0c440304294a8fd",
+      "sha256": "447f9cff610fdca39fa0b5cc475fb42c9217b788b5a5a09e012ac6715faee5c2",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "9978f0a1dcb2eff01a4f1f80a01d565365f5236065442fb793535c5ed48a2563",
-      "bytes": 2462292
+      "sha256": "091de13bc7e254ac17041f5b411621e5f1a3ef47ebe7468a00c7b0cf79d7c7e6",
+      "bytes": 2462602
     },
     {
       "file": "work-resume-register.json",

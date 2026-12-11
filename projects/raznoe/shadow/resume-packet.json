@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-11T19:22:49+00:00",
-  "source_head": "9cb94a9d08526a99c73555dd990df9964b8bab10",
-  "source_fingerprint": "e816a4d20ef65586aabe4794ae2799683a1db3b7da46cb92fc3b083d21420d3a",
+  "checked_at": "2026-12-11T19:31:32+00:00",
+  "source_head": "9dbc8853316c189226220b831686ffc635c2d166",
+  "source_fingerprint": "c71ffdad36473a0523e46fc7e4ae9bc8ce505e41612ed43bf420a791e199812f",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -194,7 +194,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "df3f9446b68ab225fa76cc3a5cda881ba8cebf41a931aa3054f13cdc30bc9d5b",
+      "sha256": "a1ded9e402ef3fa198dd162789666eac531f9815f0497d376d570594f449bb56",
       "bytes": 30047
     },
     {
@@ -254,13 +254,13 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "69d55bad82ec91c512f54ef21d4279b93c521438196e28fba0c440304294a8fd",
+      "sha256": "447f9cff610fdca39fa0b5cc475fb42c9217b788b5a5a09e012ac6715faee5c2",
       "bytes": 32910
     },
     {
       "file": "video-prompts.md",
-      "sha256": "9978f0a1dcb2eff01a4f1f80a01d565365f5236065442fb793535c5ed48a2563",
-      "bytes": 2462292
+      "sha256": "091de13bc7e254ac17041f5b411621e5f1a3ef47ebe7468a00c7b0cf79d7c7e6",
+      "bytes": 2462602
     }
   ],
   "packet_bytes": 3906
