@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T06:20:34Z",
+  "checked_at": "2026-12-12T07:10:30Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-12T05:19:39Z",
-      "queue_count": 5315,
-      "wait_seconds": 263433,
+      "queue_count": 5254,
+      "wait_seconds": 260437,
       "label": "15",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 15 (robot)"
@@ -25,8 +25,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-11T19:49:03Z",
-      "queue_count": 4594,
-      "wait_seconds": 220233,
+      "queue_count": 4533,
+      "wait_seconds": 217237,
       "label": "15",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 15 (robot)"
@@ -38,8 +38,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-11T10:01:12Z",
-      "queue_count": 3152,
-      "wait_seconds": 133833,
+      "queue_count": 3091,
+      "wait_seconds": 130837,
       "label": "15",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 15 (robot)"
@@ -51,8 +51,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-11T09:58:12Z",
-      "queue_count": 2424,
-      "wait_seconds": 90632,
+      "queue_count": 2363,
+      "wait_seconds": 87637,
       "label": "15 · Seedance 2.0",
       "part": "Seedance 2.0",
       "confidence": "prompt normalized match with project raznoe master block 15 · Seedance 2.0 (robot)"
@@ -64,8 +64,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-11T00:23:35Z",
-      "queue_count": 1588,
-      "wait_seconds": 47432,
+      "queue_count": 1511,
+      "wait_seconds": 44437,
       "label": "15",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 15 (robot)"
@@ -77,8 +77,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-11T19:29:11Z",
-      "queue_count": 3873,
-      "wait_seconds": 177032,
+      "queue_count": 3812,
+      "wait_seconds": 174037,
       "label": "15 · Seedance 2.0",
       "part": "Seedance 2.0",
       "confidence": "prompt normalized match with project raznoe master block 15 · Seedance 2.0 (robot)"
