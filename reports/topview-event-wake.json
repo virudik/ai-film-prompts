@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T05:21:22Z",
+  "updated_at": "2026-12-12T19:45:09Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4469,6 +4469,84 @@
           "15v3-S07-SEED20"
         ],
         "note": "Next by owner pt1336u / v3 order after 15-S06: 15v3-S07-SEED20, then 15v3-S08-SEED20. 15v3-S01 stays on hold."
+      }
+    },
+    {
+      "event_id": "result:f7c86896e52b476cb9928d70da3d1e8f",
+      "issue_number": 1578,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1578 (primary, new_episode); owner_policy_20261210_pt1336u (Разное сцена 15 «Россети» next); Россети v3 (t1360u)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "item_id": null,
+      "prepared_items": [
+        "15v3-S07-SEED20"
+      ],
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "checked_at": "2026-12-12T19:45:09Z",
+      "completed_results": [
+        {
+          "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
+          "item_id": "15-S01-SEED20",
+          "final_status": "success",
+          "finished_at": "2026-12-12T19:39:32Z",
+          "next": "Laid out by video-autosync at 19:44Z: Яндекс Диск Нейровидео/Разное/Россети/. Topview/2026-12-12/S15_Seedance-2.0_f7c86896e52b476cb9928d70da3d1e8f.mp4 (11720133 B, md5 bdc4e3ea…), site archive entry committed f24c0adb5. Raznoe, not Seregius: no Box copy. result_review_required: owner QC pending."
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-12T19:42:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks all 15 boards, topview_get_board_task, topview_get_credit)",
+        "boards_checked": 15,
+        "board_task_counts": "Разное 92 (top = 15-S06 5892b72c, no new foreign task); My First Board 811; other boards unchanged",
+        "active_video_tasks": {
+          "15v3-S02-SEED20": "init (e8dd0030ccae49bab0d86ae123d5603b)",
+          "15-S03-SEED20": "init (b846717a5e754a4498e81e5e110b9d5d)",
+          "15v3-S04-SEED20": "init (f8b12a60fae9412a80c51652c5e07241)",
+          "15-S05-SEED20": "init (a573f3254f1741119c1ad9c6793b38ff)",
+          "15-S06-SEED20": "init (5892b72cedc5409d83b8db8c60501e40)"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1,
+        "anti_duplicate": "15v3-S07-SEED20: no Topview task, queue state=waiting_for_slot, task_id=null, claim=null"
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-12T19:45:09Z"
+      },
+      "archive": {
+        "new_ready_videos": 1,
+        "autosync_pending": "{\"needs_topview_detail\": [{\"task_id\": \"f7c86896e52b476cb9928d70da3d1e8f\", \"project\": \"raznoe\", \"scene_id\": 15}]}",
+        "autosync_run": "{\"ok\": true, \"new\": 1, \"errors\": [], \"box_pending\": 28}",
+        "note": "15-S01 f7c86896 uploaded to Yandex, md5/size verified, public key https://yadi.sk/i/ecZjQcaln2cXfA; Box not needed (raznoe)."
+      },
+      "launcher_entry": {
+        "plan": "not run (browser agent runs the single Create)",
+        "claim": null,
+        "intent": null,
+        "note": "claim/intent not written in preparation: ops/LAUNCHER-ENTRY.md requires UI preflight and intent immediately before one Create; same as #1549/#1550/#1561."
+      },
+      "launch_plan": {
+        "next": [
+          "15v3-S07-SEED20"
+        ],
+        "board": "Разное c934cec563ea45e1b37d12657821ebd5",
+        "model": "Seedance 2.0 omni reference, 15s, 720p, 16:9, Unlimited 0 credits",
+        "input_risk": "B05 original aspect 3.17 > 2.50: upload the registered upload_derivative B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg; all other refs aspect <= 1.78",
+        "browser_brief": "box, not in repo"
+      },
+      "reason": "Wake #1578 accepted by grok (primary). Server side prepared: 15-S01 (f7c86896) finished successfully and was laid out to Yandex; one free slot (5/6); next by owner order 15v3-S07-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "execution": {
+        "state": "started",
+        "stage": "prepared_awaiting_browser_launch",
+        "started_at": "2026-12-12T19:45:09Z",
+        "updated_at": "2026-12-12T19:45:09Z"
       }
     }
   ],
