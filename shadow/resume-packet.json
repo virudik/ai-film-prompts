@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-12T05:13:09+00:00",
-  "source_head": "2e8dcae6df017b7b2ce322f5a70f6496bbd39289",
-  "source_fingerprint": "53827ed34143e71575e153ba740ef9149f0b608dd5bae09914f03dd91b55e3c3",
+  "checked_at": "2026-12-12T05:21:38+00:00",
+  "source_head": "033f184c0247fea709dfccc16a0e93794998adc5",
+  "source_fingerprint": "3839ba75f661e297e70a2268f0e02db83a49abb92c801436bda005658be064a2",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,7 +192,7 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 147,
+    "existing_task_count": 148,
     "existing_tasks": [
       {
         "item_id": "S49F",
@@ -333,6 +333,10 @@
       {
         "item_id": "15-S05-SEED20",
         "task_id": "a573f3254f1741119c1ad9c6793b38ff"
+      },
+      {
+        "item_id": "15-S06-SEED20",
+        "task_id": "5892b72cedc5409d83b8db8c60501e40"
       },
       {
         "item_id": "S51G",
@@ -785,13 +789,6 @@
     ],
     "next_candidates": [
       {
-        "item_id": "15-S06-SEED20",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "15v3-S07-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
@@ -800,6 +797,13 @@
       },
       {
         "item_id": "15v3-S08-SEED20",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "15-S09-SEED20",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -861,13 +865,13 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "36418dd3453c45104eb4d4909388e16b4963019e3f8125c4a9d41af9c1ca8242",
-      "bytes": 370946
+      "sha256": "31125e46cfaf10e1e1413fa0e550505b2e3e2ac7871da4d992fd839429f5695a",
+      "bytes": 371529
     },
     {
       "file": "project-status.json",
-      "sha256": "895bf41c5dc81d913fbdbe2a4511392fe9264816cb32abf9ad53702965a72f84",
-      "bytes": 30045
+      "sha256": "9a4ffe41e1f0078d884b036373ea559caaeaadaedcef3dfebbeccc1d6596bc92",
+      "bytes": 30043
     },
     {
       "file": "reports/current-work-checkpoint.md",
