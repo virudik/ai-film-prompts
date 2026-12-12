@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "31125e46cfaf10e1e1413fa0e550505b2e3e2ac7871da4d992fd839429f5695a",
+  "source_queue_sha256": "f9a7fb58e4e0bda8f8e560d935367b92b5832cd0f28e34c5f84090664a9dd651",
   "source_task_map_sha256": "3101a5134d23045c6b0f2ad289921fd16aa82e397b46683a8eccb990edb3f2b5",
   "topview_checked_at": "2026-12-12T19:40:26Z",
   "items": [
@@ -48,15 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15v3-S07-SEED20",
-      "scene_id": 15,
-      "part_label": "15 v3 · Ш07 «Место обрыва» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15v3-S08-SEED20",
@@ -195,5 +186,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-12T19:40:38.103893Z"
+  "checked_at": "2026-12-12T19:57:28.730085Z"
 }
