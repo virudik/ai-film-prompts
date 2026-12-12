@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-12T04:40:31Z",
+  "checked_at": "2026-12-12T04:50:36Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "last full scan 170 min ago"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 10,
@@ -28,9 +26,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 19,
-    "tasks_seen": 769,
-    "api_requests": 27,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 8,
     "detail_failed": []
   },
   "cursor": {
@@ -58,7 +56,7 @@
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -71,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": 90,
       "mapping": "task_map",
-      "queue_count": 82,
-      "wait_seconds": 1300,
+      "queue_count": 53,
+      "wait_seconds": 705,
       "process_seconds": null
     },
     {
@@ -84,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4556,
-      "wait_seconds": 217300,
+      "queue_count": 4544,
+      "wait_seconds": 216704,
       "process_seconds": null
     },
     {
@@ -97,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3114,
-      "wait_seconds": 130900,
+      "queue_count": 3102,
+      "wait_seconds": 130304,
       "process_seconds": null
     },
     {
@@ -110,8 +108,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2388,
-      "wait_seconds": 87699,
+      "queue_count": 2376,
+      "wait_seconds": 87104,
       "process_seconds": null
     },
     {
@@ -123,8 +121,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1540,
-      "wait_seconds": 44499,
+      "queue_count": 1522,
+      "wait_seconds": 43903,
       "process_seconds": null
     },
     {
@@ -136,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3835,
-      "wait_seconds": 174100,
+      "queue_count": 3823,
+      "wait_seconds": 173503,
       "process_seconds": null
     }
   ],
@@ -175,12 +173,12 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-12T03:50:43Z",
-    "monitor_age_minutes": 50,
+    "monitor_checked_at": "2026-12-12T04:40:31Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 1,
     "robot_occupied": 6,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
