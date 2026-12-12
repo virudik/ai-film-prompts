@@ -3920,7 +3920,7 @@
       "canonical_block_label": "15 v3 · Ш07 «Место обрыва» · Seedance 2.0",
       "canonical_prompt_sha256": "43e9a7693b1588101daeae78b1442dac717614543dbee1cee5b80865e5325f1a",
       "priority": 0.20071,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3991,7 +3991,7 @@
           }
         }
       ],
-      "task_id": null,
+      "task_id": "f5bc32694f18457aa1dd55de627c95d9",
       "claim": null,
       "blocker": null,
       "authorization": "Владелец t1360u 11.12.2026 12:08 МСК: «Ок» на план версии 3 (правки Стаса: обрыв провода у изолятора, высоковольтная ЛЭП, схемы ЦУС). Seedance 2.0, 15 с, 720p, только Unlimited 0 кредитов, платный запасной вариант запрещён, один Create на часть, без автоповторов.",
@@ -4008,7 +4008,20 @@
       },
       "story_not_music": true,
       "supersedes": "15-S07-SEED20",
-      "version": "v3"
+      "version": "v3",
+      "submitted_at": "2026-12-12T19:55:16Z",
+      "receipt": "reports/topview-queue-2026-12-12/15v3-S07-SEED20-20261212T195516Z.json",
+      "reconciliation": {
+        "at": "2026-12-12T19:57:02Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261212_0002_video_edit_4528",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15v3-S08-SEED20",
