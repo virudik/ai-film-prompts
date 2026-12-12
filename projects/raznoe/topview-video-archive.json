@@ -2,6 +2,21 @@
   "project": "raznoe",
   "schema_version": 1,
   "videos": {
+    "f7c86896e52b476cb9928d70da3d1e8f": {
+      "archived_at": "2026-12-12T19:43:44Z",
+      "label": "Seedance-2.0",
+      "md5": "bdc4e3ea01a72c77d66f5592a116470b",
+      "part": "15-S01",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "5fd6a0f8f2530ccc4e33c159a5af229d789fef3b12877ba61ae8f071a1b3275a",
+      "size_bytes": 11720133,
+      "source": "topview",
+      "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
+      "yandex_path": "Нейровидео/Разное/Россети/. Topview/2026-12-12/S15_Seedance-2.0_f7c86896e52b476cb9928d70da3d1e8f.mp4",
+      "yandex_public_key": "https://yadi.sk/i/ecZjQcaln2cXfA",
+      "yandex_verified_at": "2026-12-12T19:43:44Z"
+    },
     "grok-0169c962b96e8cda": {
       "archived_at": "2026-11-17T00:00:00+03:00",
       "label": "A8 15s Tikhaya planeta",
@@ -192,6 +207,19 @@
       "yandex_public_key": "https://yadi.sk/i/jL_zdIFo97DkpA",
       "yandex_verified_at": "2026-11-26T01:06:42Z"
     },
+    "grok-258016f058eec2a5": {
+      "archived_at": "2026-12-11T12:00:00Z",
+      "label": "Ш05 trevoga-garazh grok-v3",
+      "md5": "258016f058eec2a53614fbdef88e3f13",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "2a3211fa334b011656d055218ec6fc6d3943c4febc4745654c99114d77d8da83",
+      "size_bytes": 16343891,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш05_trevoga-garazh_grok-v3.mp4",
+      "yandex_public_key": "https://yadi.sk/i/0l2LyGfBzs-XPA",
+      "yandex_verified_at": "2026-12-11T12:00:00Z"
+    },
     "grok-27a5d36a219106da": {
       "archived_at": "2026-12-10T22:30:28Z",
       "label": "Ш05 trevoga-garazh grok-v2",
@@ -270,6 +298,19 @@
       "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-10/S15_Ш12_doma_grok-v2.mp4",
       "yandex_public_key": "https://yadi.sk/i/XNIHx7S5VFiFQg",
       "yandex_verified_at": "2026-12-10T22:31:06Z"
+    },
+    "grok-33fdcfbf1772fb46": {
+      "archived_at": "2026-12-11T12:00:00Z",
+      "label": "Ш10 podavayte-rubilnik grok-v4",
+      "md5": "33fdcfbf1772fb46697806b5c3b7d50f",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "56bf29f881a1cd520ede86983858c8d3c5f60bb049149a4821cf423e05995992",
+      "size_bytes": 24584831,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш10_podavayte-rubilnik_grok-v4.mp4",
+      "yandex_public_key": "https://yadi.sk/i/uWPCszF5sS89lA",
+      "yandex_verified_at": "2026-12-11T12:00:00Z"
     },
     "grok-3687ac068aee45db": {
       "archived_at": "2026-11-17T00:00:00+03:00",
@@ -354,6 +395,19 @@
       "yandex_public_key": "https://yadi.sk/i/zmLEhkuj4MhVZQ",
       "yandex_verified_at": "2026-11-26T01:06:18Z"
     },
+    "grok-475063abaa2838ab": {
+      "archived_at": "2026-12-11T11:00:00Z",
+      "label": "Ш01 lep-metel grok-v1",
+      "md5": "475063abaa2838abbdf02827a3dd3aab",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "61514a1ac768fa779b7a2a9d8c6caabbb3cfdab50dc6f0e8302877394897d83a",
+      "size_bytes": 43509020,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш01_lep-metel_grok-v1.mp4",
+      "yandex_public_key": "https://yadi.sk/i/yNZWmnJ02A7THQ",
+      "yandex_verified_at": "2026-12-11T11:00:00Z"
+    },
     "grok-47e8037124d5c616": {
       "archived_at": "2026-11-17T00:00:00+03:00",
       "label": "3D P1 Скульптурная сцена 15s",
@@ -380,6 +434,19 @@
       "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-10/S15_Ш03_temnota_grok-v2.mp4",
       "yandex_public_key": "https://yadi.sk/i/qQq_iaSNtgvp9w",
       "yandex_verified_at": "2026-12-10T22:30:17Z"
+    },
+    "grok-4d10fe0ac1f6db9d": {
+      "archived_at": "2026-12-11T12:00:00Z",
+      "label": "Ш06 skvoz-metel grok-v3",
+      "md5": "4d10fe0ac1f6db9d5fa4ea55ab96c0ae",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "37241c46454f7963542927978d546458d73134bf2493605f9e9cefef397c239f",
+      "size_bytes": 17941502,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш06_skvoz-metel_grok-v3.mp4",
+      "yandex_public_key": "https://yadi.sk/i/xMtMHfbvUY7DEQ",
+      "yandex_verified_at": "2026-12-11T12:00:00Z"
     },
     "grok-51730243bc20671d": {
       "archived_at": "2026-12-10T20:49:31Z",
@@ -419,6 +486,19 @@
       "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-10/S15_Ш06_skvoz-metel_grok-v2.mp4",
       "yandex_public_key": "https://yadi.sk/i/4osfqqFtNwAmyg",
       "yandex_verified_at": "2026-12-10T22:30:33Z"
+    },
+    "grok-58ab4dce0950984b": {
+      "archived_at": "2026-12-11T12:00:00Z",
+      "label": "Ш09 bez-semi-makro grok-v4",
+      "md5": "58ab4dce0950984b66a5966338a09f36",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "46325484cf651a149481239c057f9cb5e0d6e2d432563cbf36d7a5fd9855fdec",
+      "size_bytes": 30862527,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш09_bez-semi-makro_grok-v4.mp4",
+      "yandex_public_key": "https://yadi.sk/i/qVv_dPUqVqLxdA",
+      "yandex_verified_at": "2026-12-11T12:00:00Z"
     },
     "grok-5c3f2447becc344c": {
       "archived_at": "2026-11-17T00:00:00+03:00",
@@ -581,6 +661,19 @@
       "yandex_public_key": "https://yadi.sk/i/iFHoDJN6CFveZw",
       "yandex_verified_at": "2026-12-10T20:49:20Z"
     },
+    "grok-7f23525ef4949198": {
+      "archived_at": "2026-12-11T12:00:00Z",
+      "label": "Монтаж Грок v5 (Ш01–Ш12, 2:53, фото Стаса в Ш05/Ш06, макро Ш09, рубильник Ш10)",
+      "md5": "7f23525ef4949198ddd6f58058c18503",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "d2ed4738bfe66b40d27f68da9bf2f77e69ea468b459cfbc1577c3e5d54f636bf",
+      "size_bytes": 365735144,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v5.mp4",
+      "yandex_public_key": "https://yadi.sk/i/dMZPs9PV90gBxA",
+      "yandex_verified_at": "2026-12-11T12:00:00Z"
+    },
     "grok-80ef5f86e89fb201": {
       "archived_at": "2026-12-10T22:31:01Z",
       "label": "Ш11 kuranty grok-v3",
@@ -634,6 +727,19 @@
       "yandex_path": "Нейровидео/HONOR/.Грок/2026-11-17/S4_REAL_P5_Неоновый_орбитал_15s.mp4",
       "yandex_public_key": "https://yadi.sk/i/janA_HUbf7YOKg",
       "yandex_verified_at": "2026-11-26T01:06:46Z"
+    },
+    "grok-93af0cdd3850ebb1": {
+      "archived_at": "2026-12-11T09:55:00Z",
+      "label": "Монтаж Грок v3 (Ш01–Ш12, 2:55, правки Стаса: обрыв провода, ЛЭП)",
+      "md5": "93af0cdd3850ebb1ed8219ce31c1169e",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "c18963888e52282daeaaa194417f995c147735b03ed0280cb085b638ceb981b3",
+      "size_bytes": 376508386,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v3.mp4",
+      "yandex_public_key": "https://yadi.sk/i/f7QHmYsikez67w",
+      "yandex_verified_at": "2026-12-11T09:55:00Z"
     },
     "grok-95ffe4a5ff017f73": {
       "archived_at": "2026-11-17T00:00:00+03:00",
@@ -811,6 +917,19 @@
       "yandex_path": "Нейровидео/RESOURCE/.Грок/2026-11-17/expanded-wave1/A03_sort-v1.mp4",
       "yandex_public_key": "https://yadi.sk/i/buUoOf3IGhPY6Q",
       "yandex_verified_at": "2026-11-26T01:06:58Z"
+    },
+    "grok-b95958d1a311f4b1": {
+      "archived_at": "2026-12-11T11:00:00Z",
+      "label": "Монтаж Грок v4 (Ш01–Ш12, 2:55, Ш01 с решётчатыми опорами ЛЭП)",
+      "md5": "b95958d1a311f4b1317b300947b656c7",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "a5ea86c538c5688c4638209ed64234378cf5b6098455079a95ec65b0138cfca5",
+      "size_bytes": 375404896,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v4.mp4",
+      "yandex_public_key": "https://yadi.sk/i/nan_KACNZGbGiQ",
+      "yandex_verified_at": "2026-12-11T11:00:00Z"
     },
     "grok-bd480a090c18ce1b": {
       "archived_at": "2026-12-10T20:49:53Z",
@@ -1244,110 +1363,6 @@
       "yandex_path": "Нейровидео/Разное/.Грок/2026-11-17/S2_A7_15s_Shkola_i_scheta.mp4",
       "yandex_public_key": "https://yadi.sk/i/_DdJxS_52dUtew",
       "yandex_verified_at": "2026-11-26T01:06:27Z"
-    },
-    "grok-93af0cdd3850ebb1": {
-      "archived_at": "2026-12-11T09:55:00Z",
-      "label": "Монтаж Грок v3 (Ш01–Ш12, 2:55, правки Стаса: обрыв провода, ЛЭП)",
-      "md5": "93af0cdd3850ebb1ed8219ce31c1169e",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "c18963888e52282daeaaa194417f995c147735b03ed0280cb085b638ceb981b3",
-      "size_bytes": 376508386,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v3.mp4",
-      "yandex_public_key": "https://yadi.sk/i/f7QHmYsikez67w",
-      "yandex_verified_at": "2026-12-11T09:55:00Z"
-    },
-    "grok-475063abaa2838ab": {
-      "archived_at": "2026-12-11T11:00:00Z",
-      "label": "Ш01 lep-metel grok-v1",
-      "md5": "475063abaa2838abbdf02827a3dd3aab",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "61514a1ac768fa779b7a2a9d8c6caabbb3cfdab50dc6f0e8302877394897d83a",
-      "size_bytes": 43509020,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш01_lep-metel_grok-v1.mp4",
-      "yandex_public_key": "https://yadi.sk/i/yNZWmnJ02A7THQ",
-      "yandex_verified_at": "2026-12-11T11:00:00Z"
-    },
-    "grok-b95958d1a311f4b1": {
-      "archived_at": "2026-12-11T11:00:00Z",
-      "label": "Монтаж Грок v4 (Ш01–Ш12, 2:55, Ш01 с решётчатыми опорами ЛЭП)",
-      "md5": "b95958d1a311f4b1317b300947b656c7",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "a5ea86c538c5688c4638209ed64234378cf5b6098455079a95ec65b0138cfca5",
-      "size_bytes": 375404896,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v4.mp4",
-      "yandex_public_key": "https://yadi.sk/i/nan_KACNZGbGiQ",
-      "yandex_verified_at": "2026-12-11T11:00:00Z"
-    },
-    "grok-258016f058eec2a5": {
-      "archived_at": "2026-12-11T12:00:00Z",
-      "label": "Ш05 trevoga-garazh grok-v3",
-      "md5": "258016f058eec2a53614fbdef88e3f13",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "2a3211fa334b011656d055218ec6fc6d3943c4febc4745654c99114d77d8da83",
-      "size_bytes": 16343891,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш05_trevoga-garazh_grok-v3.mp4",
-      "yandex_public_key": "https://yadi.sk/i/0l2LyGfBzs-XPA",
-      "yandex_verified_at": "2026-12-11T12:00:00Z"
-    },
-    "grok-4d10fe0ac1f6db9d": {
-      "archived_at": "2026-12-11T12:00:00Z",
-      "label": "Ш06 skvoz-metel grok-v3",
-      "md5": "4d10fe0ac1f6db9d5fa4ea55ab96c0ae",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "37241c46454f7963542927978d546458d73134bf2493605f9e9cefef397c239f",
-      "size_bytes": 17941502,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш06_skvoz-metel_grok-v3.mp4",
-      "yandex_public_key": "https://yadi.sk/i/xMtMHfbvUY7DEQ",
-      "yandex_verified_at": "2026-12-11T12:00:00Z"
-    },
-    "grok-58ab4dce0950984b": {
-      "archived_at": "2026-12-11T12:00:00Z",
-      "label": "Ш09 bez-semi-makro grok-v4",
-      "md5": "58ab4dce0950984b66a5966338a09f36",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "46325484cf651a149481239c057f9cb5e0d6e2d432563cbf36d7a5fd9855fdec",
-      "size_bytes": 30862527,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш09_bez-semi-makro_grok-v4.mp4",
-      "yandex_public_key": "https://yadi.sk/i/qVv_dPUqVqLxdA",
-      "yandex_verified_at": "2026-12-11T12:00:00Z"
-    },
-    "grok-33fdcfbf1772fb46": {
-      "archived_at": "2026-12-11T12:00:00Z",
-      "label": "Ш10 podavayte-rubilnik grok-v4",
-      "md5": "33fdcfbf1772fb46697806b5c3b7d50f",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "56bf29f881a1cd520ede86983858c8d3c5f60bb049149a4821cf423e05995992",
-      "size_bytes": 24584831,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш10_podavayte-rubilnik_grok-v4.mp4",
-      "yandex_public_key": "https://yadi.sk/i/uWPCszF5sS89lA",
-      "yandex_verified_at": "2026-12-11T12:00:00Z"
-    },
-    "grok-7f23525ef4949198": {
-      "archived_at": "2026-12-11T12:00:00Z",
-      "label": "Монтаж Грок v5 (Ш01–Ш12, 2:53, фото Стаса в Ш05/Ш06, макро Ш09, рубильник Ш10)",
-      "md5": "7f23525ef4949198ddd6f58058c18503",
-      "project": "raznoe",
-      "scene_id": 15,
-      "sha256": "d2ed4738bfe66b40d27f68da9bf2f77e69ea468b459cfbc1577c3e5d54f636bf",
-      "size_bytes": 365735144,
-      "source": "grok",
-      "yandex_path": "Нейровидео/Разное/Россети/4 Финальный ролик/Россети — Свет к курантам — Грок v5.mp4",
-      "yandex_public_key": "https://yadi.sk/i/dMZPs9PV90gBxA",
-      "yandex_verified_at": "2026-12-11T12:00:00Z"
     }
   }
 }
