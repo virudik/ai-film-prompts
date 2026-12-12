@@ -3811,7 +3811,7 @@
       "canonical_block_label": "15 · Ш06 «Сквозь метель» · Seedance 2.0",
       "canonical_prompt_sha256": "c424deacbc4cd67cf9811001b0ef609ca059b9b48f6557d0d0ccbbb391508b5c",
       "priority": 0.2006,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3882,7 +3882,7 @@
           }
         }
       ],
-      "task_id": null,
+      "task_id": "5892b72cedc5409d83b8db8c60501e40",
       "claim": null,
       "blocker": null,
       "authorization": "Owner pt1336u 10.12.2026 ~23:11 MSK: «Следующими в сиденс в очередь ставь сцену россетей. И своим генератором тоже делай её.» Seedance 2.0, 15 s, 720p, 16:9, website Unlimited 0 credits only (read-only MCP estimate 10.12: unlimitedAvailable=true, payable 0). One Create per part, no auto-retry; Topview error 7000 → same inputs as is. Paid fallback forbidden.",
@@ -3897,7 +3897,20 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-12T05:19:39Z",
+      "receipt": "reports/topview-queue-2026-12-12/15-S06-SEED20-20261212T051939Z.json",
+      "reconciliation": {
+        "at": "2026-12-12T05:21:22Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261212_0001_video_edit_5103",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
     },
     {
       "id": "15v3-S07-SEED20",

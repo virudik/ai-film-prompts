@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T05:15:01Z",
+  "updated_at": "2026-12-12T05:21:22Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4361,16 +4361,18 @@
       "run_id": null,
       "run_id_unavailable_reason": "not exposed",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": null,
       "prepared_items": [
         "15-S06-SEED20"
       ],
-      "task_ids": [],
-      "new_submissions": 0,
+      "task_ids": [
+        "5892b72cedc5409d83b8db8c60501e40"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
-      "checked_at": "2026-12-12T05:15:01Z",
+      "checked_at": "2026-12-12T05:21:22Z",
       "completed_results": [
         {
           "task_id": "9c54a0e6edb24d20851509b103776bc8",
@@ -4400,7 +4402,7 @@
       },
       "credit_check": {
         "account_remainCredit": 63.75,
-        "checked_at": "2026-12-12T05:14:00Z"
+        "checked_at": "2026-12-12T05:21:22Z"
       },
       "archive": {
         "new_ready_videos": 0,
@@ -4423,12 +4425,50 @@
         "input_risk": "B05 original aspect 3.17 > 2.50: upload the registered upload_derivative B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg; all other refs aspect <= 1.78",
         "browser_brief": "box, not in repo"
       },
-      "reason": "Wake #1561 accepted by grok (primary). Server side prepared: no ready videos to lay out; one free slot (5/6) after S90O-WAN30-R2 failed 7000; next by owner order 15-S06-SEED20 (15v3-S01 on hold). Browser Create not yet done; no task_ids.",
+      "reason": "15-S06-SEED20 submitted in the browser with one Create at 2026-12-12 08:19:38 Europe/Moscow (task 5892b72cedc5409d83b8db8c60501e40, init, custom name 261212_0001_video_edit_5103), board «Разное», Seedance 2.0 omni reference, 15 s, 720p, 16:9, sound on, 4 references (B05 padded derivative), Unlimited, creditsCost=0, useUnlimitMode=true. Balance 63.75 unchanged. No new results to lay out (S90O-WAN30-R2 failed 7000). browser click, launcher_entry не выполнялся.",
       "execution": {
-        "state": "started",
-        "stage": "prepared_awaiting_browser_launch",
+        "state": "completed",
+        "stage": "launched",
         "started_at": "2026-12-12T05:15:01Z",
-        "updated_at": "2026-12-12T05:15:01Z"
+        "updated_at": "2026-12-12T05:21:22Z",
+        "completed_at": "2026-12-12T05:21:22Z"
+      },
+      "submitted_items": {
+        "15-S06-SEED20": "5892b72cedc5409d83b8db8c60501e40"
+      },
+      "receipts": {
+        "15-S06-SEED20": "reports/topview-queue-2026-12-12/15-S06-SEED20-20261212T051939Z.json"
+      },
+      "receipt_credit_check": {
+        "account_remainCredit": 63.75,
+        "task_creditsCost": 0,
+        "task_useUnlimitMode": true,
+        "checked_at": "2026-12-12T05:21:22Z"
+      },
+      "post_launch_scan": {
+        "at": "2026-12-12T05:21:22Z",
+        "source": "Topview MCP read-only (topview_list_board_tasks Разное, topview_get_board_task, topview_get_credit)",
+        "board_task_counts": "Разное 91→92 (+1, top = 15-S06)",
+        "active_video_tasks": {
+          "15-S01-SEED20": "init (f7c86896…)",
+          "15v3-S02-SEED20": "init (e8dd0030…)",
+          "15-S03-SEED20": "init (b846717a…)",
+          "15v3-S04-SEED20": "init (f8b12a60…)",
+          "15-S05-SEED20": "init (a573f325…)",
+          "15-S06-SEED20": "init (5892b72c…)"
+        },
+        "occupied_slots": 6,
+        "free_slots_global": 0,
+        "note": "All 6 slots occupied; S90O-WAN30-R2 failed 7000 and is not active."
+      },
+      "claim_id": null,
+      "submission_intent_id": null,
+      "claim_intent_note": "browser click, launcher_entry не выполнялся",
+      "queued_next": {
+        "items": [
+          "15v3-S07-SEED20"
+        ],
+        "note": "Next by owner pt1336u / v3 order after 15-S06: 15v3-S07-SEED20, then 15v3-S08-SEED20. 15v3-S01 stays on hold."
       }
     }
   ],
