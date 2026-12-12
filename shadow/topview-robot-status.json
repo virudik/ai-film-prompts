@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-12T19:40:26Z",
+  "checked_at": "2026-12-12T19:50:34Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -28,7 +28,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 8,
+    "api_requests": 7,
     "detail_failed": []
   },
   "cursor": {
@@ -69,8 +69,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 5245,
-      "wait_seconds": 259143,
+      "queue_count": 5243,
+      "wait_seconds": 258536,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4524,
-      "wait_seconds": 215943,
+      "queue_count": 4522,
+      "wait_seconds": 215336,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3082,
-      "wait_seconds": 129542,
+      "queue_count": 3080,
+      "wait_seconds": 128936,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2358,
-      "wait_seconds": 86342,
+      "queue_count": 2355,
+      "wait_seconds": 85736,
       "process_seconds": null
     },
     {
@@ -121,21 +121,13 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3803,
-      "wait_seconds": 172741,
+      "queue_count": 3801,
+      "wait_seconds": 172135,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "f7c86896e52b476cb9928d70da3d1e8f",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-12 19:39:32",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [
     {
@@ -147,8 +139,8 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-12T19:20:40Z",
-    "monitor_age_minutes": 20,
+    "monitor_checked_at": "2026-12-12T19:40:26Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
