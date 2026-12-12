@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "Topview operational telemetry",
-  "checked_at": "2026-12-11T23:10:31Z",
+  "checked_at": "2026-12-12T00:10:48Z",
   "timezone": "UTC",
   "canonical_behavior": "Topview slow capacity is 6 concurrent active task slots. One active Topview task occupies one slot even when several tasks belong to the same Scene ID. Canonical slow membership remains unique by Scene ID.",
   "scenes": {
@@ -930,9 +930,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-10T14:27:06Z",
-      "queue_count": 902,
-      "topview_estimated_wait_seconds": 21112,
-      "checked_at": "2026-12-11T23:10:31Z",
+      "queue_count": 771,
+      "topview_estimated_wait_seconds": 17493,
+      "checked_at": "2026-12-12T00:10:48Z",
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90O · Wan 3.0 (robot)",
       "active_task_ids": [
@@ -952,7 +952,7 @@
     "header_timestamp_source": "checked_at",
     "header_timestamp_style": "ordinary text color and weight; no 'синхр.' label",
     "three_view_source": "active_tasks[] normalized once per page load",
-    "three_view_checked_at": "2026-12-11T23:10:31Z",
+    "three_view_checked_at": "2026-12-12T00:10:48Z",
     "scene_summary": "unique Scene IDs with multiplicity; mixed task statuses preserved",
     "queue_source": "exact active_tasks[].queue_count per task"
   },
@@ -967,9 +967,9 @@
       "model_id": "qwen-wan3.0-video",
       "topview_status": "init",
       "started_at": "2026-12-10T14:27:06Z",
-      "queue_count": 902,
-      "topview_estimated_wait_seconds": 21112,
-      "checked_at": "2026-12-11T23:10:31Z",
+      "queue_count": 771,
+      "topview_estimated_wait_seconds": 17493,
+      "checked_at": "2026-12-12T00:10:48Z",
       "topview_estimated_process_seconds": null,
       "verified": true,
       "mapping_confidence": "prompt normalized match with master block 90O · Wan 3.0 (robot)",
@@ -978,7 +978,7 @@
   ],
   "scope": "all_owned_board_counts_plus_ai_film_latest_100_plus_direct_known_active",
   "account_observation": {
-    "checked_at": "2026-12-11T23:10:31Z",
+    "checked_at": "2026-12-12T00:10:48Z",
     "complete": true,
     "boards_scanned": 15,
     "video_tasks_scanned": 769,
