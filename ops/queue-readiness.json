@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "36418dd3453c45104eb4d4909388e16b4963019e3f8125c4a9d41af9c1ca8242",
+  "source_queue_sha256": "31125e46cfaf10e1e1413fa0e550505b2e3e2ac7871da4d992fd839429f5695a",
   "source_task_map_sha256": "4e946b2aa92bf52dc5462bd5960e3bc143c2536771ba62246e5d84022439b2c4",
   "topview_checked_at": "2026-12-12T05:20:35Z",
   "items": [
@@ -48,15 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15-S06-SEED20",
-      "scene_id": 15,
-      "part_label": "15 · Ш06 «Сквозь метель» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15v3-S07-SEED20",
@@ -204,5 +195,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-12T05:20:47.798916Z"
+  "checked_at": "2026-12-12T05:21:43.696569Z"
 }
