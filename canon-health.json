@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T05:22:58Z",
+  "checked_at": "2026-12-12T19:44:19Z",
   "status": "warn",
   "warnings": 2,
   "info": 11,
@@ -81,7 +81,7 @@
     {
       "level": "info",
       "code": "resume-selected-waiting",
-      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 45 дн.",
+      "text": "projects/kot-detektiv/shadow/resume-packet.json: выбранная работа «KD-WAIT-OWNER» ждёт решения владельца (статус waiting_for_owner), сверка 27.10.2026, 46 дн.",
       "file": "projects/kot-detektiv/shadow/resume-packet.json"
     }
   ]
