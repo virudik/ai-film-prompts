@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-12T17:30:28Z",
+  "checked_at": "2026-12-12T17:40:29Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4662,
-      "wait_seconds": 223239,
+      "queue_count": 4649,
+      "wait_seconds": 222638,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3941,
-      "wait_seconds": 180039,
+      "queue_count": 3928,
+      "wait_seconds": 179438,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2497,
-      "wait_seconds": 93638,
+      "queue_count": 2484,
+      "wait_seconds": 93038,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1684,
-      "wait_seconds": 50438,
+      "queue_count": 1667,
+      "wait_seconds": 49838,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 344,
-      "wait_seconds": 7238,
+      "queue_count": 319,
+      "wait_seconds": 6637,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3220,
-      "wait_seconds": 136839,
+      "queue_count": 3207,
+      "wait_seconds": 136237,
       "process_seconds": null
     }
   ],
@@ -167,11 +167,11 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-12T16:50:28Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
-    "monitor_may_lag": false,
+    "monitor_may_lag": true,
     "differences": [
       {
         "type": "only_in_robot",
