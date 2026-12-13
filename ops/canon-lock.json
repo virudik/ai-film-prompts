@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:wake-1605",
   "task": "wake 1605 ACK/launch prep",
   "acquired_at": "2026-12-13T19:58:01Z",
-  "expires_at": "2026-12-13T20:38:01Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-13T20:00:20Z",
   "rules": "ops/CANON-LOCK.md"
 }
