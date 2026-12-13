@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "c8c23efce887b22c91a0b3d9a5bb8bf9f39d2eddda100957f44484b08f22ae6a",
+  "source_queue_sha256": "6870b9eace92a0dd743fd998293952fd356c4b1546872cfd5d8deedc11413d6d",
   "source_task_map_sha256": "dabf5f7eb9125222a6a3a9b683176820b2a3b5791db934f60ece5b2be679d3e4",
   "topview_checked_at": "2026-12-13T19:50:29Z",
   "items": [
@@ -48,15 +48,6 @@
       "ready": false,
       "text": "Нужно решение владельца; @Image2: нужен референс или проверка его файла/SHA256",
       "queue_state": "blocked_owner_decision"
-    },
-    {
-      "id": "15v3-S08-SEED20",
-      "scene_id": 15,
-      "part_label": "15 v3 · Ш08 «Наверх» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
     },
     {
       "id": "15-S09-SEED20",
@@ -186,5 +177,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-13T19:50:42.126669Z"
+  "checked_at": "2026-12-13T20:08:06.119248Z"
 }
