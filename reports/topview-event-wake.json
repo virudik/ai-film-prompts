@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:57:02Z",
+  "updated_at": "2026-12-13T19:58:01Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4587,6 +4587,26 @@
           "15v3-S08-SEED20"
         ],
         "note": "Next by owner pt1336u / v3 order after 15v3-S07: 15v3-S08-SEED20, then 15-S09-SEED20. 15v3-S01 stays on hold."
+      }
+    },
+    {
+      "event_id": "result:e8dd0030ccae49bab0d86ae123d5603b",
+      "issue_number": 1605,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1605 (primary, new_episode)",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "outcome": "started",
+      "retryable": true,
+      "item_id": null,
+      "task_ids": [],
+      "checked_at": "2026-12-13T19:58:01Z",
+      "execution": {
+        "state": "started",
+        "stage": "intake",
+        "started_at": "2026-12-13T19:58:01Z",
+        "updated_at": "2026-12-13T19:58:01Z"
       }
     }
   ],
