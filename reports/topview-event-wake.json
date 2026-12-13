@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T20:00:20Z",
+  "updated_at": "2026-12-13T20:07:43Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4597,22 +4597,25 @@
       "runner": "grok_executor",
       "run_id": null,
       "run_id_unavailable_reason": "not exposed",
-      "outcome": "in_progress",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "item_id": "15v3-S08-SEED20",
-      "task_ids": [],
-      "checked_at": "2026-12-13T20:00:20Z",
+      "task_ids": [
+        "b19b26d4ccac49598dd7aa1f99530bfa"
+      ],
+      "checked_at": "2026-12-13T20:07:43Z",
       "execution": {
-        "state": "in_progress",
-        "stage": "awaiting_browser_create",
+        "state": "completed",
+        "stage": "submitted",
         "started_at": "2026-12-13T19:58:01Z",
-        "updated_at": "2026-12-13T20:00:20Z"
+        "updated_at": "2026-12-13T20:07:43Z",
+        "completed_at": "2026-12-13T20:07:43Z"
       },
       "prepared_items": [
         "15v3-S08-SEED20"
       ],
       "credits_spent": 0,
-      "new_submissions": 0,
+      "new_submissions": 1,
       "completed_results": [
         {
           "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
@@ -4659,6 +4662,29 @@
         "claim": null,
         "intent": null,
         "note": "no browser tools in this executor run: Create not performed; prompt sha 7798f972… and 5 refs SHA-verified and staged, claim/intent not written"
+      },
+      "submission": {
+        "item_id": "15v3-S08-SEED20",
+        "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
+        "receipt": "reports/topview-queue-2026-12-13/15v3-S08-SEED20-20261213T200555Z.json",
+        "submitted_at": "2026-12-13T20:05:55Z",
+        "create_click_count": 1,
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "image_mentions_inserted_as_text": true,
+        "slots_after": {
+          "occupied": 6,
+          "free": 0,
+          "active": [
+            "15-S03",
+            "15v3-S04",
+            "15-S05",
+            "15-S06",
+            "15v3-S07",
+            "15v3-S08"
+          ],
+          "note": "live MCP scan of all 15 boards; no active tasks on other boards"
+        }
       }
     }
   ],

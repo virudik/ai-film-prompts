@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-11T19:53:00Z",
+  "updated_at": "2026-12-13T20:07:43Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -3336,7 +3336,7 @@
       "canonical_block_label": "15 v3 · Ш08 «Наверх» · Seedance 2.0",
       "canonical_prompt_sha256": "7798f97232270a9a6787a20c3521e2cc64c87d4cbd426b146820e8872f931dd1",
       "priority": 0.20081,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -3414,7 +3414,7 @@
           }
         }
       ],
-      "task_id": null,
+      "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
       "claim": null,
       "blocker": null,
       "authorization": "Владелец t1360u 11.12.2026 12:08 МСК: «Ок» на план версии 3 (правки Стаса: обрыв провода у изолятора, высоковольтная ЛЭП, схемы ЦУС). Seedance 2.0, 15 с, 720p, только Unlimited 0 кредитов, платный запасной вариант запрещён, один Create на часть, без автоповторов.",
@@ -3431,7 +3431,21 @@
       },
       "story_not_music": true,
       "supersedes": "15-S08-SEED20",
-      "version": "v3"
+      "version": "v3",
+      "submitted_at": "2026-12-13T20:05:55Z",
+      "receipt": "reports/topview-queue-2026-12-13/15v3-S08-SEED20-20261213T200555Z.json",
+      "reconciliation": {
+        "at": "2026-12-13T20:07:43Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261213_0001_video_edit_8786",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся",
+        "image_mentions_inserted_as_text": true
+      }
     },
     {
       "id": "15-S09-SEED20",
