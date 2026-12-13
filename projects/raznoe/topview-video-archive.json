@@ -2,6 +2,21 @@
   "project": "raznoe",
   "schema_version": 1,
   "videos": {
+    "e8dd0030ccae49bab0d86ae123d5603b": {
+      "archived_at": "2026-12-13T19:58:33Z",
+      "label": "Seedance-2.0",
+      "md5": "1f71a266a01c0e9beb5ef90fe4e4bde8",
+      "part": "15v3-S02",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "ee18f144df4042e5f73024a10d317735f63b0da11e9a7cd8971927e56928a90e",
+      "size_bytes": 11718921,
+      "source": "topview",
+      "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
+      "yandex_path": "Нейровидео/Разное/Россети/. Topview/2026-12-13/S15_Seedance-2.0_e8dd0030ccae49bab0d86ae123d5603b.mp4",
+      "yandex_public_key": "https://yadi.sk/i/amFoWUtVvvKv6w",
+      "yandex_verified_at": "2026-12-13T19:58:33Z"
+    },
     "f7c86896e52b476cb9928d70da3d1e8f": {
       "archived_at": "2026-12-12T19:43:44Z",
       "label": "Seedance-2.0",
@@ -285,6 +300,19 @@
       "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-10/S15_Ш10_podavayte_grok-v3.mp4",
       "yandex_public_key": "https://yadi.sk/i/7CAOQFdhPmN2vA",
       "yandex_verified_at": "2026-12-10T22:30:55Z"
+    },
+    "grok-33d9320afd3800d4": {
+      "archived_at": "2026-12-13T19:59:12Z",
+      "label": "Ш13 pozitivnyy-final grok-v1",
+      "md5": "33d9320afd3800d4bb27d4c2564d9613",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "707604d9f5e70c0ff1d5727e8fe71e9dba5b72261f5fea81c16eff5398c30214",
+      "size_bytes": 14263755,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-12/S15_Ш13_pozitivnyy-final_grok-v1.mp4",
+      "yandex_public_key": "https://yadi.sk/i/1wdEcdCL4tYiSw",
+      "yandex_verified_at": "2026-12-13T19:59:12Z"
     },
     "grok-33ea85cd4ec5ff84": {
       "archived_at": "2026-12-10T22:31:06Z",
@@ -998,6 +1026,19 @@
       "yandex_public_key": "https://yadi.sk/i/b7vJECHq1Gxl6A",
       "yandex_verified_at": "2026-12-10T20:49:37Z"
     },
+    "grok-c9f061a84ef8de87": {
+      "archived_at": "2026-12-13T19:59:06Z",
+      "label": "Ш13 village-drone grok-v3",
+      "md5": "c9f061a84ef8de87de67326b705d29ef",
+      "project": "raznoe",
+      "scene_id": 10,
+      "sha256": "ccf63d198d2c81bc891fe39e06910e60836179f01dc7f7ef934a7be3ba5ef845",
+      "size_bytes": 19128195,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-12/S10_Ш13_village-drone_grok-v3.mp4",
+      "yandex_public_key": "https://yadi.sk/i/if1v9GAAzjarDg",
+      "yandex_verified_at": "2026-12-13T19:59:06Z"
+    },
     "grok-cdb6d5ad05972f7f": {
       "archived_at": "2026-12-10T20:49:48Z",
       "label": "Ш11 kuranty grok",
@@ -1037,6 +1078,19 @@
       "yandex_path": "Нейровидео/RESOURCE/.Грок/2026-11-17/expanded-wave1/C01_orbit-v1.mp4",
       "yandex_public_key": "https://yadi.sk/i/J6XUMEU7dQQvfg",
       "yandex_verified_at": "2026-11-26T01:07:01Z"
+    },
+    "grok-ceb4bd1dacbb2063": {
+      "archived_at": "2026-12-13T19:59:17Z",
+      "label": "Ш13 pozitivnyy-final grok-v2",
+      "md5": "ceb4bd1dacbb2063d3662ca7d0d70a71",
+      "project": "raznoe",
+      "scene_id": 15,
+      "sha256": "a65b8ef02f6a473133cde87a5ce97b0987fbab2fbeee1f7315544aec92351dc3",
+      "size_bytes": 24116913,
+      "source": "grok",
+      "yandex_path": "Нейровидео/Разное/Россети/.Грок/2026-12-12/S15_Ш13_pozitivnyy-final_grok-v2.mp4",
+      "yandex_public_key": "https://yadi.sk/i/nBpAbEonfenSrw",
+      "yandex_verified_at": "2026-12-13T19:59:17Z"
     },
     "grok-cf92f219be90842f": {
       "archived_at": "2026-12-10T21:00:54Z",
