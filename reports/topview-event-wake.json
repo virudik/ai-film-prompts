@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T19:58:01Z",
+  "updated_at": "2026-12-13T20:00:20Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4597,16 +4597,68 @@
       "runner": "grok_executor",
       "run_id": null,
       "run_id_unavailable_reason": "not exposed",
-      "outcome": "started",
+      "outcome": "in_progress",
       "retryable": true,
-      "item_id": null,
+      "item_id": "15v3-S08-SEED20",
       "task_ids": [],
-      "checked_at": "2026-12-13T19:58:01Z",
+      "checked_at": "2026-12-13T20:00:20Z",
       "execution": {
-        "state": "started",
-        "stage": "intake",
+        "state": "in_progress",
+        "stage": "awaiting_browser_create",
         "started_at": "2026-12-13T19:58:01Z",
-        "updated_at": "2026-12-13T19:58:01Z"
+        "updated_at": "2026-12-13T20:00:20Z"
+      },
+      "prepared_items": [
+        "15v3-S08-SEED20"
+      ],
+      "credits_spent": 0,
+      "new_submissions": 0,
+      "completed_results": [
+        {
+          "task_id": "e8dd0030ccae49bab0d86ae123d5603b",
+          "item_id": "15v3-S02-SEED20",
+          "final_status": "success",
+          "finished_at": "2026-12-13T19:45:08Z",
+          "next": "Laid out on Yandex Disk: Нейровидео/Разное/Россети/. Topview/2026-12-13/S15_Seedance-2.0_e8dd0030ccae49bab0d86ae123d5603b.mp4 (11718921 B, md5 1f71a266…), public key https://yadi.sk/i/amFoWUtVvvKv6w, archive entry committed 3b5b103. Raznoe: no Box copy. result_review_required: owner QC pending."
+        }
+      ],
+      "live_scan": {
+        "at": "2026-12-13T19:55:00Z",
+        "source": "Topview MCP read-only (topview_list_boards, topview_list_board_tasks Разное, topview_get_board_task, topview_get_credit)",
+        "active_video_tasks": {
+          "15-S03-SEED20": "init (b846717a5e754a4498e81e5e110b9d5d)",
+          "15v3-S04-SEED20": "init (f8b12a60fae9412a80c51652c5e07241)",
+          "15-S05-SEED20": "init (a573f3254f1741119c1ad9c6793b38ff)",
+          "15-S06-SEED20": "init (5892b72cedc5409d83b8db8c60501e40)",
+          "15v3-S07-SEED20": "init (f5bc32694f18457aa1dd55de627c95d9)"
+        },
+        "slot_capacity": 6,
+        "occupied_slots": 5,
+        "free_slots_global": 1,
+        "note": "Robot topview-status.json shows 0/6 (does not count the Разное tasks); live scan gives 5/6, matching the wake signal.",
+        "anti_duplicate": "15v3-S08-SEED20: no Topview task, queue state=waiting_for_slot, task_id=null, claim=null"
+      },
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-13T20:00:20Z"
+      },
+      "archive": {
+        "new_ready_videos": 1,
+        "autosync_run": "ok, 1 Topview + 3 Grok clips published (3b5b103)"
+      },
+      "launch_plan": {
+        "next": [
+          "15v3-S08-SEED20"
+        ],
+        "board": "Разное c934cec563ea45e1b37d12657821ebd5",
+        "model": "Seedance 2.0 omni reference, 15s, 720p, 16:9, Unlimited 0 credits",
+        "input_risk": "B05 original aspect 3.17 > 2.50: upload registered upload_derivative pad-blue-1280x720 as @Image5",
+        "hold": "15v3-S01-SEED20 blocked_owner_decision"
+      },
+      "launcher_entry": {
+        "claim": null,
+        "intent": null,
+        "note": "no browser tools in this executor run: Create not performed; prompt sha 7798f972… and 5 refs SHA-verified and staged, claim/intent not written"
       }
     }
   ],
