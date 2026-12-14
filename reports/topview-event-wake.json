@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T20:07:43Z",
+  "updated_at": "2026-12-14T20:09:55Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4685,6 +4685,37 @@
           ],
           "note": "live MCP scan of all 15 boards; no active tasks on other boards"
         }
+      }
+    },
+    {
+      "event_id": "result:b846717a5e754a4498e81e5e110b9d5d",
+      "issue_number": 1633,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1633 (primary, new_episode); queue front_order t=stikhiy_v4 (1-W401…1-W407-WAN30), owner-approved by Виталик",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "wake-1633",
+      "route_generation": 7,
+      "outcome": "acknowledged",
+      "retryable": true,
+      "item_id": null,
+      "task_ids": [],
+      "new_submissions": 0,
+      "credits_spent": 0,
+      "checked_at": "2026-12-14T20:09:55Z",
+      "execution": {
+        "state": "in_progress",
+        "stage": "acknowledged",
+        "started_at": "2026-12-14T20:09:55Z",
+        "updated_at": "2026-12-14T20:09:55Z",
+        "completed_at": null
+      },
+      "freed_by": {
+        "task_id": "b846717a5e754a4498e81e5e110b9d5d",
+        "item_id": "15-S03-SEED20",
+        "final_status": "success",
+        "completed_at": "2026-12-14T19:52:20Z"
       }
     }
   ],
