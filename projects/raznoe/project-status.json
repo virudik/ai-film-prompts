@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-14T08:22:15Z",
+  "synced_at": "2026-12-14T11:22:16Z",
   "revision_date": "11.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
   "canonical_master_sha256": "fe8a67c90825b29c5f2468cf5e4b090534244d934bfa2b12a8d02d041ea65570",
@@ -36,21 +36,21 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-13T17:45:29.098Z",
+    "snapshot_at": "2026-12-14T08:22:57.652Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 14.613,
+    "age_hours_at_status_build": 2.988,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
         "drive_copy_checked_at": "2026-12-13T17:45:29.098Z",
         "drive_copy_modified_at": "2026-12-10T18:14:18.740Z",
-        "github_blob": "f26a9fa11b9c76838d4ed35f9ae55a84908b1078",
-        "mirror_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
+        "github_blob": "190ecfc9e793dad12dc9fb2582f5c5b773adfc9f",
+        "mirror_sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -118,7 +118,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 14.613,
+      "age_hours": 2.988,
       "blocking": false
     },
     "topview_task_map": {
@@ -421,7 +421,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "11.12.2026",
-    "synced_at": "2026-12-14T08:22:15Z",
+    "synced_at": "2026-12-14T11:22:16Z",
     "canonical_master_sha256": "fe8a67c90825b29c5f2468cf5e4b090534244d934bfa2b12a8d02d041ea65570",
     "canonical_revision_sha256": "c2e857055783e3d46cf38599e2bd77c58f45c79b66a36e82707d5f9dd022c8fd",
     "scene_count": 15,
