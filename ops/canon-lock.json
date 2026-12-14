@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "state": "free",
-  "holder": "grok:d40dc607-fad5-45ca-8cf4-f019b91ebfa7",
-  "task": "Проставить project=stikhiy пунктам 1-W401…1-W407",
-  "acquired_at": "2026-12-14T08:18:12Z",
+  "holder": "grok:f37260a6-822c-4e5a-8f7e-99e671767a0b",
+  "task": "Поправить хендоф: у 1-W401…1-W407 уже project=stikhiy",
+  "acquired_at": "2026-12-14T08:22:46Z",
   "expires_at": null,
-  "released_at": "2026-12-14T08:18:35Z",
+  "released_at": "2026-12-14T08:23:00Z",
   "rules": "ops/CANON-LOCK.md"
 }
