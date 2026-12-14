@@ -1,11 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T07:03:14Z",
+  "checked_at": "2026-12-14T00:06:30Z",
   "status": "warn",
-  "warnings": 2,
-  "info": 4,
+  "warnings": 3,
+  "info": 26,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
+    {
+      "level": "warn",
+      "code": "handoff-now-stale",
+      "text": "Верхний блок хендофа от 07.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -23,6 +29,138 @@
       "code": "instruction-size",
       "text": "USER-GUIDE.md: 85 КБ, проверить на повторы.",
       "file": "USER-GUIDE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/AUTOMATION-CONSISTENCY.md: проверялся 19.11.2026, больше 14 дней назад.",
+      "file": "ops/AUTOMATION-CONSISTENCY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/CANON-LOCK.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/CANON-LOCK.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/CHATGPT-MONITOR-FAST-PATH.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/CHATGPT-MONITOR-FAST-PATH.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/CLAUDE-MONITOR.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/CLAUDE-MONITOR.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/CONTINUE-PROTOCOL.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/CONTINUE-PROTOCOL.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/DRIVE-WIF-SETUP.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/DRIVE-WIF-SETUP.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/FAMILY-SITES.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/FAMILY-SITES.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/FUTURE-PLANS.md: проверялся 18.11.2026, больше 14 дней назад.",
+      "file": "ops/FUTURE-PLANS.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/GITHUB-HEAVY-FILES.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/GITHUB-HEAVY-FILES.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/OWNER-TASKS.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/OWNER-TASKS.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/QUEST-THREE-KEYS.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/QUEST-THREE-KEYS.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/QUEUE-READINESS.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/QUEUE-READINESS.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/ROBOT-TELEMETRY.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/ROBOT-TELEMETRY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/ROBOT-TRIGGER.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/ROBOT-TRIGGER.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SELF-HEAL.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/SELF-HEAL.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SERVICE-MAINTENANCE.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/SERVICE-MAINTENANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/STORY-QUEUE.md: проверялся 26.11.2026, больше 14 дней назад.",
+      "file": "ops/STORY-QUEUE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-CANONICAL-STATE.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-CANONICAL-STATE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-EVENT-WAKE.md: проверялся 16.11.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-EVENT-WAKE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-FREE-LAUNCH.md: проверялся 26.11.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-FREE-LAUNCH.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-VIDEO-ARCHIVE.md: проверялся 26.11.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-VIDEO-ARCHIVE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/VALIDATOR-AND-CONTROL-CENTER.md: проверялся 30.11.2026, больше 14 дней назад.",
+      "file": "ops/VALIDATOR-AND-CONTROL-CENTER.md"
     },
     {
       "level": "warn",
