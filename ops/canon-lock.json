@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "state": "free",
-  "holder": "grok:stakhiy-v4",
-  "task": "Стахий v4: сайт и очередь Wan",
-  "acquired_at": "2026-12-14T00:05:53Z",
+  "holder": "grok:d40dc607-fad5-45ca-8cf4-f019b91ebfa7",
+  "task": "Проставить project=stikhiy пунктам 1-W401…1-W407",
+  "acquired_at": "2026-12-14T08:18:12Z",
   "expires_at": null,
-  "released_at": "2026-12-14T00:06:05Z",
+  "released_at": "2026-12-14T08:18:35Z",
   "rules": "ops/CANON-LOCK.md"
 }
