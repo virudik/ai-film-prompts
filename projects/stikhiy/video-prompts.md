@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**08.12.2026 · 1 сцен к генерации/доработке · 94 полных текстов промта**
+**14.12.2026 · 1 сцен к генерации/доработке · 149 полных текстов промта**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -3172,6 +3172,1089 @@ AUDIO: Russian speech only, word for word as written, one voice at a time with n
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
 ```
 
+<a id="scene-1-v4"></a>
+### Версия Grok v4 · «Одна ветка» · 48 шотов · 14.12.2026
+
+Задание владельца 14.12.2026: новая первая серия по сценарию v3 (файл «Стахий_1_серия_сценарий_v3», копия на Яндекс Диске в «Нейровидео/Стахий/Сценарий 1 серии (14.12.2026)»). Шесть героев — Стахий (1–2 года, без реплик), Надежда, Аркадий, Анатолий, Нина, Шура; только прямая речь в кадре, без закадра; серия про смерть деда Толи и первый намёк на болезнь Аркадия, обрыв на «Что — ни слова, Аркаш?». Реплики «Деда тут. Деда никуда» и «Папка тут. Папка никуда» заменены (сцена 4 — «Спи, спи, мой хороший… Дед посидит с тобой», сцена 6 — «Иди к папке, богатырь. Ну-ну, не реви», рифма со сценой 1 — «Две вишни — одна ветка» в устах Аркадия).
+
+**Монтаж v4 (2:54, 1080×1920, 30 fps, H.264 + AAC, loudnorm −16 LUFS, субтитры по центру):** [открыть на Яндекс Диске](https://yadi.sk/i/eRwFvfOt5gGy0g) · **Папка:** [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g). Прежние версии (v1–v3.1) не тронуты. Генератор: Grok Imagine (reference-to-video, 720p, 9:16, звук включён), каждый шот — клип 15 с, в монтаж идёт удачный кусок 3–5,5 с; у каждого лица своя привязка к листу персонажа; лист Стахия 1,5 лет — новый [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp). Брак (6 клипов) перегенерирован, дубли лежат в подпапках «Отбраковка». Превью — кадр из клипа; по клику — папка сцены на Яндекс Диске.
+
+| Шот | Превью | Сцена | План | с | Реплики |
+|---|---|---|---|---|---|
+| [1-K01](#1-K01) | [![1-K01](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K01.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Крупный · 3 с | 3.3 | Надежда: «Пап, отдай его мне. У тебя опять руки трясутся.» |
+| [1-K02](#1-K02) | [![1-K02](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K02.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Крупный · 4 с | 4.0 | Анатолий: «Не трясутся. Своё ношу — не уроню.» |
+| [1-K03](#1-K03) | [![1-K03](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K03.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Средний · 4 с | 4.3 | Анатолий: «Гляди, Стахий. Две вишни — одна ветка. Это мы с тобой.» |
+| [1-K04](#1-K04) | [![1-K04](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K04.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Деталь · 3 с | 3.0 | Стахий: «(лепет) Де-да!» |
+| [1-K05](#1-K05) | [![1-K05](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K05.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Крупный · 4 с | 4.0 | Анатолий: «Слыхала?! «Деда» сказал! Первым — меня!» |
+| [1-K06](#1-K06) | [![1-K06](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K06.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Крупный · 3 с | 3.0 | Надежда: «Он «дай» сказал, пап.» |
+| [1-K07](#1-K07) | [![1-K07](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K07.jpg)](https://yadi.sk/d/mKkClInzjcv4jg) | 01 Руки трясутся | Общий → средний · 4 с | 5.5 | Шура: «Толя! С ребёнком — и с самокруткой?!»; Анатолий: «Да не горит она, Шур! Для вида!» |
+| [1-K08](#1-K08) | [![1-K08](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K08.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Общий · 3 с | 3.0 | Анатолий: «Ну, агроном, пошли урожай смотреть.» |
+| [1-K09](#1-K09) | [![1-K09](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K09.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Деталь · 3 с | 3.0 | — |
+| [1-K10](#1-K10) | [![1-K10](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K10.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Крупный · 4 с | 5.5 | Анатолий: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.» |
+| [1-K11](#1-K11) | [![1-K11](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K11.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Крупный · 4 с | 4.0 | — |
+| [1-K12](#1-K12) | [![1-K12](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K12.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Крупный · 3 с | 3.0 | — |
+| [1-K13](#1-K13) | [![1-K13](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K13.jpg)](https://yadi.sk/d/iZFKMFfIbNTgCA) | 02 Духота просто | Средний · 4 с | 4.0 | Анатолий: «Тихо, тихо… Духота просто.» |
+| [1-K14](#1-K14) | [![1-K14](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K14.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Общий · 3 с | 3.1 | Надежда: «Аркаш! А мы вас к вечеру ждали!» |
+| [1-K15](#1-K15) | [![1-K15](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K15.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Средний · 4 с | 4.0 | Аркадий: «Ох… тяжёлый стал, мужик!» |
+| [1-K16](#1-K16) | [![1-K16](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K16.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Крупный · 3 с | 3.0 | Нина: «Аркаша, ты чего за бок держишься?» |
+| [1-K17](#1-K17) | [![1-K17](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K17.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Крупный · 3 с | 3.0 | Аркадий: «Пустяки, мам. Сумки тянул.» |
+| [1-K18](#1-K18) | [![1-K18](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K18.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Средний · 3 с | 4.2 | Анатолий: «Ну! За Стахия. Чтоб рос, а мы — смотрели.» |
+| [1-K19](#1-K19) | [![1-K19](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K19.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Крупный · 3 с | 3.0 | Шура: «Смотрельщик… Таблетку выпил?» |
+| [1-K20](#1-K20) | [![1-K20](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K20.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Крупный · 4 с | 4.0 | Надежда: «Пап… ты какой-то бледный.» |
+| [1-K21](#1-K21) | [![1-K21](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K21.jpg)](https://yadi.sk/d/TCuQyLEl9iZRXQ) | 03 Пустяки, мам | Крупный · 3 с | 3.2 | Анатолий: «Это от счастья, Надюш. Все в сборе.» |
+| [1-K22](#1-K22) | [![1-K22](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K22.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Средний · 3 с | 4.1 | Анатолий: «Баю-бай, агроном… Завтра опять в теплицу.» |
+| [1-K23](#1-K23) | [![1-K23](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K23.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Крупный · 4 с | 4.0 | Стахий: «(лепет) Де-да…»; Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.» |
+| [1-K24](#1-K24) | [![1-K24](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K24.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Деталь · 3 с | 3.0 | — |
+| [1-K25](#1-K25) | [![1-K25](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K25.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Деталь · 3 с | 3.0 | — |
+| [1-K26](#1-K26) | [![1-K26](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K26.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Крупный · 4 с | 4.0 | Анатолий: «Шура… Шур…» |
+| [1-K27](#1-K27) | [![1-K27](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K27.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Деталь · 3 с | 3.0 | — |
+| [1-K28](#1-K28) | [![1-K28](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K28.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Средний → крупный · 4 с | 4.0 | Шура: «Толь, чай остынет…» |
+| [1-K29](#1-K29) | [![1-K29](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K29.jpg)](https://yadi.sk/d/wSX18XjFV2jY9A) | 04 Чайник | Крупный · 3 с | 3.0 | Шура: «Толенька… Надя!!!» |
+| [1-K30](#1-K30) | [![1-K30](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K30.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Средний · 3 с | 3.0 | Аркадий: «Скорая едет! Со станции дозвонился!» |
+| [1-K31](#1-K31) | [![1-K31](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K31.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Крупный · 4 с | 4.0 | Надежда: «Не надо уже, Аркаш… Не надо.» |
+| [1-K32](#1-K32) | [![1-K32](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K32.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Крупный · 4 с | 4.0 | Шура: «Ты ж обещал… внуку удочку обещал…» |
+| [1-K33](#1-K33) | [![1-K33](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K33.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Деталь · 3 с | 3.0 | — |
+| [1-K34](#1-K34) | [![1-K34](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K34.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Крупный · 3 с | 3.0 | — |
+| [1-K35](#1-K35) | [![1-K35](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K35.jpg)](https://yadi.sk/d/KJ2ZC3DCcMJDZw) | 05 Не надо уже | Крупный · 4 с | 4.0 | Надежда: «Тш-ш… Мама тут. Мама тут.» |
+| [1-K36](#1-K36) | [![1-K36](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K36.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Общий · 3 с | 3.0 | — |
+| [1-K37](#1-K37) | [![1-K37](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K37.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Деталь · 3 с | 3.0 | Стахий: «(лепет) Де-да…» |
+| [1-K38](#1-K38) | [![1-K38](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K38.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Крупный · 4 с | 4.0 | Нина: «Нету деды, маленький. Нету.» |
+| [1-K39](#1-K39) | [![1-K39](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K39.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Средний · 4 с | 4.0 | Аркадий: «Иди к папке, богатырь. Ну-ну, не реви.» |
+| [1-K40](#1-K40) | [![1-K40](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K40.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Крупный · 4 с | 4.1 | Аркадий: «Гляди. Две вишни — одна ветка. Так дед говорил.» |
+| [1-K41](#1-K41) | [![1-K41](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K41.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Крупный · 4 с | 4.0 | — |
+| [1-K42](#1-K42) | [![1-K42](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K42.jpg)](https://yadi.sk/d/2K6FLr8s2Cq9Zw) | 06 Иди к папке | Крупный · 3 с | 3.0 | — |
+| [1-K43](#1-K43) | [![1-K43](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K43.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Средний · 3 с | 3.0 | Нина: «Аркаша. Третий раз за день за бок хватаешься.» |
+| [1-K44](#1-K44) | [![1-K44](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K44.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Крупный · 3 с | 3.0 | Аркадий: «Мам, пустяки. Не выспался.» |
+| [1-K45](#1-K45) | [![1-K45](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K45.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Крупный · 4 с | 4.0 | Нина: «У Толи тоже были пустяки. Завтра же — к врачу.» |
+| [1-K46](#1-K46) | [![1-K46](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K46.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Крупный · 4 с | 4.0 | Аркадий: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.» |
+| [1-K47](#1-K47) | [![1-K47](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K47.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Средний · 3 с | 3.0 | Надежда: «Что — ни слова, Аркаш?» |
+| [1-K48](#1-K48) | [![1-K48](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K48.jpg)](https://yadi.sk/d/COXqXS25WdzmrA) | 07 Ни слова | Крупный · 3 с | 3.0 | — |
+
+<a id="1-K01"></a>
+#### 1-K01 · шот 1.1 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K01_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Надежда: «Пап, отдай его мне. У тебя опять руки трясутся.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Nadezhda.jpg · <IMAGE_6> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Nadezhda reaching out with both hands, her eyes fixed anxiously on her father's hands holding the toddler (Anatoly and Stakhiy at the frame edge, soft focus).
+CAMERA: static, she leans into frame. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, anxious, sharp: «Пап, отдай его мне. У тебя опять руки трясутся.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: birdsong, a distant suburban train horn; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K02"></a>
+#### 1-K02 · шот 1.2 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K02_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Анатолий: «Не трясутся. Своё ношу — не уроню.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Anatoly in his grey tweed flat cap, an unlit hand-rolled cigarette in the corner of his mouth, holding toddler Stakhiy against his shoulder and turning slightly away from his daughter; his hands tremble a little.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, stubborn, hurt, hoarse: «Не трясутся. Своё ношу — не уроню.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K03"></a>
+#### 1-K03 · шот 1.3 · Средний · 4 с · v4
+
+**Клип:** `S1_v4_1-K03_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Анатолий: «Гляди, Стахий. Две вишни — одна ветка. Это мы с тобой.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: medium shot. Medium shot under the cherry tree by the rain barrel: Anatoly, with the toddler on his arm, plucks a pair of cherries joined on one stem and dangles them in front of the boy.
+CAMERA: slow lateral dolly. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, tender: «Гляди, Стахий. Две вишни — одна ветка. Это мы с тобой.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: rustling leaves, water lapping in the barrel; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K04"></a>
+#### 1-K04 · шот 1.4 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K04_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Стахий: «(лепет) Де-да!»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: extreme close-up detail. Extreme close-up: chubby toddler fingers grab the pair of cherries from Anatoly's weathered fingers; the toddler babbles happily.
+CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (toddler babble, not a word), happy babble: «Де-да!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: toddler laughter, birdsong; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K05"></a>
+#### 1-K05 · шот 1.5 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K05_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Анатолий: «Слыхала?! «Деда» сказал! Первым — меня!»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Anatoly-cap.jpg · <IMAGE_3> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_2> <IMAGE_3>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Anatoly, moved almost to tears, laughing, the unlit cigarette bobbing in his lips.
+CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, overjoyed: Слыхала?! «Деда» сказал! Первым — меня!. No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K06"></a>
+#### 1-K06 · шот 1.6 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K06_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Надежда: «Он «дай» сказал, пап.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nadezhda.jpg · <IMAGE_3> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Nadezhda softening, smiling despite her worry, shaking her head.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, teasing, warm: Он «дай» сказал, пап.. No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: child laughter; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K07"></a>
+#### 1-K07 · шот 1.7 · Общий → средний · 4 с · v4
+
+**Клип:** `S1_v4_1-K07_r1.mp4` в [папке «01 Руки трясутся»](https://yadi.sk/d/mKkClInzjcv4jg) · **Реплики:** Шура: «Толя! С ребёнком — и с самокруткой?!»; Анатолий: «Да не горит она, Шур! Для вида!»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Shura.jpg · <IMAGE_6> S6-Shura-Head-V2.jpg · <IMAGE_7> S6-Nadezhda.jpg · <IMAGE_8> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_7> <IMAGE_8>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: wide to medium. Shura on the veranda steps in her apron with a kitchen towel shouts across the yard; pan to Anatoly by the barrel holding the toddler, spreading his free hand innocently, the unlit cigarette still in his mouth; Nadezhda laughs.
+CAMERA: pan from veranda to barrel. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, then Anatoly, Shura sharp and worried; Anatoly playful: Шура: «Толя! С ребёнком — и с самокруткой?!» Анатолий: «Да не горит она, Шур! Для вида!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: child giggling, birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K08"></a>
+#### 1-K08 · шот 2.1 · Общий · 3 с · v4
+
+**Клип:** `S1_v4_1-K08_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** Анатолий: «Ну, агроном, пошли урожай смотреть.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: wide shot. Wide shot inside the fogged greenhouse: Anatoly (cap, unlit cigarette) carries the toddler in among tomato bushes tied with cloth strips.
+CAMERA: slow push-in through the doorway. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, cheerful: «Ну, агроном, пошли урожай смотреть.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: a bumblebee buzzing, dripping water; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K09"></a>
+#### 1-K09 · шот 2.2 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K09_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+SHOT: extreme close-up detail. Extreme close-up: a toddler's little palm pats a ripe red tomato covered in droplets; he giggles.
+CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: toddler giggling, a bumblebee; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K10"></a>
+#### 1-K10 · шот 2.3 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K10_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** Анатолий: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.»
+
+**Рефы:** <IMAGE_0> S6-Anatoly-cap.jpg · <IMAGE_1> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_0> <IMAGE_1>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Anatoly gazing at his grandson, sweat on his temples under the cap.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, dreamy, warm: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: a bumblebee; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K11"></a>
+#### 1-K11 · шот 2.4 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K11_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Anatoly: his smile fades, his face goes pale, he grabs a wooden greenhouse post with one hand and holds the toddler tighter with the other, breathing shallowly. Restrained, no collapse.
+CAMERA: static, focus breathing slightly. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: ambience fades out to a muffled ringing silence; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K12"></a>
+#### 1-K12 · шот 2.5 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K12_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+SHOT: close-up. Close-up of toddler Stakhiy who stops laughing, stares at his grandfather's face, lower lip trembling, starting to whimper.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: silence, a toddler starting to whimper; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K13"></a>
+#### 1-K13 · шот 2.6 · Средний · 4 с · v4
+
+**Клип:** `S1_v4_1-K13_r1.mp4` в [папке «02 Духота просто»](https://yadi.sk/d/iZFKMFfIbNTgCA) · **Реплики:** Анатолий: «Тихо, тихо… Духота просто.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: medium shot. Medium shot: Anatoly straightens up, forces a smile and rocks the whimpering toddler until he calms down.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, soothing, forcing lightness: «Тихо, тихо… Духота просто.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: ambience returns, a bumblebee; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K14"></a>
+#### 1-K14 · шот 3.1 · Общий · 3 с · v4
+
+**Клип:** `S1_v4_1-K14_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Надежда: «Аркаш! А мы вас к вечеру ждали!»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+SHOT: wide shot. Wide shot at the dacha gate: Arkady carries two string bags (a loaf, glass kefir bottles with foil caps), Nina in a headscarf behind him; Nadezhda hurries towards them carrying the toddler Stakhiy.
+CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, joyful: «Аркаш! А мы вас к вечеру ждали!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: a creaking gate, a distant suburban train; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K15"></a>
+#### 1-K15 · шот 3.2 · Средний · 4 с · v4
+
+**Клип:** `S1_v4_1-K15_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Аркадий: «Ох… тяжёлый стал, мужик!»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+SHOT: medium shot. Medium shot: Arkady takes the toddler from Nadezhda and tosses him up gently once — his face twitches with pain; he catches the boy, presses a hand to his left side and laughs it off; the toddler giggles.
+CAMERA: handheld, gentle. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, laughing through a wince: «Ох… тяжёлый стал, мужик!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: child laughter; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K16"></a>
+#### 1-K16 · шот 3.3 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K16_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Нина: «Аркаша, ты чего за бок держишься?»
+
+**Рефы:** <IMAGE_0> S6-Nina.jpg · <IMAGE_1> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Nina, her sharp eyes fixed on her son's hand at his side.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, quietly alarmed: «Аркаша, ты чего за бок держишься?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K17"></a>
+#### 1-K17 · шот 3.4 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K17_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Аркадий: «Пустяки, мам. Сумки тянул.»
+
+**Рефы:** <IMAGE_0> S6-Arkady.jpg · <IMAGE_1> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Arkady waving it away with an easy smile that doesn't quite reach his eyes.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, dismissive, light: «Пустяки, мам. Сумки тянул.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K18"></a>
+#### 1-K18 · шот 3.5 · Средний · 3 с · v4
+
+**Клип:** `S1_v4_1-K18_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Анатолий: «Ну! За Стахия. Чтоб рос, а мы — смотрели.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: medium shot. Medium shot of the family table under the cherry tree: Anatoly in his cap, unlit cigarette in the corner of his mouth, the toddler on his knee, raises a faceted glass of cherry compote; everyone raises glasses.
+CAMERA: slow dolly along the table. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, festive: «Ну! За Стахия. Чтоб рос, а мы — смотрели.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: glasses clinking, birds; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K19"></a>
+#### 1-K19 · шот 3.6 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K19_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Шура: «Смотрельщик… Таблетку выпил?»
+
+**Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Shura, not smiling, watching her husband with worry hidden behind grumbling.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, grumbling, worried: «Смотрельщик… Таблетку выпил?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K20"></a>
+#### 1-K20 · шот 3.7 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K20_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Надежда: «Пап… ты какой-то бледный.»
+
+**Рефы:** <IMAGE_0> S6-Nadezhda.jpg · <IMAGE_1> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Nadezhda studying her father's face, concern growing.
+CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, soft, worried: «Пап… ты какой-то бледный.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K21"></a>
+#### 1-K21 · шот 3.8 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K21_r1.mp4` в [папке «03 Пустяки, мам»](https://yadi.sk/d/TCuQyLEl9iZRXQ) · **Реплики:** Анатолий: «Это от счастья, Надюш. Все в сборе.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: close-up. Close-up of Anatoly, pale but smiling, while the toddler on his knee reaches up and touches his grandfather's stubbly cheek.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, gentle, reassuring: «Это от счастья, Надюш. Все в сборе.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: birdsong, cutlery; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K22"></a>
+#### 1-K22 · шот 4.1 · Средний · 3 с · v4
+
+**Клип:** `S1_v4_1-K22_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** Анатолий: «Баю-бай, агроном… Завтра опять в теплицу.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: indoors — no cap, no cigarette.
+SHOT: medium shot. Medium shot of the dacha living room: Anatoly, indoors without cap and without cigarette, slowly walks and rocks the drowsy toddler in his arms.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, softly half-singing: «Баю-бай, агроном… Завтра опять в теплицу.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: pendulum clock ticking, crickets outside; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K23"></a>
+#### 1-K23 · шот 4.2 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K23_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** Стахий: «(лепет) Де-да…»; Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: indoors — no cap, no cigarette.
+SHOT: close-up. Close-up of the toddler falling asleep on Anatoly's shoulder, babbling sleepily; Anatoly's face beside him, full of love, whispers back.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (sleepy babble), then Anatoly (whisper), tender: Стахий: «Де-да…» Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K24"></a>
+#### 1-K24 · шот 4.3 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K24_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+ANATOLY RULE: indoors — no cap, no cigarette.
+SHOT: extreme close-up detail. Extreme close-up: Anatoly's fingers hang the pair of joined cherries on the wooden rail of a child's cot, the sleeping toddler soft-focus below.
+CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K25"></a>
+#### 1-K25 · шот 4.4 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K25_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: extreme close-up detail. Detail shot in the kitchen: a white enamel kettle with painted flowers on a gas stove, steam rising, starting to whistle; Shura's back at the stove, out of focus.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: kettle whistle rising; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K26"></a>
+#### 1-K26 · шот 4.5 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K26_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** Анатолий: «Шура… Шур…»
+
+**Рефы:** <IMAGE_0> S6-Anatoly.jpg · <IMAGE_1> S6-Anatoly-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+ANATOLY RULE: indoors — no cap, no cigarette.
+SHOT: close-up. Close-up of Anatoly in the armchair by the window, an unfinished hazel fishing rod and pocket knife on his knees: his hand slowly rises to his chest, he calls out very quietly; calm, not dramatic, no convulsions.
+CAMERA: very slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, barely audible, drowned by the kettle whistle: «Шура… Шур…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: loud kettle whistle from the kitchen covering his voice; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K27"></a>
+#### 1-K27 · шот 4.6 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K27_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** —
+
+**Рефы:** 
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): .
+SHOT: extreme close-up detail. Detail at floor level: an old man's hand slips off the armrest, the unfinished hazel fishing rod rolls softly onto the rug. Nothing graphic.
+CAMERA: static, low angle. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: the kettle whistle stops abruptly, silence, pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K28"></a>
+#### 1-K28 · шот 4.7 · Средний → крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K28_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** Шура: «Толь, чай остынет…»
+
+**Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: medium to close-up. Shura enters from the kitchen holding two polka-dot cups, smiling; she sees the armchair (only the back of the armchair with a motionless grey-haired figure in it is visible, face not visible), stops, her smile dies, the cups slip from her hands onto the rug.
+CAMERA: push-in to Shura's face. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, casual, then trailing off: «Толь, чай остынет…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: two cups thudding onto the rug, tea splashing; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K29"></a>
+#### 1-K29 · шот 4.8 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K29_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** Шура: «Толенька… Надя!!!»
+
+**Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Shura: disbelief turns to horror, she screams for her daughter.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, breaking, then a scream: «Толенька… Надя!!!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: the scream, then silence; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K30"></a>
+#### 1-K30 · шот 5.1 · Средний · 3 с · v4
+
+**Клип:** `S1_v4_1-K30_r1.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** Аркадий: «Скорая едет! Со станции дозвонился!»
+
+**Рефы:** <IMAGE_0> S6-Arkady.jpg · <IMAGE_1> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: medium shot. Medium shot: the door bursts open, Arkady stands in the doorway out of breath, one hand on the frame, the other pressed to his chest.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, breathless, urgent: «Скорая едет! Со станции дозвонился!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: heavy breathing, crickets; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K31"></a>
+#### 1-K31 · шот 5.2 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K31_r1.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** Надежда: «Не надо уже, Аркаш… Не надо.»
+
+**Рефы:** <IMAGE_0> S6-Nadezhda.jpg · <IMAGE_1> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: close-up. Close-up of Nadezhda kneeling by the armchair (seen only from behind, no one's face visible in it), tears streaming, slowly shaking her head.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, broken whisper: «Не надо уже, Аркаш… Не надо.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K32"></a>
+#### 1-K32 · шот 5.3 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K32_r2.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** Шура: «Ты ж обещал… внуку удочку обещал…»
+
+**Примечание:** дубль r2; r1 отбракован — за спиной Шуры виден дед Анатолий.
+
+**Рефы:** <IMAGE_0> S6-Anatoly.jpg · <IMAGE_1> S6-Anatoly-Head-V2.jpg · <IMAGE_2> S6-Shura.jpg · <IMAGE_3> S6-Shura-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+ANATOLY RULE: indoors — no cap, no cigarette.
+SHOT: close-up. Close-up of Shura clutching Anatoly's grey tweed cap to her chest, rocking slightly, whispering.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, whispering through tears: «Ты ж обещал… внуку удочку обещал…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet room tone, clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K33"></a>
+#### 1-K33 · шот 5.4 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K33_r2.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** —
+
+**Примечание:** дубль r2; r1 отбракован — в зеркале отражается лицо мужчины.
+
+**Рефы:** <IMAGE_0> S6-Nina.jpg · <IMAGE_1> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+SHOT: extreme close-up detail. Detail: Nina's hands drape a black headscarf over the mirror of the polished sideboard.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: rustle of fabric, clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K34"></a>
+#### 1-K34 · шот 5.5 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K34_r1.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+SHOT: close-up. Close-up of toddler Stakhiy awake in his wooden cot, crying and reaching his arms up through the rails, the pair of cherries hanging on the rail above him.
+CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: toddler crying, pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K35"></a>
+#### 1-K35 · шот 5.6 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K35_r1.mp4` в [папке «05 Не надо уже»](https://yadi.sk/d/KJ2ZC3DCcMJDZw) · **Реплики:** Надежда: «Тш-ш… Мама тут. Мама тут.»
+
+**Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him.
+CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K36"></a>
+#### 1-K36 · шот 6.1 · Общий · 3 с · v4
+
+**Клип:** `S1_v4_1-K36_r2.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** —
+
+**Примечание:** дубль r2; r1 отбракован — во дворе стоит дед в кепке (он уже умер), кепка должна лежать на бочке.
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
+SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; Anatoly's grey tweed cap lies on the rim of the barrel.
+CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: wind, drops falling from the cherry tree, a distant crow; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K37"></a>
+#### 1-K37 · шот 6.2 · Деталь · 3 с · v4
+
+**Клип:** `S1_v4_1-K37_r1.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** Стахий: «(лепет) Де-да…»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap).
+SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly.
+CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K38"></a>
+#### 1-K38 · шот 6.3 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K38_r2.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** Нина: «Нету деды, маленький. Нету.»
+
+**Примечание:** дубль r2; r1 отбракован — Нина улыбается вместо слёз.
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Nina.jpg · <IMAGE_4> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+SHOT: close-up. Close-up of Nina with tears in her eyes, pressing her cheek to the toddler's head.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, quiet, through tears: «Нету деды, маленький. Нету.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K39"></a>
+#### 1-K39 · шот 6.4 · Средний · 4 с · v4
+
+**Клип:** `S1_v4_1-K39_r1.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** Аркадий: «Иди к папке, богатырь. Ну-ну, не реви.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+SHOT: medium shot. Medium shot: Arkady walks up; the toddler stretches both arms towards him; Arkady lifts him from Nina's lap, wincing slightly as he bends; the toddler is whimpering softly.
+CAMERA: slow dolly in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, gentle, cheering him up: «Иди к папке, богатырь. Ну-ну, не реви.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K40"></a>
+#### 1-K40 · шот 6.5 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K40_r1.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** Аркадий: «Гляди. Две вишни — одна ветка. Так дед говорил.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+SHOT: close-up. Close-up of Arkady plucking the pair of joined cherries and showing them to his son, exactly as the grandfather did; the toddler's hand closes around them.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, tender, voice catching: «Гляди. Две вишни — одна ветка. Так дед говорил.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet ambience only (minor guitar theme added in edit); no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K41"></a>
+#### 1-K41 · шот 6.6 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K41_r1.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+SHOT: close-up. Close-up: Arkady hugs the toddler tightly; over the boy's shoulder Arkady's face twists in pain he hides, his free hand pressing hard into his side, but he says nothing.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K42"></a>
+#### 1-K42 · шот 6.7 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K42_r1.mp4` в [папке «06 Иди к папке»](https://yadi.sk/d/2K6FLr8s2Cq9Zw) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nina.jpg · <IMAGE_3> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Nina on the bench, seeing her son's grimace, slowly raising her hand to her lips.
+CAMERA: static, long lens. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K43"></a>
+#### 1-K43 · шот 7.1 · Средний · 3 с · v4
+
+**Клип:** `S1_v4_1-K43_r2.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** Нина: «Аркаша. Третий раз за день за бок хватаешься.»
+
+**Примечание:** дубль r2; r1 отбракован — Аркадий опирается на забор, а не на стойку теплицы.
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg · <IMAGE_4> S6-Nina.jpg · <IMAGE_5> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>).
+SHOT: medium shot. Medium shot at dusk: Arkady leans on the same wooden post of the greenhouse door, breathing heavily; Nina approaches from behind.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, firm, quiet: «Аркаша. Третий раз за день за бок хватаешься.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K44"></a>
+#### 1-K44 · шот 7.2 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K44_r2.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** Аркадий: «Мам, пустяки. Не выспался.»
+
+**Примечание:** дубль r2; r1 отбракован — реплика прозвучала не полностью («Пустяки»).
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Arkady with a tired forced smile in the blue dusk light.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, dismissive, tired: «Мам, пустяки. Не выспался.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K45"></a>
+#### 1-K45 · шот 7.3 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K45_r1.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** Нина: «У Толи тоже были пустяки. Завтра же — к врачу.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nina.jpg · <IMAGE_3> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Nina, eyes glistening, voice hard as iron.
+CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, hard, frightened: «У Толи тоже были пустяки. Завтра же — к врачу.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K46"></a>
+#### 1-K46 · шот 7.4 · Крупный · 4 с · v4
+
+**Клип:** `S1_v4_1-K46_r1.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** Аркадий: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Arkady giving in, lowering his eyes, speaking very quietly.
+CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, very quiet: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+```
+
+<a id="1-K47"></a>
+#### 1-K47 · шот 7.5 · Средний · 3 с · v4
+
+**Клип:** `S1_v4_1-K47_r1.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** Надежда: «Что — ни слова, Аркаш?»
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nadezhda.jpg · <IMAGE_3> S6-Nadezhda-Head-V2.jpg · <IMAGE_4> S6-Arkady.jpg · <IMAGE_5> S6-Arkady-Head-V2.jpg · <IMAGE_6> S6-Nina.jpg · <IMAGE_7> S6-Nina-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_6> <IMAGE_7>).
+SHOT: medium shot. Medium shot: behind them Nadezhda stands frozen holding an enamel bowl of cucumbers; focus racks from Arkady and Nina to her.
+CAMERA: rack focus to Nadezhda. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, quiet, shaken: «Что — ни слова, Аркаш?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
+SOUND: crickets fall silent; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="1-K48"></a>
+#### 1-K48 · шот 7.6 · Крупный · 3 с · v4
+
+**Клип:** `S1_v4_1-K48_r1.mp4` в [папке «07 Ни слова»](https://yadi.sk/d/COXqXS25WdzmrA) · **Реплики:** —
+
+**Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: close-up. Close-up of Arkady slowly turning around, his face frozen; hold, then cut to black.
+CAMERA: static, then fade to black. Emotion on faces must read clearly; eyes in sharp focus.
+SPEECH: none — no dialogue in this shot.
+SOUND: crickets stop, total silence; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+```
+
+<a id="scene-1-v4-wan"></a>
+### Версия Wan 3.0 v4 · 7 частей по 30 с · очередь Topview (14.12.2026)
+
+Каждая сцена серии — одна часть Wan 3.0 (omni reference, 720p, 9:16, звук включён). Только бесплатно: Unlimited, 0 кредитов, доска «Стахий», запуск через браузер на wake робота. Пункты 1-W401…1-W407 стоят первыми в общей очереди `ops/topview-launch-queue.json` (priority −1.00…−0.94). Запросы — `projects/stikhiy/references/scenes/scene-1/v4/launch/`.
+
+<a id="1-W401"></a>
+#### 1-W401 · 30 с · READY · Wan 3.0 v4 · сцена 1 «У тебя опять руки трясутся»
+
+**Входы:** @Image1 [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) · @Image2 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image3 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image4 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image5 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image6 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K01, 1-K02, 1-K03, 1-K04, 1-K05, 1-K06, 1-K07
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 1 «У тебя опять руки трясутся». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 27 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-LOC01-dacha-v3.webp — location; @Image2 = S6-LOC-dacha-shower.webp — location; @Image3 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image4 = S6-Anatoly-Head-V2-cap.webp — Anatoly outdoors (cap); @Image5 = S6-Shura-Head-V2.webp — Shura; @Image6 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard by the big dark rain barrel under the cherry tree (greenhouse just to the RIGHT of the barrel).
+
+[0.0–3.3 s] SHOT: close-up. Close-up of Nadezhda reaching out with both hands, her eyes fixed anxiously on her father's hands holding the toddler (Anatoly and Stakhiy at the frame edge, soft focus). CAMERA: static, she leans into frame. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, anxious, sharp: «Пап, отдай его мне. У тебя опять руки трясутся.». SOUND: birdsong, a distant suburban train horn.
+[3.3–7.3 s] SHOT: close-up. Close-up of Anatoly in his grey tweed flat cap, an unlit hand-rolled cigarette in the corner of his mouth, holding toddler Stakhiy against his shoulder and turning slightly away from his daughter; his hands tremble a little. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, stubborn, hurt, hoarse: «Не трясутся. Своё ношу — не уроню.». SOUND: birdsong.
+[7.3–11.6 s] SHOT: medium shot. Medium shot under the cherry tree by the rain barrel: Anatoly, with the toddler on his arm, plucks a pair of cherries joined on one stem and dangles them in front of the boy. CAMERA: slow lateral dolly. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, tender: «Гляди, Стахий. Две вишни — одна ветка. Это мы с тобой.». SOUND: rustling leaves, water lapping in the barrel.
+[11.6–14.6 s] SHOT: extreme close-up detail. Extreme close-up: chubby toddler fingers grab the pair of cherries from Anatoly's weathered fingers; the toddler babbles happily. CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (toddler babble, not a word), happy babble: «Де-да!». SOUND: toddler laughter, birdsong.
+[14.6–18.6 s] SHOT: close-up. Close-up of Anatoly, moved almost to tears, laughing, the unlit cigarette bobbing in his lips. CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, overjoyed: Слыхала?! «Деда» сказал! Первым — меня!. SOUND: birdsong.
+[18.6–21.6 s] SHOT: close-up. Close-up of Nadezhda softening, smiling despite her worry, shaking her head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, teasing, warm: Он «дай» сказал, пап.. SOUND: child laughter.
+[21.6–27.1 s] SHOT: wide to medium. Shura on the veranda steps in her apron with a kitchen towel shouts across the yard; pan to Anatoly by the barrel holding the toddler, spreading his free hand innocently, the unlit cigarette still in his mouth; Nadezhda laughs. CAMERA: pan from veranda to barrel. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, then Anatoly, Shura sharp and worried; Anatoly playful: Шура: «Толя! С ребёнком — и с самокруткой?!» Анатолий: «Да не горит она, Шур! Для вида!». SOUND: child giggling, birdsong.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W402"></a>
+#### 1-W402 · 30 с · READY · Wan 3.0 v4 · сцена 2 «Духота просто»
+
+**Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image3 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K08, 1-K09, 1-K10, 1-K11, 1-K12, 1-K13
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 2 «Духота просто». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 22 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Anatoly-Head-V2-cap.webp — Anatoly outdoors (cap); @Image3 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: inside the fogged plastic-film greenhouse just to the right of the barrel.
+
+[0.0–3.0 s] SHOT: wide shot. Wide shot inside the fogged greenhouse: Anatoly (cap, unlit cigarette) carries the toddler in among tomato bushes tied with cloth strips. CAMERA: slow push-in through the doorway. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, cheerful: «Ну, агроном, пошли урожай смотреть.». SOUND: a bumblebee buzzing, dripping water.
+[3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: a toddler's little palm pats a ripe red tomato covered in droplets; he giggles. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: toddler giggling, a bumblebee.
+[6.0–11.5 s] SHOT: close-up. Close-up of Anatoly gazing at his grandson, sweat on his temples under the cap. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, dreamy, warm: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.». SOUND: a bumblebee.
+[11.5–15.5 s] SHOT: close-up. Close-up of Anatoly: his smile fades, his face goes pale, he grabs a wooden greenhouse post with one hand and holds the toddler tighter with the other, breathing shallowly. Restrained, no collapse. CAMERA: static, focus breathing slightly. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: ambience fades out to a muffled ringing silence.
+[15.5–18.5 s] SHOT: close-up. Close-up of toddler Stakhiy who stops laughing, stares at his grandfather's face, lower lip trembling, starting to whimper. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: silence, a toddler starting to whimper.
+[18.5–22.5 s] SHOT: medium shot. Medium shot: Anatoly straightens up, forces a smile and rocks the whimpering toddler until he calms down. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, soothing, forcing lightness: «Тихо, тихо… Духота просто.». SOUND: ambience returns, a bumblebee.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W403"></a>
+#### 1-W403 · 30 с · READY · Wan 3.0 v4 · сцена 3 «Пустяки, мам»
+
+**Входы:** @Image1 [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) · @Image2 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image7 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image8 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K14, 1-K15, 1-K16, 1-K17, 1-K18, 1-K19, 1-K20, 1-K21
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 3 «Пустяки, мам». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-LOC01-dacha-v3.webp — location; @Image2 = S6-LOC-dacha-shower.webp — location; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Nina-Head-V2.webp — Nina; @Image5 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image6 = S6-Anatoly-Head-V2-cap.webp — Anatoly outdoors (cap); @Image7 = S6-Shura-Head-V2.webp — Shura; @Image8 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard: gate, table under the cherry tree with a checkered oilcloth.
+
+[0.0–3.1 s] SHOT: wide shot. Wide shot at the dacha gate: Arkady carries two string bags (a loaf, glass kefir bottles with foil caps), Nina in a headscarf behind him; Nadezhda hurries towards them carrying the toddler Stakhiy. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, joyful: «Аркаш! А мы вас к вечеру ждали!». SOUND: a creaking gate, a distant suburban train.
+[3.1–7.1 s] SHOT: medium shot. Medium shot: Arkady takes the toddler from Nadezhda and tosses him up gently once — his face twitches with pain; he catches the boy, presses a hand to his left side and laughs it off; the toddler giggles. CAMERA: handheld, gentle. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, laughing through a wince: «Ох… тяжёлый стал, мужик!». SOUND: child laughter.
+[7.1–10.1 s] SHOT: close-up. Close-up of Nina, her sharp eyes fixed on her son's hand at his side. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, quietly alarmed: «Аркаша, ты чего за бок держишься?». SOUND: quiet natural ambience.
+[10.1–13.1 s] SHOT: close-up. Close-up of Arkady waving it away with an easy smile that doesn't quite reach his eyes. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, dismissive, light: «Пустяки, мам. Сумки тянул.». SOUND: quiet natural ambience.
+[13.1–17.3 s] SHOT: medium shot. Medium shot of the family table under the cherry tree: Anatoly in his cap, unlit cigarette in the corner of his mouth, the toddler on his knee, raises a faceted glass of cherry compote; everyone raises glasses. CAMERA: slow dolly along the table. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, festive: «Ну! За Стахия. Чтоб рос, а мы — смотрели.». SOUND: glasses clinking, birds.
+[17.3–20.3 s] SHOT: close-up. Close-up of Shura, not smiling, watching her husband with worry hidden behind grumbling. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, grumbling, worried: «Смотрельщик… Таблетку выпил?». SOUND: quiet natural ambience.
+[20.3–24.3 s] SHOT: close-up. Close-up of Nadezhda studying her father's face, concern growing. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, soft, worried: «Пап… ты какой-то бледный.». SOUND: quiet natural ambience.
+[24.3–27.5 s] SHOT: close-up. Close-up of Anatoly, pale but smiling, while the toddler on his knee reaches up and touches his grandfather's stubbly cheek. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, gentle, reassuring: «Это от счастья, Надюш. Все в сборе.». SOUND: birdsong, cutlery.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W404"></a>
+#### 1-W404 · 30 с · READY · Wan 3.0 v4 · сцена 4 Чайник
+
+**Входы:** @Image1 [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · @Image2 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image3 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K22, 1-K23, 1-K24, 1-K25, 1-K26, 1-K27, 1-K28, 1-K29
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 4 Чайник. Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-Anatoly-Head-V2.webp — Anatoly indoors (no cap); @Image2 = S6-Shura-Head-V2.webp — Shura; @Image3 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: interior of the dacha house in the evening: wool rug on the wall, pendulum clock, polished sideboard with a mirror, armchair by the window, warm lampshade light; kitchen with a gas stove through the doorway.
+
+[0.0–4.1 s] SHOT: medium shot. Medium shot of the dacha living room: Anatoly, indoors without cap and without cigarette, slowly walks and rocks the drowsy toddler in his arms. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, softly half-singing: «Баю-бай, агроном… Завтра опять в теплицу.». SOUND: pendulum clock ticking, crickets outside.
+[4.1–8.1 s] SHOT: close-up. Close-up of the toddler falling asleep on Anatoly's shoulder, babbling sleepily; Anatoly's face beside him, full of love, whispers back. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (sleepy babble), then Anatoly (whisper), tender: Стахий: «Де-да…» Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.». SOUND: pendulum clock ticking.
+[8.1–11.1 s] SHOT: extreme close-up detail. Extreme close-up: Anatoly's fingers hang the pair of joined cherries on the wooden rail of a child's cot, the sleeping toddler soft-focus below. CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: pendulum clock ticking.
+[11.1–14.1 s] SHOT: extreme close-up detail. Detail shot in the kitchen: a white enamel kettle with painted flowers on a gas stove, steam rising, starting to whistle; Shura's back at the stove, out of focus. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: kettle whistle rising.
+[14.1–18.1 s] SHOT: close-up. Close-up of Anatoly in the armchair by the window, an unfinished hazel fishing rod and pocket knife on his knees: his hand slowly rises to his chest, he calls out very quietly; calm, not dramatic, no convulsions. CAMERA: very slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, barely audible, drowned by the kettle whistle: «Шура… Шур…». SOUND: loud kettle whistle from the kitchen covering his voice.
+[18.1–21.1 s] SHOT: extreme close-up detail. Detail at floor level: an old man's hand slips off the armrest, the unfinished hazel fishing rod rolls softly onto the rug. Nothing graphic. CAMERA: static, low angle. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: the kettle whistle stops abruptly, silence, pendulum clock ticking.
+[21.1–25.1 s] SHOT: medium to close-up. Shura enters from the kitchen holding two polka-dot cups, smiling; she sees the armchair (only the back of the armchair with a motionless grey-haired figure in it is visible, face not visible), stops, her smile dies, the cups slip from her hands onto the rug. CAMERA: push-in to Shura's face. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, casual, then trailing off: «Толь, чай остынет…». SOUND: two cups thudding onto the rug, tea splashing.
+[25.1–28.1 s] SHOT: close-up. Close-up of Shura: disbelief turns to horror, she screams for her daughter. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, breaking, then a scream: «Толенька… Надя!!!». SOUND: the scream, then silence.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W405"></a>
+#### 1-W405 · 30 с · READY · Wan 3.0 v4 · сцена 5 «Не надо уже»
+
+**Входы:** @Image1 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image2 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image3 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image4 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image5 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K30, 1-K31, 1-K32, 1-K33, 1-K34, 1-K35
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 5 «Не надо уже». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 21 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-Arkady-Head-V2.webp — Arkady; @Image2 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image3 = S6-Shura-Head-V2.webp — Shura; @Image4 = S6-Nina-Head-V2.webp — Nina; @Image5 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: interior of the dacha house at night, warm lampshade light.
+
+[0.0–3.0 s] SHOT: medium shot. Medium shot: the door bursts open, Arkady stands in the doorway out of breath, one hand on the frame, the other pressed to his chest. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, breathless, urgent: «Скорая едет! Со станции дозвонился!». SOUND: heavy breathing, crickets.
+[3.0–7.0 s] SHOT: close-up. Close-up of Nadezhda kneeling by the armchair (seen only from behind, no one's face visible in it), tears streaming, slowly shaking her head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, broken whisper: «Не надо уже, Аркаш… Не надо.». SOUND: pendulum clock ticking.
+[7.0–11.0 s] SHOT: close-up. Close-up of Shura clutching Anatoly's grey tweed cap to her chest, rocking slightly, whispering. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, whispering through tears: «Ты ж обещал… внуку удочку обещал…». SOUND: quiet room tone, clock ticking.
+[11.0–14.0 s] SHOT: extreme close-up detail. Detail: Nina's hands drape a black headscarf over the mirror of the polished sideboard. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: rustle of fabric, clock ticking.
+[14.0–17.0 s] SHOT: close-up. Close-up of toddler Stakhiy awake in his wooden cot, crying and reaching his arms up through the rails, the pair of cherries hanging on the rail above him. CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: toddler crying, pendulum clock ticking.
+[17.0–21.0 s] SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». SOUND: pendulum clock ticking.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W406"></a>
+#### 1-W406 · 30 с · READY · Wan 3.0 v4 · сцена 6 «Иди к папке»
+
+**Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K36, 1-K37, 1-K38, 1-K39, 1-K40, 1-K41, 1-K42
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 6 «Иди к папке». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 25 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-Head-V2.webp — Nina; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard by the rain barrel, overcast day, three days later.
+
+[0.0–3.0 s] SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; Anatoly's grey tweed cap lies on the rim of the barrel. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind, drops falling from the cherry tree, a distant crow.
+[3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». SOUND: wind.
+[6.0–10.0 s] SHOT: close-up. Close-up of Nina with tears in her eyes, pressing her cheek to the toddler's head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, quiet, through tears: «Нету деды, маленький. Нету.». SOUND: wind.
+[10.0–14.0 s] SHOT: medium shot. Medium shot: Arkady walks up; the toddler stretches both arms towards him; Arkady lifts him from Nina's lap, wincing slightly as he bends; the toddler is whimpering softly. CAMERA: slow dolly in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, gentle, cheering him up: «Иди к папке, богатырь. Ну-ну, не реви.». SOUND: wind.
+[14.0–18.1 s] SHOT: close-up. Close-up of Arkady plucking the pair of joined cherries and showing them to his son, exactly as the grandfather did; the toddler's hand closes around them. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, tender, voice catching: «Гляди. Две вишни — одна ветка. Так дед говорил.». SOUND: quiet ambience only (minor guitar theme added in edit).
+[18.1–22.1 s] SHOT: close-up. Close-up: Arkady hugs the toddler tightly; over the boy's shoulder Arkady's face twists in pain he hides, his free hand pressing hard into his side, but he says nothing. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind.
+[22.1–25.1 s] SHOT: close-up. Close-up of Nina on the bench, seeing her son's grimace, slowly raising her hand to her lips. CAMERA: static, long lens. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
+<a id="1-W407"></a>
+#### 1-W407 · 30 с · READY · Wan 3.0 v4 · сцена 7 «Только Наде — ни слова»
+
+**Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image3 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image4 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · **Шоты:** 1-K43, 1-K44, 1-K45, 1-K46, 1-K47, 1-K48
+
+```text
+Stakhiy, scene 1 v4 «Одна ветка» — scene 7 «Только Наде — ни слова». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 20 s; join segments with one clear cut each; after the last segment a calm hold.
+
+STYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.
+
+RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
+
+REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Arkady-Head-V2.webp — Arkady; @Image3 = S6-Nina-Head-V2.webp — Nina; @Image4 = S6-Nadezhda-Head-V2.webp — Nadezhda. Location: by the greenhouse door at dusk, blue evening light.
+
+[0.0–3.0 s] SHOT: medium shot. Medium shot at dusk: Arkady leans on the same wooden post of the greenhouse door, breathing heavily; Nina approaches from behind. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, firm, quiet: «Аркаша. Третий раз за день за бок хватаешься.». SOUND: crickets at dusk.
+[3.0–6.0 s] SHOT: close-up. Close-up of Arkady with a tired forced smile in the blue dusk light. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, dismissive, tired: «Мам, пустяки. Не выспался.». SOUND: quiet natural ambience.
+[6.0–10.0 s] SHOT: close-up. Close-up of Nina, eyes glistening, voice hard as iron. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, hard, frightened: «У Толи тоже были пустяки. Завтра же — к врачу.». SOUND: crickets at dusk.
+[10.0–14.0 s] SHOT: close-up. Close-up of Arkady giving in, lowering his eyes, speaking very quietly. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, very quiet: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.». SOUND: quiet natural ambience.
+[14.0–17.0 s] SHOT: medium shot. Medium shot: behind them Nadezhda stands frozen holding an enamel bowl of cucumbers; focus racks from Arkady and Nina to her. CAMERA: rack focus to Nadezhda. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, quiet, shaken: «Что — ни слова, Аркаш?». SOUND: crickets fall silent.
+[17.0–20.0 s] SHOT: close-up. Close-up of Arkady slowly turning around, his face frozen; hold, then cut to black. CAMERA: static, then fade to black. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: crickets stop, total silence.
+
+AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+```
+
 <a id="scene-1-video"></a>
 ### Видео сцены 1 — две версии
 
@@ -3209,6 +4292,11 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 #### Версия Grok v3 · «как в сериале»
 
 Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и актуальный монтаж v3.1 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) (прежний v3 — [тут](https://yadi.sk/i/Cgb2x5TEYPsI3g)). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)», актуальный монтаж — v3.1. Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
+
+<a id="scene-1-video-grok-v4"></a>
+#### Версия Grok v4 · «Одна ветка»
+
+Статус: **готово** (14.12.2026) — 48 шотов 1-K01…1-K48 и монтаж 2:54: [открыть на Яндекс Диске](https://yadi.sk/i/eRwFvfOt5gGy0g), папка [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g). Карточки и промты — [раздел v4](#scene-1-v4); сюжет — новая серия по сценарию v3 (14.12.2026). Wan 3.0 v4 — 7 частей 1-W401…1-W407 первыми в очереди Topview, см. [раздел](#scene-1-v4-wan).
 
 <a id="scene-1-video-wan30"></a>
 #### Версия Wan 3.0

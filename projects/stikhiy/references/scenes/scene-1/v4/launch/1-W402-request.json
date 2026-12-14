@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "task": "stikhiy-v4-20261214",
+ "scene_id": 1,
+ "version": "v4",
+ "part": "1-W402",
+ "queue_item_id": "1-W402-WAN30",
+ "built_at": "2026-12-14T00:03:42Z",
+ "title": "Стахий · серия 1 v4 · сцена 2 «Духота просто»",
+ "what_goes_out": {
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "mode": "omni_reference",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "quantity": 1,
+  "native_audio": true,
+  "board": {
+   "board_id": "e4156a8c422a4904b88b7bce6018b796",
+   "board_name": "Стахий"
+  },
+  "billing": {
+   "route": "topview.ai website, Unlimited mode, visible price 0",
+   "max_credits": 0,
+   "paid_mcp_forbidden": true
+  },
+  "prompt": {
+   "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
+   "sha256": "be09a71b5aa66f6a8a60186eb94a08aa9d1d2b35d04f71100a4ed648dd821ee0",
+   "normalized_sha256": "7355aec4a059f11bacfff7669b36e81b98d80579b48ace60b7d3b5cac4d8ed29",
+   "chars": 3933,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 2 «Духота просто». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 22 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Anatoly-Head-V2-cap.webp — Anatoly outdoors (cap); @Image3 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: inside the fogged plastic-film greenhouse just to the right of the barrel.\n\n[0.0–3.0 s] SHOT: wide shot. Wide shot inside the fogged greenhouse: Anatoly (cap, unlit cigarette) carries the toddler in among tomato bushes tied with cloth strips. CAMERA: slow push-in through the doorway. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, cheerful: «Ну, агроном, пошли урожай смотреть.». SOUND: a bumblebee buzzing, dripping water.\n[3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: a toddler's little palm pats a ripe red tomato covered in droplets; he giggles. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: toddler giggling, a bumblebee.\n[6.0–11.5 s] SHOT: close-up. Close-up of Anatoly gazing at his grandson, sweat on his temples under the cap. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, dreamy, warm: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.». SOUND: a bumblebee.\n[11.5–15.5 s] SHOT: close-up. Close-up of Anatoly: his smile fades, his face goes pale, he grabs a wooden greenhouse post with one hand and holds the toddler tighter with the other, breathing shallowly. Restrained, no collapse. CAMERA: static, focus breathing slightly. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: ambience fades out to a muffled ringing silence.\n[15.5–18.5 s] SHOT: close-up. Close-up of toddler Stakhiy who stops laughing, stares at his grandfather's face, lower lip trembling, starting to whimper. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: silence, a toddler starting to whimper.\n[18.5–22.5 s] SHOT: medium shot. Medium shot: Anatoly straightens up, forces a smile and rocks the whimpering toddler until he calms down. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, soothing, forcing lightness: «Тихо, тихо… Духота просто.». SOUND: ambience returns, a bumblebee.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience."
+  },
+  "references": [
+   {
+    "slot": "@Image1",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+    "role": "location",
+    "required": true
+   },
+   {
+    "slot": "@Image2",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+    "role": "Anatoly outdoors (cap)",
+    "required": true
+   },
+   {
+    "slot": "@Image3",
+    "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+    "role": "Stakhiy",
+    "required": true
+   }
+  ]
+ }
+}

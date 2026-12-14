@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "task": "stikhiy-v4-20261214",
+ "scene_id": 1,
+ "version": "v4",
+ "part": "1-W407",
+ "queue_item_id": "1-W407-WAN30",
+ "built_at": "2026-12-14T00:03:42Z",
+ "title": "Стахий · серия 1 v4 · сцена 7 «Только Наде — ни слова»",
+ "what_goes_out": {
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "mode": "omni_reference",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "quantity": 1,
+  "native_audio": true,
+  "board": {
+   "board_id": "e4156a8c422a4904b88b7bce6018b796",
+   "board_name": "Стахий"
+  },
+  "billing": {
+   "route": "topview.ai website, Unlimited mode, visible price 0",
+   "max_credits": 0,
+   "paid_mcp_forbidden": true
+  },
+  "prompt": {
+   "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
+   "sha256": "bf6adb51af2a8a0defafd2c934f2f30a087c2c80879c4b738ebadc5a530c0a9c",
+   "normalized_sha256": "500c69e847e1f2a1df67acf5724dd6a43292d935018402e9ce84f2e700a13823",
+   "chars": 3839,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 7 «Только Наде — ни слова». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 20 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Arkady-Head-V2.webp — Arkady; @Image3 = S6-Nina-Head-V2.webp — Nina; @Image4 = S6-Nadezhda-Head-V2.webp — Nadezhda. Location: by the greenhouse door at dusk, blue evening light.\n\n[0.0–3.0 s] SHOT: medium shot. Medium shot at dusk: Arkady leans on the same wooden post of the greenhouse door, breathing heavily; Nina approaches from behind. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, firm, quiet: «Аркаша. Третий раз за день за бок хватаешься.». SOUND: crickets at dusk.\n[3.0–6.0 s] SHOT: close-up. Close-up of Arkady with a tired forced smile in the blue dusk light. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, dismissive, tired: «Мам, пустяки. Не выспался.». SOUND: quiet natural ambience.\n[6.0–10.0 s] SHOT: close-up. Close-up of Nina, eyes glistening, voice hard as iron. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, hard, frightened: «У Толи тоже были пустяки. Завтра же — к врачу.». SOUND: crickets at dusk.\n[10.0–14.0 s] SHOT: close-up. Close-up of Arkady giving in, lowering his eyes, speaking very quietly. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, very quiet: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.». SOUND: quiet natural ambience.\n[14.0–17.0 s] SHOT: medium shot. Medium shot: behind them Nadezhda stands frozen holding an enamel bowl of cucumbers; focus racks from Arkady and Nina to her. CAMERA: rack focus to Nadezhda. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, quiet, shaken: «Что — ни слова, Аркаш?». SOUND: crickets fall silent.\n[17.0–20.0 s] SHOT: close-up. Close-up of Arkady slowly turning around, his face frozen; hold, then cut to black. CAMERA: static, then fade to black. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: crickets stop, total silence.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience."
+  },
+  "references": [
+   {
+    "slot": "@Image1",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+    "role": "location",
+    "required": true
+   },
+   {
+    "slot": "@Image2",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+    "role": "Arkady",
+    "required": true
+   },
+   {
+    "slot": "@Image3",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+    "role": "Nina",
+    "required": true
+   },
+   {
+    "slot": "@Image4",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+    "role": "Nadezhda",
+    "required": true
+   }
+  ]
+ }
+}

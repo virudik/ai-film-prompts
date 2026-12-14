@@ -43,5 +43,18 @@
       "1-W10-WAN30"
     ],
     "reason": "Робот и лаунчер читают только общую очередь (scripts/launcher_coordination.py QUEUE); порядок owner_policy_20261127_t980u."
+  },
+  "owner_front_order_20261214_v4": {
+    "ids": [
+      "1-W401-WAN30",
+      "1-W402-WAN30",
+      "1-W403-WAN30",
+      "1-W404-WAN30",
+      "1-W405-WAN30",
+      "1-W406-WAN30",
+      "1-W407-WAN30"
+    ],
+    "path": "ops/topview-launch-queue.json",
+    "reason": "Робот и лаунчер читают только общую очередь."
   }
 }

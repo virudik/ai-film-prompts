@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "task": "stikhiy-v4-20261214",
+ "scene_id": 1,
+ "version": "v4",
+ "part": "1-W403",
+ "queue_item_id": "1-W403-WAN30",
+ "built_at": "2026-12-14T00:03:42Z",
+ "title": "Стахий · серия 1 v4 · сцена 3 «Пустяки, мам»",
+ "what_goes_out": {
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "mode": "omni_reference",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "quantity": 1,
+  "native_audio": true,
+  "board": {
+   "board_id": "e4156a8c422a4904b88b7bce6018b796",
+   "board_name": "Стахий"
+  },
+  "billing": {
+   "route": "topview.ai website, Unlimited mode, visible price 0",
+   "max_credits": 0,
+   "paid_mcp_forbidden": true
+  },
+  "prompt": {
+   "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
+   "sha256": "0918a82b11356be82498e18c54fcc31cf4e578844a43daf57f64eb861eceee14",
+   "normalized_sha256": "0ad03ea7d6215edbab7a84afdbf7f65ac9c0088b8736b225a2f7cffca3e40ff7",
+   "chars": 5201,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 3 «Пустяки, мам». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-LOC01-dacha-v3.webp — location; @Image2 = S6-LOC-dacha-shower.webp — location; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Nina-Head-V2.webp — Nina; @Image5 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image6 = S6-Anatoly-Head-V2-cap.webp — Anatoly outdoors (cap); @Image7 = S6-Shura-Head-V2.webp — Shura; @Image8 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard: gate, table under the cherry tree with a checkered oilcloth.\n\n[0.0–3.1 s] SHOT: wide shot. Wide shot at the dacha gate: Arkady carries two string bags (a loaf, glass kefir bottles with foil caps), Nina in a headscarf behind him; Nadezhda hurries towards them carrying the toddler Stakhiy. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, joyful: «Аркаш! А мы вас к вечеру ждали!». SOUND: a creaking gate, a distant suburban train.\n[3.1–7.1 s] SHOT: medium shot. Medium shot: Arkady takes the toddler from Nadezhda and tosses him up gently once — his face twitches with pain; he catches the boy, presses a hand to his left side and laughs it off; the toddler giggles. CAMERA: handheld, gentle. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, laughing through a wince: «Ох… тяжёлый стал, мужик!». SOUND: child laughter.\n[7.1–10.1 s] SHOT: close-up. Close-up of Nina, her sharp eyes fixed on her son's hand at his side. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, quietly alarmed: «Аркаша, ты чего за бок держишься?». SOUND: quiet natural ambience.\n[10.1–13.1 s] SHOT: close-up. Close-up of Arkady waving it away with an easy smile that doesn't quite reach his eyes. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, dismissive, light: «Пустяки, мам. Сумки тянул.». SOUND: quiet natural ambience.\n[13.1–17.3 s] SHOT: medium shot. Medium shot of the family table under the cherry tree: Anatoly in his cap, unlit cigarette in the corner of his mouth, the toddler on his knee, raises a faceted glass of cherry compote; everyone raises glasses. CAMERA: slow dolly along the table. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, festive: «Ну! За Стахия. Чтоб рос, а мы — смотрели.». SOUND: glasses clinking, birds.\n[17.3–20.3 s] SHOT: close-up. Close-up of Shura, not smiling, watching her husband with worry hidden behind grumbling. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, grumbling, worried: «Смотрельщик… Таблетку выпил?». SOUND: quiet natural ambience.\n[20.3–24.3 s] SHOT: close-up. Close-up of Nadezhda studying her father's face, concern growing. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, soft, worried: «Пап… ты какой-то бледный.». SOUND: quiet natural ambience.\n[24.3–27.5 s] SHOT: close-up. Close-up of Anatoly, pale but smiling, while the toddler on his knee reaches up and touches his grandfather's stubbly cheek. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, gentle, reassuring: «Это от счастья, Надюш. Все в сборе.». SOUND: birdsong, cutlery.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience."
+  },
+  "references": [
+   {
+    "slot": "@Image1",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+    "role": "location",
+    "required": true
+   },
+   {
+    "slot": "@Image2",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+    "role": "location",
+    "required": true
+   },
+   {
+    "slot": "@Image3",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+    "role": "Arkady",
+    "required": true
+   },
+   {
+    "slot": "@Image4",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+    "role": "Nina",
+    "required": true
+   },
+   {
+    "slot": "@Image5",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+    "role": "Nadezhda",
+    "required": true
+   },
+   {
+    "slot": "@Image6",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+    "role": "Anatoly outdoors (cap)",
+    "required": true
+   },
+   {
+    "slot": "@Image7",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+    "role": "Shura",
+    "required": true
+   },
+   {
+    "slot": "@Image8",
+    "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+    "role": "Stakhiy",
+    "required": true
+   }
+  ]
+ }
+}

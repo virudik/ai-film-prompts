@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "task": "stikhiy-v4-20261214",
+ "scene_id": 1,
+ "version": "v4",
+ "part": "1-W406",
+ "queue_item_id": "1-W406-WAN30",
+ "built_at": "2026-12-14T00:03:42Z",
+ "title": "Стахий · серия 1 v4 · сцена 6 «Иди к папке»",
+ "what_goes_out": {
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "mode": "omni_reference",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "quantity": 1,
+  "native_audio": true,
+  "board": {
+   "board_id": "e4156a8c422a4904b88b7bce6018b796",
+   "board_name": "Стахий"
+  },
+  "billing": {
+   "route": "topview.ai website, Unlimited mode, visible price 0",
+   "max_credits": 0,
+   "paid_mcp_forbidden": true
+  },
+  "prompt": {
+   "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
+   "sha256": "9adc41f3fe38f15edb2e77356eaeed5567d523a998257a6d4609198f5f5e71f6",
+   "normalized_sha256": "3fffd0a36662387d685c622c928c854235e37c978fa47c1178d420b7548c445d",
+   "chars": 4353,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 6 «Иди к папке». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 25 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-Head-V2.webp — Nina; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard by the rain barrel, overcast day, three days later.\n\n[0.0–3.0 s] SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; Anatoly's grey tweed cap lies on the rim of the barrel. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind, drops falling from the cherry tree, a distant crow.\n[3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». SOUND: wind.\n[6.0–10.0 s] SHOT: close-up. Close-up of Nina with tears in her eyes, pressing her cheek to the toddler's head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, quiet, through tears: «Нету деды, маленький. Нету.». SOUND: wind.\n[10.0–14.0 s] SHOT: medium shot. Medium shot: Arkady walks up; the toddler stretches both arms towards him; Arkady lifts him from Nina's lap, wincing slightly as he bends; the toddler is whimpering softly. CAMERA: slow dolly in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, gentle, cheering him up: «Иди к папке, богатырь. Ну-ну, не реви.». SOUND: wind.\n[14.0–18.1 s] SHOT: close-up. Close-up of Arkady plucking the pair of joined cherries and showing them to his son, exactly as the grandfather did; the toddler's hand closes around them. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, tender, voice catching: «Гляди. Две вишни — одна ветка. Так дед говорил.». SOUND: quiet ambience only (minor guitar theme added in edit).\n[18.1–22.1 s] SHOT: close-up. Close-up: Arkady hugs the toddler tightly; over the boy's shoulder Arkady's face twists in pain he hides, his free hand pressing hard into his side, but he says nothing. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind.\n[22.1–25.1 s] SHOT: close-up. Close-up of Nina on the bench, seeing her son's grimace, slowly raising her hand to her lips. CAMERA: static, long lens. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience."
+  },
+  "references": [
+   {
+    "slot": "@Image1",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+    "role": "location",
+    "required": true
+   },
+   {
+    "slot": "@Image2",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+    "role": "Nina",
+    "required": true
+   },
+   {
+    "slot": "@Image3",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+    "role": "Arkady",
+    "required": true
+   },
+   {
+    "slot": "@Image4",
+    "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+    "role": "Stakhiy",
+    "required": true
+   }
+  ]
+ }
+}

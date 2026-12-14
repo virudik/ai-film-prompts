@@ -1,9 +1,72 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "6870b9eace92a0dd743fd998293952fd356c4b1546872cfd5d8deedc11413d6d",
+  "source_queue_sha256": "bf70c741b756e1621e2b3f43db5957e471662cc65e5d03b8e000e163d5e783e0",
   "source_task_map_sha256": "51cfe64222d7c2c96092f67eb3e67845bf10745445f52fb435357735b1ba7360",
   "topview_checked_at": "2026-12-14T00:00:39Z",
   "items": [
+    {
+      "id": "1-W401-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W401",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W402-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W402",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W403-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W403",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W404-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W404",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W405-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W405",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W406-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W406",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "1-W407-WAN30",
+      "scene_id": 1,
+      "part_label": "1 · Wan 3.0 v4 1-W407",
+      "code": "ready",
+      "ready": true,
+      "text": "Готова по входам, ждёт свободный слот",
+      "queue_state": "waiting_for_slot"
+    },
     {
       "id": "S13-S13",
       "scene_id": 13,
@@ -177,5 +240,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-14T00:00:55.235507Z"
+  "checked_at": "2026-12-14T00:05:53.106006Z"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-13T20:07:43Z",
+  "updated_at": "2026-12-14T00:04:42Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -57,6 +57,491 @@
     "does_not_clear_intent": true
   },
   "items": [
+    {
+      "id": "1-W401-WAN30",
+      "scene_id": 1,
+      "part": "1-W401",
+      "prompt_id": "1-W401",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W401",
+      "canonical_prompt_sha256": "66e4292492f8a17d98e8aad9efb5d4ac5e544e02aca8096710b056c6f802fd3b",
+      "normalized_prompt_sha256": "3f449e131b324a23797b66dda8b2aee6f1cdeb2d927aeb65a5bb93ccfe34c552",
+      "priority": -1.0,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W401-request.json"
+    },
+    {
+      "id": "1-W402-WAN30",
+      "scene_id": 1,
+      "part": "1-W402",
+      "prompt_id": "1-W402",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W402",
+      "canonical_prompt_sha256": "be09a71b5aa66f6a8a60186eb94a08aa9d1d2b35d04f71100a4ed648dd821ee0",
+      "normalized_prompt_sha256": "7355aec4a059f11bacfff7669b36e81b98d80579b48ace60b7d3b5cac4d8ed29",
+      "priority": -0.99,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W402-request.json"
+    },
+    {
+      "id": "1-W403-WAN30",
+      "scene_id": 1,
+      "part": "1-W403",
+      "prompt_id": "1-W403",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W403",
+      "canonical_prompt_sha256": "0918a82b11356be82498e18c54fcc31cf4e578844a43daf57f64eb861eceee14",
+      "normalized_prompt_sha256": "0ad03ea7d6215edbab7a84afdbf7f65ac9c0088b8736b225a2f7cffca3e40ff7",
+      "priority": -0.98,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+          "role": "Arkady",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+          "role": "Nina",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image7",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image8",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W403-request.json"
+    },
+    {
+      "id": "1-W404-WAN30",
+      "scene_id": 1,
+      "part": "1-W404",
+      "prompt_id": "1-W404",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W404",
+      "canonical_prompt_sha256": "4a298dee4d0a9f271b6bca4902319ebb5929b9f10f5f83681a445796313e77f0",
+      "normalized_prompt_sha256": "2e9e8f34ac6c61720b576b08c212047f8c644dacb0454342241b4be89bda5f89",
+      "priority": -0.97,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp",
+          "role": "Anatoly indoors (no cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W404-request.json"
+    },
+    {
+      "id": "1-W405-WAN30",
+      "scene_id": 1,
+      "part": "1-W405",
+      "prompt_id": "1-W405",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W405",
+      "canonical_prompt_sha256": "0431b052f85108d265ff1b36019b5f0c3ac1d2d87722b77e3044d59e5db0b2f4",
+      "normalized_prompt_sha256": "091cdbe03bf77897a12b38b0b17beb661d1973b8dd04e4afcf437a21993fce2f",
+      "priority": -0.96,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+          "role": "Arkady",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+          "role": "Nina",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W405-request.json"
+    },
+    {
+      "id": "1-W406-WAN30",
+      "scene_id": 1,
+      "part": "1-W406",
+      "prompt_id": "1-W406",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W406",
+      "canonical_prompt_sha256": "9adc41f3fe38f15edb2e77356eaeed5567d523a998257a6d4609198f5f5e71f6",
+      "normalized_prompt_sha256": "3fffd0a36662387d685c622c928c854235e37c978fa47c1178d420b7548c445d",
+      "priority": -0.95,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+          "role": "Nina",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+          "role": "Arkady",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W406-request.json"
+    },
+    {
+      "id": "1-W407-WAN30",
+      "scene_id": 1,
+      "part": "1-W407",
+      "prompt_id": "1-W407",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W407",
+      "canonical_prompt_sha256": "bf6adb51af2a8a0defafd2c934f2f30a087c2c80879c4b738ebadc5a530c0a9c",
+      "normalized_prompt_sha256": "500c69e847e1f2a1df67acf5724dd6a43292d935018402e9ce84f2e700a13823",
+      "priority": -0.94,
+      "state": "waiting_for_slot",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+          "role": "Arkady",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+          "role": "Nina",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W407-request.json"
+    },
     {
       "id": "S13-S13",
       "scene_id": 13,
@@ -7589,5 +8074,20 @@
       "one_attempt",
       "board_routing_rule"
     ]
+  },
+  "owner_instruction_20261214_stikhiy_v4": {
+    "at_local": "2026-12-14 03:10 Europe/Moscow",
+    "source": "родительский агент, задание «Стахий v4»",
+    "effect": "front_order",
+    "order": [
+      "1-W401-WAN30",
+      "1-W402-WAN30",
+      "1-W403-WAN30",
+      "1-W404-WAN30",
+      "1-W405-WAN30",
+      "1-W406-WAN30",
+      "1-W407-WAN30"
+    ],
+    "rule": "Wan 3.0 части новой серии «Одна ветка» первыми в очереди; только сайт Topview, Unlimited, 0 кредитов; запуск браузерным процессом на wake робота; ничего не запущено при подготовке."
   }
 }

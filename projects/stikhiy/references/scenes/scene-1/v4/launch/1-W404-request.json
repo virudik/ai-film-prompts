@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "task": "stikhiy-v4-20261214",
+ "scene_id": 1,
+ "version": "v4",
+ "part": "1-W404",
+ "queue_item_id": "1-W404-WAN30",
+ "built_at": "2026-12-14T00:03:42Z",
+ "title": "Стахий · серия 1 v4 · сцена 4 Чайник",
+ "what_goes_out": {
+  "model": "Wan 3.0",
+  "model_id": "qwen-wan3.0-video",
+  "mode": "omni_reference",
+  "duration_seconds": 30,
+  "resolution": 720,
+  "aspect_ratio": "9:16",
+  "quantity": 1,
+  "native_audio": true,
+  "board": {
+   "board_id": "e4156a8c422a4904b88b7bce6018b796",
+   "board_name": "Стахий"
+  },
+  "billing": {
+   "route": "topview.ai website, Unlimited mode, visible price 0",
+   "max_credits": 0,
+   "paid_mcp_forbidden": true
+  },
+  "prompt": {
+   "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
+   "sha256": "4a298dee4d0a9f271b6bca4902319ebb5929b9f10f5f83681a445796313e77f0",
+   "normalized_sha256": "2e9e8f34ac6c61720b576b08c212047f8c644dacb0454342241b4be89bda5f89",
+   "chars": 5274,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 4 Чайник. Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-Anatoly-Head-V2.webp — Anatoly indoors (no cap); @Image2 = S6-Shura-Head-V2.webp — Shura; @Image3 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: interior of the dacha house in the evening: wool rug on the wall, pendulum clock, polished sideboard with a mirror, armchair by the window, warm lampshade light; kitchen with a gas stove through the doorway.\n\n[0.0–4.1 s] SHOT: medium shot. Medium shot of the dacha living room: Anatoly, indoors without cap and without cigarette, slowly walks and rocks the drowsy toddler in his arms. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, softly half-singing: «Баю-бай, агроном… Завтра опять в теплицу.». SOUND: pendulum clock ticking, crickets outside.\n[4.1–8.1 s] SHOT: close-up. Close-up of the toddler falling asleep on Anatoly's shoulder, babbling sleepily; Anatoly's face beside him, full of love, whispers back. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (sleepy babble), then Anatoly (whisper), tender: Стахий: «Де-да…» Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.». SOUND: pendulum clock ticking.\n[8.1–11.1 s] SHOT: extreme close-up detail. Extreme close-up: Anatoly's fingers hang the pair of joined cherries on the wooden rail of a child's cot, the sleeping toddler soft-focus below. CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: pendulum clock ticking.\n[11.1–14.1 s] SHOT: extreme close-up detail. Detail shot in the kitchen: a white enamel kettle with painted flowers on a gas stove, steam rising, starting to whistle; Shura's back at the stove, out of focus. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: kettle whistle rising.\n[14.1–18.1 s] SHOT: close-up. Close-up of Anatoly in the armchair by the window, an unfinished hazel fishing rod and pocket knife on his knees: his hand slowly rises to his chest, he calls out very quietly; calm, not dramatic, no convulsions. CAMERA: very slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, barely audible, drowned by the kettle whistle: «Шура… Шур…». SOUND: loud kettle whistle from the kitchen covering his voice.\n[18.1–21.1 s] SHOT: extreme close-up detail. Detail at floor level: an old man's hand slips off the armrest, the unfinished hazel fishing rod rolls softly onto the rug. Nothing graphic. CAMERA: static, low angle. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: the kettle whistle stops abruptly, silence, pendulum clock ticking.\n[21.1–25.1 s] SHOT: medium to close-up. Shura enters from the kitchen holding two polka-dot cups, smiling; she sees the armchair (only the back of the armchair with a motionless grey-haired figure in it is visible, face not visible), stops, her smile dies, the cups slip from her hands onto the rug. CAMERA: push-in to Shura's face. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, casual, then trailing off: «Толь, чай остынет…». SOUND: two cups thudding onto the rug, tea splashing.\n[25.1–28.1 s] SHOT: close-up. Close-up of Shura: disbelief turns to horror, she screams for her daughter. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, breaking, then a scream: «Толенька… Надя!!!». SOUND: the scream, then silence.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience."
+  },
+  "references": [
+   {
+    "slot": "@Image1",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp",
+    "role": "Anatoly indoors (no cap)",
+    "required": true
+   },
+   {
+    "slot": "@Image2",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+    "role": "Shura",
+    "required": true
+   },
+   {
+    "slot": "@Image3",
+    "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+    "role": "Stakhiy",
+    "required": true
+   }
+  ]
+ }
+}
