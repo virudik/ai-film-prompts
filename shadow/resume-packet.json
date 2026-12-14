@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-14T20:03:06+00:00",
-  "source_head": "38a8613bbeab17b3c8bc5fc13b1ae826f112d54e",
-  "source_fingerprint": "57285cf8d2ba9b1f1e742fe8c4010e5f6e9049fc156cb93bbb1d8bd45f40d803",
+  "checked_at": "2026-12-14T20:16:53+00:00",
+  "source_head": "49a3b629fda3e100a13fe651a63f44f4b2e3af13",
+  "source_fingerprint": "708d892e0641d4789f98eba66789c0be7695c1473707323b9d37184cfcba8c51",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -192,8 +192,12 @@
         "submit_authorized": false
       }
     ],
-    "existing_task_count": 150,
+    "existing_task_count": 151,
     "existing_tasks": [
+      {
+        "item_id": "1-W401-WAN30",
+        "task_id": "d6129446bc6e4fbea8d456aaec3e4959"
+      },
       {
         "item_id": "S49F",
         "task_id": "faf2aa38db484f4caae06eeb13c7d166"
@@ -797,13 +801,6 @@
     ],
     "next_candidates": [
       {
-        "item_id": "1-W401-WAN30",
-        "state": "waiting_for_slot",
-        "task_id": null,
-        "recovery_action": "fresh_launch_preflight_required",
-        "submit_authorized": false
-      },
-      {
         "item_id": "1-W402-WAN30",
         "state": "waiting_for_slot",
         "task_id": null,
@@ -812,6 +809,13 @@
       },
       {
         "item_id": "1-W403-WAN30",
+        "state": "waiting_for_slot",
+        "task_id": null,
+        "recovery_action": "fresh_launch_preflight_required",
+        "submit_authorized": false
+      },
+      {
+        "item_id": "1-W404-WAN30",
         "state": "waiting_for_slot",
         "task_id": null,
         "recovery_action": "fresh_launch_preflight_required",
@@ -873,8 +877,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "a8ec2308a85f68802d95b4a9e3bd2f5ab0590a8bd249aaf8372ef79603af7cc4",
-      "bytes": 362251
+      "sha256": "eadabcb8daa407760d78b642fdc3311d2340bfafec8dd197fcf217675da18c40",
+      "bytes": 363004
     },
     {
       "file": "project-status.json",
