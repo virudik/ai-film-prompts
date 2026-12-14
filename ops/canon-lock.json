@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
+  "state": "free",
   "holder": "grok:f37260a6-822c-4e5a-8f7e-99e671767a0b",
   "task": "Поправить хендоф: у 1-W401…1-W407 уже project=stikhiy",
   "acquired_at": "2026-12-14T08:22:46Z",
-  "expires_at": "2026-12-14T09:07:46Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-14T08:23:00Z",
   "rules": "ops/CANON-LOCK.md"
 }
