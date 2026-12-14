@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**14.12.2026 · 1 сцен к генерации/доработке · 149 полных текстов промта**
+**14.12.2026 · 1 сцен к генерации/доработке · 150 полных текстов промта**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -3172,6 +3172,34 @@ AUDIO: Russian speech only, word for word as written, one voice at a time with n
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
 ```
 
+<a id="scene-1-v4-1"></a>
+### Версия Grok v4.1 · сцена 6, кепка деда крупнее · 14.12.2026
+
+Замечание владельца 14.12.2026: «И в сцене 6 деда в кадре нет, только его кепка — перегенерируй чтобы было как надо». По сценарию v3 в сцене 6 деда в кадре нет: персонажи сцены — «Нина, Стахий, Аркадий», а шот 6.1 описан так: «Пасмурный пустой двор. Нина на лавке у бочки с малышом на коленях; на краю бочки — дедова кепка». Поэтому дед живым в кадр не добавлен, а перегенерирован шот 6.1 (1-K36): пустая серая твидовая кепка деда теперь крупная и отчётливо видна на краю бочки рядом с Ниной и малышом, лишних людей нет. Остальные 47 шотов — как в v4.
+
+**Монтаж v4.1 (2:55, 1080×1920, 30 fps, H.264 + AAC, loudnorm −16 LUFS, субтитры по центру):** [открыть на Яндекс Диске](https://yadi.sk/i/R1Orz115MTb6uQ) · **Папка:** [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g) (v4 лежит рядом и не тронут). Новый клип шота 6.1: `S1_v41_1-K36_r3.mp4` в подпапке «06 Иди к папке».
+
+| Шот | Превью | Что изменено |
+|---|---|---|
+| 1-K36 · 6.1 | [![1-K36 v4.1](projects/stikhiy/references/scenes/scene-1/v4/previews/1-K36-v41.jpg)](https://yadi.sk/d/iR2StdH0YLlB8g) | дубль r3: кепка деда крупно и заметно на краю бочки; в v4 (r2) она была мелкой |
+
+<a id="1-K36-v41"></a>
+#### 1-K36 · шот 6.1 · Общий · v4.1 (дубль r3)
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, overcast soft grey daylight, slight film grain, muted colours. No narration, no voice-over, no text, no logos.
+
+LOCATION: Soviet dacha yard, late August 1988: wooden house with a veranda, a cherry tree with ripe dark-red cherries, a big dark rain barrel standing under the cherry tree, a wooden bench beside the barrel, the plastic-film greenhouse just to the right (<IMAGE_0> <IMAGE_1>).
+
+PEOPLE IN FRAME — ONLY TWO: Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress (<IMAGE_4> <IMAGE_5>); and Stakhiy — a toddler about one and a half years old, light-blond bare head, red-and-navy striped knit sweater, maroon shorts, red tights (<IMAGE_2>). ABSOLUTELY NO other person anywhere: no grandfather, no man, no one walking in the background. The yard is empty and quiet.
+
+THE GRANDFATHER'S CAP — KEY MEMORY OBJECT, CLEARLY VISIBLE: on the top rim of the dark rain barrel, right next to Nina and the bench, in the foreground and in sharp focus, lies the grandfather's EMPTY grey tweed flat cap (the same grey tweed flat cap seen on the grandfather in <IMAGE_3>). The cap is large and clearly readable in the frame, lit so its grey tweed texture stands out against the dark barrel; it is empty, nobody wears it, nobody touches it. A light breeze moves the leaves; drops fall from the cherry branches.
+
+SHOT: static wide-to-medium shot of the overcast empty yard: Nina sits on the bench by the barrel with the toddler on her lap, sad and quiet, holding him close; the empty grey tweed cap on the barrel rim is clearly visible beside them throughout the clip.
+SPEECH: none — no dialogue, nobody speaks.
+SOUND: wind, drops falling from the cherry tree, a distant crow; no music.
+```
+
 <a id="scene-1-v4"></a>
 ### Версия Grok v4 · «Одна ветка» · 48 шотов · 14.12.2026
 
@@ -4220,7 +4248,7 @@ RULES: Faces come only from the listed reference sheets; keep every face, age an
 
 REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-Head-V2.webp — Nina; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard by the rain barrel, overcast day, three days later.
 
-[0.0–3.0 s] SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; Anatoly's grey tweed cap lies on the rim of the barrel. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind, drops falling from the cherry tree, a distant crow.
+[0.0–3.0 s] SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; the grandfather is NOT in the frame (he has died); his EMPTY grey tweed flat cap lies on the top rim of the barrel right beside Nina, large, sharp and clearly visible as a memory object; NO other person in the yard. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind, drops falling from the cherry tree, a distant crow.
 [3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». SOUND: wind.
 [6.0–10.0 s] SHOT: close-up. Close-up of Nina with tears in her eyes, pressing her cheek to the toddler's head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nina, quiet, through tears: «Нету деды, маленький. Нету.». SOUND: wind.
 [10.0–14.0 s] SHOT: medium shot. Medium shot: Arkady walks up; the toddler stretches both arms towards him; Arkady lifts him from Nina's lap, wincing slightly as he bends; the toddler is whimpering softly. CAMERA: slow dolly in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, gentle, cheering him up: «Иди к папке, богатырь. Ну-ну, не реви.». SOUND: wind.
@@ -4292,6 +4320,11 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 #### Версия Grok v3 · «как в сериале»
 
 Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и актуальный монтаж v3.1 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) (прежний v3 — [тут](https://yadi.sk/i/Cgb2x5TEYPsI3g)). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)», актуальный монтаж — v3.1. Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
+
+<a id="scene-1-video-grok-v4-1"></a>
+#### Версия Grok v4.1
+
+Статус: **готово** (14.12.2026) — как v4, но шот 6.1 перегенерирован: кепка деда на бочке крупная и заметная (по сценарию v3 дед в сцене 6 не появляется). Монтаж: [открыть на Яндекс Диске](https://yadi.sk/i/R1Orz115MTb6uQ), папка [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g). Подробно — [раздел v4.1](#scene-1-v4-1).
 
 <a id="scene-1-video-grok-v4"></a>
 #### Версия Grok v4 · «Одна ветка»

@@ -418,8 +418,8 @@
       "part": "1-W406",
       "prompt_id": "1-W406",
       "canonical_block_label": "1 · Wan 3.0 v4 1-W406",
-      "canonical_prompt_sha256": "9adc41f3fe38f15edb2e77356eaeed5567d523a998257a6d4609198f5f5e71f6",
-      "normalized_prompt_sha256": "3fffd0a36662387d685c622c928c854235e37c978fa47c1178d420b7548c445d",
+      "canonical_prompt_sha256": "68530534c2b00ffdf79609a9186d8be80516b5c8791bc35f86d169a704265627",
+      "normalized_prompt_sha256": "3885fe86e297253cf87e7334de53b42d4d7842e3de49049d72cfac1c0b394f6c",
       "priority": -0.95,
       "state": "waiting_for_slot",
       "launch_readiness": "authorized_inputs_available",
@@ -466,6 +466,12 @@
           "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
           "role": "Stakhiy",
           "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "grandfather's grey tweed flat cap (cap only, the grandfather himself is not in scene 6)",
+          "required": true
         }
       ],
       "task_id": null,
@@ -475,7 +481,8 @@
       "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
       "owner_source": "stikhiy v4 task 14.12.2026",
       "created_at": "2026-12-14T00:03:42Z",
-      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W406-request.json"
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W406-request.json",
+      "revision_v41": "14.12.2026: уточнено, что в сцене 6 деда нет, только его пустая кепка крупно на бочке; добавлен референс кепки."
     },
     {
       "id": "1-W407-WAN30",
