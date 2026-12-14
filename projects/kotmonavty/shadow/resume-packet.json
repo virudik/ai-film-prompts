@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-14T08:12:51+00:00",
-  "source_head": "ed53b2cb2fd923cd95d81afc05d86bd08f99942a",
-  "source_fingerprint": "1ba948e0fccf8462c508e3f76d013f163edbe94bdd64f21bb26c7336006edda2",
+  "checked_at": "2026-12-14T08:31:08+00:00",
+  "source_head": "c9b558de4066fb1abad790fde987278833914c0e",
+  "source_fingerprint": "996e5468d9adf0da531a0ca4e6f78ec371bb6ba854c5b618641bd4b40840eb0c",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -150,8 +150,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
-      "bytes": 33509
+      "sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
+      "bytes": 33868
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -175,8 +175,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "54fe9582bbd73d4ca57d3b279452e59ca6a57bd77ce7c2da6e01cb4ac6352790",
-      "bytes": 5134
+      "sha256": "5416c11ea3c40abc17594f04b96760c65d8f57c34fb3fda0856a0b4e4cedeca9",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -185,13 +185,13 @@
     },
     {
       "file": "ops/CONTINUE-PROTOCOL.md",
-      "sha256": "c05cd6dcf190d1a896b77399021edd8d314c052de61141f11989c0757a5d1c1e",
+      "sha256": "e69d28320739c3ca6be991d06359f84ac23a4ea589b062022216d5933dd65bde",
       "bytes": 43825
     },
     {
       "file": "project-status.json",
-      "sha256": "6f4a2be0ee48d4031c17a8b543e2c6c13d4bbf5c0ec69c5f745eaaa9208e3fd5",
-      "bytes": 30047
+      "sha256": "6d4eec92bb0feb9a4cb8d6291c4a19535bd35262a754000072a5f0cf918eb3ea",
+      "bytes": 30046
     },
     {
       "file": "projects/README.md",
@@ -200,8 +200,8 @@
     },
     {
       "file": "projects/kotmonavty/HANDOFF.md",
-      "sha256": "8f13b2e6aaa16ded1ee3c314cf2cb9fc2d2889706c01c6ca1ee2607c3885932b",
-      "bytes": 6855
+      "sha256": "65491ae0d4622d7ef105f78c79c4a72cb32493804c887f0a12d3155d547de9c3",
+      "bytes": 6878
     },
     {
       "file": "projects/kotmonavty/INSTRUCTIONS.md",
@@ -250,12 +250,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
-      "bytes": 33509
+      "sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
+      "bytes": 33868
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "febb6410bc85baddf4a5050eb3a8fde83e6a541ef2043296b318d94afbd8e615",
+      "sha256": "9af485b520305bea8b262f12a1bf09c15be96ea6aae182c547d70141eb2fe984",
       "bytes": 32910
     },
     {
