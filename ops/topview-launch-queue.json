@@ -1669,168 +1669,6 @@
       }
     },
     {
-      "id": "S90K-WAN30",
-      "scene_id": 90,
-      "part": "90K",
-      "prompt_id": "S90K-WAN30",
-      "canonical_block_label": "90K · Wan 3.0",
-      "canonical_prompt_sha256": "596c0367f5f91bb8ae3580d3033b98d4a9487b99c1456fd1339e4372b8a33d39",
-      "normalized_prompt_sha256": "025d1dba7995c9fea1e9ab7fe5525a20ee325e1f3e8c71a4cdee7c2f917b2d88",
-      "priority": 0.9011,
-      "state": "submitted",
-      "launch_readiness": "authorized_inputs_available",
-      "model": "Wan 3.0",
-      "model_id": "qwen-wan3.0-video",
-      "duration_seconds": 30,
-      "actual_resolution": 720,
-      "prompt_text_resolution": 720,
-      "aspect_ratio": "16:9",
-      "quantity": 1,
-      "mode": "omni_reference",
-      "native_audio": true,
-      "max_new_submissions": 1,
-      "max_credits": 0,
-      "credits_cost": 0,
-      "unlimited_mode_required": true,
-      "paid_fallback_forbidden": true,
-      "automatic_retry": false,
-      "depends_on_submitted": [],
-      "depends_on_completed": [],
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "board_name": "My First Board",
-      "references": [
-        {
-          "slot": "@Image1",
-          "path": "references/scenes/scene-90/characters/S90-char-sarlacc.png",
-          "sha256": "5198974fdbe59b39327231dad80bfa16f15f4c55ef6e34def93d237063858fb5",
-          "required": true
-        },
-        {
-          "slot": "@Image2",
-          "path": "references/scenes/scene-90/characters/S90-char-boba.png",
-          "sha256": "85ac1efeb78e8c06aa4a4e5afcd43fb05960631cbf5071c49ba97960236747ab",
-          "required": true
-        },
-        {
-          "slot": "@Image3",
-          "path": "references/scenes/scene-90/characters/S90-char-jawa.png",
-          "sha256": "ec1e80934359963c4d816b59af34c3f1e280607606ea6a24db13a576a85e2fd7",
-          "required": true
-        },
-        {
-          "slot": "@Image4",
-          "path": "references/scenes/scene-90/S90K-mezim-sarlacc.png",
-          "sha256": "f1150183943b1d3048499b126d34992c400d14d13e70646f2692c022b7034c45",
-          "required": true
-        }
-      ],
-      "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
-      "claim": null,
-      "blocker": null,
-      "story_not_music": true,
-      "authorization": "Owner t1101u 05.12.2026: «Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так». Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene, no auto-retry. The paid MCP route is NOT used (12 credits per video, balance 11.05).",
-      "owner_source": "t1101u",
-      "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
-      "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90K-WAN30-request.json",
-      "submitted_at": "2026-12-07T11:50:06Z",
-      "receipt": "reports/topview-queue-2026-12-07/S90K-WAN30-2026-12-07T115006Z.json",
-      "reconciliation": {
-        "at": "2026-12-07T11:51:36Z",
-        "method": "live_board_scan_prompt_staging_still",
-        "status_at_reconciliation": "init",
-        "credits_cost": 0,
-        "useUnlimitMode": true,
-        "custom_name": "261207_0002_video_edit_3562",
-        "claim_id": null,
-        "submission_intent_id": null,
-        "claim_intent_note": "browser click, launcher_entry не выполнялся",
-        "live_status_at": "2026-12-07T21:57:00Z",
-        "live_status": "init"
-      }
-    },
-    {
-      "id": "S90L-WAN30",
-      "scene_id": 90,
-      "part": "90L",
-      "prompt_id": "S90L-WAN30",
-      "canonical_block_label": "90L · Wan 3.0",
-      "canonical_prompt_sha256": "d7075f8c0e428a397fbbfe811d444d49d749d396c4407da3660147f6700cf93f",
-      "normalized_prompt_sha256": "6d46340304ba840261954749759699da45c48e6f126df42f698c31e3147c12e9",
-      "priority": 0.9012,
-      "state": "submitted",
-      "launch_readiness": "authorized_inputs_available",
-      "model": "Wan 3.0",
-      "model_id": "qwen-wan3.0-video",
-      "duration_seconds": 30,
-      "actual_resolution": 720,
-      "prompt_text_resolution": 720,
-      "aspect_ratio": "16:9",
-      "quantity": 1,
-      "mode": "omni_reference",
-      "native_audio": true,
-      "max_new_submissions": 1,
-      "max_credits": 0,
-      "credits_cost": 0,
-      "unlimited_mode_required": true,
-      "paid_fallback_forbidden": true,
-      "automatic_retry": false,
-      "depends_on_submitted": [],
-      "depends_on_completed": [],
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "board_name": "My First Board",
-      "references": [
-        {
-          "slot": "@Image1",
-          "path": "references/scenes/scene-90/characters/S90-char-rancor.png",
-          "sha256": "43a45748362e2b29f3bf54681a6480f9dd18969c341b761af374cb8212469843",
-          "required": true
-        },
-        {
-          "slot": "@Image2",
-          "path": "references/scenes/scene-90/characters/S90-char-gamorrean.png",
-          "sha256": "419cc7dc66237b8f427e9f6ac4220793aa1f1d41747129796046756a54eb9c34",
-          "required": true
-        },
-        {
-          "slot": "@Image3",
-          "path": "references/scenes/scene-90/characters/S90-char-malakili.png",
-          "sha256": "1481af12b61678d50e3e818ba901c89401c8525dbbf273b8422c42e2c4ff4a75",
-          "required": true
-        },
-        {
-          "slot": "@Image4",
-          "path": "references/scenes/scene-90/S90L-whiskas-rancor.png",
-          "sha256": "e4353f536d18ed0107a115d98f3f7d682aba94ff8ea1e7c48eea7efeb32eed54",
-          "required": true
-        }
-      ],
-      "task_id": "289129545eb14ff29a50078ac44e2eb8",
-      "claim": null,
-      "blocker": null,
-      "story_not_music": true,
-      "authorization": "Owner t1101u 05.12.2026: «Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так». Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene, no auto-retry. The paid MCP route is NOT used (12 credits per video, balance 11.05).",
-      "owner_source": "t1101u",
-      "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
-      "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90L-WAN30-request.json",
-      "submitted_at": "2026-12-07T12:07:13Z",
-      "receipt": "reports/topview-queue-2026-12-07/S90L-WAN30-2026-12-07T120713Z.json",
-      "reconciliation": {
-        "at": "2026-12-07T12:08:10Z",
-        "method": "live_board_scan_prompt_staging_still",
-        "status_at_reconciliation": "init",
-        "credits_cost": 0,
-        "useUnlimitMode": true,
-        "custom_name": "261207_0003_video_edit_8169",
-        "claim_id": null,
-        "submission_intent_id": null,
-        "claim_intent_note": "browser click, launcher_entry не выполнялся",
-        "live_status": "init",
-        "live_status_at": "2026-12-07T21:57:00Z"
-      }
-    },
-    {
       "scene_id": 90,
       "part": "90A",
       "prompt_id": "S90A-WAN30",
@@ -5757,6 +5595,28 @@
     "recorded_by": "claude:chatgpt-review"
   },
   "archived_items": [
+    {
+      "id": "S90K-WAN30",
+      "scene_id": 90,
+      "prompt_id": "S90K-WAN30",
+      "canonical_block_label": "90K · Wan 3.0",
+      "state": "submitted",
+      "task_id": "62a35beb460d4515b28dbe86bbc88c5c",
+      "submitted_at": "2026-12-07T11:50:06Z",
+      "canonical_prompt_sha256": "596c0367f5f91bb8ae3580d3033b98d4a9487b99c1456fd1339e4372b8a33d39",
+      "normalized_prompt_sha256": "025d1dba7995c9fea1e9ab7fe5525a20ee325e1f3e8c71a4cdee7c2f917b2d88"
+    },
+    {
+      "id": "S90L-WAN30",
+      "scene_id": 90,
+      "prompt_id": "S90L-WAN30",
+      "canonical_block_label": "90L · Wan 3.0",
+      "state": "submitted",
+      "task_id": "289129545eb14ff29a50078ac44e2eb8",
+      "submitted_at": "2026-12-07T12:07:13Z",
+      "canonical_prompt_sha256": "d7075f8c0e428a397fbbfe811d444d49d749d396c4407da3660147f6700cf93f",
+      "normalized_prompt_sha256": "6d46340304ba840261954749759699da45c48e6f126df42f698c31e3147c12e9"
+    },
     {
       "id": "S90J-WAN30",
       "scene_id": 90,
