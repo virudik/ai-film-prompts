@@ -1,8 +1,9 @@
 {
-  "checked_at": "2026-12-13T17:45:29Z",
+  "checked_at": "2026-12-14T19:18:34Z",
   "mode": "sync",
   "summary": {
-    "current": 10
+    "current": 9,
+    "written": 1
   },
   "files": [
     {
@@ -15,11 +16,11 @@
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
-      "github_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
+      "github_sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_sha256": "9306e3d6aa20039001fea6cc3f3b700bffa0c36982bbb798922bdbd3f14b109c",
-      "status": "current",
-      "drive_modified": "2026-12-10T18:14:18.740Z"
+      "drive_sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
+      "status": "written",
+      "drive_modified": "2026-12-14T19:18:24.719Z"
     },
     {
       "name": "SYNC-RUNBOOK.md",
