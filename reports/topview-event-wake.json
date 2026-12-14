@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T20:09:55Z",
+  "updated_at": "2026-12-14T20:16:38Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4634,25 +4634,61 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "wake-1633",
       "route_generation": 7,
-      "outcome": "acknowledged",
-      "retryable": true,
-      "item_id": null,
-      "task_ids": [],
-      "new_submissions": 0,
+      "outcome": "launched",
+      "retryable": false,
+      "item_id": "1-W401-WAN30",
+      "task_ids": [
+        "d6129446bc6e4fbea8d456aaec3e4959"
+      ],
+      "new_submissions": 1,
       "credits_spent": 0,
-      "checked_at": "2026-12-14T20:09:55Z",
+      "checked_at": "2026-12-14T20:16:38Z",
       "execution": {
-        "state": "in_progress",
-        "stage": "acknowledged",
+        "state": "completed",
+        "stage": "submitted",
         "started_at": "2026-12-14T20:09:55Z",
-        "updated_at": "2026-12-14T20:09:55Z",
-        "completed_at": null
+        "updated_at": "2026-12-14T20:16:38Z",
+        "completed_at": "2026-12-14T20:16:38Z"
       },
       "freed_by": {
         "task_id": "b846717a5e754a4498e81e5e110b9d5d",
         "item_id": "15-S03-SEED20",
         "final_status": "success",
         "completed_at": "2026-12-14T19:52:20Z"
+      },
+      "prepared_items": [
+        "1-W401-WAN30"
+      ],
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-14T20:16:38Z"
+      },
+      "live_scan": {
+        "at": "2026-12-14T20:10:29Z",
+        "source": "robot shadow API scan (all boards) + browser Разное/Стахий boards",
+        "slot_capacity": 6,
+        "occupied_slots_before": 5,
+        "free_slots_global": 1,
+        "occupied_slots_after": 6
+      },
+      "archive": {
+        "new_ready_videos": 1,
+        "autosync_pending": "needs_topview_detail b846717a (fed via board download URL)",
+        "autosync_run": "ok, 1 Topview (S15 b846717a -> Яндекс) + 55 Grok clips published, commit 7ba80ee",
+        "path": "Нейровидео/Разное/Россети/. Topview/2026-12-14/S15_Seedance-2.0_b846717a5e754a4498e81e5e110b9d5d.mp4",
+        "site": "https://промты.рудик.рф/videos.html?project=raznoe&task=b846717a5e754a4498e81e5e110b9d5d"
+      },
+      "launcher_entry": {
+        "plan": "not run",
+        "claim": null,
+        "intent": null,
+        "note": "browser click; launcher_entry claim/intent NOT run: the executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1633 held and ACK saved before Create."
+      },
+      "submission": {
+        "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
+        "item_id": "1-W401-WAN30",
+        "receipt": "reports/topview-queue-2026-12-14/1-W401-WAN30-20261214T201338Z.json",
+        "create_click_count": 1
       }
     }
   ],

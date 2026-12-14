@@ -1,0 +1,51 @@
+{
+ "item_id": "1-W401-WAN30",
+ "project": "stikhiy",
+ "scene_id": 1,
+ "attempt": 1,
+ "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
+ "submitted_at_approx": "2026-12-14T20:13:38Z",
+ "submitted_at_note": "approximate (provider gmtCreate not read; Create clicked within ~3 min of recording)",
+ "status": "init",
+ "queued": true,
+ "create_click_count": 1,
+ "useUnlimitMode": true,
+ "creditsCost": 0,
+ "model": "Wan 3.0",
+ "model_id": "qwen-wan3.0-video",
+ "duration_seconds": 30,
+ "resolution": 720,
+ "aspect_ratio": "9:16",
+ "quantity": 1,
+ "mode": "omni_reference",
+ "native_audio": true,
+ "input_image_count": 6,
+ "board_id": "e4156a8c422a4904b88b7bce6018b796",
+ "board_name": "Стахий",
+ "claim_id": null,
+ "submission_intent_id": null,
+ "claim_intent_note": "browser click; launcher_entry claim/intent NOT run: the executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1633 held and ACK saved before Create.",
+ "reference_order": [
+  "@Image1 projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+  "@Image2 projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+  "@Image3 projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+  "@Image4 projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+  "@Image5 projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+  "@Image6 projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp"
+ ],
+ "prompt": {
+  "canonical_sha256": "66e4292492f8a17d98e8aad9efb5d4ac5e544e02aca8096710b056c6f802fd3b",
+  "ui_readback_normalized_equal": true,
+  "image_mentions_note": "Prompt text pasted in full; provider shows @ImageN as chips in the saved request; 6 input images shown in order."
+ },
+ "credit_check": {
+  "balance_before": 63.75,
+  "balance_after": 63.75,
+  "checked_at": "2026-12-14T20:16:38Z",
+  "note": "Unlimited mode selected via ^ arrow (Безлимитный режим — бесплатно); Create button had no price; balance unchanged 63.75."
+ },
+ "source": "Browser Create on board «Стахий», Unlimited, one click; task found as the new queued card on the board (В очереди), details link boardResultId=d6129446bc6e4fbea8d456aaec3e4959",
+ "wake_issue": 1633,
+ "wake_event_id": "result:b846717a5e754a4498e81e5e110b9d5d",
+ "freed_by": "15-S03-SEED20 b846717a (success)"
+}

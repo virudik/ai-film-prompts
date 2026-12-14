@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-14T00:04:42Z",
+  "updated_at": "2026-12-14T20:16:38Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -66,7 +66,7 @@
       "canonical_prompt_sha256": "66e4292492f8a17d98e8aad9efb5d4ac5e544e02aca8096710b056c6f802fd3b",
       "normalized_prompt_sha256": "3f449e131b324a23797b66dda8b2aee6f1cdeb2d927aeb65a5bb93ccfe34c552",
       "priority": -1.0,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -126,14 +126,26 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
       "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
       "owner_source": "stikhiy v4 task 14.12.2026",
       "created_at": "2026-12-14T00:03:42Z",
-      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W401-request.json"
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W401-request.json",
+      "submitted_at": "2026-12-14T20:13:38Z",
+      "receipt": "reports/topview-queue-2026-12-14/1-W401-WAN30-20261214T201338Z.json",
+      "reconciliation": {
+        "at": "2026-12-14T20:16:38Z",
+        "method": "board_card_details_after_create",
+        "status_at_reconciliation": "init/queued",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click; launcher_entry claim/intent NOT run: the executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1633 held and ACK saved before Create."
+      }
     },
     {
       "id": "1-W402-WAN30",
