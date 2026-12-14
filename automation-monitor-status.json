@@ -342,7 +342,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-14T20:00:33Z",
+      "checked_at": "2026-12-14T20:20:41Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -360,8 +360,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-14T20:00:39Z",
-    "completed_at": "2026-12-14T20:00:39Z",
+    "started_at": "2026-12-14T20:20:56Z",
+    "completed_at": "2026-12-14T20:20:56Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -432,8 +432,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-14T20:00:39Z",
-  "last_successful_cycle_at": "2026-12-14T20:00:39Z",
+  "last_completed_cycle_at": "2026-12-14T20:20:56Z",
+  "last_successful_cycle_at": "2026-12-14T20:20:56Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -448,13 +448,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-14T20:00:39Z"
+    "robot": "2026-12-14T20:20:56Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-14T20:00:39Z"
+    "robot": "2026-12-14T20:20:56Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -563,14 +563,13 @@
     }
   },
   "launcher_health": {
-    "state": "reconciliation_required",
-    "unresolved": true,
-    "episode": "89565a66",
-    "unresolved_since": "2026-12-14T20:00:39Z",
-    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "state": "capacity_full",
+    "unresolved": false,
+    "episode": "d2c5f19c",
+    "unresolved_since": null,
+    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "free_slots_global": 0,
     "actionable_items": [
-      "1-W401-WAN30",
       "1-W402-WAN30",
       "1-W403-WAN30",
       "1-W404-WAN30",
@@ -596,9 +595,9 @@
     ],
     "last_event_id": "result:b846717a5e754a4498e81e5e110b9d5d",
     "receipt_present": true,
-    "handler_outcome": "acknowledged",
-    "execution_stage": "acknowledged",
-    "execution_updated_at": "2026-12-14T20:09:55Z",
+    "handler_outcome": "launched",
+    "execution_stage": "submitted",
+    "execution_updated_at": "2026-12-14T20:16:38Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -606,6 +605,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-14T20:10:33Z"
+    "checked_at": "2026-12-14T20:20:56Z"
   }
 }
