@@ -1,18 +1,9 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "c15ac60739175f4892be1a84b69604a0ceb3f38571fa73ccd8531380a38289fa",
+  "source_queue_sha256": "3ffacd55a0f785df6fa852bcdb40a083514a800f48b9369cb99dc788e195d097",
   "source_task_map_sha256": "b776f6aafa3552d5ac45f77f04281bc526b6b4fbf67c3105a37f3539c6d79273",
   "topview_checked_at": "2026-12-15T20:20:28Z",
   "items": [
-    {
-      "id": "1-W402-WAN30",
-      "scene_id": 1,
-      "part_label": "1 · Wan 3.0 v4 1-W402",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
     {
       "id": "1-W403-WAN30",
       "scene_id": 1,
@@ -231,5 +222,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-15T20:20:44.719273Z"
+  "checked_at": "2026-12-15T20:21:31.118790Z"
 }
