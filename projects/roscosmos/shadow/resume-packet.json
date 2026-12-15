@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-15T10:12:23+00:00",
-  "source_head": "049a1873484d310645ea9d527e63e33711c09725",
-  "source_fingerprint": "fe9e14e588d4440de6436afafa902a07cfd4f71281945e77794f824754939ba1",
+  "checked_at": "2026-12-15T10:15:57+00:00",
+  "source_head": "a5d831878500df8925eec800b8e9892943a473c7",
+  "source_fingerprint": "44a6ff02127b6aa85e064859242a90d81e7849eabdcefba3f64dd1fc2d0bf8e6",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -133,8 +133,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-      "bytes": 34848
+      "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+      "bytes": 34922
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -158,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "29d06e8c7ce7a998eed35dde74ed93987d02859d63ef7a608b81c7c45e74aa79",
+      "sha256": "b24983681d074ae0aeb7182e306ce9bf2560d23bbfc6f1586321a8c5d9895dad",
       "bytes": 5137
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "2ec7bb233c69cc4645a7be61000003f699e81fea6e112a4a1efb26c3926691d5",
+      "sha256": "0bc52bc8ef3cab73622ed33aa79d7688768e6a7dfc9e251003e069ce66394e66",
       "bytes": 30048
     },
     {
@@ -228,12 +228,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-      "bytes": 34848
+      "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+      "bytes": 34922
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "46a69f9fa09c8f1a09743c21371cfca95f5e021b888055bd95e9606dd8f2065f",
+      "sha256": "2ce7d70f2733cc535967317000e543c51167fdfc4ef8c5b24e774dc28802ed61",
       "bytes": 32910
     },
     {

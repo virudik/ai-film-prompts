@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-15T10:12:23+00:00",
-  "source_head": "049a1873484d310645ea9d527e63e33711c09725",
-  "source_fingerprint": "ddcd52d4e37e80077e4d6e9e23886c9eccd73d03859b0edfa1b24da384be3084",
+  "checked_at": "2026-12-15T10:15:57+00:00",
+  "source_head": "a5d831878500df8925eec800b8e9892943a473c7",
+  "source_fingerprint": "9d186770b47142b7dd933d37c7c189fee27e6ecae4a87b932f09c81d932313b7",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -223,14 +223,6 @@
         "task_id": "bfdb6d9fad7a4ab29492f7bb95c78033"
       },
       {
-        "item_id": "S90A-WAN30-R2",
-        "task_id": "213621ff64934f969922e45fcc7b4e2c"
-      },
-      {
-        "item_id": "S90E-WAN30-R2",
-        "task_id": "a5789bd9acf24856bd53026fcd363508"
-      },
-      {
         "item_id": "S90M-WAN30",
         "task_id": "fe601a3f173a446ea184ea1383eb67bd"
       },
@@ -305,6 +297,14 @@
       {
         "item_id": "S51G",
         "task_id": "8c6d92662d1043c7a651168b2b8280ae"
+      },
+      {
+        "item_id": "S90A-WAN30-R2",
+        "task_id": "213621ff64934f969922e45fcc7b4e2c"
+      },
+      {
+        "item_id": "S90E-WAN30-R2",
+        "task_id": "a5789bd9acf24856bd53026fcd363508"
       },
       {
         "item_id": "S90K-WAN30",
@@ -837,8 +837,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-      "bytes": 34848
+      "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+      "bytes": 34922
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -862,7 +862,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "29d06e8c7ce7a998eed35dde74ed93987d02859d63ef7a608b81c7c45e74aa79",
+      "sha256": "b24983681d074ae0aeb7182e306ce9bf2560d23bbfc6f1586321a8c5d9895dad",
       "bytes": 5137
     },
     {
@@ -877,12 +877,12 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "ff55a94232bfab3d44a9ad7c7635bbd5de17bd1b3af238ad2c8484d638b7bfd4",
-      "bytes": 356827
+      "sha256": "c15ac60739175f4892be1a84b69604a0ceb3f38571fa73ccd8531380a38289fa",
+      "bytes": 349501
     },
     {
       "file": "project-status.json",
-      "sha256": "2ec7bb233c69cc4645a7be61000003f699e81fea6e112a4a1efb26c3926691d5",
+      "sha256": "0bc52bc8ef3cab73622ed33aa79d7688768e6a7dfc9e251003e069ce66394e66",
       "bytes": 30048
     },
     {
@@ -902,12 +902,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-      "bytes": 34848
+      "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+      "bytes": 34922
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "46a69f9fa09c8f1a09743c21371cfca95f5e021b888055bd95e9606dd8f2065f",
+      "sha256": "2ce7d70f2733cc535967317000e543c51167fdfc4ef8c5b24e774dc28802ed61",
       "bytes": 32910
     },
     {

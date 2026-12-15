@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-12-15T10:12:22+00:00",
+ "generated_at": "2026-12-15T10:15:57+00:00",
  "valid_at_generation": true,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -10,8 +10,8 @@
   {
    "file": "NEW-CHAT-HANDOFF.md",
    "drive_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-   "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-   "bytes": 34848
+   "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+   "bytes": 34922
   },
   {
    "file": "SYNC-RUNBOOK.md",
@@ -180,11 +180,11 @@
  ],
  "current_checkpoint": {
   "source": "NEW-CHAT-HANDOFF.md",
-  "chars": 23436,
-  "above_marker_chars": 23436,
+  "chars": 23503,
+  "above_marker_chars": 23503,
   "recent_sections_below_marker": [],
-  "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
-  "sha256_12": "d61d1e73f659",
+  "sha256": "48779e3c28bdada6214e0b1116de762fdb10bfd586b7d1edba6d4dc8a8c6fa7a",
+  "sha256_12": "48779e3c28bd",
   "extra_current_sections": []
  },
  "runtime": {
