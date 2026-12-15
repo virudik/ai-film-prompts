@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-12-14T08:31:08+00:00",
+ "generated_at": "2026-12-15T10:12:22+00:00",
  "valid_at_generation": true,
  "validity_mismatches": [],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
@@ -10,20 +10,20 @@
   {
    "file": "NEW-CHAT-HANDOFF.md",
    "drive_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-   "sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
-   "bytes": 33868
+   "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
+   "bytes": 34848
   },
   {
    "file": "SYNC-RUNBOOK.md",
    "drive_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-   "sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
-   "bytes": 87906
+   "sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
+   "bytes": 88462
   },
   {
    "file": "AI-PROJECT-GUIDE.md",
    "drive_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-   "sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
-   "bytes": 42141
+   "sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
+   "bytes": 42892
   },
   {
    "file": "PROMPT-STYLE-GUIDE.md",
@@ -180,11 +180,11 @@
  ],
  "current_checkpoint": {
   "source": "NEW-CHAT-HANDOFF.md",
-  "chars": 22800,
-  "above_marker_chars": 22800,
+  "chars": 23436,
+  "above_marker_chars": 23436,
   "recent_sections_below_marker": [],
-  "sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
-  "sha256_12": "792af44254c3",
+  "sha256": "d61d1e73f659426a53179b23f2845d32441946220db15fb67c0e10cae5659e4d",
+  "sha256_12": "d61d1e73f659",
   "extra_current_sections": []
  },
  "runtime": {
