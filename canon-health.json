@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T20:17:27Z",
+  "checked_at": "2026-12-15T20:21:43Z",
   "status": "warn",
   "warnings": 3,
   "info": 3,
@@ -27,7 +27,7 @@
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 240 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "reports/topview-event-wake.json: 242 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "reports/topview-event-wake.json"
     },
     {
