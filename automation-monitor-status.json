@@ -344,7 +344,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-15T20:10:36Z",
+      "checked_at": "2026-12-15T20:20:28Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -362,8 +362,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-15T20:10:40Z",
-    "completed_at": "2026-12-15T20:10:40Z",
+    "started_at": "2026-12-15T20:20:38Z",
+    "completed_at": "2026-12-15T20:20:38Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -434,8 +434,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-15T20:10:40Z",
-  "last_successful_cycle_at": "2026-12-15T20:10:40Z",
+  "last_completed_cycle_at": "2026-12-15T20:20:38Z",
+  "last_successful_cycle_at": "2026-12-15T20:20:38Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -450,13 +450,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-15T20:10:40Z"
+    "robot": "2026-12-15T20:20:38Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-15T20:10:40Z"
+    "robot": "2026-12-15T20:20:38Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -565,12 +565,12 @@
     }
   },
   "launcher_health": {
-    "state": "reconciliation_required",
-    "unresolved": true,
-    "episode": "132d7b3d",
-    "unresolved_since": "2026-12-15T20:10:40Z",
-    "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "state": "capacity_full",
+    "unresolved": false,
+    "episode": "b17045e4",
+    "unresolved_since": null,
+    "reason": "no_free_global_slot; launcher_health_not_proven",
+    "free_slots_global": 0,
     "actionable_items": [
       "1-W402-WAN30",
       "1-W403-WAN30",
@@ -595,11 +595,11 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "result:b846717a5e754a4498e81e5e110b9d5d",
+    "last_event_id": "result:f8b12a60fae9412a80c51652c5e07241",
     "receipt_present": true,
-    "handler_outcome": "launched",
-    "execution_stage": "submitted",
-    "execution_updated_at": "2026-12-14T20:16:38Z",
+    "handler_outcome": "acknowledged",
+    "execution_stage": "acknowledged",
+    "execution_updated_at": "2026-12-15T20:16:49Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -607,6 +607,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-15T20:10:40Z"
+    "checked_at": "2026-12-15T20:20:38Z"
   }
 }
