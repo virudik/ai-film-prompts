@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-15T09:10:30Z",
+  "checked_at": "2026-12-15T09:20:59Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3053,
-      "wait_seconds": 124908,
+      "queue_count": 3030,
+      "wait_seconds": 124278,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2324,
-      "wait_seconds": 81708,
+      "queue_count": 2301,
+      "wait_seconds": 81078,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4495,
-      "wait_seconds": 211308,
+      "queue_count": 4472,
+      "wait_seconds": 210678,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4784,
-      "wait_seconds": 228588,
+      "queue_count": 4761,
+      "wait_seconds": 227957,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3774,
-      "wait_seconds": 168108,
+      "queue_count": 3751,
+      "wait_seconds": 167478,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1446,
-      "wait_seconds": 38508,
+      "queue_count": 1421,
+      "wait_seconds": 37876,
       "process_seconds": null
     }
   ],
@@ -145,7 +145,7 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-15T08:50:29Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 31,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
