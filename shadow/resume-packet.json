@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-15T20:21:25+00:00",
-  "source_head": "14b2e90b53f3a4b8df3fe6274aa0ed4bb32ae3d2",
-  "source_fingerprint": "25958410b4691ef4644f77565d7152002900a9c283e2286305288f7c13e65dd4",
+  "checked_at": "2026-12-15T20:22:59+00:00",
+  "source_head": "903cb2b2a879c6261cd2bb7ca6d43c39c26fc452",
+  "source_fingerprint": "eb44efe8eb8fb684ab84963154feaf8d1653592bd28046c013b5697867280318",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -227,18 +227,6 @@
         "task_id": "bfdb6d9fad7a4ab29492f7bb95c78033"
       },
       {
-        "item_id": "S90M-WAN30",
-        "task_id": "fe601a3f173a446ea184ea1383eb67bd"
-      },
-      {
-        "item_id": "S90N-WAN30",
-        "task_id": "6db72e80c48b4d0a848434e9497cf785"
-      },
-      {
-        "item_id": "S90O-WAN30",
-        "task_id": "89a2de9849274d27b273affb1f380193"
-      },
-      {
         "item_id": "S90P-WAN30",
         "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc"
       },
@@ -301,6 +289,18 @@
       {
         "item_id": "S51G",
         "task_id": "8c6d92662d1043c7a651168b2b8280ae"
+      },
+      {
+        "item_id": "S90M-WAN30",
+        "task_id": "fe601a3f173a446ea184ea1383eb67bd"
+      },
+      {
+        "item_id": "S90N-WAN30",
+        "task_id": "6db72e80c48b4d0a848434e9497cf785"
+      },
+      {
+        "item_id": "S90O-WAN30",
+        "task_id": "89a2de9849274d27b273affb1f380193"
       },
       {
         "item_id": "S90A-WAN30-R2",
@@ -881,8 +881,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "3ffacd55a0f785df6fa852bcdb40a083514a800f48b9369cb99dc788e195d097",
-      "bytes": 350250
+      "sha256": "62ddadfeb5403121cdc37666733cb35100b6b19547f873dd36f8bce04d350c02",
+      "bytes": 340980
     },
     {
       "file": "project-status.json",
