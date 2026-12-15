@@ -18,6 +18,8 @@ Before editing the project, `git pull` and read the full instruction set in orde
 6. [`README-AI-SYNC.md`](./README-AI-SYNC.md)
 7. [`BACKUP-AI-RUNBOOK.md`](./BACKUP-AI-RUNBOOK.md)
 
+To continue a specific project from where it stopped (stage, last and next step, file locations, owner decisions pending, rules), read [`ops/PROJECT-CONTINUE.md`](./ops/PROJECT-CONTINUE.md) and the project handoff `projects/<id>/HANDOFF.md`.
+
 Then read the fresh `video-prompts.md` and the live `project-status.json`, `topview-status.json`, `instruction-sync-status.json`, `monitor-role.json` and the open owner tasks in Supabase `owner_decisions`. `CLAUDE.md` is only a bootstrap pointer for Claude Code, not an eighth instruction.
 
 ## Prompt standard

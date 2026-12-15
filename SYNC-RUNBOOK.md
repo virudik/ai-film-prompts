@@ -1,5 +1,7 @@
 # SYNC-RUNBOOK v5.1 — AI Film Project
 
+> **Продолжение проектов (15.12.2026):** по каждому проекту — этап, последний и следующий шаг, файлы, ожидание владельца и правила — `ops/PROJECT-CONTINUE.md`; Яндекс Диск (Корзину очищать только по слову владельца) — `ops/YANDEX-DISK-CLEANUP.md`; Telegram-реле — `ops/TELEGRAM-RELAY.md`; запуск Topview — одна сцена за wake, Unlimited, 0 кредитов (`ops/TOPVIEW-EVENT-WAKE.md`).
+
 > **Пробуждение, роли и предупреждения сайта** — одно место: `ops/PRIMARY-BACKUP-WAKE.md`. Замок, claim и один Create — `ops/LAUNCHER-COORDINATION.md`; обёртка — `ops/LAUNCHER-ENTRY.md`. Копии и прежние отчёты это не переопределяют.
 
 > **27.10.2026 — «Продолжай»:** явный фокус задачи, проверяемый checkpoint и доказательства, компактный пакет и восстановление после обрыва — `ops/CONTINUE-PROTOCOL.md`. Пакет не разрешает внешние действия; живые проверки и полный fallback сохраняются.
