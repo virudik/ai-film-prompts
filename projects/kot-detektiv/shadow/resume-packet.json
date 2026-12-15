@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-15T10:19:19+00:00",
-  "source_head": "be5df85fbf1a752c71a89c777ba1d1d6e6297d23",
-  "source_fingerprint": "ab1e08e971f5ef261f12415ec1f6e86d906f73b6f65951d3e2748e8283097e08",
+  "checked_at": "2026-12-15T10:20:26+00:00",
+  "source_head": "f0018d65e471139171a3f9bae443f39e26b32721",
+  "source_fingerprint": "94ae8bbef9b0f3e80bb12e001fd45f7fe7d331390bc7b6d6a8b4490b4fe79500",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -133,8 +133,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "3c6614dd69bae08e8d8f627b8da52074921d571068b602bc020bad27d840013a",
-      "bytes": 34924
+      "sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
+      "bytes": 34992
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -158,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "fbdd3594f65739d470ae12925aaa1ca668972bd86fbde6d97937776c4877c42c",
+      "sha256": "3b8942a8d3ee12ac3d5064d35a68d3f9c5a42408c85fb40b9ad0f6df23a6a54d",
       "bytes": 5137
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "f3ee21d091ab62fd1bc2e870c683c1371c41adac1a8e2e33f1c43e2ab9fe5588",
+      "sha256": "eb077b8ee0cd4f74084148ac09aa6e6a8689b1783c56eeac52b8f9a13d3c291e",
       "bytes": 30048
     },
     {
@@ -228,12 +228,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "3c6614dd69bae08e8d8f627b8da52074921d571068b602bc020bad27d840013a",
-      "bytes": 34924
+      "sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
+      "bytes": 34992
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "2e28e89eca10afc2437cd6e87e543f6499631a40a661ad36d56a033f5c862864",
+      "sha256": "b89fda09b8e2e53f83c0c9de618d675ee894d51fc9fe4b9aebc110a011f6a438",
       "bytes": 32910
     },
     {
