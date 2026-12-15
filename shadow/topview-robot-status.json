@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-15T20:20:28Z",
+  "checked_at": "2026-12-15T20:30:26Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "board e4156a8c422a4904b88b7bce6018b796 count 11 -> 12"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 12,
@@ -28,9 +26,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 19,
-    "tasks_seen": 774,
-    "api_requests": 27,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 8,
     "detail_failed": []
   },
   "cursor": {
@@ -58,7 +56,7 @@
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -70,9 +68,9 @@
       "created_at": "2026-12-15 20:20:20",
       "model": "Wan 3.0",
       "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 5096,
-      "wait_seconds": 249564,
+      "mapping": "launch_queue",
+      "queue_count": 5087,
+      "wait_seconds": 248972,
       "process_seconds": null
     },
     {
@@ -84,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3076,
-      "wait_seconds": 128604,
+      "queue_count": 3067,
+      "wait_seconds": 128012,
       "process_seconds": null
     },
     {
@@ -97,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2342,
-      "wait_seconds": 85404,
+      "queue_count": 2333,
+      "wait_seconds": 84812,
       "process_seconds": null
     },
     {
@@ -110,8 +108,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4518,
-      "wait_seconds": 215004,
+      "queue_count": 4509,
+      "wait_seconds": 214412,
       "process_seconds": null
     },
     {
@@ -123,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4807,
-      "wait_seconds": 232283,
+      "queue_count": 4798,
+      "wait_seconds": 231692,
       "process_seconds": null
     },
     {
@@ -136,35 +134,17 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3797,
-      "wait_seconds": 171804,
+      "queue_count": 3788,
+      "wait_seconds": 171211,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f",
-      "board_id": "e4156a8c422a4904b88b7bce6018b796",
-      "status": "init",
-      "created_at": "2026-12-15 20:20:20",
-      "model": "Wan 3.0",
-      "unlimited": true,
-      "prompt_head": "Stakhiy, scene 1 v4 «Одна ветка» — scene 2 «Духота просто». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 22 s; join segments with one clear cut each; after the last segment a"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [
-    {
-      "task_id": "f8b12a60fae9412a80c51652c5e07241",
-      "scene_id": null,
-      "mapping": "launch_queue",
-      "final_status": "success",
-      "completed_at": "2026-12-15 20:04:00"
-    }
-  ],
+  "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-15T20:10:36Z",
+    "monitor_checked_at": "2026-12-15T20:20:28Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 6,
@@ -175,7 +155,7 @@
         "type": "only_in_robot",
         "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f",
         "scene_id": null,
-        "mapping": "unknown_new"
+        "mapping": "launch_queue"
       },
       {
         "type": "only_in_robot",
