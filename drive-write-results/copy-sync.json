@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-14T19:18:34Z",
+  "checked_at": "2026-12-15T23:09:20Z",
   "mode": "sync",
   "summary": {
-    "current": 9,
-    "written": 1
+    "current": 7,
+    "written": 3
   },
   "files": [
     {
@@ -16,27 +16,27 @@
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
-      "github_sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
+      "github_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_sha256": "792af44254c33e33eaaf6794a485069b5de7231154782cef007cb8442c61185f",
+      "drive_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
       "status": "written",
-      "drive_modified": "2026-12-14T19:18:24.719Z"
+      "drive_modified": "2026-12-15T23:09:07.693Z"
     },
     {
       "name": "SYNC-RUNBOOK.md",
-      "github_sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
+      "github_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
       "file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
-      "drive_sha256": "34aea7f2fb782e6e4474aa07f614416e2ff2c0dddc5e4bd8c3a68ef36998eee7",
-      "status": "current",
-      "drive_modified": "2026-12-09T16:46:15.088Z"
+      "drive_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
+      "status": "written",
+      "drive_modified": "2026-12-15T23:09:10.798Z"
     },
     {
       "name": "AI-PROJECT-GUIDE.md",
-      "github_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
+      "github_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
       "file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-      "drive_sha256": "544c0d3423726b1cd9747fe014e3ba707f27c31954127bedbcc36b786266e93e",
-      "status": "current",
-      "drive_modified": "2026-12-01T21:08:20.790Z"
+      "drive_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
+      "status": "written",
+      "drive_modified": "2026-12-15T23:09:13.993Z"
     },
     {
       "name": "PROMPT-STYLE-GUIDE.md",
