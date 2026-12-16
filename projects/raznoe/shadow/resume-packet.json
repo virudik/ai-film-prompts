@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T08:03:00+00:00",
-  "source_head": "9842afa9183c8cec9c0b391af9ad51c28b894308",
-  "source_fingerprint": "0051982bd23504b6a99e05f1931d98480db69475c5acfd005779aba2745f9e31",
+  "checked_at": "2026-12-16T08:33:04+00:00",
+  "source_head": "068570dc9d10486b43d7d246ee012796754a3ac1",
+  "source_fingerprint": "b1d02c867887312f73eca202db65d5671cd0c8ea9946fd5cc49280592968e5a4",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -194,7 +194,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "47f57046d3de797ce3a07b8bbee0ebc8c879ab3bbb839ddc68258e56b44b2522",
+      "sha256": "f7d7dedbd1d31e39250676b381994882cfa9d1b93fed38f67476c6c23deeea42",
       "bytes": 30045
     },
     {
