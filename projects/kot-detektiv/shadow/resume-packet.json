@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-16T02:33:04+00:00",
-  "source_head": "df231e2a58c2b9a210836c36fe9fd921418c80e4",
-  "source_fingerprint": "72cfe5e750b71bf4f993d849bd21ef3def8368f70ebc0e6852bd9afadcd47163",
+  "checked_at": "2026-12-16T03:02:53+00:00",
+  "source_head": "b800258a14e5e99837d5a0e0ec2e007e22bd8423",
+  "source_fingerprint": "973fbc483edfe25a4e8b3ea14f1700773955534b80f8119af7621ba98081c518",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -173,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "f46744137fb1aa7a62f4cbebca450be5cc9735714f245ec0062946bcb5a11db2",
-      "bytes": 30045
+      "sha256": "cee90e0e4306ddc287f6bec0cfcec9c0152b7a308d64c5d59215b91840ba3bdb",
+      "bytes": 30043
     },
     {
       "file": "projects/README.md",
