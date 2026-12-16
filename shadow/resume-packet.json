@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T20:19:28+00:00",
-  "source_head": "998a8b65f2bf2675e0a6c75cd2a6bb6869ec8861",
-  "source_fingerprint": "91b76dbff794e67780bbbda42d34f30ddbb3cf4b1ad048e41c61749fb28db837",
+  "checked_at": "2026-12-16T20:23:55+00:00",
+  "source_head": "c2ed882d7b3e44c80027cc10c84dfa173964faf8",
+  "source_fingerprint": "91b86b66e036644c433eb1d6298f5ca7ce7d90f0f3a2315abaf7d9e0703e5e41",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -231,10 +231,6 @@
         "task_id": "bfdb6d9fad7a4ab29492f7bb95c78033"
       },
       {
-        "item_id": "S90A-WAN30-R3",
-        "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a"
-      },
-      {
         "item_id": "S90E-WAN30-R3",
         "task_id": "9856f28497a543448c57091b6876f001"
       },
@@ -281,6 +277,10 @@
       {
         "item_id": "S51G",
         "task_id": "8c6d92662d1043c7a651168b2b8280ae"
+      },
+      {
+        "item_id": "S90A-WAN30-R3",
+        "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a"
       },
       {
         "item_id": "S90Q-WAN30",
@@ -885,12 +885,12 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "cc7bb0cf717fdd68f12a3431fc191a3c6892a98718157d9d4362667f038eb38f",
-      "bytes": 332678
+      "sha256": "df87e46b9887454b8aa5fcd43ada9f9a6c414bbd6f84322f68504ec80c5e873c",
+      "bytes": 328322
     },
     {
       "file": "project-status.json",
-      "sha256": "7cc716d147d2d03fe2acb6ed5bfe25546864753126867a5a3523e52055d639e4",
+      "sha256": "6c57468f7ba26bbf6c9fe67cf2b30d68277cf7e6d12106f4facd06c73f262949",
       "bytes": 30047
     },
     {
