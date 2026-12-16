@@ -3,14 +3,16 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-16T14:27:19+00:00",
-  "source_head": "a038e8e4c61a85171ad587b095401399e118aeba",
-  "source_fingerprint": "ee1f9ef99abda7b28125d26389c266ae1afbde43d6366c82dc1beffeae23fedf",
+  "checked_at": "2026-12-16T14:29:22+00:00",
+  "source_head": "e16e68f55c104a262570452610d36e991555a083",
+  "source_fingerprint": "9ae85b08a8fd537dc941204b3f3eca71a77f357b4636208517f2dfac890c8d4d",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "recovery evidence changed: projects/kotmonavty/reports/KM09-WAN30-20261030.json"
   ],
   "selected_work": null,
@@ -150,8 +152,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "369ad9d2c73344af73db48af17a0d20d4b3306eec4ec92007ac214d50a439d68",
-      "bytes": 35823
+      "sha256": "6b99cb25513807a5c8c798c2e209ed4eaaf382bd90eb2726e1a8b5a2f20913be",
+      "bytes": 36290
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -250,13 +252,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "369ad9d2c73344af73db48af17a0d20d4b3306eec4ec92007ac214d50a439d68",
-      "bytes": 35823
+      "sha256": "6b99cb25513807a5c8c798c2e209ed4eaaf382bd90eb2726e1a8b5a2f20913be",
+      "bytes": 36290
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "cedd8d4148fc2d49258a721be1f59308a38540e8b5f1bb1ae192c8b96d1e3135",
-      "bytes": 32910
+      "sha256": "e12b4af939e1a0e91afda18f60a9a052b111691d0f5b52d8d9b8011679e29ae5",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -264,5 +266,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 6958
+  "packet_bytes": 7048
 }
