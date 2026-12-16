@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T13:02:58+00:00",
-  "source_head": "78e11d6bdbba94a034d9e5a85fe2a5e3b80e439f",
-  "source_fingerprint": "e347550b7c2f7601f3277cceb3af22c582cdd4a12589d4600b3fa4e435289824",
+  "checked_at": "2026-12-16T13:17:26+00:00",
+  "source_head": "ccfd9f21d8523f06f9cfa1c8e3f83b6addfcbc11",
+  "source_fingerprint": "ae20f2a30f1ea343b2f3bd740d2b3cb1edbb729ebfb36190e0db3d53e6863ab2",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,6 +32,7 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
+    "project master/status mismatch: raznoe",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -154,8 +155,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "a3c7ae5d757b8fdd0ad366b99c55269b498d7b74180d076ba3370bb0b02be67f",
-      "bytes": 34963
+      "sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
+      "bytes": 35422
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -179,7 +180,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "aeb320676d62100ffc14b54f05d8be6fbf7fc9e1e3fe686a57a67ad734ab3074",
+      "sha256": "1e3c257fb727f7f0d1d57aab1949f162eca0a0761be0f7c08cbd60defe9c4306",
       "bytes": 5136
     },
     {
@@ -194,7 +195,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "e687355949720ba0dbc42980a1c19300e82ece1f6fd207e28ce65f0b09b80946",
+      "sha256": "ea8367e4a5167e571c9298856dfb6c3f918fb7e76a69a43df1361d2bcfbbe64e",
       "bytes": 30047
     },
     {
@@ -224,8 +225,8 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "26f9efb2da61f392d71cdea307b0d2535b0ac9a9e7abf1c1d3dfe74feae6d04a",
-      "bytes": 15016
+      "sha256": "73b77a313213936141a7bc9b870c97a12229eede6cb784b8f1e1fa9e63d89353",
+      "bytes": 15531
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
@@ -239,8 +240,8 @@
     },
     {
       "file": "projects/raznoe/video-prompts.md",
-      "sha256": "ab6c5204ff168f98975d2a97b135a49c916c272504e0cc5ce95b37239021b0e2",
-      "bytes": 1063932
+      "sha256": "f730bf8d7dc97cfa5b265a22e9128e6c44f5b6e066bfac0cfc85fe1cae2062c4",
+      "bytes": 1098028
     },
     {
       "file": "projects/raznoe/work-resume-register.json",
@@ -249,12 +250,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "a3c7ae5d757b8fdd0ad366b99c55269b498d7b74180d076ba3370bb0b02be67f",
-      "bytes": 34963
+      "sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
+      "bytes": 35422
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "1b0d53df4da22652ca27d08636b4b8b6ebb8ff337698168df3b33fa452e109e8",
+      "sha256": "f9ea8103a52a1d5dd098eb61c04dc2bd8d6fc51e5e62ed194257ae6aef394892",
       "bytes": 32910
     },
     {
@@ -263,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 3906
+  "packet_bytes": 3947
 }
