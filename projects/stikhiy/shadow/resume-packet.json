@@ -3,16 +3,14 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T23:24:10+00:00",
-  "source_head": "e8c2fb0d37dd9df31705a38274054eb93b5f731c",
-  "source_fingerprint": "3fb520874c6e78136d1280696e688b59d17bd0caea9ad91e5314323b67c67ed0",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-16T23:33:05+00:00",
+  "source_head": "c1d25df8e22535a505ffb6b40cacde336c530acb",
+  "source_fingerprint": "6d861d4a93c73206585c80cc6943d6c8dca696f8121c05e1f2e5bf89621b2c0a",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [
-    "project master/status mismatch: stikhiy"
-  ],
+  "reasons": [],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -227,8 +225,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "239d62883f9121a6c0fac2beec5d0f105e5557ce287ee05dc0cd61978a30b4ab",
-      "bytes": 8344
+      "sha256": "e4bec9759ea12c0b33bfc2f30dfc24f8e9814a83f65952317baaad2a7fd0e44b",
+      "bytes": 8335
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -242,7 +240,7 @@
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
-      "sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
+      "sha256": "59b69483650ef7b4385b480b3332b71ab479a4f7580b9170c31352b13cb5fa8d",
       "bytes": 600241
     },
     {
@@ -266,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5422
+  "packet_bytes": 5489
 }
