@@ -1681,83 +1681,6 @@
       }
     },
     {
-      "id": "S90P-WAN30",
-      "scene_id": 90,
-      "part": "90P",
-      "prompt_id": "S90P-WAN30",
-      "canonical_block_label": "90P · Wan 3.0",
-      "canonical_prompt_sha256": "c2c94abf68a553e48bf3d201c5d3caf3a9aa1a5f57163033d7b4ad3ea0592605",
-      "normalized_prompt_sha256": "2db9927df6ab5061357d528aa2804a54c0957ac797a46c3299a8e53f6290c105",
-      "priority": 0.9016,
-      "state": "submitted",
-      "launch_readiness": "authorized_inputs_available",
-      "model": "Wan 3.0",
-      "model_id": "qwen-wan3.0-video",
-      "duration_seconds": 30,
-      "actual_resolution": 720,
-      "prompt_text_resolution": 720,
-      "aspect_ratio": "16:9",
-      "quantity": 1,
-      "mode": "omni_reference",
-      "native_audio": true,
-      "max_new_submissions": 1,
-      "max_credits": 0,
-      "credits_cost": 0,
-      "unlimited_mode_required": true,
-      "paid_fallback_forbidden": true,
-      "automatic_retry": false,
-      "depends_on_submitted": [],
-      "depends_on_completed": [],
-      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
-      "board_name": "My First Board",
-      "references": [
-        {
-          "slot": "@Image1",
-          "path": "references/scenes/scene-90/characters/S90-char-anakin.png",
-          "sha256": "65d90372c0b43f989ff9e98a161633bd046ca970678a5f6fd9489cbc88fce300",
-          "required": true
-        },
-        {
-          "slot": "@Image2",
-          "path": "references/scenes/scene-90/characters/S90-char-watto.png",
-          "sha256": "0a84d050387cebcda73e05e2c8bc765b4d58d7a7ebb3b638e832db5ff3ee1c8c",
-          "required": true
-        },
-        {
-          "slot": "@Image3",
-          "path": "references/scenes/scene-90/S90P-sprite-anakin.png",
-          "sha256": "ffe75200ded1e4480992a2fe92e4c872706e4a424b5c8cc9a090cabfb96e82ad",
-          "required": true
-        }
-      ],
-      "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
-      "claim": null,
-      "blocker": null,
-      "story_not_music": true,
-      "authorization": "Owner t1101u 05.12.2026: «Давай через свой генератор делай это всё и в отдельную папку на Яндексе в нейровидео. И в Ван3 в топвюв тоже. И так и так». Whole scene 90, Wan 3.0 30 s, 16:9 720p, website Unlimited 0 credits only. One Create per subscene, no auto-retry. The paid MCP route is NOT used (12 credits per video, balance 11.05).",
-      "owner_source": "t1101u",
-      "owner_launch_authorized_at": "2026-12-05T17:41:53Z",
-      "created_at": "2026-12-05T17:41:53Z",
-      "request_file": "references/scenes/scene-90/launch/S90P-WAN30-request.json",
-      "reconciliation": {
-        "at": "2026-12-08T23:32:00Z",
-        "method": "live_board_scan_prompt_staging_still",
-        "status_at_reconciliation": "init",
-        "credits_cost": 0,
-        "useUnlimitMode": true,
-        "custom_name": "261208_0065_video_edit_8523",
-        "claim_id": null,
-        "submission_intent_id": null,
-        "claim_intent_note": "browser click, launcher_entry не выполнялся",
-        "status_at_completion": "success",
-        "completed_at": "2026-12-10T14:19:35Z",
-        "updated_at": "2026-12-10T14:30:00Z"
-      },
-      "submitted_at": "2026-12-08T23:28:54Z",
-      "receipt": "reports/topview-queue-2026-12-09/S90P-WAN30-20261208T232854Z.json",
-      "final_status": "success"
-    },
-    {
       "id": "S90Q-WAN30",
       "scene_id": 90,
       "part": "90Q",
@@ -5176,6 +5099,17 @@
     "recorded_by": "claude:chatgpt-review"
   },
   "archived_items": [
+    {
+      "id": "S90P-WAN30",
+      "scene_id": 90,
+      "prompt_id": "S90P-WAN30",
+      "canonical_block_label": "90P · Wan 3.0",
+      "state": "submitted",
+      "task_id": "d47ee66c8e1049c7853d7a9f16cd80bc",
+      "submitted_at": "2026-12-08T23:28:54Z",
+      "canonical_prompt_sha256": "c2c94abf68a553e48bf3d201c5d3caf3a9aa1a5f57163033d7b4ad3ea0592605",
+      "normalized_prompt_sha256": "2db9927df6ab5061357d528aa2804a54c0957ac797a46c3299a8e53f6290c105"
+    },
     {
       "id": "S90M-WAN30",
       "scene_id": 90,
