@@ -1,55 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "escalated",
+  "status": "fixing",
   "problems": {
-    "run-failed-sync-from-drive": {
-      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49928966715",
-      "since": "2026-12-16T20:49:14Z",
+    "run-failed-validate-site": {
+      "text": "Последний запуск «проверка сайта» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503",
+      "since": "2026-12-16T23:49:23Z",
       "fixes": 1,
-      "last_fix_at": "2026-12-16T20:49:14Z",
-      "escalated_at": "2026-12-16T21:19:13Z"
-    },
-    "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49904867667",
-      "since": "2026-12-16T20:49:14Z",
-      "fixes": 1,
-      "last_fix_at": "2026-12-16T20:49:14Z",
-      "escalated_at": "2026-12-16T21:19:13Z"
-    },
-    "pages-lag": {
-      "text": "Сайт показывает статус от 2026-12-16T22:11:34Z, а в main уже 2026-12-16T23:01:33Z (отставание 49 мин).",
-      "since": "2026-12-16T22:19:12Z",
-      "fixes": 2,
-      "last_fix_at": "2026-12-16T23:19:14Z",
-      "escalated_at": "2026-12-16T22:49:17Z"
+      "last_fix_at": "2026-12-16T23:49:23Z",
+      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-16T14:49:24Z",
-      "kind": "resolved",
-      "key": "pages-lag",
-      "text": "Прошло: Сайт показывает статус от 2026-12-16T13:17:16Z, а в main уже 2026-12-16T13:50:48Z (отставание 33 мин)."
-    },
-    {
-      "at": "2026-12-16T15:49:12Z",
-      "kind": "fixed",
-      "key": "run-failed-canon-health",
-      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49835733799 Сделал: повторил упавший запуск «здоровье канона»."
-    },
-    {
-      "at": "2026-12-16T16:19:21Z",
-      "kind": "resolved",
-      "key": "run-failed-canon-health",
-      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49835733799"
-    },
-    {
-      "at": "2026-12-16T16:49:13Z",
-      "kind": "fixed",
-      "key": "run-failed-canon-health",
-      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49847891476 Сделал: повторил упавший запуск «здоровье канона»."
-    },
     {
       "at": "2026-12-16T16:49:13Z",
       "kind": "fixed",
@@ -145,7 +107,31 @@
       "kind": "fixed",
       "key": "pages-lag",
       "text": "Сайт всё ещё отстаёт: Сайт показывает статус от 2026-12-16T22:11:34Z, а в main уже 2026-12-16T23:01:33Z (отставание 49 мин). Снова пересобрал сайт на GitHub Pages (попытка 2, каждый час, пока сайт не догонит)."
+    },
+    {
+      "at": "2026-12-16T23:49:23Z",
+      "kind": "fixed",
+      "key": "run-failed-validate-site",
+      "text": "Нашёл: Последний запуск «проверка сайта» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503 Сделал: повторил упавший запуск «проверка сайта»."
+    },
+    {
+      "at": "2026-12-16T23:49:23Z",
+      "kind": "resolved",
+      "key": "run-failed-sync-from-drive",
+      "text": "Прошло: Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49928966715"
+    },
+    {
+      "at": "2026-12-16T23:49:23Z",
+      "kind": "resolved",
+      "key": "run-failed-canon-health",
+      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49904867667"
+    },
+    {
+      "at": "2026-12-16T23:49:23Z",
+      "kind": "resolved",
+      "key": "pages-lag",
+      "text": "Прошло: Сайт показывает статус от 2026-12-16T22:11:34Z, а в main уже 2026-12-16T23:01:33Z (отставание 49 мин)."
     }
   ],
-  "changed_at": "2026-12-16T23:19:14Z"
+  "changed_at": "2026-12-16T23:49:23Z"
 }
