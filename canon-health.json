@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T21:06:55Z",
+  "checked_at": "2026-12-16T23:34:14Z",
   "status": "warn",
-  "warnings": 7,
+  "warnings": 5,
   "info": 4,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -41,18 +41,6 @@
       "code": "ops-unchecked",
       "text": "ops/SHIFT-HANDOVER-PROJECTS.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
       "file": "ops/SHIFT-HANDOVER-PROJECTS.md"
-    },
-    {
-      "level": "warn",
-      "code": "status-health",
-      "text": "Стахий: project-status.json health = error.",
-      "file": "projects/stikhiy/project-status.json"
-    },
-    {
-      "level": "warn",
-      "code": "status-health",
-      "text": "Разное: project-status.json health = error.",
-      "file": "projects/raznoe/project-status.json"
     },
     {
       "level": "warn",
