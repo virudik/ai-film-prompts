@@ -34,6 +34,7 @@
 | 14 | [Хакатон · «Цифровой Сенеж будущего» («Сенеж 2040»)](#scene-14) | Арина, наставник | Хакатон завершён, финальный ролик собрал Виталик (56,7 с). Промты и референсы по подсценам 01–09, ссылка на финальный ролик. |
 | 15 | [Россети · «Свет к курантам»](#scene-15) | Андрей (электромонтёр), бригада, пильщик, семья | Идея — Стас. Новогодний ролик 3:00: ель обрывает линию за полчаса до Нового года, бригада «Россети Центр» возвращает свет к курантам. DRAFT, видео не запускалось. |
 | 16 | [Показ мод с принтами ДЗЗ](#scene-16) | Модели показа космического мерча | Котмонавты, по идее Саши. Горизонтальный ролик 16:9 около 2 минут: 8 сцен по 15 с на основе реального показа, у моделей одежда заменена на вещи с эскизов с принтами ДЗЗ. Статус: видео v1 готово 16.12.2026. |
+| 17 | [Радист · ИИ-ролики для Евгения Радиста](#scene-17) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. Статус: v1 трёх роликов по 1 мин, тизер 41 с и трейлер 1:42 готовы 16.12.2026. |
 
 ## Сцены в работе
 
@@ -8160,3 +8161,156 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 **Монтаж:** 8 клипов по 15 с склеиваются по порядку; если исходная проходка короче 15 с, сцена собирается из 2–3 проходок одной сцены или проходка замедляется. Музыку, логотип и текст — только по согласованию с Сашей или Виталиком.
 
 **Перед запуском:** генерацию видео начинать только после одобрения референсов Котмонавтами и команды владельца.
+
+
+<a id="scene-17"></a>
+
+## Сцена 17 — Радист · ИИ-ролики для канала «Евгений Радист» (антенны VARIUS)
+
+<!-- scene-meta: {"target_engine":"Grok Imagine (image-to-video)","production_state":"DRAFT","duration_s":60,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_17","radist","varius","ai_showcase","landscape_16_9","video_v1","teaser","trailer"]} -->
+
+**Статус (16.12.2026):** готовы v1 трёх роликов по 1 минуте, тизер 41 с и трейлер 1:42. Всё на Яндекс Диске в [«Нейровидео/Радист»](https://yadi.sk/d/ooZtZjbEZLQBTA). Ролики ещё никому не отправлялись: отправку Евгению решает Виталик.
+
+**Задача (Виталик, 16.12.2026):** сделать для Евгения Радиста ролики-примеры по его антеннам VARIUS в стиле его канала. Цель — заинтересовать Евгения сотрудничеством: показать, как ИИ улучшит его видео тем, что обычной камерой не снять. Евгений сам в кадре (ролики делаются для него), без кадров из его реальных роликов, только ИИ-кадры.
+
+**Концепция:** реалистично, но с явной ИИ-постановкой. В каждом ролике сразу видны «вау»-моменты, которые нельзя снять камерой. При этом сохранён его стиль: Евгений в кадре говорит с антенной в руках («Всем привет, друзья! Евгений Радист на связи»), жирные жёлтые титры капсом, разбор «что внутри», полевой тест со спидтестом. Формат 16:9, как у канала.
+
+### Стиль канала (исследование)
+
+- **Канал:** [YouTube @evgeny_radist](https://youtube.com/@evgeny_radist): около 96 тыс. подписчиков, около 620 видео, 11,6 млн просмотров. Автор в связи с антеннами с 1993 года. Бренд и магазин — VARIUS ([varius-shop.ru](https://www.varius-shop.ru/)), партнёр VEGATEL.
+- **Темы:** 4G/5G-антенны, репитеры, встраиваемые роутеры Vertell, интернет на даче, в гараже и в машине, правильный монтаж, «что внутри», разоблачения («обман с децибелами»).
+- **Форматы:** обзор в мастерской с антенной в руках и разбором корпуса; полевой тест двух антенн («мы в 4 км от вышки», тот же модем, сравнение скорости); монтаж на объекте; длинные гайды; шортс.
+- **Подача:** спокойный разговор «друзья», живая ручная камера, минимум графики. Ролики 8–25 мин. Превью: крупное лицо и продукт, огромный жёлтый или белый текст капсом с чёрной обводкой («5G МОНСТР!», «ЧТО ЛУЧШЕ?», «ОБМАН С ДЕЦИБЕЛАМИ»).
+- **Что больше смотрят (из свежих 30):** «5G модем и гигабитный роутер Vertell» (17 тыс.), «Надёжное решение для всех интернет-пользователей 4G LTE» (13 тыс.), «Революция в мире интернет антенн! Огромное усиление в маленьком размере!» (11 тыс.), «4G интернет есть там, где его нет!» (9,3 тыс.), «Сравниваем Параболик и Панельную антенну» (7,1 тыс.).
+
+### Продукты VARIUS (с сайта)
+
+- **NanoLink 6927 PRO 14** — маленькая панель MIMO 2×2, 690–2700 МГц, медные посеребрённые излучатели, позолоченные N-разъёмы.
+- **PowerMax UNIBOX 1727 PRO 22** — «самая мощная антенна Varius», 22 dBi, гермобокс под модем.
+- **TurboNet (UNIBOX) 6927 PRO 14** — MIMO 4×4 на все диапазоны 690–2700 МГц.
+- **UltraLink / Forester** — двухполяризационная панель MIMO 2×2.
+- **UNIBOX 1750 PRO 5G** — MIMO 4×4, 1700–5000 МГц, корпус под уличный модем.
+- **OmniFlex Ultra 360** — плоская круговая антенна толщиной 3 см.
+- **Street Link** — готовый комплект: антенна, роутер VT-STREET-X12, блок питания, кабель.
+
+**Почему эти модели — новинки:** они стоят в начале раздела [«Новинки» на varius-shop.ru](https://www.varius-shop.ru/nuevos) (NanoLink 6927 PRO 14, комплект Street Link, OmniFlex Ultra 360, TurboNet 6927 PRO 14 и TurboNet UNIBOX). На канале за последние 1–2 месяца вышли шортс «Новейшая 4G/5G антенна Varius MiMO Omni — что внутри?», «Доработка и улучшение антенны Varius NanoLink», ролик «Надёжное решение для всех интернет-пользователей 4G LTE» про антенну с гермобоксом, а в октябре 2026 была акция по промокоду канала на TurboNet UNIBOX.
+
+<a id="scene-17-ai"></a>
+
+### Что ИИ даёт каналу
+
+- **Влёт внутрь корпуса** (камера летит над медными патчами, по дорожкам бежит сигнал). Объясняет устройство антенны нагляднее любой разборки, и без вскрытия.
+- **Разлёт на детали (exploded view) и сборка обратно.** Показывает все слои и качество сборки за секунды; хорошо подходит для разговора «почему у нас медь и пайка».
+- **360° облёт продукта.** Антенна со всех сторон, как в рекламе крупных брендов, без студии и поворотного стола.
+- **Видимые радиоволны и сигнал от вышки к антенне.** Невидимое становится видимым: зрителю понятно, что такое направленность, усиление и диаграмма «бублик».
+- **Рентген корпуса.** Видно модем в гермобоксе UNIBOX: «модем прямо в антенне, без потерь в кабеле».
+- **Пролёт дрона.** Масштаб полевого теста (поле, мачта, вышка на горизонте), без дрона и разрешений.
+- **Фон за Евгением уезжает из мастерской в поле или тайгу.** Один дубль: рассказ в мастерской сразу переходит в реальные условия работы.
+- **Антенна сама монтируется на мачту.** Короткая и понятная инструкция по монтажу в один кадр.
+- **Смена погоды** (буря, снег, иней), а связь держится. Наглядно доказывает всепогодность, хотя снять это вживую почти нельзя.
+- **Голографический спидтест.** Результат полевого теста эффектно и сразу, а точные цифры добавляются титром.
+
+### Готовые ролики v1 (16.12.2026)
+
+- **Тизер, 41 с (первым показать Евгению):** [«Радист — тизер v1.mp4»](https://yadi.sk/i/PDifYK0EES_TAg). Быстрая нарезка 12 самых ярких ИИ-моментов по 3 с с подписями приёмов и финальным титром «ЕВГЕНИЙ РАДИСТ — НА СВЯЗИ!».
+- **Трейлер, 1:42:** [«Радист — трейлер v1.mp4»](https://yadi.sk/i/XXfUSJcR08Wa4g). Сначала приветствие «на связи», потом нарастание ИИ-эффектов по всем трём роликам, ускоряющаяся нарезка, прощание «Всем добра, пока!» и финальный титр в стиле канала.
+- **Ролик 1, NanoLink, 1:01:** [«Радист-1 NanoLink v1.mp4»](https://yadi.sk/i/2Ko49LsOISTRoA).
+- **Ролик 2, PowerMax 22, 1:01:** [«Радист-2 PowerMax 22 v1.mp4»](https://yadi.sk/i/pnfiQICHyuZrtw).
+- **Ролик 3, новинки VARIUS, 1:01:** [«Радист-3 Новинки VARIUS v1.mp4»](https://yadi.sk/i/Qj31UXLzIISfcg).
+- **Папки:** [4 Готовые](https://yadi.sk/d/X-diKULyFVTjhw) · [3 Видео (клипы, музыка)](https://yadi.sk/d/92iCtvgo6_v-eg) · [2 Картинки (референсы, кадры, версия v0)](https://yadi.sk/d/x8llw8pHkNRu9w) · [1 Промты (исследование, раскадровки, промты, скрипт монтажа)](https://yadi.sk/d/3e1spklZR-Ulaw).
+
+**Монтаж:** ffmpeg, склейки наплывом 0,4 с. Титры жёлтые, капсом, с чёрной обводкой (Fira Sans Black). Голос Евгения в роликах сгенерирован Grok Imagine. Музыка синтезирована своим скриптом, поэтому проблем с авторскими правами нет. В конце роликов карточка «VARIUS-SHOP.RU · ИИ-ролик, пример возможностей». Версия v0 с обобщённым ведущим (до смены концепции) лежит в «2 Картинки/Кадры/v0», дальше не развивается.
+
+<a id="scene-17-r1"></a>
+
+#### Ролик 1 · NanoLink — «Огромное усиление в маленьком размере»
+
+- **Продукт:** VARIUS NanoLink 6927 PRO 14 (MIMO 2×2, 690–960 / 1700–2700 МГц, медные посеребрённые патчи, позолоченные N-разъёмы).
+- **Суть:** Евгений в мастерской здоровается с антенной в руках, антенна разлетается на слои (exploded view), камера влетает внутрь и летит над медными патчами, мастерская растворяется в тайгу, видны радиоволны от вышки.
+- **Видео:** [на Яндекс Диске](https://yadi.sk/i/2Ko49LsOISTRoA). 4 клипа по 15 с, 16:9, 720p.
+- **Титры:** «ОГРОМНОЕ УСИЛЕНИЕ В МАЛЕНЬКОМ РАЗМЕРЕ!», «ЧТО ВНУТРИ?», «ВЛЁТ ВНУТРЬ АНТЕННЫ», «VARIUS NANOLINK 6927 PRO 14».
+- **Раскадровка 4 × 15 с:**
+  - 0:00–0:15 · Приветствие «Всем привет, друзья! Евгений Радист на связи», голографические частицы сигнала вокруг антенны
+  - 0:15–0:30 · Разлёт на детали в воздухе и сборка обратно
+  - 0:30–0:45 · Влёт внутрь корпуса: пролёт над медными патчами, бегущий сигнал по дорожкам
+  - 0:45–1:00 · Фон уезжает из мастерской в тайгу, видимые радиоволны от вышки, «Маленькая, а тянет как большая!»
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/MJ-ncqwjARIOdg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r1_1_v1-preview.jpg" alt="Стартовый кадр 1" loading="lazy"></a><figcaption>Стартовый кадр 1 · <a href="https://yadi.sk/i/MJ-ncqwjARIOdg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/dfXOg_JpmBTaFQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r1_2_v2-preview.jpg" alt="Стартовый кадр 2" loading="lazy"></a><figcaption>Стартовый кадр 2 · <a href="https://yadi.sk/i/dfXOg_JpmBTaFQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/2pb_lZ8t_8hN2g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r1_3_v2-preview.jpg" alt="Стартовый кадр 3" loading="lazy"></a><figcaption>Стартовый кадр 3 · <a href="https://yadi.sk/i/2pb_lZ8t_8hN2g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/T70Rvc6uiZEjbg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r1_4_v1-preview.jpg" alt="Стартовый кадр 4" loading="lazy"></a><figcaption>Стартовый кадр 4 · <a href="https://yadi.sk/i/T70Rvc6uiZEjbg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промты** (стартовый кадр → движение; референсы — 3 фото лица Евгения с превью канала и фото продукта с сайта):
+
+1. Кадр: `Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly stands in his workshop with a gray acoustic pyramid-foam wall and workbench, holding the small square flat white VARIUS NanoLink panel antenna (white plastic radome, small blue oval badge) up toward the camera with both hands, talking to camera, YouTube review framing, medium close-up.`
+   Видео: `He talks warmly to camera in Russian: «Всем привет, друзья! Евгений Радист на связи. Сегодня — маленькая антенна с огромным усилением!» He turns the antenna in his hands; slow push-in; holographic blue signal particles swirl around the antenna.`
+2. Кадр: `Exploded view: the small square flat white VARIUS NanoLink panel antenna (white plastic radome, small blue oval badge) floats in mid-air above the workbench and separates into its layers hovering apart in a neat column: white radome, a printed circuit board with four square silver-plated copper patch radiators, a galvanized steel screen, two gold-plated N connectors, screws; Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly at the side of the frame watching it, cool blue rim light.`
+   Видео: `The floating layers of the antenna slowly rotate 360 degrees in mid-air with glowing energy between them, then smoothly reassemble into one solid antenna that settles on the workbench; Evgeny watches and nods; the camera slowly orbits.`
+3. Кадр: `Extreme macro fly-through inside the antenna: the camera glides low over a printed circuit board landscape with four square silver-plated copper patch radiators and golden feed lines, glowing cyan signal currents flowing along the traces, shallow depth of field, epic scale.`
+   Видео: `Continuous FPV fly-through gliding low over the circuit board across the four flat copper patches, glowing cyan signal currents racing along the traces, then the camera rises up and out; Evgeny watches from behind, amazed.`
+4. Кадр: `Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly holds the small square flat white VARIUS NanoLink panel antenna (white plastic radome, small blue oval badge) in his hands; behind him the workshop wall is dissolving into particles and transforming into an open taiga field at golden hour with a distant cell tower; translucent glowing blue radio-wave arcs travel from the tower into the antenna.`
+   Видео: `The workshop fully dissolves into particles revealing the taiga field; glowing radio waves pulse from the tower into the antenna; he smiles and says in Russian: «Маленькая, а тянет как большая!» Wind moves the grass; slow orbit around him.`
+
+<a id="scene-17-r2"></a>
+
+#### Ролик 2 · PowerMax UNIBOX 22 — «Полевой тест 22 dBi»
+
+- **Продукт:** VARIUS PowerMax UNIBOX 1727 PRO 22 (22 dBi во всём диапазоне 1700–2700 МГц, гермобокс под модем/роутер, характеристики подтверждены в МТУСИ).
+- **Суть:** Пролёт дрона над полями к мачте, антенна сама собирается на мачте и рентгеном видно модем в гермобоксе, буря и снег — луч сигнала от вышки не рвётся, спидтест голограммой и «интернет летает».
+- **Видео:** [на Яндекс Диске](https://yadi.sk/i/pnfiQICHyuZrtw). 4 клипа по 15 с, 16:9, 720p.
+- **Титры:** «ПОЛЕВОЙ ТЕСТ 22 dBi!», «МОДЕМ ПРЯМО В АНТЕННЕ», «БУРЯ? СНЕГ? СВЯЗЬ ДЕРЖИТСЯ!», «VARIUS POWERMAX UNIBOX 22».
+- **Раскадровка 4 × 15 с:**
+  - 0:00–0:15 · Дрон-пролёт от горизонта к мачте с антенной
+  - 0:15–0:30 · Самомонтаж на мачте + рентген гермобокса с модемом, «Модем прямо в антенне — никаких потерь в кабеле!»
+  - 0:30–0:45 · Смена погоды: гроза → снег, иней на антенне, луч сигнала держится
+  - 0:45–1:00 · Спидтест голограммой без цифр, «Двадцать два дБи — и интернет летает! Пишите в комментариях»
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/6ZJ7o18uBTu98w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r2_1_v1-preview.jpg" alt="Стартовый кадр 1" loading="lazy"></a><figcaption>Стартовый кадр 1 · <a href="https://yadi.sk/i/6ZJ7o18uBTu98w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/yAd4c-bgSMCzJg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r2_2_v1-preview.jpg" alt="Стартовый кадр 2" loading="lazy"></a><figcaption>Стартовый кадр 2 · <a href="https://yadi.sk/i/yAd4c-bgSMCzJg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/n0EwUUeQPlXZ4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r2_3_v1-preview.jpg" alt="Стартовый кадр 3" loading="lazy"></a><figcaption>Стартовый кадр 3 · <a href="https://yadi.sk/i/n0EwUUeQPlXZ4Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/sJnBJa6QYD7Z0w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r2_4_v1-preview.jpg" alt="Стартовый кадр 4" loading="lazy"></a><figcaption>Стартовый кадр 4 · <a href="https://yadi.sk/i/sJnBJa6QYD7Z0w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промты** (стартовый кадр → движение; референсы — 3 фото лица Евгения с превью канала и фото продукта с сайта):
+
+1. Кадр: `Aerial drone shot high above vast green fields and birch groves at golden hour; in the center a tall telescopic mast with the VARIUS PowerMax UNIBOX 22 antenna: a FLAT SQUARE white panel only a few cm thick (not a cylinder, not a dome), small blue oval badge in the center, white hermetic box with black cable glands on the back on top, a small figure at a folding table with a laptop at its base, a cell tower far on the horizon.`
+   Видео: `Smooth drone flight descending from high above the fields toward the mast, ending in a close shot of the antenna at golden hour; a few birds fly past.`
+2. Кадр: `On a field: the VARIUS PowerMax UNIBOX 22 antenna: a FLAT SQUARE white panel only a few cm thick (not a cylinder, not a dome), small blue oval badge in the center, white hermetic box with black cable glands on the back assembles itself in mid-air at the top of a mast — the panel, the hermetic box and the bracket fly together and lock in place; an X-ray see-through effect shows a modem board glowing inside the box; Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly below looks up at it.`
+   Видео: `The antenna parts finish locking together on the mast with a bright pulse of light; X-ray glow reveals the modem inside the box; Evgeny looks up and says in Russian: «Модем прямо в антенне — никаких потерь в кабеле!»`
+3. Кадр: `Dramatic storm on the field: dark clouds, rain and snow swirling, lightning far away; the VARIUS PowerMax UNIBOX 22 antenna: a FLAT SQUARE white panel only a few cm thick (not a cylinder, not a dome), small blue oval badge in the center, white hermetic box with black cable glands on the back on a mast stands firm; a steady glowing blue beam of radio waves connects the distant cell tower with the antenna through the storm.`
+   Видео: `The storm intensifies, rain turns into heavy snow, frost covers the antenna, but the blue beam from the tower stays steady and bright; Evgeny stands calmly; the camera slowly circles the mast.`
+4. Кадр: `Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly sits at a folding table in the field in front of a laptop, a holographic glowing speed-gauge dial without any numbers floats above the laptop with its needle at maximum; behind him the VARIUS PowerMax UNIBOX 22 antenna: a FLAT SQUARE white panel only a few cm thick (not a cylinder, not a dome), small blue oval badge in the center, white hermetic box with black cable glands on the back on the mast against a clearing sky; he smiles and gives a thumbs up to camera.`
+   Видео: `The holographic gauge needle sweeps to maximum and glows brighter; Evgeny says in Russian: «Двадцать два дБи — и интернет летает! Пишите в комментариях.» and gives a thumbs up; clouds clear behind him.`
+
+<a id="scene-17-r3"></a>
+
+#### Ролик 3 · Новинки VARIUS — OmniFlex Ultra 360, TurboNet UNIBOX, Street Link
+
+- **Продукт:** Новинки: Varius OmniFlex Ultra 360 MiMO 2×2 (плоская 3 см, кладётся на крышу, диаграмма «бублик» без наведения); VARIUS TurboNet UNIBOX 6927 PRO 14 (MIMO 4×4, 690–2700 МГц); комплект 4G-LTE MiMo 4×4 Street Link (антенна 6927 PRO 14 + роутер VT-STREET-X12 + БП + кабель).
+- **Суть:** Евгений с OmniFlex в мастерской, стена уезжает в лесную дорогу; OmniFlex на крыше внедорожника вскрыта рентгеном, вокруг светится диаграмма направленности; TurboNet в 360° облёте с разлётом; комплект Street Link сам собирается на мачте у дома.
+- **Видео:** [на Яндекс Диске](https://yadi.sk/i/Qj31UXLzIISfcg). 4 клипа по 15 с, 16:9, 720p.
+- **Титры:** «НОВИНКИ VARIUS!», «OMNIFLEX ULTRA 360 · ВСЕГО 3 СМ», «TURBONET UNIBOX · MIMO 4×4», «КОМПЛЕКТ STREET LINK».
+- **Раскадровка 4 × 15 с:**
+  - 0:00–0:15 · «Друзья, новинка VARIUS — OmniFlex Ultra 360, толщина всего три сантиметра!», мастерская уезжает, он уже на лесной дороге
+  - 0:15–0:30 · OmniFlex на крыше машины: крышка поднимается рентгеном, пульсирует «бублик» диаграммы, облёт 360°
+  - 0:30–0:45 · TurboNet UNIBOX: облёт 360° и разлёт на детали в тёмной студии (клип v2, без людей)
+  - 0:45–1:00 · Комплект Street Link сам монтируется на мачту дома, радиоволны от вышки, «Всё в комплекте — и интернет на даче готов. Всем добра, пока!»
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/fGatEgiVQGFNbw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r3_1_v1-preview.jpg" alt="Стартовый кадр 1" loading="lazy"></a><figcaption>Стартовый кадр 1 · <a href="https://yadi.sk/i/fGatEgiVQGFNbw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/0jNbJ_a2aClW3Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r3_2_v1-preview.jpg" alt="Стартовый кадр 2" loading="lazy"></a><figcaption>Стартовый кадр 2 · <a href="https://yadi.sk/i/0jNbJ_a2aClW3Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/f9dKL5FKDKK3iw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r3_3_v1-preview.jpg" alt="Стартовый кадр 3" loading="lazy"></a><figcaption>Стартовый кадр 3 · <a href="https://yadi.sk/i/f9dKL5FKDKK3iw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/NRbM4CyK_-t5kA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/r3_4_v1-preview.jpg" alt="Стартовый кадр 4" loading="lazy"></a><figcaption>Стартовый кадр 4 · <a href="https://yadi.sk/i/NRbM4CyK_-t5kA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Промты** (стартовый кадр → движение; референсы — 3 фото лица Евгения с превью канала и фото продукта с сайта):
+
+1. Кадр: `Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly stands in his workshop with a gray acoustic pyramid-foam wall, holding the VARIUS OmniFlex Ultra 360 antenna: a very thin flat light-gray rectangular slab (60 x 28 cm, only 3 cm thick) with a small blue oval badge and two connectors on the short side; inside it has two large round fan-shaped radiators and two small ones connected by blue cables on a galvanized plate horizontally in both hands toward the camera, talking; behind him the right half of the workshop is already sliding away revealing a forest road with a 4x4 SUV.`
+   Видео: `He says in Russian: «Друзья, новинка VARIUS — OmniFlex Ultra 360, толщина всего три сантиметра!» The workshop walls slide away completely and he ends up standing on the forest road next to the SUV, holding the antenna.`
+2. Кадр: `Forest road at dusk: the VARIUS OmniFlex Ultra 360 antenna: a very thin flat light-gray rectangular slab (60 x 28 cm, only 3 cm thick) with a small blue oval badge and two connectors on the short side; inside it has two large round fan-shaped radiators and two small ones connected by blue cables on a galvanized plate lies flat on the roof of a dark SUV; its top cover hovers lifted above it in an exploded X-ray effect revealing the round fan-shaped radiators and blue cables inside; a glowing translucent blue donut-shaped radiation pattern rings around the antenna; Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly stands next to the car.`
+   Видео: `The glowing donut-shaped radiation pattern pulses outward in rings, the lifted cover lowers back and seals the antenna; the camera orbits 360 degrees around the car roof; Evgeny gestures toward it.`
+3. Кадр: `Dark studio void with a glowing floor: the VARIUS TurboNet UNIBOX antenna: a flat square panel mounted rotated 45 degrees like a diamond, galvanized steel back with a white hermetic box in the center floats in mid-air in a 360-degree orbit shot, half of it in exploded view — front radome, silver-plated copper radiator layers, steel screen, hermetic box and four connectors hovering apart; cyan rim light.`
+   Видео: `Full 360-degree orbit around the single floating diamond-shaped antenna while its parts drift slightly apart and then snap back together into one complete antenna; a light sweep runs across it. There are NO people and NO faces anywhere in the clip, only this one antenna in a dark studio void; it never duplicates.`
+4. Кадр: `In front of a country house at golden hour: the parts of the VARIUS Street Link kit: a white square panel antenna mounted as a diamond with a hermetic box, a small green router board, a black power supply and coiled black cable fly through the air and self-assemble onto a mast on the house wall, cable snaking down; glowing blue radio waves arc from a distant cell tower into the antenna; Evgeny Radist, the man from the face reference photos: about 50, short light-brown hair, clean-shaven, thin dark rectangular glasses, black t-shirt; his face must match the reference photos exactly in the foreground gives a thumbs up to camera.`
+   Видео: `The kit parts finish assembling on the mast, radio waves arc in from the tower; Evgeny says in Russian: «Всё в комплекте — и интернет на даче готов. Всем добра, пока!» and waves.`
+
+**Общий хвост промта кадра:** `Photorealistic cinematic frame, sharp, beautiful lighting, high-tech look with visible AI-staged effects. No readable text, letters, numbers, captions, watermarks or UI anywhere (ignore all text in the reference photos); antennas may carry only their small blue oval badge.`
+
+**Общий хвост промта видео:** `Evgeny's face stays exactly the same as in the first frame throughout, consistent identity, realistic natural motion. The antennas keep their exact shape and details. No text, captions, letters, logos or watermarks appear. Cinematic, high-tech, smooth camera.`
+
+<a id="scene-17-ideas"></a>
+
+#### Ещё идеи (не сделаны)
+
+1. **UltraLink против параболика: видимые лучи.** Повтор его популярного сравнения, но с видимым конусом излучения каждой антенны и препятствиями: деревья «съедают» узкий луч параболика, а панель держит сигнал. 4 × 15 с: дрон над полем с двумя мачтами → лучи от вышки → рентген деревьев на трассе → итоговый спидтест голограммой.
+2. **UNIBOX 1750 PRO 5G: шортс-тизер 9:16.** Белый барабан антенны возникает из частиц, люк открывается, модем влетает внутрь, 5G-волны расходятся кольцами. 4 × 15 с, финал «5G МОНСТР!».
+3. **Репитер в квартире: рентген дома.** Камера проходит сквозь стены многоэтажки, видно, как сигнал гаснет в бетоне и как антенна с репитером «заливает» квартиру. Подходит под его ролики о монтаже репитеров.
+
