@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T16:57:06+00:00",
-  "source_head": "020069d0d06b1ec70f0d205846cc93699c6888f0",
-  "source_fingerprint": "5d084a85122bc0ebec5a7b27fd86b4d03b5ca019b06c622725ab7fb9b0f30276",
+  "checked_at": "2026-12-16T16:57:51+00:00",
+  "source_head": "09c27bd79db27c3881ceb677ad99952f0bac52db",
+  "source_fingerprint": "f2757fda0d15035873d868b00feb16673e79c2e91485566e5494596c4d4999a6",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -831,8 +831,8 @@
   "sources": [
     {
       "file": "AI-PROJECT-GUIDE.md",
-      "sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
-      "bytes": 43574
+      "sha256": "b228c172d2bbc355378d9ee46fdc1047923f53ba3315c9907a34bb22d7dd2f5e",
+      "bytes": 44167
     },
     {
       "file": "BACKUP-AI-RUNBOOK.md",
@@ -841,8 +841,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "c2180802249c96f2bf41a57798a7852bd3a1f013500370eaff016d3aaeeed4fd",
-      "bytes": 41826
+      "sha256": "99ac8bf90391cd18d8c9f6026d1edce13d1926a2194e38f52d3fbb0bce1d3eea",
+      "bytes": 42419
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -866,8 +866,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "381e77d76e1ff72cbdaf18b4a3d6ae78434900234406d68438f6c47dc9db7322",
-      "bytes": 5135
+      "sha256": "f26b01a79bb5323bc8da8150f4a2a221b6b60c9c7024e7a3753deefe6ee6610e",
+      "bytes": 5136
     },
     {
       "file": "monitor-role.json",
@@ -906,12 +906,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "c2180802249c96f2bf41a57798a7852bd3a1f013500370eaff016d3aaeeed4fd",
-      "bytes": 41826
+      "sha256": "99ac8bf90391cd18d8c9f6026d1edce13d1926a2194e38f52d3fbb0bce1d3eea",
+      "bytes": 42419
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "5042d5c4c77b45d16d2a9dfcba509cf767218c91b12e9c7de283b691acfaa3a5",
+      "sha256": "22b6069d0b9f3a9add06595fc9c7dfb6e78df690310dba3ef36a0c4c188e0f41",
       "bytes": 32910
     },
     {
