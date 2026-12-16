@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-16T16:52:31+00:00",
-  "source_head": "cbef1d2b80ff39b8819a9aa90da1543b503396d4",
-  "source_fingerprint": "47aba45c5c94baf65157bc4601e6a1e3d65feb69493a1030f71899c3901122e5",
+  "checked_at": "2026-12-16T16:54:06+00:00",
+  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
+  "source_fingerprint": "16cd767439120977c9c66887436b1721fd69fa68c55519fc14c30159a0b065c2",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -13,8 +13,6 @@
   "reasons": [
     "brief was invalid at generation",
     "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "project-status health not ok",
-    "project master/status mismatch: kot-detektiv",
     "recovery evidence changed: projects/kot-detektiv/HANDOFF.md"
   ],
   "selected_work": null,
@@ -137,8 +135,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "15e782289c7ecbbda00ec3b03da0eb5ef0fdcceb1d2ff3dbd25d1e0d511d7b95",
-      "bytes": 40605
+      "sha256": "ee77c75a5bc73a93aa6f310ee1210b16b1aeb1370bf9bd9b4d1399168e8c606e",
+      "bytes": 41389
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -162,7 +160,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "5f5fe3f75e2299cd16bbdd5ecd135732fc21dd85c969cf1b3774b086d08b0b22",
+      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
       "bytes": 5135
     },
     {
@@ -177,8 +175,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "b3620dcab628d04d56bedfd1f9dd79210fecbd5331359d155dba67660d59d92b",
-      "bytes": 30093
+      "sha256": "eac76739eb8e8649d0b48e3134596d49656efd56a11097430494915c1496a303",
+      "bytes": 30046
     },
     {
       "file": "projects/README.md",
@@ -202,8 +200,8 @@
     },
     {
       "file": "projects/kot-detektiv/project-status.json",
-      "sha256": "fb973bda9081ad93bcb3b0a75f28dc620c8a2710ded81f766fb1fe8f2a48f5cc",
-      "bytes": 16776
+      "sha256": "8db0fc4d751b21da803b301f3ce553cbf766828d9885314f6a1e08c925fcb8f2",
+      "bytes": 16729
     },
     {
       "file": "projects/kot-detektiv/reports/current-work-checkpoint.md",
@@ -232,13 +230,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "15e782289c7ecbbda00ec3b03da0eb5ef0fdcceb1d2ff3dbd25d1e0d511d7b95",
-      "bytes": 40605
+      "sha256": "ee77c75a5bc73a93aa6f310ee1210b16b1aeb1370bf9bd9b4d1399168e8c606e",
+      "bytes": 41389
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "14e7c16b53edc35fd37925db04ef9e6ceb53163af7acceb75f48fb102a3ac4cb",
-      "bytes": 32940
+      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -246,5 +244,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4906
+  "packet_bytes": 4828
 }

@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T16:52:31+00:00",
-  "source_head": "cbef1d2b80ff39b8819a9aa90da1543b503396d4",
-  "source_fingerprint": "1cc5dcae3e735965dfd14d2325d9350fb213b196a8e358314c28de3feae08e90",
+  "checked_at": "2026-12-16T16:54:06+00:00",
+  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
+  "source_fingerprint": "020352ba0914325bb32b18d738a84b68afabb5cab18f6e523bbddfc054a9abbb",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -13,7 +13,6 @@
   "reasons": [
     "brief was invalid at generation",
     "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "project-status health not ok",
     "project master/status mismatch: stikhiy"
   ],
   "selected_work": {
@@ -160,8 +159,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "15e782289c7ecbbda00ec3b03da0eb5ef0fdcceb1d2ff3dbd25d1e0d511d7b95",
-      "bytes": 40605
+      "sha256": "ee77c75a5bc73a93aa6f310ee1210b16b1aeb1370bf9bd9b4d1399168e8c606e",
+      "bytes": 41389
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -185,7 +184,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "5f5fe3f75e2299cd16bbdd5ecd135732fc21dd85c969cf1b3774b086d08b0b22",
+      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
       "bytes": 5135
     },
     {
@@ -200,8 +199,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "b3620dcab628d04d56bedfd1f9dd79210fecbd5331359d155dba67660d59d92b",
-      "bytes": 30093
+      "sha256": "eac76739eb8e8649d0b48e3134596d49656efd56a11097430494915c1496a303",
+      "bytes": 30046
     },
     {
       "file": "projects/README.md",
@@ -215,8 +214,8 @@
     },
     {
       "file": "projects/stikhiy/HANDOFF.md",
-      "sha256": "542fec1b9aafd934feeb85b54b7ea8b3b59baab5e51353bd0e6bf640778a4fb6",
-      "bytes": 10881
+      "sha256": "6a65ef5f865d6d3601c709478341b187542c6119405049a88ac4a9077d7ea837",
+      "bytes": 11329
     },
     {
       "file": "projects/stikhiy/INSTRUCTIONS.md",
@@ -230,8 +229,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "71a70df5b4c66a8846d955ea0f40fdab8ccc970f709079698d60da3b75cbf625",
-      "bytes": 8383
+      "sha256": "edf8d9701f92060b4adcb2b085c4e4bf562f6c8140ff6504352dbec34a68a055",
+      "bytes": 8336
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -245,8 +244,8 @@
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
-      "sha256": "f2edc522d3aeb6ab529b7a66131ac506374d1704ca4613d61beb4b0eb6d6b050",
-      "bytes": 588310
+      "sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
+      "bytes": 600241
     },
     {
       "file": "projects/stikhiy/work-resume-register.json",
@@ -255,13 +254,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "15e782289c7ecbbda00ec3b03da0eb5ef0fdcceb1d2ff3dbd25d1e0d511d7b95",
-      "bytes": 40605
+      "sha256": "ee77c75a5bc73a93aa6f310ee1210b16b1aeb1370bf9bd9b4d1399168e8c606e",
+      "bytes": 41389
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "14e7c16b53edc35fd37925db04ef9e6ceb53163af7acceb75f48fb102a3ac4cb",
-      "bytes": 32940
+      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -269,5 +268,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5543
+  "packet_bytes": 5512
 }
