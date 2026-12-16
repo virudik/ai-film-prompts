@@ -1,11 +1,41 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T20:21:43Z",
+  "checked_at": "2026-12-16T12:28:41Z",
   "status": "warn",
-  "warnings": 3,
+  "warnings": 8,
   "info": 3,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
+    {
+      "level": "warn",
+      "code": "handoff-size",
+      "text": "Хендоф 50 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
+    {
+      "level": "warn",
+      "code": "handoff-now-undated",
+      "text": "Верхний блок хендофа без даты.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
+    {
+      "level": "warn",
+      "code": "broken-ref",
+      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `.pages.yml`, которого нет в репозитории.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
+    {
+      "level": "warn",
+      "code": "broken-ref",
+      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `storyboard.json`, которого нет в репозитории.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
+    {
+      "level": "warn",
+      "code": "broken-ref",
+      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `иишница/index.html`, которого нет в репозитории.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
     {
       "level": "info",
       "code": "instruction-size",
