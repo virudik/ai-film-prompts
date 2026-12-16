@@ -3,6 +3,118 @@
   "description": "Finished launch-queue items moved verbatim at the weekly cleanup; newest first. History only: never relaunch from here.",
   "items": [
     {
+      "scene_id": 90,
+      "part": "90A",
+      "prompt_id": "S90A-WAN30",
+      "canonical_block_label": "90A · Wan 3.0",
+      "canonical_prompt_sha256": "c8c1abf8cf5d1dfc19d182c206b23f2f381308d639735a49cb77c3deb6983122",
+      "normalized_prompt_sha256": "deeac1229264b0ad505a0bfa5588587575a5c7e5b9083f2add6466b142070d35",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "board_id": "1a6244cf1ae747ef847d949a80d6133c",
+      "board_name": "My First Board",
+      "story_not_music": true,
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "references/scenes/scene-67/S67-Masha-R-tatooine-sheet.png",
+          "sha256": "fe06ccb38f1d57bbccc5a654d2f6741e769c4d832c8cd642068958c325003a7d",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "references/scenes/scene-90/characters/S90-char-vader.png",
+          "sha256": "258e1fca136d37ae0a18d92b7ffc479e363b8ccea5ebdb978a190f79b9caa158",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "references/scenes/scene-90/characters/S90-char-trooper.png",
+          "sha256": "f75acb6ae13d476baf782c6cb0be4eb9ea8d49ec977453d322dd4e4afc028f93",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "references/scenes/scene-90/S90A-tide-vader.png",
+          "sha256": "b62d3a4e3b2b84d8583797f68604b68c2806e65c2ae36e2f586c1516478d394a",
+          "required": true
+        }
+      ],
+      "request_file": "references/scenes/scene-90/launch/S90A-WAN30-request.json",
+      "id": "S90A-WAN30-R3",
+      "priority": 0.90181,
+      "state": "submitted",
+      "task_id": "ed86e4d768a54d0fb36a1a0f1bc3ef7a",
+      "credits_cost": 0,
+      "claim": null,
+      "blocker": null,
+      "created_at": "2026-12-09T09:28:00Z",
+      "owner_source": "owner 09.12.2026 12:25 МСК (через родителя)",
+      "attempt": 3,
+      "owner_retry_authorized": true,
+      "owner_retry_authorization": {
+        "decision_id": "owner-20261209-1225msk",
+        "at": "2026-12-09T09:25:00Z",
+        "at_local": "2026-12-09 12:25 Europe/Moscow",
+        "same_inputs": true,
+        "previous_item_id": "S90A-WAN30-R2",
+        "max_total_attempts": 3,
+        "note": "Виталик 09.12.2026 12:25 МСК разрешил третью попытку как есть, без замены референсов."
+      },
+      "authorization": "Owner 09.12.2026 12:25 Europe/Moscow: third attempt of S90A-WAN30 as S90A-WAN30-R3, as is, references unchanged (same prompt, references and parameters as S90A-WAN30-R2). Website Unlimited 0 only. One Create. automatic_retry remains false. Attempt 3 of 3.",
+      "preserves_previous_task_id": "213621ff64934f969922e45fcc7b4e2c",
+      "preserves_previous_receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json",
+      "replaces_not": "S90A-WAN30-R2",
+      "submission_history": [
+        {
+          "item_id": "S90A-WAN30",
+          "task_id": "ea7f9250a0aa4237a493dfb5fb4f7a7d",
+          "attempt": 1,
+          "outcome": "fail",
+          "error_code": "7000",
+          "error_detail": "IPInfringementSuspect media[2] (reference_image)",
+          "receipt": "reports/topview-queue-2026-12-06/S90A-WAN30-2026-12-05T204439Z.json"
+        },
+        {
+          "item_id": "S90A-WAN30-R2",
+          "task_id": "213621ff64934f969922e45fcc7b4e2c",
+          "attempt": 2,
+          "outcome": "fail",
+          "error_code": "7000",
+          "error_detail": "IPInfringementSuspect media[2] (reference_image)",
+          "finished_at": "2026-12-09T08:50:56Z",
+          "receipt": "reports/topview-queue-2026-12-08/S90A-WAN30-R2-2026-12-07T220157Z.json"
+        }
+      ],
+      "reconciliation": {
+        "at": "2026-12-09T19:10:30Z",
+        "method": "live_board_scan_prompt_staging_still",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261209_0003_video_edit_6951",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      },
+      "submitted_at": "2026-12-09T19:07:31Z",
+      "receipt": "reports/topview-queue-2026-12-09/S90A-WAN30-R3-20261209T190731Z.json"
+    },
+    {
       "id": "S90Q-WAN30",
       "scene_id": 90,
       "part": "90Q",
