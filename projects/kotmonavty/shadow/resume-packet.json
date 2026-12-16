@@ -3,17 +3,14 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-16T23:23:54+00:00",
-  "source_head": "b8a2a0da2686a9577cda022e129456e26baadb23",
-  "source_fingerprint": "4b3acaf2fe59e26ab7d1007e12b3c984f91a6a0e025fb5a97987ccf1236c846b",
+  "checked_at": "2026-12-16T23:24:10+00:00",
+  "source_head": "e8c2fb0d37dd9df31705a38274054eb93b5f731c",
+  "source_fingerprint": "5f29680126c5e65fabbdce489c940707c7f2bc9499ec471c6860e09339fc25d1",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "project master/status mismatch: kotmonavty",
     "recovery evidence changed: projects/kotmonavty/reports/KM09-WAN30-20261030.json"
   ],
   "selected_work": null,
@@ -178,7 +175,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "e4152247bb80c2ab38749bf3538b0081d628f48c0a482fbf3250925bc456b752",
+      "sha256": "1612b60ce573ef37abf316389a0b8227ec82d3d855437235a6d463ea79effa84",
       "bytes": 5136
     },
     {
@@ -193,8 +190,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "f7a5d58ecebb6c3916672181401c63d59ec0e4d3146b4cdef80d72fd523d4765",
-      "bytes": 30047
+      "sha256": "605fad550905cdd051a609295a67bc46a9d9e7ab54f17ded1bf3535873277704",
+      "bytes": 30043
     },
     {
       "file": "projects/README.md",
@@ -218,8 +215,8 @@
     },
     {
       "file": "projects/kotmonavty/project-status.json",
-      "sha256": "84816394cf6d2064c9ee200955c1e93fe16b740fbb337906282e15a12d76153e",
-      "bytes": 17202
+      "sha256": "3bdb8a2b0a7dd7a24d6b99c2e077533c63e842fc461ce8d86ed629bb822c8f7a",
+      "bytes": 17155
     },
     {
       "file": "projects/kotmonavty/reports/KM04-WAN30-20261030.json",
@@ -258,8 +255,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "bd53d14b25042ec00a61ea70e27867b4cfb308f0eda5dd82c0b168e0429c33aa",
-      "bytes": 32937
+      "sha256": "dc574868cbf4c336b12cafe984f785ee63e28039b1987b63b840612fa4ba0e01",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -267,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 7093
+  "packet_bytes": 6958
 }

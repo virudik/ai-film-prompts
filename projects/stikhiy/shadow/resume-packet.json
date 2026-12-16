@@ -3,16 +3,14 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T23:23:54+00:00",
-  "source_head": "b8a2a0da2686a9577cda022e129456e26baadb23",
-  "source_fingerprint": "8adabb019b95ca578bda91b34ffaffd991dc866d0acab9dba9e3309e520aedd9",
+  "checked_at": "2026-12-16T23:24:10+00:00",
+  "source_head": "e8c2fb0d37dd9df31705a38274054eb93b5f731c",
+  "source_fingerprint": "3fb520874c6e78136d1280696e688b59d17bd0caea9ad91e5314323b67c67ed0",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "project master/status mismatch: stikhiy"
   ],
   "selected_work": {
@@ -184,7 +182,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "e4152247bb80c2ab38749bf3538b0081d628f48c0a482fbf3250925bc456b752",
+      "sha256": "1612b60ce573ef37abf316389a0b8227ec82d3d855437235a6d463ea79effa84",
       "bytes": 5136
     },
     {
@@ -199,8 +197,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "f7a5d58ecebb6c3916672181401c63d59ec0e4d3146b4cdef80d72fd523d4765",
-      "bytes": 30047
+      "sha256": "605fad550905cdd051a609295a67bc46a9d9e7ab54f17ded1bf3535873277704",
+      "bytes": 30043
     },
     {
       "file": "projects/README.md",
@@ -229,8 +227,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "8bedbb71484e8c5ce038572d439023c3abe356848678739b5edbb8bc59383678",
-      "bytes": 8385
+      "sha256": "239d62883f9121a6c0fac2beec5d0f105e5557ce287ee05dc0cd61978a30b4ab",
+      "bytes": 8344
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -259,8 +257,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "bd53d14b25042ec00a61ea70e27867b4cfb308f0eda5dd82c0b168e0429c33aa",
-      "bytes": 32937
+      "sha256": "dc574868cbf4c336b12cafe984f785ee63e28039b1987b63b840612fa4ba0e01",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -268,5 +266,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5512
+  "packet_bytes": 5422
 }
