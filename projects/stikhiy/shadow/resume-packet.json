@@ -3,14 +3,18 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T15:23:07+00:00",
-  "source_head": "56e9c70abbf203d0005a353f4ed20a3ac991b0bf",
-  "source_fingerprint": "02928083f740e4dbd3250ed5b59bc37cf75188e88cbc993e15600e52f839205d",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-16T15:40:37+00:00",
+  "source_head": "ad6c3d639838ea6749e63e52099513b69317a050",
+  "source_fingerprint": "29b35b5727b52919d3aad1b90ecc27544cb28611771b22c8cf8bc3096a99a648",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "project master/status mismatch: stikhiy"
+  ],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -155,8 +159,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "8da76e5d71ef9365a245fb74b83ffef92d717ff76ae6a1ab5f07b0f639b00250",
-      "bytes": 36464
+      "sha256": "6cf58c9f245e3e6e8a7f75335eb7eecc6be0f30949af87d47ed8dbf3a29fd2c0",
+      "bytes": 37516
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -225,8 +229,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "679e84a82ee19721dc4634155adcbf7409a1c9ef0cfdd9d208ee2bcba39fe86b",
-      "bytes": 8336
+      "sha256": "61d8364ced8b08d0690d834f4de8f32493b89dcc8b68266d8b44760dabc545bd",
+      "bytes": 8383
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -250,13 +254,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "8da76e5d71ef9365a245fb74b83ffef92d717ff76ae6a1ab5f07b0f639b00250",
-      "bytes": 36464
+      "sha256": "6cf58c9f245e3e6e8a7f75335eb7eecc6be0f30949af87d47ed8dbf3a29fd2c0",
+      "bytes": 37516
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "1bbe499c98f67e461339b267ec89669b31b94d64395619df4914ce69e5de9b7c",
-      "bytes": 32910
+      "sha256": "ba59f1745bf2b1c8cc79c9360e9ef82ab167b344f5a2c493af95366e662087b8",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -264,5 +268,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5489
+  "packet_bytes": 5512
 }
