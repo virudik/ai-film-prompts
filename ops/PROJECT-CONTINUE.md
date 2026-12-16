@@ -6,7 +6,7 @@
 
 ## Как продолжить (чек-лист, 8 шагов)
 
-1. `git pull` (свежий клон, не старые копии на боксе) → верх `NEW-CHAT-HANDOFF.md` («СЕЙЧАС») → этот файл → хендоф нужного проекта `projects/<id>/HANDOFF.md` (Серёгиус — корневой хендоф).
+1. `git pull` (свежий клон, не старые копии на боксе) → верх `NEW-CHAT-HANDOFF.md` («СЕЙЧАС») → раздел «Текущие работы» хендофа (все текущие проекты, прогресс и планы; после каждого результата обновлять там прогресс и следующий шаг) → этот файл → хендоф нужного проекта `projects/<id>/HANDOFF.md` (Серёгиус — корневой хендоф).
 2. Живые файлы: `project-status.json` (или `projects/<id>/project-status.json`), `topview-status.json` (слоты и свежесть `checked_at`), `ops/topview-launch-queue.json` (состояния пунктов), `ops/canon-lock.json` (кто правит канон), `ops/owner-tasks.json`.
 3. Проверка приёма проекта: `python3 scripts/continue_preflight.py . --project <id>` (для Серёгиуса — без `--project`); контрольная точка `projects/<id>/reports/current-work-checkpoint.md` и `work-resume-register.json` — но верх регистров может быть старше очереди: при расхождении правы очередь и живые JSON.
 4. Запуск в Topview — только по `ops/TOPVIEW-EVENT-WAKE.md` и `ops/TOPVIEW-FREE-LAUNCH.md`: одна сцена за wake, Unlimited («^» → «Безлимитный режим»), 0 кредитов, один «Создать», антидубль (`scripts/topview_prompt_match.py`), отправленное не повторять; Success ≠ approval.
