@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T23:23:49Z",
+  "synced_at": "2026-12-16T23:24:00Z",
   "revision_date": "17.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
   "canonical_master_sha256": "23cf4e5074c69ca81e8904c70800f3ce40378a1c6aad98ef7259245b0e4cc993",
@@ -37,20 +37,20 @@
   "latest_scene": 17,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "error",
-    "snapshot_at": "2026-12-16T21:06:33.617Z",
+    "health": "ok",
+    "snapshot_at": "2026-12-16T23:23:57.686Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 2.288,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "33c77d9a3ba2267f35c7cc3b1d7e0746f2c9112d",
-        "mirror_sha256": "518963d6cd967ef2a18861a06f5a32fa94da2f0cca60b629f4e6314b24a36170",
+        "github_blob": "2cb9308a866b2841828068898832184e07cd3451",
+        "mirror_sha256": "bcf9ab67688feb658797112a0347da26f29c361c91520eb2a0ed09daa0283312",
         "match": true,
         "drive_copy_match": false
       },
@@ -116,14 +116,12 @@
       }
     }
   },
-  "warnings": [
-    "instruction_sync_error"
-  ],
+  "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "error",
-      "age_hours": 2.288,
-      "blocking": true
+      "state": "ok",
+      "age_hours": 0.001,
+      "blocking": false
     },
     "topview_task_map": {
       "state": "unverified",
@@ -467,7 +465,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "17.12.2026",
-    "synced_at": "2026-12-16T23:23:49Z",
+    "synced_at": "2026-12-16T23:24:00Z",
     "canonical_master_sha256": "23cf4e5074c69ca81e8904c70800f3ce40378a1c6aad98ef7259245b0e4cc993",
     "canonical_revision_sha256": "a2ae9f9b5e09d12980c06e2e87a52a5a3167e713b08247e96b4042c09237475a",
     "scene_count": 16,
@@ -494,7 +492,7 @@
     "work_items": [],
     "slow_scenes": [],
     "health": "error",
-    "instruction_sync_health": "error"
+    "instruction_sync_health": "ok"
   },
   "health": "error",
   "checks": {
@@ -528,7 +526,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": false
+    "instruction_mirrors_match_drive": true
   },
   "project": "raznoe",
   "project_name": "Разное"
