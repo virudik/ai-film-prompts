@@ -1,41 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T12:28:41Z",
+  "checked_at": "2026-12-16T12:34:34Z",
   "status": "warn",
-  "warnings": 8,
-  "info": 3,
+  "warnings": 3,
+  "info": 4,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
-    {
-      "level": "warn",
-      "code": "handoff-size",
-      "text": "Хендоф 50 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "handoff-now-undated",
-      "text": "Верхний блок хендофа без даты.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "broken-ref",
-      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `.pages.yml`, которого нет в репозитории.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "broken-ref",
-      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `storyboard.json`, которого нет в репозитории.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "broken-ref",
-      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `иишница/index.html`, которого нет в репозитории.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -53,6 +23,12 @@
       "code": "instruction-size",
       "text": "USER-GUIDE.md: 85 КБ, проверить на повторы.",
       "file": "USER-GUIDE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-unchecked",
+      "text": "ops/CURRENT-WORK.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
+      "file": "ops/CURRENT-WORK.md"
     },
     {
       "level": "warn",
