@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T16:15:02Z",
-  "revision_date": "14.12.2026",
+  "synced_at": "2026-12-16T16:35:13Z",
+  "revision_date": "16.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
-  "canonical_master_sha256": "8fe41f4e7178bba709a13c029ddfbf535b788ca974d4f663af8ee9cc881c6e73",
-  "canonical_revision_sha256": "1a3bb837a5b5286e6378beb81f411c83e97c275f07c11c055af3166b9752fcb7",
-  "canonical_master_bytes": 586358,
+  "canonical_master_sha256": "f2edc522d3aeb6ab529b7a66131ac506374d1704ca4613d61beb4b0eb6d6b050",
+  "canonical_revision_sha256": "bb37807391906f6a9c2ccc8461da32616dac7355b069f4035240d4a16c37f612",
+  "canonical_master_bytes": 588310,
   "scenes": 1,
   "prompt_texts": 150,
   "work_items": [],
@@ -21,20 +21,20 @@
   "latest_scene": 1,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "ok",
-    "snapshot_at": "2026-12-16T16:14:59.270Z",
+    "health": "error",
+    "snapshot_at": "2026-12-16T16:16:11.671Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.001,
+    "age_hours_at_status_build": 0.317,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "651b63a7c81d928833a9b80cd0b8f367d985b199",
-        "mirror_sha256": "ef5e784bc0fbac2ce9277e97303c8b40f36bbbb28d2e95c37d98a8269ffe380e",
+        "github_blob": "9cfc010cc48d5e51fbec23a572d66bfc2194c40e",
+        "mirror_sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
         "match": true,
         "drive_copy_match": false
       },
@@ -100,12 +100,14 @@
       }
     }
   },
-  "warnings": [],
+  "warnings": [
+    "instruction_sync_error"
+  ],
   "maintenance": {
     "instruction_verification": {
-      "state": "ok",
-      "age_hours": 0.001,
-      "blocking": false
+      "state": "error",
+      "age_hours": 0.317,
+      "blocking": true
     },
     "topview_task_map": {
       "state": "unverified",
@@ -137,10 +139,10 @@
     }
   },
   "audit_fingerprint": {
-    "revision_date": "14.12.2026",
-    "synced_at": "2026-12-16T16:15:02Z",
-    "canonical_master_sha256": "8fe41f4e7178bba709a13c029ddfbf535b788ca974d4f663af8ee9cc881c6e73",
-    "canonical_revision_sha256": "1a3bb837a5b5286e6378beb81f411c83e97c275f07c11c055af3166b9752fcb7",
+    "revision_date": "16.12.2026",
+    "synced_at": "2026-12-16T16:35:13Z",
+    "canonical_master_sha256": "f2edc522d3aeb6ab529b7a66131ac506374d1704ca4613d61beb4b0eb6d6b050",
+    "canonical_revision_sha256": "bb37807391906f6a9c2ccc8461da32616dac7355b069f4035240d4a16c37f612",
     "scene_count": 1,
     "prompt_count": 150,
     "scene_ids": [
@@ -148,10 +150,10 @@
     ],
     "work_items": [],
     "slow_scenes": [],
-    "health": "ok",
-    "instruction_sync_health": "ok"
+    "health": "error",
+    "instruction_sync_health": "error"
   },
-  "health": "ok",
+  "health": "error",
   "checks": {
     "declared_scene_count_matches_sections": true,
     "declared_scene_count_matches_toc": true,
@@ -183,7 +185,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": true
+    "instruction_mirrors_match_drive": false
   },
   "project": "stikhiy",
   "project_name": "Стахий"
