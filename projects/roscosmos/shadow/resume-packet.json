@@ -3,15 +3,14 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-16T16:54:23+00:00",
-  "source_head": "bcc52246c571d1865b13fe49c00fea29f7ea0d82",
-  "source_fingerprint": "c8c97e37c22bd4b1c70755db85a3cc05301252aab572bdf4bf21eb85e73ae2e7",
+  "checked_at": "2026-12-16T16:54:43+00:00",
+  "source_head": "470dbb6da84acdee92184ac3da4f318a78506f8a",
+  "source_fingerprint": "8e54f0153a5b91258346e59ebf9653edbb53eaa0c11756ef02ba6b64d599792a",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "project master/status mismatch: roscosmos",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -174,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "eac76739eb8e8649d0b48e3134596d49656efd56a11097430494915c1496a303",
+      "sha256": "99117fa40a0b8f92ba7ff13fa3be464178889d0c4b2c091e07d97d91fa4dc976",
       "bytes": 30046
     },
     {
@@ -204,8 +203,8 @@
     },
     {
       "file": "projects/roscosmos/project-status.json",
-      "sha256": "9fdd1c4f804ecf23a82db2bb315863d96c290c24c6ea282e560b9e992d1537da",
-      "bytes": 21872
+      "sha256": "1605773ed1bf2b317d1eda0177e75749ce6347d2828c1aded66f82ca8f2d2276",
+      "bytes": 21825
     },
     {
       "file": "projects/roscosmos/reports/current-work-checkpoint.md",
@@ -243,5 +242,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4757
+  "packet_bytes": 4713
 }
