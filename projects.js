@@ -149,12 +149,18 @@ function showSlots(){
  var cap=document.getElementById('topviewCapacity');if(!cap||!SHARED)return;
  var old=cap.querySelector('.proj-slots');if(old)old.remove();
  var f=cap.firstChild;if(OTHER&&f&&f.nodeType===3)f.nodeValue=f.nodeValue.replace(/^занято (\d+) из \d+ · свободно \d+/,'в проекте занято $1');
+ // Root page (Серёгиус): the leading number is the account-wide occupancy, because the 6 slots are shared by all projects.
+ if(!OTHER&&SHARED.others&&f&&f.nodeType===3)f.nodeValue=f.nodeValue.replace(/^занято \d+ из \d+ · свободно \d+/,'занято '+SHARED.occupied+' из '+SLOTS+' · свободно '+SHARED.free);
  if(!OTHER&&!SHARED.others)return;
  var s=document.createElement('span');s.className='proj-slots';
  s.textContent=OTHER?(' · на всех проектах занято '+SHARED.occupied+' из '+SLOTS+', свободно '+SHARED.free):(' · ещё '+SHARED.others+' в других проектах, на всех свободно '+SHARED.free);
  s.title='Аккаунт Topview один, 6 слотов на все проекты (projects/README.md).';cap.appendChild(s)}
 function metric(){
- if(!OTHER||!SHARED)return;var v=document.getElementById('metricSlow'),m=document.getElementById('metricSlowMeta');
+ if(!SHARED)return;
+ if(!OTHER){if(!SHARED.others)return;var v0=document.getElementById('metricSlow'),m0=document.getElementById('metricSlowMeta');
+  var tv0=SHARED.occupied+' из '+SLOTS,tm0='все проекты · в Серёгиусе '+SHARED.mine+' · свободно '+SHARED.free;
+  if(v0&&v0.textContent!==tv0)v0.textContent=tv0;if(m0&&m0.textContent!==tm0)m0.textContent=tm0;return}
+var v=document.getElementById('metricSlow'),m=document.getElementById('metricSlowMeta');
  var tv=SHARED.occupied+' из '+SLOTS,tm='все проекты · в этом '+SHARED.mine+' · свободно '+SHARED.free;
  if(v&&v.textContent!==tv)v.textContent=tv;if(m&&m.textContent!==tm)m.textContent=tm}
 function switcher(el){
