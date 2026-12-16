@@ -4,9 +4,9 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**10.12.2026 · 16 сцен к генерации/доработке · 185 полных текстов нескольких версий (в том числе 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**16.12.2026 · 16 сцен к генерации/доработке · 193 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
-**16.12.2026 · сцена 16 «Показ мод с принтами ДЗЗ»** (Котмонавты, по идее Саши): раскадровка из 8 сцен по 15 с, 16:9, и референсные фото «до/после». Статус — на оценке, генерация после одобрения.
+**16.12.2026 · сцена 16 «Показ мод с принтами ДЗЗ»** (Котмонавты, по идее Саши): раскадровка из 8 сцен по 15 с, 16:9, и референсные фото «до/после». Статус — видео v1 готово 16.12.2026 ([ролик на Яндекс Диске](https://yadi.sk/i/H2iSQMNY3PQwAg)).
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -33,7 +33,7 @@
 | 13 | [ХвостРадар — Белый носок](#scene-13) | Марина, Игорь, Рыжик | Два объявления, две фотографии и один белый носок, по которому люди проверяют совпадение. |
 | 14 | [Хакатон · «Цифровой Сенеж будущего» («Сенеж 2040»)](#scene-14) | Арина, наставник | Хакатон завершён, финальный ролик собрал Виталик (56,7 с). Промты и референсы по подсценам 01–09, ссылка на финальный ролик. |
 | 15 | [Россети · «Свет к курантам»](#scene-15) | Андрей (электромонтёр), бригада, пильщик, семья | Идея — Стас. Новогодний ролик 3:00: ель обрывает линию за полчаса до Нового года, бригада «Россети Центр» возвращает свет к курантам. DRAFT, видео не запускалось. |
-| 16 | [Показ мод с принтами ДЗЗ](#scene-16) | Модели показа космического мерча | Котмонавты, по идее Саши. Горизонтальный ролик 16:9 около 2 минут: 8 сцен по 15 с на основе реального показа, у моделей одежда заменена на вещи с эскизов с принтами ДЗЗ. Статус: на оценке, генерация после одобрения. |
+| 16 | [Показ мод с принтами ДЗЗ](#scene-16) | Модели показа космического мерча | Котмонавты, по идее Саши. Горизонтальный ролик 16:9 около 2 минут: 8 сцен по 15 с на основе реального показа, у моделей одежда заменена на вещи с эскизов с принтами ДЗЗ. Статус: видео v1 готово 16.12.2026. |
 
 ## Сцены в работе
 
@@ -7940,17 +7940,79 @@ Cinematic macro, night, snow falling. [0-4s] Extreme close-up (start frame F09 v
 
 ## Сцена 16 — Показ мод с принтами ДЗЗ
 
-<!-- scene-meta: {"target_engine":"video-to-video (замена одежды по исходному видео)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":null},"dependencies":[],"tags":["raznoe_scene_16","dzz_fashion","kotmonavty","idea_sasha","not_approved","review","landscape_16_9"]} -->
+<!-- scene-meta: {"target_engine":"video-to-video (замена одежды по исходному видео)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":null},"dependencies":[],"tags":["raznoe_scene_16","dzz_fashion","kotmonavty","idea_sasha","approved","video_v1","landscape_16_9"]} -->
 
-**Правки от 16.12.2026 (Сириус Блэк):** на моделях только вещи из коллекции, в приоритете полная запечатка. Переделаны референсы сцен 3–8 (пометка «v2» в подписях); первые версии сохранены на Яндекс Диске в `Референсы/Версии-v1/`. Статус прежний: на оценке.
+**Правки от 16.12.2026 (Сириус Блэк):** на моделях только вещи из коллекции, в приоритете полная запечатка. Переделаны референсы сцен 3–8 (пометка «v2» в подписях); первые версии сохранены на Яндекс Диске в `2 Картинки/Референсы/Версии-v1/`. Статус прежний: на оценке.
 
-**Статус: на оценке, генерация после одобрения.** Раскадровка и референсные фото готовы 16.12.2026 и отправлены Котмонавтам на оценку. Видео не генерировалось, кредиты не тратились.
+**Статус: видео v1 готово (16.12.2026).** Котмонавты одобрили референсы (Сириус: «Действуй»), по правке Сириуса добавлены футболки с неполной запечаткой (v3). Ролик смонтирован — ссылка ниже, в разделе «Видео v1».
 
 **Название:** «Показ мод с принтами ДЗЗ» (Котмонавты, по идее Саши). **Формат:** горизонтальный 16:9, около 2 минут = 8 сцен по 15 секунд.
 
 **Исходное видео (основа от Саши):** [«Показ космического мерча и аксессуаров (Illan Communications x Роскосмос)» на YouTube](https://m.youtube.com/watch?v=ahWCGM5S8Rg), 4:23, 1920×1080.
 
-**Материалы на Яндекс Диске:** [вся папка «Показ мод ДЗЗ»](https://yadi.sk/d/yoNx7ok0sxpNAw) — `Исходники/` (видео, кадры, клипы проходок), `Эскизы/` (45 PNG), `Референсы/` (переодетые модели) и `Референсы/До/` (исходные кадры).
+**Материалы на Яндекс Диске:** [вся папка «Подиум»](https://yadi.sk/d/yoNx7ok0sxpNAw) (Нейровидео/Подиум) — `1 Промты/` (раскадровка, промты, таблица проходок), `2 Картинки/` (эскизы, референсы «до/после», версии v1, кадры показа и референсы v3), `3 Видео/` (исходник показа, проходы из показа, сгенерированные сцены), `4 Готовые/` (смонтированный ролик).
+
+### Видео v1 (16.12.2026)
+
+**Готовый ролик:** [«Показ мод ДЗЗ v1.mp4» на Яндекс Диске](https://yadi.sk/i/H2iSQMNY3PQwAg) — 1:57, 1920×1080, 16:9; 8 сцен по 15 с, склейки наплывом 0,5 с, звук — музыка из исходного видео показа (фрагмент 2:15–4:12). Все сгенерированные сцены и версии — [папка «3 Видео/Сцены»](https://yadi.sk/d/YkBQpx7mWNdK6w).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/video-still-20s-preview.jpg" alt="Кадр ролика 0:20 · сцена 2" loading="lazy"></a><figcaption>Кадр ролика 0:20 · сцена 2 · <a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener">ролик на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/video-still-52s-preview.jpg" alt="Кадр ролика 0:52 · сцена 4" loading="lazy"></a><figcaption>Кадр ролика 0:52 · сцена 4 · <a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener">ролик на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/video-still-100s-preview.jpg" alt="Кадр ролика 1:40 · сцена 7" loading="lazy"></a><figcaption>Кадр ролика 1:40 · сцена 7 · <a href="https://yadi.sk/i/H2iSQMNY3PQwAg" target="_blank" rel="noopener">ролик на Яндекс Диске</a></figcaption></figure></div>
+
+**Правка Сириуса: футболки с неполной запечаткой для разнообразия.** Сделаны референсы v3: сцена 2 — у модели слева футболка №9 (чёрная, прямоугольная панель со спутниковым снимком побережья); сцена 4 — вторая слева модель в футболке №21 (чёрная, панель с берегом моря); сцена 5 — три модели на заднем плане в футболках №24 и №31 (чёрные, круглый снимок Земли в рамке). В сцене 6 по-прежнему серая футболка №32 с глобусом.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/nM6_LSYINspA1Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/S2_W07_v3-preview.jpg" alt="Сцена 2 · v3 · футболка №9" loading="lazy"></a><figcaption>Сцена 2 · v3 · футболка №9 · <a href="https://yadi.sk/i/nM6_LSYINspA1Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/DT93I7ph0-B9hw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/S4_W14_v3-preview.jpg" alt="Сцена 4 · v3 · футболка №21" loading="lazy"></a><figcaption>Сцена 4 · v3 · футболка №21 · <a href="https://yadi.sk/i/DT93I7ph0-B9hw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/O311VEEZgCHB3A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/S5_W15_v3-preview.jpg" alt="Сцена 5 · v3 · фон: футболки №24 и №31" loading="lazy"></a><figcaption>Сцена 5 · v3 · фон: футболки №24 и №31 · <a href="https://yadi.sk/i/O311VEEZgCHB3A" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+#### Промты сцен (Grok Imagine, image-to-video, 15 с, 16:9)
+
+Первый кадр — одобренный референс; в сценах из двух планов второй кадр подан как дополнительный референс <IMAGE_1>.
+
+**Сцена 1** · референс: S1_W01 (v2) · версии: [S1_v1](https://yadi.sk/i/XnD1B0MdNT4oXg) — в ролике · принята с первого раза
+
+```
+Opening of a space-merch fashion show in a museum hall between huge rocket engines. The model in the colorful vortex-print t-shirt holding a black Earth-globe shopper walks slowly toward the camera with a confident runway walk, then pauses and poses, turning slightly; the camera holds a steady eye-level full shot with a slow push-in, as in the original show footage. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos.
+```
+
+**Сцена 2** · референс: S2_W07_v3 (футболка №9 с неполной запечаткой) · версии: [S2_v1](https://yadi.sk/i/5tAaxtE5Xpts4g) — в ролике · принята; триптих из шоу к середине сводится в один план
+
+```
+Runway walk on a dark stage with glowing screens: the models walk toward the camera one after another in a calm catwalk rhythm, the front model in the black t-shirt with a rectangular satellite coast print on the chest, the model in the camouflage hoodie with a black backpack; steady frontal camera at the end of the runway, gentle slow push-in. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos.
+```
+
+**Сцена 3** · референс: S3_W04 + доп. S3_W13 (v2) · версии: [S3_v1](https://yadi.sk/i/4bh5CuBkgiIQQw) — в ролике · принята; второй план W13 через склейку внутри клипа
+
+```
+[0:00-0:08] In the museum hangar the models in satellite-print parka with cap, long sleeve with a shopper and all-over print t-shirts pose and walk slowly toward the camera, steady frontal full shot. [0:08-0:15] Cut to the second shot matching <IMAGE_1>: two models in a city aerial-print parka and an orange dune-print sweatshirt walk hand in hand through the museum toward the camera, clothing exactly as in <IMAGE_1>. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos.
+```
+
+**Сцена 4** · референс: S4_W14_v3 (футболка №21 с неполной запечаткой) + доп. S4_W09 (v2) · версии: [S4_v1](https://yadi.sk/i/f2lfpA9r-sHDdw), [S4_v2](https://yadi.sk/i/dW-d9ysW57uxKg) — в ролике · v1: на футболках второго плана появились круглые эмблемы; v2 с уточнённым промтом — первый план чище, эмблемы на втором плане остались частично
+
+```
+[0:00-0:08] Four models walk in a row toward the camera through the museum hall, left to right: river-valley all-over t-shirt, black t-shirt with a rectangular blue coast satellite panel, sand-dune t-shirt, green camouflage hoodie with black cap; steady frontal tracking shot moving backwards. [0:08-0:15] Cut to the second shot matching <IMAGE_1>: four models walk toward the camera on the runway near the audience, clothing exactly as in <IMAGE_1>: left to right colorful purple-orange vortex all-over t-shirt, green camouflage zip hoodie, mountains-and-dark-river all-over t-shirt, ocean-and-clouds all-over t-shirt. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos. The all-over print t-shirts have no round emblems, badges or chest graphics, only the continuous satellite photo print.
+```
+
+**Сцена 5** · референс: S5_W15_v3 (фон: футболки №24 и №31 с неполной запечаткой) + доп. S5_W12 (v2) · версии: [S5_v1](https://yadi.sk/i/mQE2tqli6MzMdg) — в ролике · принята
+
+```
+[0:00-0:09] A model in an ocean-and-clouds all-over print t-shirt and black satellite cap, holding a black Earth-globe shopper, walks toward the camera along the blue-lit runway past the seated audience; three men in black t-shirts with round Earth prints stand still in the background; steady frontal camera. [0:09-0:15] Cut to a medium shot matching <IMAGE_1>: a girl in a sand-dune all-over print t-shirt stands in front of the red planet backdrop and turns slightly, showing the print. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos.
+```
+
+**Сцена 6** · референс: S6_W16 + доп. S6_W17 (v2) · версии: [S6_v1](https://yadi.sk/i/nbawjxS9ro3XrA), [S6_v2](https://yadi.sk/i/n3XhULyoTVs4pQ) — в ролике · v1: на втором плане ребёнок в чёрной футболке не из коллекции; v2 ближе к референсу
+
+```
+[0:00-0:08] Two models in orange-dune satellite-print bombers and a model in a grey Earth-globe t-shirt walk toward the camera on the dark runway with planet backdrops, steady frontal full shot. [0:08-0:15] Cut to the second shot matching <IMAGE_1>: a group of adults and children walks out onto the runway toward the camera, clothing exactly as in <IMAGE_1>: front left a man in a red-purple crater all-over print t-shirt, a woman in white trousers in a black hoodie with a runway aerial print, a child in an ocean-and-clouds all-over t-shirt; nobody wears plain black or white t-shirts with small graphics. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos. The all-over print t-shirts have no round emblems, badges or chest graphics, only the continuous satellite photo print.
+```
+
+**Сцена 7** · референс: S7_W03 (v2), без доп. референса во v2 · версии: [S7_v1](https://yadi.sk/i/jtBGOUpWQrRcbg), [S7_v2](https://yadi.sk/i/CdVqtRum_t1gkA) — в ролике · v1: второй план вместо видов со спины превратился в группу лицом к камере, на фоне люди в своей одежде; v2 — один длинный план по подиуму: спина → разворот, принты видны с обеих сторон
+
+```
+On a long runway in the museum pavilion with the audience seated along the sides, models walk one after another away from the camera and then back toward it, so the satellite prints are seen from behind and from the front: a green camouflage hoodie with a black backpack, a purple-orange vortex all-over t-shirt, a mountains-and-river all-over t-shirt. The camera stays low and steady at the end of the runway with a slow gentle push-in, as in the original show footage. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos. The all-over print t-shirts have no round emblems, badges or chest graphics, only the continuous satellite photo print.
+```
+
+**Сцена 8** · референс: S8_W20 (v2) · версии: [S8_v1](https://yadi.sk/i/3skweGvlCQnwyQ), [S8_v2](https://yadi.sk/i/RESMb8eOP6vh9g) — в ролике · v1: буквы «КОСМОС» на заднике морфились; v2 — задник статичен
+
+```
+Finale of the fashion show: all models stand in a line on the stage under the big backdrop, wearing their satellite-print t-shirts, hoodies, parkas and bombers; they applaud, smile and wave, staying in place. The camera is locked off in a steady wide frontal shot. The large letters and circles of the backdrop behind them stay completely static and unchanged throughout, never morphing or rearranging. The clothing stays exactly as in the first frame: same satellite-image prints, colors and garment cuts, stable fabric with natural folds, no morphing, no flicker, no changing patterns. Faces, hair and hands stay natural and consistent. Real fashion show lighting and runway as in the photo, realistic live-action footage, 16:9. No subtitles, no on-screen text, no captions, no new logos.
+```
 
 ### Концепция
 
