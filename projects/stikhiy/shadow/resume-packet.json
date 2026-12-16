@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T17:54:08+00:00",
-  "source_head": "f244ffcfbffc7dbac6174541e80cb0d6f3c8b938",
-  "source_fingerprint": "0b1444e4cb05b70be837cc73388285f3ad9f9b99f911ba31ccb0d7b8ee738859",
+  "checked_at": "2026-12-16T17:55:20+00:00",
+  "source_head": "3b525d7ab2dc55516f859732a8d557d9f916e059",
+  "source_fingerprint": "6a78c5bba1a730fed64b83f6914552da55fec5a0bd004d4e13c1680e3b41e4bd",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -157,8 +157,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "5e3ae28465f6f02b003ab98f108db90a3bf880a9a02caa2ff5714d6fae836997",
-      "bytes": 43756
+      "sha256": "18272a425a40286f48bfd787dacfd7bb1b96d4b3568063cceab442ada60a95df",
+      "bytes": 44005
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -182,7 +182,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "3a6e5ca68d1ae02b3d08749ce4efd28e615f94f157eda7c0687bfc59a8d03f7c",
+      "sha256": "83542b318ecff3d53d880efc1473881470009548887a2673c119f49383584684",
       "bytes": 5136
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "85f49690dadef39026f4d2e90db3aca43935ea1f08816a478561015fd58953a1",
+      "sha256": "3b6a6d86be7c1d2c7b7f131857613e23850286a7a8be8d2cbc6c3a88a12302fc",
       "bytes": 30047
     },
     {
@@ -252,12 +252,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "5e3ae28465f6f02b003ab98f108db90a3bf880a9a02caa2ff5714d6fae836997",
-      "bytes": 43756
+      "sha256": "18272a425a40286f48bfd787dacfd7bb1b96d4b3568063cceab442ada60a95df",
+      "bytes": 44005
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "a7bfe7e0b6261f642e1484099a7155afc0d9d7dea33359bf4422eebe7f712d27",
+      "sha256": "9db26ac31e5dadfe2f6d06ae3ea92d6b1595b162f4b72a2e1a4628d356b6a705",
       "bytes": 32910
     },
     {
