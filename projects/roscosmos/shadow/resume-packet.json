@@ -3,17 +3,14 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-16T15:40:37+00:00",
-  "source_head": "ad6c3d639838ea6749e63e52099513b69317a050",
-  "source_fingerprint": "ee77e8274024c234561deae42f7fbf78c49d6ecda4b329525c4e05c0d3d93002",
+  "checked_at": "2026-12-16T15:40:56+00:00",
+  "source_head": "225b29770aaef0ef81782903929d15c093cca772",
+  "source_fingerprint": "881096a84100d19bd77cbf06d4a46da494b6ba31d89b75bbc0fff85f4d1e6976",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "project master/status mismatch: roscosmos",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -161,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "31704238a89305548a33b5ff27a6a94fc8d31b55e83b1540c24c751269a58192",
+      "sha256": "d9b72129f6901c4d4d175e4f9a43e59a905429085b46b961c0830aad9b3e9d18",
       "bytes": 5135
     },
     {
@@ -176,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "3f9b89f5ad6ebd1888a1950cf721e9eb28495aabdea7b8e7400396a84185f1e0",
-      "bytes": 30046
+      "sha256": "de22c4889395578c587d66ae8cd6cd3ca710cbfe39cfe1771628128a7930f5b6",
+      "bytes": 30042
     },
     {
       "file": "projects/README.md",
@@ -206,8 +203,8 @@
     },
     {
       "file": "projects/roscosmos/project-status.json",
-      "sha256": "6a047cefb2a7fb896f2cdc07bf9fa082c4a04fdc69db51f6bb33853bb89a6b9f",
-      "bytes": 21872
+      "sha256": "98715b3ee65fc51190c21bbf0aebaeb63f8f3d39fac54bd71c7c0a3c81ab48e2",
+      "bytes": 21825
     },
     {
       "file": "projects/roscosmos/reports/current-work-checkpoint.md",
@@ -236,8 +233,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "ba59f1745bf2b1c8cc79c9360e9ef82ab167b344f5a2c493af95366e662087b8",
-      "bytes": 32937
+      "sha256": "6059dd02aa3ab9e91fb8c94fbc6bc624e35718742af4dbac883ee26b32bb2afc",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -245,5 +242,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4847
+  "packet_bytes": 4713
 }

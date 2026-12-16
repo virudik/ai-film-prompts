@@ -3,17 +3,14 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-16T15:40:37+00:00",
-  "source_head": "ad6c3d639838ea6749e63e52099513b69317a050",
-  "source_fingerprint": "c3b332c52cccf29ae2d12ba797cd71be0c49fc2ef19043492417fa9f36b0f574",
+  "checked_at": "2026-12-16T15:40:56+00:00",
+  "source_head": "225b29770aaef0ef81782903929d15c093cca772",
+  "source_fingerprint": "f2a0c4a1f0e023181357fd8f375d740956f19e94c50ac70b52c9d812bb35bec2",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "project master/status mismatch: kot-detektiv",
     "recovery evidence changed: projects/kot-detektiv/HANDOFF.md"
   ],
   "selected_work": null,
@@ -161,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "31704238a89305548a33b5ff27a6a94fc8d31b55e83b1540c24c751269a58192",
+      "sha256": "d9b72129f6901c4d4d175e4f9a43e59a905429085b46b961c0830aad9b3e9d18",
       "bytes": 5135
     },
     {
@@ -176,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "3f9b89f5ad6ebd1888a1950cf721e9eb28495aabdea7b8e7400396a84185f1e0",
-      "bytes": 30046
+      "sha256": "de22c4889395578c587d66ae8cd6cd3ca710cbfe39cfe1771628128a7930f5b6",
+      "bytes": 30042
     },
     {
       "file": "projects/README.md",
@@ -201,8 +198,8 @@
     },
     {
       "file": "projects/kot-detektiv/project-status.json",
-      "sha256": "96c8419916d174a046976bc1edc75a061d9ac170846822675d710fbf00c9895c",
-      "bytes": 16776
+      "sha256": "ab78ea56284ec806d96a7220af00bad72b5ee30a165767c0091e3a1146c4b3f8",
+      "bytes": 16729
     },
     {
       "file": "projects/kot-detektiv/reports/current-work-checkpoint.md",
@@ -236,8 +233,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "ba59f1745bf2b1c8cc79c9360e9ef82ab167b344f5a2c493af95366e662087b8",
-      "bytes": 32937
+      "sha256": "6059dd02aa3ab9e91fb8c94fbc6bc624e35718742af4dbac883ee26b32bb2afc",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -245,5 +242,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4875
+  "packet_bytes": 4738
 }
