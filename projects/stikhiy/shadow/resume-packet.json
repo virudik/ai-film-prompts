@@ -3,14 +3,17 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T14:26:21+00:00",
-  "source_head": "0c4eae1f89d5da6b13a9516a173aa08980778ede",
-  "source_fingerprint": "d3f889758321fa6fe03180f5deed26cd143c11636fb14cc2d3b6d2c304610750",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-16T14:27:03+00:00",
+  "source_head": "93d00f060568fb84be04bd77ae49e70abbe76944",
+  "source_fingerprint": "8ade068fd60d35930bc29ac8c7511cddd9db1924e01635f0b2b52082116a038b",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md"
+  ],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -155,8 +158,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "ccccabc9877ad5ba6a112a44e206defc6c39004fdc0e1313e511c47bf131d90b",
-      "bytes": 35747
+      "sha256": "369ad9d2c73344af73db48af17a0d20d4b3306eec4ec92007ac214d50a439d68",
+      "bytes": 35823
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -250,13 +253,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "ccccabc9877ad5ba6a112a44e206defc6c39004fdc0e1313e511c47bf131d90b",
-      "bytes": 35747
+      "sha256": "369ad9d2c73344af73db48af17a0d20d4b3306eec4ec92007ac214d50a439d68",
+      "bytes": 35823
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "5e8f282b4b3c083c559de8ead0d201a417d3c6b3f552c0430dd5d65f8c2e27c9",
-      "bytes": 32910
+      "sha256": "c65d825f30dcb9b173e9ea493a779f8e3a577ce62a07f2d5c099b630f7ebee37",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -264,5 +267,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5489
+  "packet_bytes": 5470
 }

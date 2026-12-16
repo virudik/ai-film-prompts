@@ -2,8 +2,8 @@
 
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project stikhiy`; разрешением на запуск не является.
 
-Состояние: ready
-Проверено: 2026-12-16T14:26:21+00:00
+Состояние: needs_recovery
+Проверено: 2026-12-16T14:27:03+00:00
 Задача: STIKHIY-SCENE1-20261118 — Стахий: сцена 1 и разбивка 15/30 секунд
 
 Последний подтверждённый этап: 08.12: сцена 1 v3 «как в сериале» готова — 41 шот 1-V01…1-V41; актуальный монтаж v3.1 04:36 (https://yadi.sk/i/kA3V72DPtKXzwA), прежний v3 сохранён.
@@ -56,4 +56,5 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-Нет ошибок локальной проверки. Живые проверки выше обязательны.
+- brief was invalid at generation
+- instruction certificate mismatch: NEW-CHAT-HANDOFF.md
