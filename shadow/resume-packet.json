@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T14:23:00+00:00",
-  "source_head": "41c50317596e5d7a93e1c794652aebff835ae1ac",
-  "source_fingerprint": "d5073e01d7dc7cdaa63b320233a8c9d46dec18345844226ef8aa4bdc076c51dd",
+  "checked_at": "2026-12-16T14:26:21+00:00",
+  "source_head": "0c4eae1f89d5da6b13a9516a173aa08980778ede",
+  "source_fingerprint": "56a3486194a7e1637028f7bd9f2368e8700df55c3c5f2797e3a4041f8d5b4209",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -841,8 +841,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
-      "bytes": 35422
+      "sha256": "ccccabc9877ad5ba6a112a44e206defc6c39004fdc0e1313e511c47bf131d90b",
+      "bytes": 35747
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -866,8 +866,8 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "8293f7014d1b2ff373cc3353a69233a0bd36eba01a5db0befd91e5af488d1815",
-      "bytes": 5136
+      "sha256": "b74ec58b7fc2549029ea70af6ca42a450ca7cc98801e4738398040a3a76a8346",
+      "bytes": 5135
     },
     {
       "file": "monitor-role.json",
@@ -886,8 +886,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "725ea7ef86539dd8775a4da12c2a8856fda3a98bb1627b8aa9d1eb10cf20123f",
-      "bytes": 30047
+      "sha256": "fe6c4b1e8ee4c57251b083bcb3edbae4b8e36eaad805e61a3835fc085e865c1a",
+      "bytes": 30046
     },
     {
       "file": "reports/current-work-checkpoint.md",
@@ -906,12 +906,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
-      "bytes": 35422
+      "sha256": "ccccabc9877ad5ba6a112a44e206defc6c39004fdc0e1313e511c47bf131d90b",
+      "bytes": 35747
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "f9ea8103a52a1d5dd098eb61c04dc2bd8d6fc51e5e62ed194257ae6aef394892",
+      "sha256": "5e8f282b4b3c083c559de8ead0d201a417d3c6b3f552c0430dd5d65f8c2e27c9",
       "bytes": 32910
     },
     {
