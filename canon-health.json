@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T14:29:41Z",
+  "checked_at": "2026-12-16T15:29:02Z",
   "status": "warn",
   "warnings": 5,
   "info": 3,
@@ -45,13 +45,13 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (7).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (8).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (7).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (8).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
