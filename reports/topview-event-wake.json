@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:15:47Z",
+  "updated_at": "2026-12-16T20:19:30Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4718,16 +4718,17 @@
       "run_id_unavailable_reason": "not exposed",
       "execution_instance_id": "wake-1689",
       "route_generation": 7,
-      "outcome": "started",
-      "retryable": true,
+      "outcome": "launched",
+      "retryable": false,
       "prepared_items": [
         "1-W403-WAN30"
       ],
       "execution": {
-        "state": "started",
-        "stage": "intake",
+        "state": "completed",
+        "stage": "submitted",
         "started_at": "2026-12-16T20:15:47Z",
-        "updated_at": "2026-12-16T20:15:47Z"
+        "updated_at": "2026-12-16T20:19:30Z",
+        "completed_at": "2026-12-16T20:19:30Z"
       },
       "freed_by": {
         "task_id": "a573f3254f1741119c1ad9c6793b38ff",
@@ -4735,6 +4736,44 @@
         "scene_id": 15,
         "final_status": "success",
         "completed_at": "2026-12-16T20:09:55Z"
+      },
+      "item_id": "1-W403-WAN30",
+      "task_ids": [
+        "59e634345ec743608594cc52f78abff7"
+      ],
+      "new_submissions": 1,
+      "credits_spent": 0,
+      "checked_at": "2026-12-16T20:19:30Z",
+      "credit_check": {
+        "account_remainCredit": 63.75,
+        "checked_at": "2026-12-16T20:19:30Z"
+      },
+      "live_scan": {
+        "at": "2026-12-16T20:14:58Z",
+        "source": "Topview MCP read-only scan of all 15 boards (774 video tasks) + browser",
+        "slot_capacity": 6,
+        "occupied_slots_before": 5,
+        "free_slots_global": 1,
+        "occupied_slots_after": 6,
+        "note": "5 tasks in status init counted as occupied, consistent with wakes #1633/#1660; robot telemetry light scan reports 0/6"
+      },
+      "archive": {
+        "new_ready_videos": 6,
+        "autosync_run": "ok, 1 Topview (raznoe S15 a573f325 -> Яндекс) + 5 Grok clips Стахий published, commit 428889a",
+        "path": "Нейровидео/Разное/Россети/. Topview/2026-12-16/S15_Seedance-2.0_a573f3254f1741119c1ad9c6793b38ff.mp4",
+        "site": "https://промты.рудик.рф/videos.html?project=raznoe&task=a573f3254f1741119c1ad9c6793b38ff"
+      },
+      "launcher_entry": {
+        "plan": "not run",
+        "claim": null,
+        "intent": null,
+        "note": "browser click; launcher_entry claim/intent NOT run: executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1689 held and ACK saved before Create."
+      },
+      "submission": {
+        "task_id": "59e634345ec743608594cc52f78abff7",
+        "item_id": "1-W403-WAN30",
+        "receipt": "reports/topview-queue-2026-12-16/1-W403-WAN30-20261216T201825Z.json",
+        "create_click_count": 1
       }
     }
   ],

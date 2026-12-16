@@ -228,7 +228,7 @@
       "canonical_prompt_sha256": "0918a82b11356be82498e18c54fcc31cf4e578844a43daf57f64eb861eceee14",
       "normalized_prompt_sha256": "0ad03ea7d6215edbab7a84afdbf7f65ac9c0088b8736b225a2f7cffca3e40ff7",
       "priority": -0.98,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Wan 3.0",
       "model_id": "qwen-wan3.0-video",
@@ -300,14 +300,16 @@
           "required": true
         }
       ],
-      "task_id": null,
+      "task_id": "59e634345ec743608594cc52f78abff7",
       "claim": null,
       "blocker": null,
       "story_not_music": true,
       "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
       "owner_source": "stikhiy v4 task 14.12.2026",
       "created_at": "2026-12-14T00:03:42Z",
-      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W403-request.json"
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W403-request.json",
+      "submitted_at": "2026-12-16T20:18:25Z",
+      "receipt": "reports/topview-queue-2026-12-16/1-W403-WAN30-20261216T201825Z.json"
     },
     {
       "id": "1-W404-WAN30",
