@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-15T23:09:20Z",
+  "checked_at": "2026-12-16T14:25:04Z",
   "mode": "sync",
   "summary": {
-    "current": 7,
-    "written": 3
+    "current": 8,
+    "written": 2
   },
   "files": [
     {
@@ -16,27 +16,27 @@
     },
     {
       "name": "NEW-CHAT-HANDOFF.md",
-      "github_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
+      "github_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
+      "drive_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
       "status": "written",
-      "drive_modified": "2026-12-15T23:09:07.693Z"
+      "drive_modified": "2026-12-16T14:24:56.771Z"
     },
     {
       "name": "SYNC-RUNBOOK.md",
       "github_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
       "file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
       "drive_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-15T23:09:10.798Z"
     },
     {
       "name": "AI-PROJECT-GUIDE.md",
-      "github_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
+      "github_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
       "file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-      "drive_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
+      "drive_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
       "status": "written",
-      "drive_modified": "2026-12-15T23:09:13.993Z"
+      "drive_modified": "2026-12-16T14:25:00.100Z"
     },
     {
       "name": "PROMPT-STYLE-GUIDE.md",

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-12-16T13:19:35.557Z",
+  "checked_at": "2026-12-16T14:25:04.922Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -10,18 +10,18 @@
   "files": {
     "NEW-CHAT-HANDOFF.md": {
       "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-      "drive_copy_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
-      "drive_copy_modified_at": "2026-12-15T23:09:07.693Z",
+      "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
+      "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
       "github_blob": "4db4a7f937d6728e3464ec374579c901b2b3a0b0",
       "mirror_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
       "match": true,
-      "drive_copy_match": false
+      "drive_copy_match": true
     },
     "SYNC-RUNBOOK.md": {
       "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
       "drive_copy_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-12-15T23:09:10.798Z",
       "github_blob": "a61ecc3b2c43e9cfa463c834beed8dc6d1c8293a",
       "mirror_sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
@@ -30,18 +30,18 @@
     },
     "AI-PROJECT-GUIDE.md": {
       "drive_file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-      "drive_copy_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
-      "drive_copy_modified_at": "2026-12-15T23:09:13.993Z",
+      "drive_copy_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
+      "drive_copy_modified_at": "2026-12-16T14:25:00.100Z",
       "github_blob": "f013d6ed33941dd31efc6d59155086156ad9c247",
       "mirror_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
       "match": true,
-      "drive_copy_match": false
+      "drive_copy_match": true
     },
     "PROMPT-STYLE-GUIDE.md": {
       "drive_file_id": "14VzE8DwjKIquGJWENci6rYWj_1xEn34d",
       "drive_copy_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-11-17T11:53:59.858Z",
       "github_blob": "3c55bf952794e3cdcea0608d94a2a75bb4f69f08",
       "mirror_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
@@ -51,7 +51,7 @@
     "USER-GUIDE.md": {
       "drive_file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
       "drive_copy_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-12-01T21:08:24.483Z",
       "github_blob": "d24818ed014be6278bbe1acae284f78b33f57fa9",
       "mirror_sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
@@ -61,7 +61,7 @@
     "README-AI-SYNC.md": {
       "drive_file_id": "1hYMZ14esluB-kucasD6LjHWb_cBW_3wX",
       "drive_copy_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-12-01T21:08:27.247Z",
       "github_blob": "084999b5a02eb87a1324a3f1a1277caed8c48fa6",
       "mirror_sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
@@ -71,7 +71,7 @@
     "BACKUP-AI-RUNBOOK.md": {
       "drive_file_id": "1WwKoxhC7tGNG9xy-I7OduKYZBhVH0Ss1",
       "drive_copy_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
-      "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
+      "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-12-01T21:08:29.799Z",
       "github_blob": "2859e74fb39611d2aeba4a7408b2f7e143c682cf",
       "mirror_sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
