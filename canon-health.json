@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T16:00:58Z",
+  "checked_at": "2026-12-16T16:15:09Z",
   "status": "warn",
   "warnings": 5,
   "info": 3,
@@ -9,7 +9,7 @@
     {
       "level": "warn",
       "code": "handoff-size",
-      "text": "Хендоф 38 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
+      "text": "Хендоф 39 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
       "file": "NEW-CHAT-HANDOFF.md"
     },
     {
@@ -39,7 +39,7 @@
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 242 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "reports/topview-event-wake.json: 240 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "reports/topview-event-wake.json"
     },
     {
