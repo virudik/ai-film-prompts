@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T17:54:04Z",
+  "synced_at": "2026-12-16T21:02:17Z",
   "revision_date": "16.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
   "canonical_master_sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
@@ -22,19 +22,19 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-16T17:53:59.538Z",
+    "snapshot_at": "2026-12-16T20:53:09.539Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.001,
+    "age_hours_at_status_build": 0.152,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "8f588640161a6287f86e4c368f2ba7a51c7c399f",
-        "mirror_sha256": "5e3ae28465f6f02b003ab98f108db90a3bf880a9a02caa2ff5714d6fae836997",
+        "github_blob": "051f40c4dd0ddf90d4c87d2c804ac18237cfd90c",
+        "mirror_sha256": "7b2cd7cd0a9e93d99ee13ff8673fd4f13c679c1a17955d30eb082a0d90b6f8c6",
         "match": true,
         "drive_copy_match": false
       },
@@ -53,8 +53,8 @@
         "drive_copy_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:25:00.100Z",
-        "github_blob": "2c4234c3a39bc236e082fe8434243a936d08e066",
-        "mirror_sha256": "b228c172d2bbc355378d9ee46fdc1047923f53ba3315c9907a34bb22d7dd2f5e",
+        "github_blob": "6aa0e5395831fdd701bdcd1561e460a086ead4ef",
+        "mirror_sha256": "2b570783885028ad9a4e554829a6d4a8f8347545027cd1501b5c7c02ca6dcdd9",
         "match": true,
         "drive_copy_match": false
       },
@@ -104,7 +104,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.001,
+      "age_hours": 0.152,
       "blocking": false
     },
     "topview_task_map": {
@@ -138,7 +138,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "16.12.2026",
-    "synced_at": "2026-12-16T17:54:04Z",
+    "synced_at": "2026-12-16T21:02:17Z",
     "canonical_master_sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
     "canonical_revision_sha256": "7ae75f813f8c6b47af42d9d3ad770fde91208931a55656b9a3f86e678c16a487",
     "scene_count": 1,
