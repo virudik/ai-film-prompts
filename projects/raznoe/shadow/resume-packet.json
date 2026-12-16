@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T15:40:56+00:00",
-  "source_head": "225b29770aaef0ef81782903929d15c093cca772",
-  "source_fingerprint": "57b789677ac3c01ecdfc475cb02f976315384146f50df671d12b272d739dbbc8",
+  "checked_at": "2026-12-16T15:46:44+00:00",
+  "source_head": "81a4d16f23ef74563bd1c6c63941ac39588e3061",
+  "source_fingerprint": "2605e2395f01aceba7238e5edec813b315079e251fa537199ba3b56fc3f00603",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -240,8 +240,8 @@
     },
     {
       "file": "projects/raznoe/video-prompts.md",
-      "sha256": "05ca10542393d721bdaf128c0182135c2b98d930c273f999286ee89bd3a51ee0",
-      "bytes": 1224892
+      "sha256": "0018665aa563531b03db6ed06b054b578c382666f38b55dbe0122fade919af30",
+      "bytes": 1225083
     },
     {
       "file": "projects/raznoe/work-resume-register.json",
