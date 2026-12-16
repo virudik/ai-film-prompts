@@ -8163,6 +8163,456 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 **Перед запуском:** генерацию видео начинать только после одобрения референсов Котмонавтами и команды владельца.
 
 
+
+### Свои версии показа A–H (подсцены 16A–16H)
+
+По просьбе Виталика (16.12.2026, t1438u/t1439u) сделаны восемь своих версий показа, каждая около 1 минуты: 4 сцены по 15 с, 16:9, 1920×1080, без звука. Модели разнообразные; в каждой версии одна сцена с Сашей-дизайнером и его манулом. Одежда и аксессуары — по 45 эскизам Саши. По правке Саши на чёрных футболках прямоугольной рамки вокруг принта нет (на эскизах это артефакт редактора); в 16B, 16F и 16G это исправлено в v2, прежние версии сохранены рядом на Яндекс Диске. Все материалы — в папке [«Свои версии A–H»](https://yadi.sk/d/htWRZ7RUWitdPg) внутри [«Нейровидео/Подиум»](https://yadi.sk/d/yoNx7ok0sxpNAw).
+
+<p><strong>Подсцены:</strong> [16A «Самобытная»](#scene-16a) · [16B «Фешн-показ»](#scene-16b) · [16C «Космодром»](#scene-16c) · [16D «Открытый космос»](#scene-16d) · [16E «Космическая станция»](#scene-16e) · [16F «Луна»](#scene-16f) · [16G «Марс»](#scene-16g) · [16H «Серёгиус»](#scene-16h)</p>
+
+<a id="scene-16a"></a>
+
+### 16A · Самобытная
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16A Самобытная на Яндекс Диске](https://yadi.sk/i/hb-SgDm46wJ3MA).
+
+**Декорация:** авторский космический показ: тёмный круглый зал, подиум-орбита со светящейся голубой линией, над подиумом голографическая Земля.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/EpLSV0NGSgzxNA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-A1_ref_v2-preview.jpg" alt="16A · сцена 1 · референс A1_ref_v2.jpg" loading="lazy"></a><figcaption>16A · сцена 1 · референс A1_ref_v2.jpg · <a href="https://yadi.sk/i/EpLSV0NGSgzxNA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/irFgA1vV3a2gqw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-A2_ref_v2-preview.jpg" alt="16A · сцена 2 · референс A2_ref_v2.jpg" loading="lazy"></a><figcaption>16A · сцена 2 · референс A2_ref_v2.jpg · <a href="https://yadi.sk/i/irFgA1vV3a2gqw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/VYwRq9nviGTkLw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-A3_ref_v2-preview.jpg" alt="16A · сцена 3 · референс A3_ref_v2.jpg" loading="lazy"></a><figcaption>16A · сцена 3 · референс A3_ref_v2.jpg · <a href="https://yadi.sk/i/VYwRq9nviGTkLw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/JwDhYe7FU7ATlA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-A4_ref_v2-preview.jpg" alt="16A · сцена 4 · референс A4_ref_v2.jpg" loading="lazy"></a><figcaption>16A · сцена 4 · референс A4_ref_v2.jpg · <a href="https://yadi.sk/i/JwDhYe7FU7ATlA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **A1** (0:00–0:15): Модель в футболке №28 и с шоппером №35 идёт по подиуму-орбите. Эскизы: №28, №35. Референс `A1_ref_v2.jpg`, клип `A1_v1.mp4`.
+- **A2** (0:15–0:30): Две модели: худи №16 и вещь №13. Эскизы: №16, №13. Референс `A2_ref_v2.jpg`, клип `A2_v1.mp4`.
+- **A3** (0:30–0:45): Крупнее: рыжий парень в чёрной футболке №23 позирует в конце подиума. Эскизы: №23. Референс `A3_ref_v2.jpg`, клип `A3_v2.mp4`.
+- **A4** (0:45–1:00): Финал: Саша-дизайнер с манулом кланяется, модели аплодируют (бомбер №42). Эскизы: №42 · Саша-дизайнер с манулом. Референс `A4_ref_v2.jpg`, клип `A4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: An original space-themed fashion show: a dark circular hall, a glossy black runway shaped like an orbit ring outlined by a thin glowing blue light line, a huge holographic Earth floating above the runway, audience in silhouette around it.
+
+**Сцена A1 — промт референса:**
+
+<pre><code>Wide-medium shot. A young Black woman in her 20s with short natural hair walks toward the camera on the orbit runway, wearing t-shirt sketch #28 (all-over colorful swirling vortex satellite print) and black trousers, carrying the black tote bag sketch #35 (Earth globe print) on her shoulder.</code></pre>
+
+**Сцена A1 — промт видео:**
+
+<pre><code>She walks confidently toward the camera along the glowing orbit runway, the holographic Earth slowly rotates above, camera slowly dollies back. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена A2 — промт референса:**
+
+<pre><code>Medium-wide shot. Two models walk side by side toward the camera: a tall silver-haired man in his 60s wearing the black zip hoodie sketch #16 (aerial satellite print of a dam) and black trousers, and an East Asian woman about 30 wearing the purple t-shirt sketch #13 (framed coastline satellite print on plain purple) with a black skirt.</code></pre>
+
+**Сцена A2 — промт видео:**
+
+<pre><code>The two models walk side by side toward the camera in step, then split slightly apart, slow camera push-in. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена A3 — промт референса:**
+
+<pre><code>An original space-themed fashion show: a dark circular hall, a glossy black runway shaped like an orbit ring outlined by a thin glowing blue light line, a huge holographic Earth floating above the runway, audience in silhouette around it.  Medium close-up at the end of the runway. A red-haired young man with freckles wears the black t-shirt sketch #23 (Earth and satellite print with the circular lettering exactly as on the sketch); the shirt front faces the camera squarely, the lettering large, flat and fully legible. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #23. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена A3 — промт видео:**
+
+<pre><code>He stops at the end of the runway, poses facing the camera, turns his shoulders slightly left and back to face the camera; the shirt stays flat and sharp, lettering perfectly stable and legible. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена A4 — промт референса:**
+
+<pre><code>Wide-medium shot of the finale bow. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) walks onto the orbit runway to take a bow, wearing the bomber jacket sketch #42 (black with orange dune satellite print) over his black turtleneck, holding the grumpy manul in his arms; models applaud behind him.</code></pre>
+
+**Сцена A4 — промт видео:**
+
+<pre><code>The designer takes a theatrical deep bow while the grumpy manul in his arms stares unimpressed at the camera, models applaud behind, tiny star confetti falls. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16b"></a>
+
+### 16B · Фешн-показ
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16B Фешн-показ v2 на Яндекс Диске](https://yadi.sk/i/cfJsoysvVjW-4A). Прежняя версия с рамками на чёрных футболках: [v1](https://yadi.sk/i/O-etrba1k0RA7A).
+
+**Декорация:** показ недели моды: белый минималистичный подиум, первый ряд, фотографы со вспышками, занавес с принтом эскиза №33.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/BUujvs95Udq6Qw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-B1_ref_v2-preview.jpg" alt="16B · сцена 1 · референс B1_ref_v2.jpg" loading="lazy"></a><figcaption>16B · сцена 1 · референс B1_ref_v2.jpg · <a href="https://yadi.sk/i/BUujvs95Udq6Qw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/JRphFjuY6L74cg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-B2_ref_v3-preview.jpg" alt="16B · сцена 2 · референс B2_ref_v3.jpg" loading="lazy"></a><figcaption>16B · сцена 2 · референс B2_ref_v3.jpg · <a href="https://yadi.sk/i/JRphFjuY6L74cg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/vNiMI5psWJzWYw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-B3_ref_v5-preview.jpg" alt="16B · сцена 3 · референс B3_ref_v5.jpg" loading="lazy"></a><figcaption>16B · сцена 3 · референс B3_ref_v5.jpg · <a href="https://yadi.sk/i/vNiMI5psWJzWYw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/4Ao9H12BzMAxmQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-B4_ref_v1-preview.jpg" alt="16B · сцена 4 · референс B4_ref_v1.jpg" loading="lazy"></a><figcaption>16B · сцена 4 · референс B4_ref_v1.jpg · <a href="https://yadi.sk/i/4Ao9H12BzMAxmQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **B1** (0:00–0:15): Модель в футболке №7 идёт по белому подиуму. Эскизы: №7, №33. Референс `B1_ref_v2.jpg`, клип `B1_v1.mp4`.
+- **B2** (0:15–0:30): Две модели: футболка №1 и лонгслив №11. Эскизы: №1, №11. Референс `B2_ref_v3.jpg`, клип `B2_v1.mp4`.
+- **B3** (0:30–0:45): Девушка в кепке №37 и чёрной футболке №2 позирует. Эскизы: №37, №2. Референс `B3_ref_v5.jpg`, клип `B3_v3.mp4`.
+- **B4** (0:45–1:00): Саша-дизайнер выглядывает из-за занавеса и показывает большой палец, манул зевает (бомбер №40). Эскизы: №40 · Саша-дизайнер с манулом. Референс `B4_ref_v1.jpg`, клип `B4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A glossy fashion-week show: a bright white minimalist runway, front-row audience, photographers with flashes at the end of the runway, a backdrop of floor-to-ceiling curtains printed exactly like sketch #33 (Earth day and night satellite photo).
+
+**Сцена B1 — промт референса:**
+
+<pre><code>A glossy fashion-week show: a bright white minimalist runway, front-row audience, photographers with flashes at the end of the runway, a backdrop of floor-to-ceiling curtains printed exactly like sketch #33 (Earth day and night satellite photo).  Wide shot down the runway. A tall Scandinavian blonde woman in her 20s walks toward the camera wearing the t-shirt sketch #7 (all-over green river valleys satellite print) and wide white trousers; behind her the curtain backdrop sketch #33. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Wherever a sketch has the small Roscosmos logo it is the white swoosh emblem with the Cyrillic word РОСКОСМОС. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #7, sketch #33. The curtain backdrop shows only the Earth day-and-night photo exactly as on sketch #33, with no logos, emblems or text on it.</code></pre>
+
+**Сцена B1 — промт видео:**
+
+<pre><code>She walks toward the camera with a strong runway walk, photographer flashes pop, camera static. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена B2 — промт референса:**
+
+<pre><code>A glossy fashion-week show: a bright white minimalist runway, front-row audience, photographers with flashes at the end of the runway, a backdrop of floor-to-ceiling curtains printed exactly like sketch #33 (Earth day and night satellite photo).  Medium-wide shot. Two models walk toward the camera: a South Asian man in his 20s wearing the grey t-shirt sketch #1 (all-over grey mountain relief print) with black trousers, and a woman in her 40s with a grey bob wearing the navy longsleeve sketch #11 (ocean and island satellite print) with a white skirt. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #1, sketch #11. Do not invent any badges: there is no circular badge, no satellite badge and no ring of lettering on these shirts, only the tiny chest logo exactly where the sketch has it.</code></pre>
+
+**Сцена B2 — промт видео:**
+
+<pre><code>Both walk toward the camera, the woman slightly ahead, then they pass each other at the end of the runway; flashes pop. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена B3 — промт референса:**
+
+<pre><code>A glossy fashion-week show: a bright white minimalist runway, front-row audience, photographers with flashes at the end of the runway, a backdrop of floor-to-ceiling curtains printed exactly like sketch #33 (Earth day and night satellite photo).  Medium close-up at the end of the runway. A young woman with long black hair wears the black cap sketch #37 (patch with the lettering exactly as on the sketch, large and legible) and the black t-shirt sketch #2 (framed grey mountain relief print on plain black). She faces the camera, cap patch fully visible. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #37, sketch #2. Override the sketch: the sketch image shows a thin rectangular border line around the print, but that border is a graphic-editor artifact and must NOT be reproduced. Print the satellite image directly onto the black fabric, with its rectangular edges fading straight into the black cloth and NO border line, NO outline, NO frame, NO lighter rectangle edge around the print.</code></pre>
+
+**Сцена B3 — промт видео:**
+
+<pre><code>She stops, poses facing the camera, tilts her head slightly and back; the cap patch lettering stays perfectly sharp and stable; flashes pop. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts. The rectangular satellite print on the black T-shirt has no border, outline or frame line around it; its edges meet the black fabric directly.</code></pre>
+
+**Сцена B4 — промт референса:**
+
+<pre><code>Wide-medium shot. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) peeks out from behind the curtain backdrop sketch #33 with a worried-excited face, holding the manul, while a muscular bald male model in his 30s walks the runway wearing the bomber jacket sketch #40 (black with orange dune satellite print).</code></pre>
+
+**Сцена B4 — промт видео:**
+
+<pre><code>The model walks past toward the camera; behind him the designer peeks out from the curtain and gives a thumbs up, the manul also pokes its head out and yawns; flashes pop. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16c"></a>
+
+### 16C · Космодром
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16C Космодром на Яндекс Диске](https://yadi.sk/i/mCPZNxF7MejOJQ).
+
+**Декорация:** показ на космодроме на рассвете: ракета на стартовом столе, бетонная полоса с огнями, инженеры-зрители.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/vWHpcxrjcl2VWw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-C1_ref_v1-preview.jpg" alt="16C · сцена 1 · референс C1_ref_v1.jpg" loading="lazy"></a><figcaption>16C · сцена 1 · референс C1_ref_v1.jpg · <a href="https://yadi.sk/i/vWHpcxrjcl2VWw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/e0s0GIyEPptgZg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-C2_ref_v1-preview.jpg" alt="16C · сцена 2 · референс C2_ref_v1.jpg" loading="lazy"></a><figcaption>16C · сцена 2 · референс C2_ref_v1.jpg · <a href="https://yadi.sk/i/e0s0GIyEPptgZg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/PQsYYP2Berr79w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-C3_ref_v1-preview.jpg" alt="16C · сцена 3 · референс C3_ref_v1.jpg" loading="lazy"></a><figcaption>16C · сцена 3 · референс C3_ref_v1.jpg · <a href="https://yadi.sk/i/PQsYYP2Berr79w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/U8gOJeTbTglYyg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-C4_ref_v3-preview.jpg" alt="16C · сцена 4 · референс C4_ref_v3.jpg" loading="lazy"></a><figcaption>16C · сцена 4 · референс C4_ref_v3.jpg · <a href="https://yadi.sk/i/U8gOJeTbTglYyg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **C1** (0:00–0:15): Модель в парке №38 идёт по полосе на фоне ракеты. Эскизы: №38. Референс `C1_ref_v1.jpg`, клип `C1_v1.mp4`.
+- **C2** (0:15–0:30): Две модели в футболках №3 и №4, рюкзак №36. Эскизы: №3, №4, №36. Референс `C2_ref_v1.jpg`, клип `C2_v1.mp4`.
+- **C3** (0:30–0:45): Девушка в кепке №44 и худи №17 поправляет козырёк. Эскизы: №44, №17. Референс `C3_ref_v1.jpg`, клип `C3_v1.mp4`.
+- **C4** (0:45–1:00): Саша-дизайнер в каске ведёт обратный отсчёт, манул в маленькой каске; модели в №38 и №17 начинают финальный выход. Эскизы: №38, №17 · Саша-дизайнер с манулом. Референс `C4_ref_v3.jpg`, клип `C4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A real-looking cosmodrome at dawn: a large rocket on the launch pad in the background with service towers, steam rising, the runway is a long concrete strip lined with low lights, a small crowd of engineers watching. No signs or lettering anywhere.
+
+**Сцена C1 — промт референса:**
+
+<pre><code>A real-looking cosmodrome at dawn: a large rocket on the launch pad in the background with service towers, steam rising, the runway is a long concrete strip lined with low lights, a small crowd of engineers watching. No signs or lettering anywhere.  Wide shot. A Latina woman in her 20s walks toward the camera on the concrete strip wearing the green parka sketch #38 (all-over satellite map print), black trousers and boots; the rocket on the pad behind her. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #38.</code></pre>
+
+**Сцена C1 — промт видео:**
+
+<pre><code>She walks toward the camera, wind moves the parka slightly, steam drifts around the rocket, slow dolly back. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена C2 — промт референса:**
+
+<pre><code>A real-looking cosmodrome at dawn: a large rocket on the launch pad in the background with service towers, steam rising, the runway is a long concrete strip lined with low lights, a small crowd of engineers watching. No signs or lettering anywhere.  Medium-wide shot. Two models walk toward the camera: a woman in her 50s with short grey hair wearing the grey t-shirt sketch #3 (all-over swirling relief print), and a young man with dreadlocks wearing the grey t-shirt sketch #4 (all-over crater print) and the black backpack sketch #36 (Earth globe print) on one shoulder. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #3, sketch #4, sketch #36.</code></pre>
+
+**Сцена C2 — промт видео:**
+
+<pre><code>They walk side by side toward the camera, the man turns to show the backpack, the rocket stands behind with venting steam. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена C3 — промт референса:**
+
+<pre><code>A real-looking cosmodrome at dawn: a large rocket on the launch pad in the background with service towers, steam rising, the runway is a long concrete strip lined with low lights, a small crowd of engineers watching. No signs or lettering anywhere.  Medium close-up. A young woman with a blonde ponytail wears the black cap sketch #44 (patch with red satellite and the lettering exactly as on the sketch, large and legible) and the green camouflage zip hoodie sketch #17; she faces the camera, the cap patch fully visible. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #44, sketch #17.</code></pre>
+
+**Сцена C3 — промт видео:**
+
+<pre><code>She adjusts the cap brim with one hand and looks into the camera, the cap patch lettering stays perfectly sharp and stable, steam drifts behind. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена C4 — промт референса:**
+
+<pre><code>A real-looking cosmodrome at dawn: a large rocket on the launch pad in the background with service towers, steam rising, the runway is a long concrete strip lined with low lights, a small crowd of engineers watching. No signs or lettering anywhere.  Medium-wide shot. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a completely plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) wearing a plain white hard hat and a headset stands by the runway like a launch director; the manul sits on a crate beside him wearing a tiny plain white hard hat; behind them, slightly out of focus, two models from this show wait for the final walk wearing exactly the parka sketch #38 and the zip hoodie sketch #17; the rocket on the pad in the background. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #38, sketch #17, Sasha character reference sheet (face only; ignore his robe), the manul cat. Nothing in the frame carries any logo or text except what is on the two sketch garments.</code></pre>
+
+**Сцена C4 — промт видео:**
+
+<pre><code>The designer counts down on his fingers three, two, one and sweeps his arm; the models start the final walk; the manul in the tiny hard hat turns its head after them unimpressed; steam rises from the rocket. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16d"></a>
+
+### 16D · Открытый космос
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16D Открытый космос на Яндекс Диске](https://yadi.sk/i/VCPAvSJuuSbM4g).
+
+**Декорация:** показ в открытом космосе: прозрачный стеклянный подиум на орбите над Землёй (фантазия, без скафандров).
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/cR85frHFu9m1hQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-D1_ref_v1-preview.jpg" alt="16D · сцена 1 · референс D1_ref_v1.jpg" loading="lazy"></a><figcaption>16D · сцена 1 · референс D1_ref_v1.jpg · <a href="https://yadi.sk/i/cR85frHFu9m1hQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/MZ5YNNlEKUDN6w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-D2_ref_v1-preview.jpg" alt="16D · сцена 2 · референс D2_ref_v1.jpg" loading="lazy"></a><figcaption>16D · сцена 2 · референс D2_ref_v1.jpg · <a href="https://yadi.sk/i/MZ5YNNlEKUDN6w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/3bi7IbSDkhy0Xw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-D3_ref_v1-preview.jpg" alt="16D · сцена 3 · референс D3_ref_v1.jpg" loading="lazy"></a><figcaption>16D · сцена 3 · референс D3_ref_v1.jpg · <a href="https://yadi.sk/i/3bi7IbSDkhy0Xw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/LTd4YeMzcNZr0w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-D4_ref_v1-preview.jpg" alt="16D · сцена 4 · референс D4_ref_v1.jpg" loading="lazy"></a><figcaption>16D · сцена 4 · референс D4_ref_v1.jpg · <a href="https://yadi.sk/i/LTd4YeMzcNZr0w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **D1** (0:00–0:15): Модель в футболке №19 идёт по стеклянному подиуму над Землёй. Эскизы: №19. Референс `D1_ref_v1.jpg`, клип `D1_v1.mp4`.
+- **D2** (0:15–0:30): Модель со спины в футболке №20 и модель в футболке №29 расходятся. Эскизы: №20, №29. Референс `D2_ref_v1.jpg`, клип `D2_v1.mp4`.
+- **D3** (0:30–0:45): Девушка в чёрной футболке №31 показывает шоппер №34. Эскизы: №34, №31. Референс `D3_ref_v1.jpg`, клип `D3_v1.mp4`.
+- **D4** (0:45–1:00): Саша-дизайнер кувыркается в невесомости и машет, манул крутится рядом (футболка №25). Эскизы: №25 · Саша-дизайнер с манулом. Референс `D4_ref_v1.jpg`, клип `D4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A fantasy fashion show in open space: a transparent glass runway floating in orbit high above the Earth, stars, a bright sun glare, models without helmets breathe freely (fantasy), hair floating slightly.
+
+**Сцена D1 — промт референса:**
+
+<pre><code>A fantasy fashion show in open space: a transparent glass runway floating in orbit high above the Earth, stars, a bright sun glare, models without helmets breathe freely (fantasy), hair floating slightly.  Wide shot. A Middle-Eastern man in his 30s walks toward the camera on the floating glass runway wearing the t-shirt sketch #19 (all-over ocean and clouds satellite print) and black trousers, the Earth huge below. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #19.</code></pre>
+
+**Сцена D1 — промт видео:**
+
+<pre><code>He walks slowly toward the camera with a slightly weightless stride, the Earth slowly turns below, camera drifts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена D2 — промт референса:**
+
+<pre><code>A fantasy fashion show in open space: a transparent glass runway floating in orbit high above the Earth, stars, a bright sun glare, models without helmets breathe freely (fantasy), hair floating slightly.  Medium-wide shot. Two models: a woman in her 20s with an afro walks away from the camera showing the back of the t-shirt sketch #20 (all-over ocean and clouds print, back view), and a man in his 70s with a white beard walks toward the camera wearing the t-shirt sketch #29 (all-over colorful crater and lake print). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #20, sketch #29.</code></pre>
+
+**Сцена D2 — промт видео:**
+
+<pre><code>The woman walks away along the glass runway, the old man walks toward the camera smiling, they pass each other; stars drift. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена D3 — промт референса:**
+
+<pre><code>A fantasy fashion show in open space: a transparent glass runway floating in orbit high above the Earth, stars, a bright sun glare, models without helmets breathe freely (fantasy), hair floating slightly.  Medium close-up. A young Indonesian woman wearing the black t-shirt sketch #31 (Earth globe print on plain black) holds the black tote bag sketch #34 (white satellite drawing with the circular lettering exactly as on the sketch) up toward the camera, the tote's lettering large, flat and fully legible. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #34, sketch #31.</code></pre>
+
+**Сцена D3 — промт видео:**
+
+<pre><code>She holds the tote flat toward the camera and slowly lowers it to her side, smiling; the tote lettering stays perfectly sharp and stable; the Earth glows behind. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена D4 — промт референса:**
+
+<pre><code>A fantasy fashion show in open space: a transparent glass runway floating in orbit high above the Earth, stars, a bright sun glare, models without helmets breathe freely (fantasy), hair floating slightly.  Wide-medium shot. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) floats weightlessly above the glass runway, slowly tumbling and waving, the manul floating next to him wearing a tiny clear bubble helmet, while a model with a shaved head walks below wearing the black t-shirt sketch #25 (Earth print on plain black). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #25, Sasha character reference sheet (face only; ignore his robe), the manul cat.</code></pre>
+
+**Сцена D4 — промт видео:**
+
+<pre><code>The designer slowly somersaults in zero gravity while waving to the audience, the manul spins lazily next to him, the model walks beneath them toward the camera. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16e"></a>
+
+### 16E · Космическая станция
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16E Космическая станция на Яндекс Диске](https://yadi.sk/i/S8r0pw8R2R574A).
+
+**Декорация:** показ внутри модуля космической станции: белые панели, поручни, круглые иллюминаторы с Землёй, невесомость.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/n_5ePBmcbd3y_Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-E1_ref_v1-preview.jpg" alt="16E · сцена 1 · референс E1_ref_v1.jpg" loading="lazy"></a><figcaption>16E · сцена 1 · референс E1_ref_v1.jpg · <a href="https://yadi.sk/i/n_5ePBmcbd3y_Q" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/O7Qwo6aW1vd6zA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-E2_ref_v1-preview.jpg" alt="16E · сцена 2 · референс E2_ref_v1.jpg" loading="lazy"></a><figcaption>16E · сцена 2 · референс E2_ref_v1.jpg · <a href="https://yadi.sk/i/O7Qwo6aW1vd6zA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/KvUhTWlpXhQmDA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-E3_ref_v2-preview.jpg" alt="16E · сцена 3 · референс E3_ref_v2.jpg" loading="lazy"></a><figcaption>16E · сцена 3 · референс E3_ref_v2.jpg · <a href="https://yadi.sk/i/KvUhTWlpXhQmDA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/-dckc-3MkuxCjg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-E4_ref_v1-preview.jpg" alt="16E · сцена 4 · референс E4_ref_v1.jpg" loading="lazy"></a><figcaption>16E · сцена 4 · референс E4_ref_v1.jpg · <a href="https://yadi.sk/i/-dckc-3MkuxCjg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **E1** (0:00–0:15): Модель в лонгсливе №12 плывёт вдоль поручня. Эскизы: №12. Референс `E1_ref_v1.jpg`, клип `E1_v1.mp4`.
+- **E2** (0:15–0:30): Две модели в невесомости: футболка №5 и худи №18. Эскизы: №5, №18. Референс `E2_ref_v1.jpg`, клип `E2_v1.mp4`.
+- **E3** (0:30–0:45): Девушка с розовыми волосами в чёрной футболке №22 показывает чехол №45. Эскизы: №45, №22. Референс `E3_ref_v2.jpg`, клип `E3_v2.mp4`.
+- **E4** (0:45–1:00): Саша-дизайнер вверх ногами поправляет футболку №6 модели, манул с подушечкой для булавок. Эскизы: №6 · Саша-дизайнер с манулом. Референс `E4_ref_v1.jpg`, клип `E4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: The interior of a modern space station module: clean white panels without any labels or text, handrails, round windows showing the Earth, soft cool light; models move in microgravity.
+
+**Сцена E1 — промт референса:**
+
+<pre><code>The interior of a modern space station module: clean white panels without any labels or text, handrails, round windows showing the Earth, soft cool light; models move in microgravity.  Wide shot down the module. A Korean man in his 20s floats toward the camera holding a handrail, wearing the navy longsleeve sketch #12 (green island satellite print on navy) and grey trousers; the Earth in the round window. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #12.</code></pre>
+
+**Сцена E1 — промт видео:**
+
+<pre><code>He glides toward the camera in microgravity, pulling himself along the handrail, hair floating; the Earth passes in the window. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена E2 — промт референса:**
+
+<pre><code>The interior of a modern space station module: clean white panels without any labels or text, handrails, round windows showing the Earth, soft cool light; models move in microgravity.  Medium-wide shot. Two models float side by side: a woman in her 30s with long braids wearing the grey t-shirt sketch #5 (all-over mountain relief print), and a heavy-set bearded man in his 40s wearing the zip hoodie sketch #18 (green forest-and-lakes satellite print with a white contrail line). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #5, sketch #18.</code></pre>
+
+**Сцена E2 — промт видео:**
+
+<pre><code>Both float slowly toward the camera, the woman does a slow graceful turn, the man gives a calm nod; braids float in microgravity. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена E3 — промт референса:**
+
+<pre><code>The interior of a modern space station module: clean white panels without any labels or text, handrails, round windows showing the Earth, soft cool light; models move in microgravity.  Medium close-up. A young woman with a pink pixie haircut wearing the black t-shirt sketch #22 (eye made of satellite imagery on plain black) holds the phone case sketch #45 (Earth print, logo and lettering exactly as on the sketch) toward the camera, back of the case facing the camera, lettering large and legible. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #45, sketch #22. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена E3 — промт видео:**
+
+<pre><code>She holds the phone case steady toward the camera, then lets it float in front of her for a second and catches it; the lettering stays perfectly sharp and stable. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена E4 — промт референса:**
+
+<pre><code>The interior of a modern space station module: clean white panels without any labels or text, handrails, round windows showing the Earth, soft cool light; models move in microgravity.  Medium-wide shot. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) floats upside down holding a handrail with one hand, pinning the hem of the grey t-shirt sketch #6 (all-over crater and relief print) on a calm female model in her 20s with curly hair; the manul floats nearby holding a pincushion in its paws. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #6, Sasha character reference sheet (face only; ignore his robe), the manul cat.</code></pre>
+
+**Сцена E4 — промт видео:**
+
+<pre><code>The designer, floating upside down, fusses over the model's t-shirt hem, the pincushion drifts away from the manul and the designer catches it; the model rolls her eyes and smiles. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16f"></a>
+
+### 16F · Луна
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16F Луна v2 на Яндекс Диске](https://yadi.sk/i/aUlDyqAJQ1eQww). Прежняя версия с рамками на чёрных футболках: [v1](https://yadi.sk/i/1Fg55-4vVl5sRg).
+
+**Декорация:** показ на Луне: реголит, чёрное небо, восходящая Земля, дорожка из фонариков, малая гравитация.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/IejczCG6-3QxjA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-F1_ref_v1-preview.jpg" alt="16F · сцена 1 · референс F1_ref_v1.jpg" loading="lazy"></a><figcaption>16F · сцена 1 · референс F1_ref_v1.jpg · <a href="https://yadi.sk/i/IejczCG6-3QxjA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/g8RWMDXVIwfGCA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-F2_ref_noframe-preview.jpg" alt="16F · сцена 2 · референс F2_ref_noframe.jpg" loading="lazy"></a><figcaption>16F · сцена 2 · референс F2_ref_noframe.jpg · <a href="https://yadi.sk/i/g8RWMDXVIwfGCA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/2xuf9LU0CcimPA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-F3_ref_v2-preview.jpg" alt="16F · сцена 3 · референс F3_ref_v2.jpg" loading="lazy"></a><figcaption>16F · сцена 3 · референс F3_ref_v2.jpg · <a href="https://yadi.sk/i/2xuf9LU0CcimPA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/j9Hl8fPyG1ygGw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-F4_ref_v1-preview.jpg" alt="16F · сцена 4 · референс F4_ref_v1.jpg" loading="lazy"></a><figcaption>16F · сцена 4 · референс F4_ref_v1.jpg · <a href="https://yadi.sk/i/j9Hl8fPyG1ygGw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **F1** (0:00–0:15): Модель в футболке №8 идёт по лунной дорожке. Эскизы: №8. Референс `F1_ref_v1.jpg`, клип `F1_v1.mp4`.
+- **F2** (0:15–0:30): Три модели: чёрные футболки №9 и №10, фиолетовая футболка №14. Эскизы: №9, №14, №10. Референс `F2_ref_noframe.jpg`, клип `F2_v2.mp4`.
+- **F3** (0:30–0:45): Две модели в чёрных футболках №24 и №15 позируют. Эскизы: №24, №15. Референс `F3_ref_v2.jpg`, клип `F3_v2.mp4`.
+- **F4** (0:45–1:00): Саша-дизайнер подпрыгивает и аплодирует, манул недоволен, модель в футболке №32 проходит мимо. Эскизы: №32 · Саша-дизайнер с манулом. Референс `F4_ref_v1.jpg`, клип `F4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A fashion show on the surface of the Moon: grey regolith, black sky with stars, the Earth rising over the horizon, the runway is a smooth path marked by a line of small lamps, models without helmets (fantasy), low gravity.
+
+**Сцена F1 — промт референса:**
+
+<pre><code>A fashion show on the surface of the Moon: grey regolith, black sky with stars, the Earth rising over the horizon, the runway is a smooth path marked by a line of small lamps, models without helmets (fantasy), low gravity.  Wide shot. A tall Ethiopian woman in her 20s walks toward the camera along the lamp-lined lunar runway wearing the t-shirt sketch #8 (all-over mountains and lake satellite print) and black trousers; the Earth rising behind. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #8.</code></pre>
+
+**Сцена F1 — промт видео:**
+
+<pre><code>She walks toward the camera with a light low-gravity bounce, lunar dust puffs slowly at each step, the Earth hangs on the horizon. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена F2 — промт референса:**
+
+<pre><code>Wide-medium shot. Three models walk toward the camera in a row: a man in his 30s wearing the black t-shirt sketch #9 (framed coastline print on plain black), a woman in her 60s with white hair wearing the purple t-shirt sketch #14 (green island print), and a young man wearing the black t-shirt sketch #10 (framed shore print on plain black). The black T-shirt prints have no rectangular frame or border line around them (edited reference).</code></pre>
+
+**Сцена F2 — промт видео:**
+
+<pre><code>The three walk in a row with low-gravity bounce, dust rising slowly behind them, camera slowly dollies back. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts. The rectangular satellite print on the black T-shirt has no border, outline or frame line around it; its edges meet the black fabric directly.</code></pre>
+
+**Сцена F3 — промт референса:**
+
+<pre><code>A fashion show on the surface of the Moon: grey regolith, black sky with stars, the Earth rising over the horizon, the runway is a smooth path marked by a line of small lamps, models without helmets (fantasy), low gravity.  Medium shot. Two models pose close to the camera: a Japanese woman in her 20s wearing the black t-shirt sketch #24 (Earth and satellite print on plain black) and a Black man in his 30s wearing the black t-shirt sketch #15 (white cyclone print on plain black), the prints facing the camera. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #24, sketch #15. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена F3 — промт видео:**
+
+<pre><code>They pose, slowly turn back to back and then face the camera again; the prints stay sharp and stable; the Earth glows behind. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена F4 — промт референса:**
+
+<pre><code>A fashion show on the surface of the Moon: grey regolith, black sky with stars, the Earth rising over the horizon, the runway is a smooth path marked by a line of small lamps, models without helmets (fantasy), low gravity.  Wide-medium shot. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) bounces in low gravity applauding at the edge of the lunar runway, the manul next to him in a tiny plain white spacesuit without helmet, while a model with a grey buzz cut walks past wearing the grey t-shirt sketch #32 (Earth globe print on grey). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #32, Sasha character reference sheet (face only; ignore his robe), the manul cat.</code></pre>
+
+**Сцена F4 — промт видео:**
+
+<pre><code>The designer jumps up applauding and floats down slowly in low gravity, the manul hops once and lands with a puff of dust looking annoyed, the model walks past toward the camera. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16g"></a>
+
+### 16G · Марс
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16G Марс v2 на Яндекс Диске](https://yadi.sk/i/Xk1pDx_hMjSmXA). Прежняя версия с рамками на чёрных футболках: [v1](https://yadi.sk/i/nJNC3-kw7nUOxg).
+
+**Декорация:** показ на Марсе: красно-оранжевые дюны, розовое небо, подиум из базальтовых плит, купола базы вдали.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/gyMidKdy0H7_0w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-G1_ref_v1-preview.jpg" alt="16G · сцена 1 · референс G1_ref_v1.jpg" loading="lazy"></a><figcaption>16G · сцена 1 · референс G1_ref_v1.jpg · <a href="https://yadi.sk/i/gyMidKdy0H7_0w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/gSyVKr8DhKJmwg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-G2_ref_noframe-preview.jpg" alt="16G · сцена 2 · референс G2_ref_noframe.jpg" loading="lazy"></a><figcaption>16G · сцена 2 · референс G2_ref_noframe.jpg · <a href="https://yadi.sk/i/gSyVKr8DhKJmwg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/FU9QQp6BBKoGWw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-G3_ref_v2-preview.jpg" alt="16G · сцена 3 · референс G3_ref_v2.jpg" loading="lazy"></a><figcaption>16G · сцена 3 · референс G3_ref_v2.jpg · <a href="https://yadi.sk/i/FU9QQp6BBKoGWw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/yxR6y4EOOIgxcA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-G4_ref_v1-preview.jpg" alt="16G · сцена 4 · референс G4_ref_v1.jpg" loading="lazy"></a><figcaption>16G · сцена 4 · референс G4_ref_v1.jpg · <a href="https://yadi.sk/i/yxR6y4EOOIgxcA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **G1** (0:00–0:15): Две модели: футболка №30 и свитшот №41. Эскизы: №30, №41. Референс `G1_ref_v1.jpg`, клип `G1_v1.mp4`.
+- **G2** (0:15–0:30): Вид со спины: свитшот №43 и чёрная футболка №21. Эскизы: №43, №21. Референс `G2_ref_noframe.jpg`, клип `G2_v2.mp4`.
+- **G3** (0:30–0:45): Мужчина в парке №39 и девушка в футболке №26 позируют. Эскизы: №39, №26. Референс `G3_ref_v2.jpg`, клип `G3_v1.mp4`.
+- **G4** (0:45–1:00): Финал: Саша-дизайнер кланяется, порыв пыли, манул чихает (футболка №27). Эскизы: №27 · Саша-дизайнер с манулом. Референс `G4_ref_v1.jpg`, клип `G4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A fashion show on Mars: red-orange dunes, dusty pink sky, a runway of dark basalt slabs, white habitat domes in the distance, light dust in the air, models without helmets (fantasy).
+
+**Сцена G1 — промт референса:**
+
+<pre><code>A fashion show on Mars: red-orange dunes, dusty pink sky, a runway of dark basalt slabs, white habitat domes in the distance, light dust in the air, models without helmets (fantasy).  Wide shot. Two models walk toward the camera on the basalt runway: an Indian woman in her 20s wearing the t-shirt sketch #30 (all-over sand dunes print) and a lanky man in his 20s wearing the sweatshirt sketch #41 (black with orange dune satellite print). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #30, sketch #41.</code></pre>
+
+**Сцена G1 — промт видео:**
+
+<pre><code>They walk toward the camera, dust blows across the runway, orange dunes behind, camera dollies back. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена G2 — промт референса:**
+
+<pre><code>Medium-wide shot from behind. Two models walk away from the camera along the runway showing their backs: a woman with a long ponytail in the sweatshirt sketch #43 (back view, orange dune print) and a man in the black t-shirt sketch #21 (back view, framed coastline print on plain black). The black T-shirt prints have no rectangular frame or border line around them (edited reference).</code></pre>
+
+**Сцена G2 — промт видео:**
+
+<pre><code>They walk away toward the habitat domes, then both turn their heads back to the camera; dust swirls. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts. The rectangular satellite print on the black T-shirt has no border, outline or frame line around it; its edges meet the black fabric directly.</code></pre>
+
+**Сцена G3 — промт референса:**
+
+<pre><code>A fashion show on Mars: red-orange dunes, dusty pink sky, a runway of dark basalt slabs, white habitat domes in the distance, light dust in the air, models without helmets (fantasy).  Medium shot. A man in his 40s with the hood up wearing the parka sketch #39 (all-over aerial city satellite print) and a young woman in the grey t-shirt sketch #26 (as on the sketch) pose together on the runway. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #39, sketch #26. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена G3 — промт видео:**
+
+<pre><code>The man lowers his hood and both pose to the camera, the parka moves in the Martian wind, prints stay stable. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена G4 — промт референса:**
+
+<pre><code>A fashion show on Mars: red-orange dunes, dusty pink sky, a runway of dark basalt slabs, white habitat domes in the distance, light dust in the air, models without helmets (fantasy).  Wide-medium shot of the finale. Sasha the fashion designer — his face exactly as on the Sasha character reference sheet (man with round glasses, short dark beard, dark hair), wearing a plain black turtleneck — together with his fluffy grumpy Pallas's cat (manul) stands on a dune crest with the manul on his shoulder, wearing the grey t-shirt sketch #27 (cyclone print on grey) instead of his turtleneck, all models lined up behind him on the runway, dust blowing. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, framed print stays a framed rectangle on a plain shirt), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame.  Reference images in order: sketch #27, Sasha character reference sheet (face only; ignore his robe), the manul cat.</code></pre>
+
+**Сцена G4 — промт видео:**
+
+<pre><code>The designer raises his arms for the finale and bows, a gust of red dust messes up his hair and the manul's fur, the manul sneezes, models applaud. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+<a id="scene-16h"></a>
+
+### 16H · Серёгиус
+
+**Готовый ролик (1:00, 1920×1080, 16:9):** [16H Серёгиус на Яндекс Диске](https://yadi.sk/i/drKEXrswm11sLw).
+
+**Декорация:** персонажи «Серёгиуса» (лица по канон-листам) как модели в декорациях космической оперы: мостик крейсера, пустынная планета с двумя солнцами, кантина, ангар; одежда и аксессуары — из эскизов Саши.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/HoWT2xSZOUdSlw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-H1_ref_v1-preview.jpg" alt="16H · сцена 1 · референс H1_ref_v1.jpg" loading="lazy"></a><figcaption>16H · сцена 1 · референс H1_ref_v1.jpg · <a href="https://yadi.sk/i/HoWT2xSZOUdSlw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/SMQPf34LjdnWxQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-H2_ref_v2-preview.jpg" alt="16H · сцена 2 · референс H2_ref_v2.jpg" loading="lazy"></a><figcaption>16H · сцена 2 · референс H2_ref_v2.jpg · <a href="https://yadi.sk/i/SMQPf34LjdnWxQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/i/AbNA53LufDKp_g" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-H3_ref_v1-preview.jpg" alt="16H · сцена 3 · референс H3_ref_v1.jpg" loading="lazy"></a><figcaption>16H · сцена 3 · референс H3_ref_v1.jpg · <a href="https://yadi.sk/i/AbNA53LufDKp_g" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/YY--ggwjJYTMBA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-16/own-H4_ref_v1-preview.jpg" alt="16H · сцена 4 · референс H4_ref_v1.jpg" loading="lazy"></a><figcaption>16H · сцена 4 · референс H4_ref_v1.jpg · <a href="https://yadi.sk/d/YY--ggwjJYTMBA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+**Сцены:**
+
+- **H1** (0:00–0:15): Серёга в парке №38 и Юля в чёрной футболке №23 идут по мостику крейсера. Эскизы: №38, №23 · персонажи: serega, yulya. Референс `H1_ref_v1.jpg`, клип `H1_v1.mp4`.
+- **H2** (0:15–0:30): Артём в футболке №30 и Виталик в бомбере №40 идут по пустынной планете. Эскизы: №30, №40 · персонажи: artem, vitalik. Референс `H2_ref_v2.jpg`, клип `H2_v1.mp4`.
+- **H3** (0:30–0:45): Паша в худи №16 и Илюша в футболке №28 с шоппером №35 в кантине. Эскизы: №16, №28, №35 · персонажи: pasha, ilyusha. Референс `H3_ref_v1.jpg`, клип `H3_v1.mp4`.
+- **H4** (0:45–1:00): Финал: Саша в лонгсливе №11 и кепке №44 с манулом кланяется, персонажи аплодируют. Эскизы: №44, №11 · персонажи: sasha · Саша-дизайнер с манулом. Референс `H4_ref_v1.jpg`, клип `H4_v1.mp4`.
+
+<details><summary>Промты сцен (Grok Imagine: референс-кадр, затем image-to-video 15 с, 16:9)</summary>
+
+Декорация: A fashion show staged inside a classic space-opera universe (no franchise names, no logos): epic sci-fi sets with cinematic film lighting.
+
+**Сцена H1 — промт референса:**
+
+<pre><code>A fashion show staged inside a classic space-opera universe (no franchise names, no logos): epic sci-fi sets with cinematic film lighting. The bridge of a giant wedge-shaped space cruiser: grey metal deck, crew pits on both sides, huge windows with stars outside; the central walkway is the runway. Wide-medium shot. Two characters walk toward the camera down the bridge walkway like fashion models: Seryoga (face exactly as on his reference sheet: pale older man, thin light hair, balding) wearing the green parka sketch #38 (all-over satellite map print), and Yulya (face and long chestnut hair exactly as on her sheet) wearing the black t-shirt sketch #23 (Earth and satellite print with the circular lettering exactly as on the sketch, legible) with black trousers. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame. Character faces must match their reference sheets exactly; ignore the costumes on the sheets, they wear only the sketch garments. Reference images in order: sketch #38, sketch #23, serega character reference sheet, yulya character reference sheet. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена H1 — промт видео:**
+
+<pre><code>They walk side by side toward the camera with a confident runway walk down the bridge walkway, stars outside the windows, slow dolly back. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена H2 — промт референса:**
+
+<pre><code>A fashion show staged inside a classic space-opera universe (no franchise names, no logos): epic sci-fi sets with cinematic film lighting. A desert planet with two suns low in the sky, sand dunes and domed adobe houses; a runway of sand-colored stone slabs across the dunes. Wide shot on a sunny desert planet with twin suns, sand dunes and domed adobe huts; a simple flat runway of packed sand. Two characters walk toward the camera like fashion models: Artyom (face exactly as on his reference sheet) wearing the t-shirt sketch #30, and Vitalik (face exactly as on his reference sheet) wearing the garment sketch #40. Plain black trousers. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame. Character faces must match their reference sheets exactly; ignore the costumes on the sheets, they wear only the sketch garments. Reference images in order: sketch #30, sketch #40, artem character reference sheet, vitalik character reference sheet. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена H2 — промт видео:**
+
+<pre><code>The three walk in step toward the camera across the stone runway, hot wind blows sand, twin suns glare behind them. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена H3 — промт референса:**
+
+<pre><code>A fashion show staged inside a classic space-opera universe (no franchise names, no logos): epic sci-fi sets with cinematic film lighting. A smoky alien cantina: round stone walls, a curved bar counter, strange alien musicians in the background, warm dim lights, no signs. Medium shot. Two characters walk between the cantina tables like fashion models, patrons watching: Pasha (face exactly as on his sheet) wearing the black zip hoodie sketch #16 (aerial dam satellite print), and Ilyusha (face and moustache exactly as on his sheet) wearing the t-shirt sketch #28 (all-over colorful vortex print) carrying the black tote bag sketch #35 (Earth globe print). Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame. Character faces must match their reference sheets exactly; ignore the costumes on the sheets, they wear only the sketch garments. Reference images in order: sketch #16, sketch #28, sketch #35, pasha character reference sheet, ilyusha character reference sheet. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена H3 — промт видео:**
+
+<pre><code>They stroll between the tables toward the camera, stop and pose; the alien band keeps playing, patrons turn heads. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+**Сцена H4 — промт референса:**
+
+<pre><code>A fashion show staged inside a classic space-opera universe (no franchise names, no logos): epic sci-fi sets with cinematic film lighting. A huge hangar of a space station with a docked starfighter and rows of troopers in plain white armor without any markings standing at attention. Wide-medium shot of the finale bow. Sasha (face exactly as on his sheet: round glasses, beard) as the fashion designer wearing the navy longsleeve sketch #11 (ocean and island print) and the black cap sketch #44 (red satellite patch with lettering exactly as on the sketch), holding his grumpy Pallas's cat (manul), steps onto the hangar runway; the other characters of the show stand behind him applauding. Photorealistic cinematic live-action fashion show frame, 16:9, sharp focus on the garments. Each garment is reproduced exactly from its reference sketch image: same satellite-photo print, same colors, same cut, same print placement and size (all-over print stays all-over, a chest print on a plain shirt stays a chest print of the same size and position; IMPORTANT: on black T-shirts there is NO rectangular frame, border or outline line around the print (the thin frame on some sketches is a graphic-editor artifact, not part of the design) - the print image sits directly on the black fabric with no frame), same small logo placement. Lettering exists only where it is on the sketch, spelled exactly the same, crisp and legible. Small chest logos are copied exactly from the sketch (the Roscosmos emblem, with the Cyrillic word РОСКОСМОС where the sketch shows it); never substitute any other brand logo. No other text, letters, numbers, signs, screens with text, logos or watermarks anywhere in the frame. Character faces must match their reference sheets exactly; ignore the costumes on the sheets, they wear only the sketch garments. Reference images in order: sketch #44, sketch #11, sasha character reference sheet, the manul cat. The black T-shirt print has absolutely no rectangular frame, border line or outline around it: just the satellite image printed directly on black fabric.</code></pre>
+
+**Сцена H4 — промт видео:**
+
+<pre><code>Sasha takes a theatrical bow, the manul in his arms stares unimpressed at the camera, the white-armored troopers raise their arms in salute, characters applaud. No rectangular frame or outline line around prints on black T-shirts. The clothing stays exactly as in the first frame for the whole clip: no morphing, no changing prints, no color shifts; every lettering and logo stays crisp, fixed on the fabric and spelled exactly as in the first frame; no new text, letters, logos, captions or watermarks appear anywhere. Faces and identities stay consistent. Realistic natural motion, cinematic lighting, no cuts.</code></pre>
+
+</details>
+
+[К сцене 16](#scene-16)
+
+
 <a id="scene-17"></a>
 
 ## Сцена 17 — Радист · ИИ-ролики для канала «Евгений Радист» (антенны VARIUS)
