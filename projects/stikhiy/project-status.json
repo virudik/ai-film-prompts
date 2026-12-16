@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T16:56:22Z",
+  "synced_at": "2026-12-16T17:53:47Z",
   "revision_date": "16.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
   "canonical_master_sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
@@ -21,20 +21,20 @@
   "latest_scene": 1,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "ok",
-    "snapshot_at": "2026-12-16T16:56:18.065Z",
+    "health": "error",
+    "snapshot_at": "2026-12-16T17:39:38.985Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.001,
+    "age_hours_at_status_build": 0.236,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "14c94e6f0aed3044d06600a85b8754fa37cb5ce3",
-        "mirror_sha256": "c2180802249c96f2bf41a57798a7852bd3a1f013500370eaff016d3aaeeed4fd",
+        "github_blob": "524f615c7fb1f45189cb7a2e2dd7b74647184f9b",
+        "mirror_sha256": "0ca62100ad9a2b7458e458094a0e81555af629bf0bc457c627af88e781d84634",
         "match": true,
         "drive_copy_match": false
       },
@@ -53,10 +53,10 @@
         "drive_copy_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:25:00.100Z",
-        "github_blob": "f013d6ed33941dd31efc6d59155086156ad9c247",
-        "mirror_sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
+        "github_blob": "2c4234c3a39bc236e082fe8434243a936d08e066",
+        "mirror_sha256": "b228c172d2bbc355378d9ee46fdc1047923f53ba3315c9907a34bb22d7dd2f5e",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "PROMPT-STYLE-GUIDE.md": {
         "drive_file_id": "14VzE8DwjKIquGJWENci6rYWj_1xEn34d",
@@ -100,12 +100,14 @@
       }
     }
   },
-  "warnings": [],
+  "warnings": [
+    "instruction_sync_error"
+  ],
   "maintenance": {
     "instruction_verification": {
-      "state": "ok",
-      "age_hours": 0.001,
-      "blocking": false
+      "state": "error",
+      "age_hours": 0.236,
+      "blocking": true
     },
     "topview_task_map": {
       "state": "unverified",
@@ -138,7 +140,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "16.12.2026",
-    "synced_at": "2026-12-16T16:56:22Z",
+    "synced_at": "2026-12-16T17:53:47Z",
     "canonical_master_sha256": "3eb04b8bd0292d3ec8b02cf4241d9407346c779ec81f2aadb4562bb195788d66",
     "canonical_revision_sha256": "7ae75f813f8c6b47af42d9d3ad770fde91208931a55656b9a3f86e678c16a487",
     "scene_count": 1,
@@ -149,7 +151,7 @@
     "work_items": [],
     "slow_scenes": [],
     "health": "error",
-    "instruction_sync_health": "ok"
+    "instruction_sync_health": "error"
   },
   "health": "error",
   "checks": {
@@ -183,7 +185,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": true
+    "instruction_mirrors_match_drive": false
   },
   "project": "stikhiy",
   "project_name": "Стахий"
