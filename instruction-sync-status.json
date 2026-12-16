@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-12-16T14:25:04.922Z",
+  "checked_at": "2026-12-16T14:26:06.928Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -13,10 +13,10 @@
       "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
       "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
       "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-      "github_blob": "4db4a7f937d6728e3464ec374579c901b2b3a0b0",
-      "mirror_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
+      "github_blob": "ee900dabc274f0aaf2bdbb5b653761b0c3baf0c3",
+      "mirror_sha256": "ccccabc9877ad5ba6a112a44e206defc6c39004fdc0e1313e511c47bf131d90b",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     },
     "SYNC-RUNBOOK.md": {
       "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
