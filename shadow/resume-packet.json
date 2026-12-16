@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T20:53:17+00:00",
-  "source_head": "d4909a9dfcbd8958eb0ff0b445e34ed014a32914",
-  "source_fingerprint": "968ce0d8183a39fd2c0da5eb78358518cc71de5e0bfb0ede5f7bcfa8d9c414e1",
+  "checked_at": "2026-12-16T21:06:40+00:00",
+  "source_head": "b5b0057b75cb14ed1bd28de5f1bc0635b5c2d660",
+  "source_fingerprint": "7da06726fbe5799454511d26722b51a5df75255db5cd6c4dcb16f43c2ea17a72",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -845,8 +845,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "7b2cd7cd0a9e93d99ee13ff8673fd4f13c679c1a17955d30eb082a0d90b6f8c6",
-      "bytes": 50837
+      "sha256": "518963d6cd967ef2a18861a06f5a32fa94da2f0cca60b629f4e6314b24a36170",
+      "bytes": 51385
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -870,7 +870,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "b77dca0d06c43743cecebc6df1041ee41cf823b2b6f97b0ce2f5e8717adc8ce3",
+      "sha256": "e4152247bb80c2ab38749bf3538b0081d628f48c0a482fbf3250925bc456b752",
       "bytes": 5136
     },
     {
@@ -890,7 +890,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "297f4351a5c527617d086767338d848d44400a80669969d0acb8f6b9fb76373d",
+      "sha256": "1cb11232f7b8047f30c6f2d9ead2f6e9c733dc54d3b277b1bce5e1d892a5eb3c",
       "bytes": 30047
     },
     {
@@ -910,12 +910,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "7b2cd7cd0a9e93d99ee13ff8673fd4f13c679c1a17955d30eb082a0d90b6f8c6",
-      "bytes": 50837
+      "sha256": "518963d6cd967ef2a18861a06f5a32fa94da2f0cca60b629f4e6314b24a36170",
+      "bytes": 51385
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "2548c31ab20c41d5f1039557932458b725805ba6ea19cd65fd2afa9512140103",
+      "sha256": "544f7dea518007eb383d0720b21c318ad98df478e0c84cb42d587c2c045f6769",
       "bytes": 32910
     },
     {
