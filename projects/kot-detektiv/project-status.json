@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/kot-detektiv/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T16:35:13Z",
+  "synced_at": "2026-12-16T16:35:24Z",
   "revision_date": "17.11.2026",
   "master_declared_last_full_sync": "23.10.2026 · в сценах 1–21 добавлена вкладка «⚡ Динамичная» (старые промты сохранены без изменений)",
   "canonical_master_sha256": "e819fcb3f142db2d50c33aa8c80e6a8b7874609ed0c294ef54474549ce1e218c",
@@ -42,20 +42,20 @@
   "latest_scene": 22,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "error",
-    "snapshot_at": "2026-12-16T16:16:11.671Z",
+    "health": "ok",
+    "snapshot_at": "2026-12-16T16:35:22.204Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.317,
+    "age_hours_at_status_build": 0.0,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "9cfc010cc48d5e51fbec23a572d66bfc2194c40e",
-        "mirror_sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
+        "github_blob": "4ab43bc63b30058b01fb4dd508e47fd92923636a",
+        "mirror_sha256": "11efa831cf7712a10740fa72168bcd89e63417e6a0629b520be402ab7cfb035b",
         "match": true,
         "drive_copy_match": false
       },
@@ -121,14 +121,12 @@
       }
     }
   },
-  "warnings": [
-    "instruction_sync_error"
-  ],
+  "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "error",
-      "age_hours": 0.317,
-      "blocking": true
+      "state": "ok",
+      "age_hours": 0.0,
+      "blocking": false
     },
     "topview_task_map": {
       "state": "unverified",
@@ -550,7 +548,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "17.11.2026",
-    "synced_at": "2026-12-16T16:35:13Z",
+    "synced_at": "2026-12-16T16:35:24Z",
     "canonical_master_sha256": "e819fcb3f142db2d50c33aa8c80e6a8b7874609ed0c294ef54474549ce1e218c",
     "canonical_revision_sha256": "f82362e4fe1b888014891095974edbdec87d1f79a918cc5fb3c045a1619c9fac",
     "scene_count": 22,
@@ -581,10 +579,10 @@
     ],
     "work_items": [],
     "slow_scenes": [],
-    "health": "error",
-    "instruction_sync_health": "error"
+    "health": "ok",
+    "instruction_sync_health": "ok"
   },
-  "health": "error",
+  "health": "ok",
   "checks": {
     "declared_scene_count_matches_sections": true,
     "declared_scene_count_matches_toc": true,
@@ -616,7 +614,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": false
+    "instruction_mirrors_match_drive": true
   },
   "project": "kot-detektiv",
   "project_name": "Кот детектив"
