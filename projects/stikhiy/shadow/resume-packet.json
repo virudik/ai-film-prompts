@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T20:23:55+00:00",
-  "source_head": "c2ed882d7b3e44c80027cc10c84dfa173964faf8",
-  "source_fingerprint": "cd6c37382d2fbedf78f76c3ee64cb5dd9c6e68b1137b9de607007f155974ef78",
+  "checked_at": "2026-12-16T20:44:12+00:00",
+  "source_head": "16c603398e47d8f7011765f61cdb3888048ef21e",
+  "source_fingerprint": "cbfa2f40970961753df5e66a972890837e3c368281c14896999738944d038386",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -147,8 +147,8 @@
   "sources": [
     {
       "file": "AI-PROJECT-GUIDE.md",
-      "sha256": "b228c172d2bbc355378d9ee46fdc1047923f53ba3315c9907a34bb22d7dd2f5e",
-      "bytes": 44167
+      "sha256": "2b570783885028ad9a4e554829a6d4a8f8347545027cd1501b5c7c02ca6dcdd9",
+      "bytes": 44707
     },
     {
       "file": "BACKUP-AI-RUNBOOK.md",
@@ -157,8 +157,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "18272a425a40286f48bfd787dacfd7bb1b96d4b3568063cceab442ada60a95df",
-      "bytes": 44005
+      "sha256": "feb63db98ad1b2b30784d0260c79d72c33f97dcedf12b6e0ce0b8a48d62bb382",
+      "bytes": 50208
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -182,7 +182,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "83542b318ecff3d53d880efc1473881470009548887a2673c119f49383584684",
+      "sha256": "d279ccc439223c45f63bb0e948c315dffc58c36d21294e5d61ecf31dc2c7b233",
       "bytes": 5136
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "6c57468f7ba26bbf6c9fe67cf2b30d68277cf7e6d12106f4facd06c73f262949",
-      "bytes": 30047
+      "sha256": "aca081bf0575a21c2f209289eeb804670294815f9c8c28f5d69c2c7fdb772df0",
+      "bytes": 30043
     },
     {
       "file": "projects/README.md",
@@ -252,12 +252,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "18272a425a40286f48bfd787dacfd7bb1b96d4b3568063cceab442ada60a95df",
-      "bytes": 44005
+      "sha256": "feb63db98ad1b2b30784d0260c79d72c33f97dcedf12b6e0ce0b8a48d62bb382",
+      "bytes": 50208
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "9db26ac31e5dadfe2f6d06ae3ea92d6b1595b162f4b72a2e1a4628d356b6a705",
+      "sha256": "17c92fbffda8d4e60216605f3c51c113f04c4546dc13c6cf99d12e7fc4c41a45",
       "bytes": 32910
     },
     {
