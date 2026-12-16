@@ -3,11 +3,11 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T12:29:07+00:00",
-  "source_head": "f979bf6758f6f2a2b6a12a0f939b714e2d194d63",
-  "source_fingerprint": "c53f5c4383b383ae6d2eaa65de3aa86a6782457d6031ff84694d7bc0910eeb76",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-16T12:34:10+00:00",
+  "source_head": "5c3d665b16f7945b7e859ed6cf080fe4f0eed8ef",
+  "source_fingerprint": "1a7f206b12f77a66dcddbc819f1fe7ce3ce3b5783277da6deebb6a0fc0de8b80",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": {
     "receipt_id": "ordinary-continue-20261202-c1b6d86f",
@@ -31,7 +31,11 @@
     },
     "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "instruction certificate mismatch: AI-PROJECT-GUIDE.md"
+  ],
   "selected_work": {
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
@@ -831,8 +835,8 @@
   "sources": [
     {
       "file": "AI-PROJECT-GUIDE.md",
-      "sha256": "293536d20f12c3dd9849dd153a911f4817c2810261a6ac94210f61fc173504ec",
-      "bytes": 43174
+      "sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
+      "bytes": 43574
     },
     {
       "file": "BACKUP-AI-RUNBOOK.md",
@@ -841,8 +845,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
-      "bytes": 50309
+      "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
+      "bytes": 34933
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -906,13 +910,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
-      "bytes": 50309
+      "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
+      "bytes": 34933
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "24ea660477193016037e75771150eab07cf2329642a1b59c3f82c90c95b5a1bb",
-      "bytes": 32910
+      "sha256": "b69adefe729d87b41259579ac71632f41d1165b0ac7f47e731614d96ef6f454b",
+      "bytes": 32962
     },
     {
       "file": "video-prompts.md",
@@ -925,5 +929,5 @@
       "bytes": 96575
     }
   ],
-  "packet_bytes": 7379
+  "packet_bytes": 7416
 }

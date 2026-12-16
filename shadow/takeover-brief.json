@@ -2,16 +2,19 @@
  "schema_version": 1,
  "generator": "d7-1.0",
  "status": "D7 ACCEPTED BY THE OWNER 14.10.2026 — short takeover entry point; a navigator, never authority; fresh GitHub main always wins; any fallback trigger → full read",
- "generated_at": "2026-12-16T12:29:07+00:00",
- "valid_at_generation": true,
- "validity_mismatches": [],
+ "generated_at": "2026-12-16T12:34:10+00:00",
+ "valid_at_generation": false,
+ "validity_mismatches": [
+  "NEW-CHAT-HANDOFF.md",
+  "AI-PROJECT-GUIDE.md"
+ ],
  "authority": "GitHub main (master + 7 instructions, status, site/Pages) → Topview telemetry → Notion story/pointer; backups (Drive, Notion pointer, Library, Project files) never override main",
  "sources": [
   {
    "file": "NEW-CHAT-HANDOFF.md",
    "drive_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
-   "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
-   "bytes": 50309
+   "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
+   "bytes": 34933
   },
   {
    "file": "SYNC-RUNBOOK.md",
@@ -22,8 +25,8 @@
   {
    "file": "AI-PROJECT-GUIDE.md",
    "drive_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
-   "sha256": "293536d20f12c3dd9849dd153a911f4817c2810261a6ac94210f61fc173504ec",
-   "bytes": 43174
+   "sha256": "edafc20529b8ce0fd3ed1721445e1b50285d62b3e4c56b16ed85b72c21bbbae1",
+   "bytes": 43574
   },
   {
    "file": "PROMPT-STYLE-GUIDE.md",
@@ -180,11 +183,11 @@
  ],
  "current_checkpoint": {
   "source": "NEW-CHAT-HANDOFF.md",
-  "chars": 33118,
-  "above_marker_chars": 33118,
+  "chars": 23471,
+  "above_marker_chars": 23471,
   "recent_sections_below_marker": [],
-  "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
-  "sha256_12": "0ec2813eaf3b",
+  "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
+  "sha256_12": "be3b8343edfe",
   "extra_current_sections": []
  },
  "runtime": {
