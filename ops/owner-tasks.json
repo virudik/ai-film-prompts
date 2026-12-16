@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-16T19:53:54Z",
+  "updated_at": "2026-12-16T20:19:30Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612022149",
@@ -1331,9 +1331,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49810509061 Робот уже повторил упавший запуск «проверка канона и кнопок» 2026-12-16T13:19:13Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49891778978",
+      "result_commit": null,
+      "closed_at": "2026-12-16T20:19:30Z"
     },
     {
       "id": "self-heal-run-failed-canon-health-202612161349",
@@ -1358,9 +1361,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49852769680 Робот уже повторил упавший запуск «здоровье канона» 2026-12-16T16:49:13Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49865122983",
+      "result_commit": null,
+      "closed_at": "2026-12-16T20:19:30Z"
     },
     {
       "id": "self-heal-pages-lag-202612161919",
@@ -1370,9 +1376,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Сайт показывает статус от 2026-12-16T17:54:02Z, а в main уже 2026-12-16T19:02:13Z (отставание 68 мин). Робот уже пересобрал сайт на GitHub Pages 2026-12-16T18:49:14Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Сайт показывает статус от 2026-12-16T19:21:16Z, а в main уже 2026-12-16T19:53:16Z (отставание 32 мин).",
+      "result_commit": null,
+      "closed_at": "2026-12-16T20:19:30Z"
     }
   ]
 }
