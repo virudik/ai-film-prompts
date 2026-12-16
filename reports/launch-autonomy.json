@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-14T23:08:17Z",
+  "checked_at": "2026-12-16T01:26:54Z",
   "window_hours": 24,
   "verdict": "historical_free_slots_unverified",
   "launches": [
     {
-      "item": "1-W401-WAN30",
+      "item": "1-W402-WAN30",
       "scene_id": 1,
-      "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
+      "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f",
       "claimed_at": null,
-      "submitted_at": "2026-12-14T20:13:38Z",
-      "observed_at": "2026-12-14T20:13:38Z",
+      "submitted_at": "2026-12-15T20:20:18Z",
+      "observed_at": "2026-12-15T20:20:18Z",
       "time_basis": "submitted_at",
       "run_id": null,
       "source": "unknown",
@@ -26,116 +26,115 @@
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-14T16:50:49Z",
+      "at": "2026-12-15T18:20:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T15:51:16Z",
+      "at": "2026-12-15T17:30:52Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T15:00:45Z",
+      "at": "2026-12-15T16:40:54Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T14:10:45Z",
+      "at": "2026-12-15T15:41:06Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T13:20:45Z",
+      "at": "2026-12-15T14:50:43Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T12:20:45Z",
+      "at": "2026-12-15T14:00:53Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T11:30:53Z",
+      "at": "2026-12-15T13:10:47Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T10:30:48Z",
+      "at": "2026-12-15T12:20:42Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T09:30:54Z",
+      "at": "2026-12-15T11:30:46Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T08:40:52Z",
+      "at": "2026-12-15T10:31:25Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T07:40:50Z",
+      "at": "2026-12-15T09:40:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T06:50:41Z",
+      "at": "2026-12-15T08:50:44Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T06:00:35Z",
+      "at": "2026-12-15T08:00:55Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T05:10:40Z",
+      "at": "2026-12-15T07:00:52Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T04:20:47Z",
+      "at": "2026-12-15T06:01:02Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T03:30:43Z",
+      "at": "2026-12-15T05:10:47Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T02:40:48Z",
+      "at": "2026-12-15T04:10:53Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T01:50:46Z",
+      "at": "2026-12-15T03:20:46Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T01:00:47Z",
+      "at": "2026-12-15T02:30:52Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-14T00:00:55Z",
+      "at": "2026-12-15T01:40:46Z",
       "occupied": 0,
       "capacity": 6
     }
   ],
-  "ready_items_waiting": 15,
+  "ready_items_waiting": 14,
   "launcher_health": {
     "state": "capacity_full",
     "unresolved": false,
-    "episode": "d2c5f19c",
+    "episode": "b17045e4",
     "unresolved_since": null,
     "reason": "no_free_global_slot; launcher_health_not_proven",
     "free_slots_global": 0,
     "actionable_items": [
-      "1-W402-WAN30",
       "1-W403-WAN30",
       "1-W404-WAN30",
       "1-W405-WAN30",
@@ -158,11 +157,11 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "result:b846717a5e754a4498e81e5e110b9d5d",
+    "last_event_id": "result:f8b12a60fae9412a80c51652c5e07241",
     "receipt_present": true,
     "handler_outcome": "launched",
     "execution_stage": "submitted",
-    "execution_updated_at": "2026-12-14T20:16:38Z",
+    "execution_updated_at": "2026-12-15T20:21:10Z",
     "runtime_run_id": null,
     "confirmed_launch_task_ids": [],
     "last_confirmed_event_id": "result:4c719d7afb1c4dd6aaac4644c5b755f3",
@@ -170,7 +169,7 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "3c32ec1f",
-    "checked_at": "2026-12-14T22:20:44Z"
+    "checked_at": "2026-12-16T01:00:36Z"
   },
   "launcher_observation_stale": false,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
