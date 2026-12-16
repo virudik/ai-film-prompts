@@ -3172,6 +3172,15 @@ AUDIO: Russian speech only, word for word as written, one voice at a time with n
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
 ```
 
+<a id="scene-1-v4-notext"></a>
+### Сцена 1 v4 и v4.1 без текста · 16.12.2026
+
+По просьбе владельца 16.12.2026 из монтажа сцены 1 убраны все субтитры реплик (38 строк) и финальный титр «Продолжение следует…». Текст накладывался только при сборке (субтитры ASS поверх склейки), в сами клипы он не вшит, поэтому картинка под надписями восстановлена без замазывания. Монтаж, длительность (2:55), звук и громкость (−16 LUFS) те же, что в v4 и v4.1. Прежние версии с субтитрами сохранены рядом.
+
+- **Актуальная версия — v4.1 без текста** (шот 6.1 с крупной кепкой деда): [Стахий_сцена1_v4.1_без_текста.mp4](https://yadi.sk/i/EbV7c_lBZ-1Osw)
+- **v4 без текста:** [Стахий_сцена1_v4_без_текста.mp4](https://yadi.sk/i/z8v0Fupk9HnQXA)
+- Папка: [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g) · прежние с субтитрами: [v4.1](https://yadi.sk/i/R1Orz115MTb6uQ), [v4](https://yadi.sk/i/eRwFvfOt5gGy0g)
+
 <a id="scene-1-v4-1"></a>
 ### Версия Grok v4.1 · сцена 6, кепка деда крупнее · 14.12.2026
 
@@ -4320,6 +4329,11 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 #### Версия Grok v3 · «как в сериале»
 
 Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и актуальный монтаж v3.1 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) (прежний v3 — [тут](https://yadi.sk/i/Cgb2x5TEYPsI3g)). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)», актуальный монтаж — v3.1. Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
+
+<a id="scene-1-video-grok-v4-notext"></a>
+#### Сцена 1 v4 и v4.1 без текста
+
+Статус: **готово** (16.12.2026) — по просьбе владельца убраны субтитры и финальный титр «Продолжение следует…», остальное без изменений. Актуальная: [v4.1 без текста](https://yadi.sk/i/EbV7c_lBZ-1Osw) · [v4 без текста](https://yadi.sk/i/z8v0Fupk9HnQXA) · папка [Сцена 1 v4](https://yadi.sk/d/iR2StdH0YLlB8g). Подробно — [раздел без текста](#scene-1-v4-notext).
 
 <a id="scene-1-video-grok-v4-1"></a>
 #### Версия Grok v4.1
