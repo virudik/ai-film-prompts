@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main master (canonical since 11.10.2026) -> validation -> status -> Pages; Drive = periodic read-only copy guarded against drift",
-  "synced_at": "2026-12-16T17:40:36Z",
+  "synced_at": "2026-12-16T17:54:02Z",
   "revision_date": "12.12.2026",
   "master_declared_last_full_sync": "12.12.2026 · текущая по live Topview/Drive сверке",
   "canonical_master_sha256": "864c466d84356ec8b840b2d255b3e02ef61737d66be17fb3f05c2883a19881ca",
@@ -150,19 +150,19 @@
   ],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-16T17:39:38.985Z",
+    "snapshot_at": "2026-12-16T17:53:59.538Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.016,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
         "drive_copy_checked_at": "2026-12-16T14:25:04.922Z",
         "drive_copy_modified_at": "2026-12-16T14:24:56.771Z",
-        "github_blob": "524f615c7fb1f45189cb7a2e2dd7b74647184f9b",
-        "mirror_sha256": "0ca62100ad9a2b7458e458094a0e81555af629bf0bc457c627af88e781d84634",
+        "github_blob": "8f588640161a6287f86e4c368f2ba7a51c7c399f",
+        "mirror_sha256": "5e3ae28465f6f02b003ab98f108db90a3bf880a9a02caa2ff5714d6fae836997",
         "match": true,
         "drive_copy_match": false
       },
@@ -232,7 +232,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.016,
+      "age_hours": 0.001,
       "blocking": false
     },
     "topview_task_map": {
@@ -1215,7 +1215,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "12.12.2026",
-    "synced_at": "2026-12-16T17:40:36Z",
+    "synced_at": "2026-12-16T17:54:02Z",
     "canonical_master_sha256": "864c466d84356ec8b840b2d255b3e02ef61737d66be17fb3f05c2883a19881ca",
     "canonical_revision_sha256": "f28704eae0d08b13ff038446c97b2fbba49b49b62ff0f703d64d6bddedf05513",
     "scene_count": 47,
