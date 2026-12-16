@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-16T12:34:59+00:00",
-  "source_head": "f8ecace5fe30f5bb41db4a750b84aebf85e158d7",
-  "source_fingerprint": "c61d70abe93b6e63908488dcef9721e03139294d8ce50c0e7ebcf4845c7261a8",
+  "checked_at": "2026-12-16T12:55:56+00:00",
+  "source_head": "e3f5d71bea8d50b28e83479ca824f5a1303aa3aa",
+  "source_fingerprint": "54fd67288d795ed5f196abbcec5293216bbd8842c3bbca9cd7562e0852f9b019",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -133,8 +133,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
-      "bytes": 34933
+      "sha256": "a3c7ae5d757b8fdd0ad366b99c55269b498d7b74180d076ba3370bb0b02be67f",
+      "bytes": 34963
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -158,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "2f692a60f2cb22ddd41a76024333b896de060d6492dad5043eba787248ab367b",
+      "sha256": "aeb320676d62100ffc14b54f05d8be6fbf7fc9e1e3fe686a57a67ad734ab3074",
       "bytes": 5136
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "074e544ef85ad6b03cded9648a7b51e720d5573922ca0c86aadd8159cb86fc33",
-      "bytes": 30043
+      "sha256": "b05b4d1d2b374cce0bed5f0947487c519598636a54e1456a74f7c3883a6cf32d",
+      "bytes": 30047
     },
     {
       "file": "projects/README.md",
@@ -228,12 +228,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "be3b8343edfe429baf0588ccbdf26d801d762601f9edd4c6a02bfca328a19b41",
-      "bytes": 34933
+      "sha256": "a3c7ae5d757b8fdd0ad366b99c55269b498d7b74180d076ba3370bb0b02be67f",
+      "bytes": 34963
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "46f96c37d7fa1fee9275f8ea002df7bc7d78ed7be6da15386e308a367cff22cf",
+      "sha256": "1b0d53df4da22652ca27d08636b4b8b6ebb8ff337698168df3b33fa452e109e8",
       "bytes": 32910
     },
     {
