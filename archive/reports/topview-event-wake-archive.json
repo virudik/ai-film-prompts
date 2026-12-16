@@ -3,6 +3,55 @@
   "description": "Completed Relay receipts and old wake-journal test sections, verbatim. History only.",
   "events": [
     {
+      "event_id": "result:1dcb6fa0628d41b098227ca6c96f1630",
+      "issue_number": 735,
+      "message_id": "248100109166706688",
+      "relay_event_id": "evt_7a6c3d64d043571ed9b810b23bf10694",
+      "reminder_relay_event_ids": [
+        "evt_a84ca3558d84d4828fd88dd18f66ee4d"
+      ],
+      "observed_at": "2026-11-16T15:00:37Z",
+      "actual_sender": "topview-robot",
+      "sender_agent_id": "240204876611608576",
+      "source": "Verified Agent Relay webhook delegated to current Dot executor",
+      "runner": "chatgpt_interactive_delegated",
+      "run_id": null,
+      "run_id_unavailable_reason": "Delegated runtime does not expose actual run ID.",
+      "checked_at": "2026-11-16T15:59:03.424Z",
+      "outcome": "submitted",
+      "retryable": false,
+      "task_ids": [
+        "5d1f4fc1b4e548a7828892c73b672990"
+      ],
+      "execution": {
+        "state": "finished",
+        "stage": "submitted",
+        "started_at": "2026-11-16T15:53:15.864Z",
+        "updated_at": "2026-11-16T15:59:03.424Z"
+      },
+      "reason": "One authorized S89C Create in own cloud browser after full scan, exact refs/prompt, free Unlimited selection and separate CAS claim/intent/readback. Confirmed task uses Unlimited and creditsCost=0. Post-scan 6/6. Not artistic acceptance.",
+      "new_submissions": 1,
+      "credits_spent": 0,
+      "scan_complete": true,
+      "scan": {
+        "complete": true,
+        "checked_at": "2026-11-16T15:59:03.424Z",
+        "boards": 14,
+        "total_tasks": 678,
+        "occupied_slots": 6,
+        "free_slots": 0,
+        "active_task_ids": [
+          "5d1f4fc1b4e548a7828892c73b672990",
+          "90db5dd309db477eb346e8d82676f7b5",
+          "425108630b0e48c9a4b299fc89ad88ee",
+          "bfdb6d9fad7a4ab29492f7bb95c78033",
+          "d775c7a483a44f13ba1704a1c418b208",
+          "8c6d92662d1043c7a651168b2b8280ae"
+        ]
+      },
+      "receipt": "reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json"
+    },
+    {
       "event_id": "slots:a3e98072:65",
       "issue_number": 671,
       "message_id": "247405398807334912",
