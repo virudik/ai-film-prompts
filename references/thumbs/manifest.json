@@ -2093,8 +2093,8 @@
    "thumb_bytes": 37232,
    "src_sha256": "b9917b7b1994df4571e5f4998f060f5b7f2c3c066ef1282595e24be17974a5cd"
   },
-  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND.jpg": {
-   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND.jpg.webp",
+  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND-v1.jpg": {
+   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND-v1.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -2102,6 +2102,16 @@
    "src_bytes": 240187,
    "thumb_bytes": 20616,
    "src_sha256": "62c944c0c6204c16edfa087fc14f36b0ec7e481fd68dfb469b21e12031c8dbe9"
+  },
+  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND.jpg": {
+   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-BODY-TURNAROUND.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 202579,
+   "thumb_bytes": 15652,
+   "src_sha256": "27f253d815c2fb8b92f062cf0c2c5d1f6b14ce184c706d45a91805320a16ad31"
   },
   "projects/raznoe/references/scenes/scene-17/S17-EVGENY-FACE-REFS.jpg": {
    "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-FACE-REFS.jpg.webp",
@@ -2113,8 +2123,8 @@
    "thumb_bytes": 62328,
    "src_sha256": "33e9519ab7f10e9f8b413977e284df6bfd28394b5e399c3f3117b8b8b9e50869"
   },
-  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg": {
-   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg.webp",
+  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND-v1.jpg": {
+   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND-v1.jpg.webp",
    "width": 640,
    "height": 360,
    "src_width": 1280,
@@ -2122,6 +2132,16 @@
    "src_bytes": 221002,
    "thumb_bytes": 21862,
    "src_sha256": "e79bc20fc9558271417af2b4c063aecbdf3d7eab7e0ece674f8953dbb8392a56"
+  },
+  "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg": {
+   "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg.webp",
+   "width": 640,
+   "height": 360,
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 190856,
+   "thumb_bytes": 19768,
+   "src_sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169"
   },
   "projects/raznoe/references/scenes/scene-17/S17-NANOLINK-TURNAROUND.jpg": {
    "thumb": "references/thumbs/projects/raznoe/references/scenes/scene-17/S17-NANOLINK-TURNAROUND.jpg.webp",
