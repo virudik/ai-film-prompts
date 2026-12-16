@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/kotmonavty/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-16T09:32:14Z",
+  "synced_at": "2026-12-16T12:32:15Z",
   "revision_date": "26.11.2026",
   "master_declared_last_full_sync": "30.10.2026 · два готовых результата (2/22) и два платных запуска в обработке (4/9); полные промпты и параметры подтверждены; изображения не изменены",
   "canonical_master_sha256": "40c3c06ea2cc64831f2f59e64f465702b7bae4237acdf8f92af1659d07c8cb6d",
@@ -43,21 +43,21 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-15T23:09:20.225Z",
+    "snapshot_at": "2026-12-16T12:28:27.198Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 10.382,
+    "age_hours_at_status_build": 0.063,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
         "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
         "drive_copy_modified_at": "2026-12-15T23:09:07.693Z",
-        "github_blob": "6004757b4e757a34ff28f248b9692f7f74d8838f",
-        "mirror_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
+        "github_blob": "3ff00bccaec32eaca60c1a1bd23701078801d2d4",
+        "mirror_sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -74,10 +74,10 @@
         "drive_copy_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
         "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
         "drive_copy_modified_at": "2026-12-15T23:09:13.993Z",
-        "github_blob": "c5fadcb075808b756577b98d779a8b1a70378023",
-        "mirror_sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
+        "github_blob": "3954fec1f08f7848e499f70f671818d74f3e029b",
+        "mirror_sha256": "293536d20f12c3dd9849dd153a911f4817c2810261a6ac94210f61fc173504ec",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "PROMPT-STYLE-GUIDE.md": {
         "drive_file_id": "14VzE8DwjKIquGJWENci6rYWj_1xEn34d",
@@ -125,7 +125,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 10.382,
+      "age_hours": 0.063,
       "blocking": false
     },
     "topview_task_map": {
@@ -552,7 +552,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "26.11.2026",
-    "synced_at": "2026-12-16T09:32:14Z",
+    "synced_at": "2026-12-16T12:32:15Z",
     "canonical_master_sha256": "40c3c06ea2cc64831f2f59e64f465702b7bae4237acdf8f92af1659d07c8cb6d",
     "canonical_revision_sha256": "ff2bdc72fcf0e74ad3fec5e802b1f1de20f8493414a1e313cda4f38d3108e107",
     "scene_count": 22,
