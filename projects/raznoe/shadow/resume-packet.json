@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T12:34:10+00:00",
-  "source_head": "5c3d665b16f7945b7e859ed6cf080fe4f0eed8ef",
-  "source_fingerprint": "a23cbfa7b5589833a5f229bd42527de9f0d8f244edb84abfcbd7bbb7dc897307",
+  "checked_at": "2026-12-16T12:35:00+00:00",
+  "source_head": "f8ecace5fe30f5bb41db4a750b84aebf85e158d7",
+  "source_fingerprint": "c32252f6e3a0b4c1be21f20f12ff34508eb74cf67c741bb3bdd30519054975c9",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,9 +32,6 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "instruction certificate mismatch: AI-PROJECT-GUIDE.md",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -182,7 +179,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "f2b0afcf0c8077ecbadf48d10498d0b24e4425c3451ce3fabbd5defc8423f462",
+      "sha256": "2f692a60f2cb22ddd41a76024333b896de060d6492dad5043eba787248ab367b",
       "bytes": 5136
     },
     {
@@ -197,8 +194,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "37010360c2968add242e789f7cd8fd140362f7a973edf15813ceba74fe9747e2",
-      "bytes": 30047
+      "sha256": "074e544ef85ad6b03cded9648a7b51e720d5573922ca0c86aadd8159cb86fc33",
+      "bytes": 30043
     },
     {
       "file": "projects/README.md",
@@ -257,8 +254,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "b69adefe729d87b41259579ac71632f41d1165b0ac7f47e731614d96ef6f454b",
-      "bytes": 32962
+      "sha256": "46f96c37d7fa1fee9275f8ea002df7bc7d78ed7be6da15386e308a367cff22cf",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -266,5 +263,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4052
+  "packet_bytes": 3906
 }

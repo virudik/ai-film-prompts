@@ -3,11 +3,11 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T12:34:10+00:00",
-  "source_head": "5c3d665b16f7945b7e859ed6cf080fe4f0eed8ef",
-  "source_fingerprint": "1a7f206b12f77a66dcddbc819f1fe7ce3ce3b5783277da6deebb6a0fc0de8b80",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-16T12:34:59+00:00",
+  "source_head": "f8ecace5fe30f5bb41db4a750b84aebf85e158d7",
+  "source_fingerprint": "367330b6480d471165774ada34e3ddaa6f36c94fc4462a11a4a66f58e0df213b",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": {
     "receipt_id": "ordinary-continue-20261202-c1b6d86f",
@@ -31,11 +31,7 @@
     },
     "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
-    "instruction certificate mismatch: AI-PROJECT-GUIDE.md"
-  ],
+  "reasons": [],
   "selected_work": {
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
@@ -870,7 +866,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "f2b0afcf0c8077ecbadf48d10498d0b24e4425c3451ce3fabbd5defc8423f462",
+      "sha256": "2f692a60f2cb22ddd41a76024333b896de060d6492dad5043eba787248ab367b",
       "bytes": 5136
     },
     {
@@ -890,8 +886,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "37010360c2968add242e789f7cd8fd140362f7a973edf15813ceba74fe9747e2",
-      "bytes": 30047
+      "sha256": "074e544ef85ad6b03cded9648a7b51e720d5573922ca0c86aadd8159cb86fc33",
+      "bytes": 30043
     },
     {
       "file": "reports/current-work-checkpoint.md",
@@ -915,8 +911,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "b69adefe729d87b41259579ac71632f41d1165b0ac7f47e731614d96ef6f454b",
-      "bytes": 32962
+      "sha256": "46f96c37d7fa1fee9275f8ea002df7bc7d78ed7be6da15386e308a367cff22cf",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -929,5 +925,5 @@
       "bytes": 96575
     }
   ],
-  "packet_bytes": 7416
+  "packet_bytes": 7379
 }
