@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "free",
+  "state": "held",
   "holder": "grok:handoff-1612",
-  "task": "вынос подробностей Текущих работ в ops/CURRENT-WORK.md",
-  "acquired_at": "2026-12-16T12:31:09Z",
-  "expires_at": null,
-  "released_at": "2026-12-16T12:33:57Z",
+  "task": "ops/CURRENT-WORK.md: строка Проверено",
+  "acquired_at": "2026-12-16T12:34:54Z",
+  "expires_at": "2026-12-16T12:54:54Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md"
 }
