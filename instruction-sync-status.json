@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-12-16T12:55:42.016Z",
+  "checked_at": "2026-12-16T13:17:12.847Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -13,8 +13,8 @@
       "drive_copy_sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
       "drive_copy_checked_at": "2026-12-15T23:09:20.225Z",
       "drive_copy_modified_at": "2026-12-15T23:09:07.693Z",
-      "github_blob": "a4c1cec5a67139d3ddfda8d70e5a45582a24f0a4",
-      "mirror_sha256": "a3c7ae5d757b8fdd0ad366b99c55269b498d7b74180d076ba3370bb0b02be67f",
+      "github_blob": "4db4a7f937d6728e3464ec374579c901b2b3a0b0",
+      "mirror_sha256": "b6e62a3dd218cebd9b7294325ec55de9a9b5ce210272499c0f759a24f508561f",
       "match": true,
       "drive_copy_match": false
     },
