@@ -3,16 +3,14 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-16T16:00:31+00:00",
-  "source_head": "befde65cad82906783568d7d43e50582760d569a",
-  "source_fingerprint": "b8c8fd541ce677425f3c07338ac5985a083a87576516186cf1d25fb2f3b10f7b",
+  "checked_at": "2026-12-16T16:01:30+00:00",
+  "source_head": "e19b1e5e9c4d6ac75dfa4f679d2889cd8dcb168d",
+  "source_fingerprint": "545dc00e6b682d24dfdeec30d34a9a27b69265eda560a2bdaefd8f4a834e7b1f",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "recovery evidence changed: projects/kotmonavty/reports/KM09-WAN30-20261030.json"
   ],
   "selected_work": null,
@@ -177,7 +175,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "d9b72129f6901c4d4d175e4f9a43e59a905429085b46b961c0830aad9b3e9d18",
+      "sha256": "be1eb702b6babe24e3be40b980ca8f510f759082d0bcfb1b035f5ac13e6517d3",
       "bytes": 5135
     },
     {
@@ -192,7 +190,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "4af5dc5ee37c64853548f3eae200fa5e930d4b3341f9d1947afac13821e48c48",
+      "sha256": "d15117bc7b936d13a70e6b05b01ceb228f9b2398aca015f85ce56df47227e766",
       "bytes": 30046
     },
     {
@@ -257,8 +255,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "744d58af7ff4e5cac7972b40b1ddbfcfa5fec50c67c90bd92458c4f25a03cf0d",
-      "bytes": 32937
+      "sha256": "3f5f86def0f60314e04b5a2f0da7ed2edc28cee513c9217ce6386c70f445996f",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -266,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 7048
+  "packet_bytes": 6958
 }
