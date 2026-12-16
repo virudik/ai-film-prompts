@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:21:10Z",
+  "updated_at": "2026-12-16T20:15:47Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4706,6 +4706,35 @@
         "item_id": "1-W402-WAN30",
         "receipt": "reports/topview-queue-2026-12-15/1-W402-WAN30-20261215T202018Z.json",
         "create_click_count": 1
+      }
+    },
+    {
+      "event_id": "result:a573f3254f1741119c1ad9c6793b38ff",
+      "issue_number": 1689,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #1689 (primary, new_episode); queue front_order stikhiy_v4 (1-W401…1-W407-WAN30), owner-approved by Виталик",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "wake-1689",
+      "route_generation": 7,
+      "outcome": "started",
+      "retryable": true,
+      "prepared_items": [
+        "1-W403-WAN30"
+      ],
+      "execution": {
+        "state": "started",
+        "stage": "intake",
+        "started_at": "2026-12-16T20:15:47Z",
+        "updated_at": "2026-12-16T20:15:47Z"
+      },
+      "freed_by": {
+        "task_id": "a573f3254f1741119c1ad9c6793b38ff",
+        "project": "raznoe",
+        "scene_id": 15,
+        "final_status": "success",
+        "completed_at": "2026-12-16T20:09:55Z"
       }
     }
   ],
