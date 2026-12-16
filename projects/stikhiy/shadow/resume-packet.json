@@ -3,14 +3,18 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T16:16:23+00:00",
-  "source_head": "c3f0dcae4d28b24f37f1f1f5b4c346c99397f483",
-  "source_fingerprint": "6babedbd306d08a188bcbc4bdf41aa26b5f3f89bdbe1b09c4d96f4751f049dcc",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-16T16:35:19+00:00",
+  "source_head": "9c5624021f9d2d7291a040d656badbde666531dc",
+  "source_fingerprint": "0230297ff61c4c7086088aba0a7497f96e48edcf666652c53999ecc8893c4ed0",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
+  "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "project master/status mismatch: stikhiy"
+  ],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -155,8 +159,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
-      "bytes": 39619
+      "sha256": "11efa831cf7712a10740fa72168bcd89e63417e6a0629b520be402ab7cfb035b",
+      "bytes": 40131
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -225,8 +229,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "2453cf8e5f4f766a66c333b3f23d503476f4a93b74c2791fdd4c2c03242fc6c5",
-      "bytes": 8336
+      "sha256": "a2f994b39dde04b0d095da350dbfeef98ba6686357acb88c76e53b128481bb7d",
+      "bytes": 8383
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -240,8 +244,8 @@
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
-      "sha256": "8fe41f4e7178bba709a13c029ddfbf535b788ca974d4f663af8ee9cc881c6e73",
-      "bytes": 586358
+      "sha256": "f2edc522d3aeb6ab529b7a66131ac506374d1704ca4613d61beb4b0eb6d6b050",
+      "bytes": 588310
     },
     {
       "file": "projects/stikhiy/work-resume-register.json",
@@ -250,13 +254,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
-      "bytes": 39619
+      "sha256": "11efa831cf7712a10740fa72168bcd89e63417e6a0629b520be402ab7cfb035b",
+      "bytes": 40131
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "cb7617c689f112f8829ef5788974639ea46a5994e7b93decb72d17f560feba25",
-      "bytes": 32910
+      "sha256": "7189f201ed786fd1b7cc81d1de1f2ab202d855596237db407c162551090e1750",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -264,5 +268,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5489
+  "packet_bytes": 5512
 }
