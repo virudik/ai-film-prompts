@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T17:39:56Z",
+  "checked_at": "2026-12-16T17:55:32Z",
   "status": "warn",
   "warnings": 7,
   "info": 3,
@@ -9,7 +9,7 @@
     {
       "level": "warn",
       "code": "handoff-size",
-      "text": "Хендоф 43 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
+      "text": "Хендоф 44 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
       "file": "NEW-CHAT-HANDOFF.md"
     },
     {
