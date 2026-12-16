@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "kot-detektiv",
   "project_name": "Кот детектив",
-  "checked_at": "2026-12-16T14:30:15+00:00",
-  "source_head": "0e3e6a3731e61569ec12976ceabb448b302e3ee4",
-  "source_fingerprint": "9fc0b47712377ca698aeaf4db93f8d8a70406c3a0f84c98f2ae116fa1bf3b7bf",
+  "checked_at": "2026-12-16T14:36:32+00:00",
+  "source_head": "57a36ab39f7b964dc4606bc9d3f30e6344fa83b2",
+  "source_fingerprint": "5fcb0b4959574ef647141095bde55d4d95bc917d32701c2d5363b675b785de44",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -133,8 +133,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "6b99cb25513807a5c8c798c2e209ed4eaaf382bd90eb2726e1a8b5a2f20913be",
-      "bytes": 36290
+      "sha256": "8da76e5d71ef9365a245fb74b83ffef92d717ff76ae6a1ab5f07b0f639b00250",
+      "bytes": 36464
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -158,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "4dd426ebf1775a8b6c21ee30b236965bf11c32a01f1db0399dd822b6a75c94a6",
+      "sha256": "31704238a89305548a33b5ff27a6a94fc8d31b55e83b1540c24c751269a58192",
       "bytes": 5135
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "e64cd54669f87c5a3a0ce50533667439eb0b4535c47217432e60800b8697a91a",
-      "bytes": 30042
+      "sha256": "ee88b0ecf74c4519d679616c8d3a58f978870df5ec25896b1f9ae4463c186b4e",
+      "bytes": 30046
     },
     {
       "file": "projects/README.md",
@@ -228,12 +228,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "6b99cb25513807a5c8c798c2e209ed4eaaf382bd90eb2726e1a8b5a2f20913be",
-      "bytes": 36290
+      "sha256": "8da76e5d71ef9365a245fb74b83ffef92d717ff76ae6a1ab5f07b0f639b00250",
+      "bytes": 36464
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "feb3d7f74678f2eb692771fe06578343538775ce9bfcdc67cc1f6d6a778ddb8a",
+      "sha256": "1bbe499c98f67e461339b267ec89669b31b94d64395619df4914ce69e5de9b7c",
       "bytes": 32910
     },
     {
