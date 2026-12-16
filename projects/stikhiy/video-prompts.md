@@ -3172,6 +3172,91 @@ AUDIO: Russian speech only, word for word as written, one voice at a time with n
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
 ```
 
+<a id="scene-1-v5-v6"></a>
+### Новые версии сцены 1: v5 «Память» и v6 «Тизер» · 16.12.2026
+
+Задание владельца 16.12.2026 (t1437u): две новые версии «Стахия», заметно отличающиеся от прежних по подаче, стилю и структуре. Основа — клипы v4/v4.1 (сценарий первой серии v3 от 14.12), плюс 5 новых клипов по 15 с (GenerateVideo, бесплатно, 720p, 9:16). Обе версии без субтитров и титров, со своей музыкой, сгенерированной кодом (без чужих мелодий). Прежние версии не тронуты.
+
+| Версия | Длительность | Ссылка | Папка | Чем отличается |
+|---|---|---|---|---|
+| **v5 «Память»** | 2:05 | [Стахий_сцена1_v5_Память_Grok.mp4](https://yadi.sk/i/JluClXnaDJh4FQ) | [Сцена 1 v5 Память](https://yadi.sk/d/GCU9y06TdLTqpg) | Нелинейно: холодный осенний пролог (пустая веранда, кепка деда, две вишни, «Что — ни слова, Аркаш?») → вспышка → лето как тёплая плёнка-воспоминание → ночь со смертью деда без музыки → холодное «после» → кольцо: кепка и вишни. Цвет по эпохам, гитарная тема ля минор, реплики ужаты до активных секунд (v4 — 2:55). |
+| **v6 «Тизер»** | 1:07 | [Стахий_сцена1_v6_Тизер_Grok.mp4](https://yadi.sk/i/OhRRnhfPaYjwGg) | [Сцена 1 v6 Тизер](https://yadi.sk/d/USpzYa1NjqJmFQ) | Трейлерная подача: дачный посёлок с крана → радость (1–4 с на план) → чёрная склейка и сердцебиение, нарастающий гул до «Толенька… Надя!!!» → удар и тишина → пульс и струнный подъём, тайна Аркадия (новый план с болью в боку) → «Что — ни слова, Аркаш?» и резкий чёрный. Контрастный холодный грейд. |
+
+MD5 сверены на Яндексе: v5 `bfe2c8387d0a246f2003e958e6141296`, v6 `0fb80f947d12d9c1853f02ea544d63e5`. Новые клипы лежат в подпапках «Новые клипы».
+
+[![v5 «Память»](projects/stikhiy/references/scenes/scene-1/v5/previews/v5-montage.jpg)](https://yadi.sk/i/JluClXnaDJh4FQ) [![v6 «Тизер»](projects/stikhiy/references/scenes/scene-1/v5/previews/v6-montage.jpg)](https://yadi.sk/i/OhRRnhfPaYjwGg)
+
+**Неидеально:** кепка деда в N2 — объёмная восьмиклинка, на референсе кепка площе; в N5 сумерки вместо глубокой ночи и рука ближе к груди, чем к боку; в N4 посёлок чуть сказочный; музыка синтезирована кодом (гитара Karplus-Strong, пэды), не живая запись.
+
+| Клип | Превью | Где и что |
+|---|---|---|
+| S1_v5_N1 | [![N1](projects/stikhiy/references/scenes/scene-1/v5/previews/N1.jpg)](https://yadi.sk/d/GCU9y06TdLTqpg) | v5 · пролог и финал · макро: две сросшиеся вишни на подоконнике, осенний дождь |
+| S1_v5_N2 | [![N2](projects/stikhiy/references/scenes/scene-1/v5/previews/N2.jpg)](https://yadi.sk/d/GCU9y06TdLTqpg) | v5 · пролог и финал · пустая веранда, кепка деда на гвозде, ветер и листья |
+| S1_v5_N3 | [![N3](projects/stikhiy/references/scenes/scene-1/v5/previews/N3.jpg)](https://yadi.sk/d/GCU9y06TdLTqpg) | v5 · после похорон · Стахий ночью в кроватке с двумя вишнями смотрит на пустую дверь |
+| S1_v5_N4 | [![N4](projects/stikhiy/references/scenes/scene-1/v5/previews/N4.jpg)](https://yadi.sk/d/USpzYa1NjqJmFQ) | v6 · открытие тизера · дачный посёлок на закате, кран-подъём над вишней |
+| S1_v5_N5 | [![N5](projects/stikhiy/references/scenes/scene-1/v5/previews/N5.jpg)](https://yadi.sk/d/USpzYa1NjqJmFQ) | v6 · финал тизера · Аркадий ночью на крыльце держится за бок и прячет боль |
+
+<a id="1-v5-N1"></a>
+#### S1_v5_N1 · v5 · пролог и финал · макро: две сросшиеся вишни на подоконнике, осенний дождь
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+Late autumn, cold grey overcast light, rain. NO PEOPLE in frame at all.
+SHOT: extreme close-up macro. On the weathered white-painted wooden windowsill inside the dacha house lies one small twig with exactly two joined dark-red cherries, slightly wrinkled and dried; raindrops run down the window glass behind it, the bare cherry tree and the rain barrel blurred outside. A single drop falls from the window frame next to the cherries.
+CAMERA: very slow push-in, macro, static otherwise.
+SOUND: rain on glass and roof, a distant pendulum clock ticking; no music.
+```
+
+<a id="1-v5-N2"></a>
+#### S1_v5_N2 · v5 · пролог и финал · пустая веранда, кепка деда на гвозде, ветер и листья
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+Late autumn, overcast, wind, fallen yellow leaves. NO PEOPLE in frame at all — the veranda is empty.
+SHOT: medium shot of the empty wooden veranda: the grandfather's grey flat cloth cap (exactly the cap from <IMAGE_2>, without the man) hangs alone on a nail by the door; an old empty wooden chair beside it; a gust of wind sways the cap slightly and rolls dry leaves across the floorboards; the cherry tree with bare branches is behind the railing.
+CAMERA: slow dolly-in toward the cap, ending on a close-up of the cap.
+SOUND: wind, leaves scraping on boards, a creak of the chair; no music.
+```
+
+<a id="1-v5-N3"></a>
+#### S1_v5_N3 · v5 · после похорон · Стахий ночью в кроватке с двумя вишнями смотрит на пустую дверь
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
+LOCATION: dark room of the dacha house at night, 1988: wooden child's cot with rails, lace curtain, cold moonlight from the window, a wool rug on the wall (look from <IMAGE_1>).
+CHARACTER IN FRAME (nobody else): Stakhiy — a Soviet toddler about one and a half years old, light-blond hair, grey-blue eyes, red-and-navy striped knit sweater (face, hair and costume ONLY from <IMAGE_0>; bare head).
+SHOT: close-up from the side through the cot rails: the toddler lies awake in the cot in moonlight, holding up a twig with two joined dark-red cherries in his small fist, looking at them, then turning his head toward the empty doorway as if waiting for someone, his lower lip trembling slightly; he stays quiet.
+CAMERA: static, eyes in sharp focus.
+SOUND: pendulum clock ticking, quiet night crickets; no speech, no music.
+```
+
+<a id="1-v5-N4"></a>
+#### S1_v5_N4 · v6 · открытие тизера · дачный посёлок на закате, кран-подъём над вишней
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+Late August 1988, warm golden evening sun, ripe dark-red cherries on the tree, long shadows, haze.
+SHOT: high wide establishing shot of the Soviet dacha settlement: small wooden dacha houses with garden plots and fences; the camera rises slowly over the wooden fence and the cherry tree, revealing our dacha with the veranda, the rain barrel, the film greenhouse and white laundry on the line moving in the breeze; tiny figures are not visible, the plot is calm.
+CAMERA: slow crane-up and forward drift, smooth.
+SOUND: evening birds, distant dog bark, distant suburban train horn; no music.
+```
+
+<a id="1-v5-N5"></a>
+#### S1_v5_N5 · v6 · финал тизера · Аркадий ночью на крыльце держится за бок и прячет боль
+
+```text
+Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+Night, late August 1988; the only light is a single bare warm bulb above the veranda door, moths around it, dark garden behind.
+CHARACTER IN FRAME (nobody else): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+SHOT: medium close-up: Arkady sits alone on the veranda steps under the bulb; he suddenly presses his hand hard to his right side below the ribs, bends forward and grimaces in silent pain, breathing heavily; then he hears the door behind him, quickly straightens up, takes his hand away and puts on a forced calm face, staring into the dark.
+CAMERA: slow push-in to a close-up of his face; emotion must read clearly, eyes in sharp focus.
+SOUND: night crickets, the buzz of the bulb, a door creak at the end; no speech, no music.
+```
+
 <a id="scene-1-v4-notext"></a>
 ### Сцена 1 v4 и v4.1 без текста · 16.12.2026
 
@@ -4329,6 +4414,11 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 #### Версия Grok v3 · «как в сериале»
 
 Статус: **готово** (08.12.2026) — 41 шот 1-V01…1-V41 и актуальный монтаж v3.1 04:36: [открыть на Яндекс Диске](https://yadi.sk/i/kA3V72DPtKXzwA) (прежний v3 — [тут](https://yadi.sk/i/Cgb2x5TEYPsI3g)). Карточки и промты — [раздел v3](#scene-1-v3); ролики — [страница роликов](videos.html?project=stikhiy), группа «Сцена 1 · Версия Grok v3 (сериал)», актуальный монтаж — v3.1. Яндекс Диск: «Сцена 1/Версии/v3» по эпизодам, отбракованные дубли — в подпапках «Отбраковка».
+
+<a id="scene-1-video-grok-v5-v6"></a>
+#### Версии Grok v5 «Память» и v6 «Тизер»
+
+Статус: **готово** (16.12.2026) — две новые версии с другой подачей: [v5 «Память»](https://yadi.sk/i/JluClXnaDJh4FQ) (2:05, нелинейная, воспоминание с осенним прологом и кольцом) · [v6 «Тизер»](https://yadi.sk/i/OhRRnhfPaYjwGg) (1:07, трейлерный монтаж). Без текста, своя музыка, 5 новых клипов. Подробно — [раздел v5/v6](#scene-1-v5-v6).
 
 <a id="scene-1-video-grok-v4-notext"></a>
 #### Сцена 1 v4 и v4.1 без текста
