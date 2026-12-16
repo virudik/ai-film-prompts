@@ -3,16 +3,15 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-16T16:54:06+00:00",
-  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
-  "source_fingerprint": "d81439060d98a0711f0407d3abdb7efb766531328238964528a9f2de001159a7",
+  "checked_at": "2026-12-16T16:54:23+00:00",
+  "source_head": "bcc52246c571d1865b13fe49c00fea29f7ea0d82",
+  "source_fingerprint": "c8c97e37c22bd4b1c70755db85a3cc05301252aab572bdf4bf21eb85e73ae2e7",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "project master/status mismatch: roscosmos",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -160,7 +159,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
+      "sha256": "bad695c4565c3b1966e7c722a80d3f5dea8082438f4f1482788231cf99aa08fa",
       "bytes": 5135
     },
     {
@@ -205,8 +204,8 @@
     },
     {
       "file": "projects/roscosmos/project-status.json",
-      "sha256": "af68ad7ccf8ec28adbd7036d8625e2a463dc1351a27aea23baea80c05c2870ba",
-      "bytes": 21825
+      "sha256": "9fdd1c4f804ecf23a82db2bb315863d96c290c24c6ea282e560b9e992d1537da",
+      "bytes": 21872
     },
     {
       "file": "projects/roscosmos/reports/current-work-checkpoint.md",
@@ -235,8 +234,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
-      "bytes": 32937
+      "sha256": "87b29b8f3014e397ecf3271785e9ea417e0037505192d1e9c1e88b334584118e",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -244,5 +243,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4803
+  "packet_bytes": 4757
 }

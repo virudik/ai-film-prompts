@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T16:54:07+00:00",
-  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
-  "source_fingerprint": "c84950f2a979e7967e08fdbda53a54654b9403a926acabde0a1d0546cbc33717",
+  "checked_at": "2026-12-16T16:54:23+00:00",
+  "source_head": "bcc52246c571d1865b13fe49c00fea29f7ea0d82",
+  "source_fingerprint": "f4308f572c26a2eae0988032644619b794632c9c61eb9baf8a1edc8d68ee77d1",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,8 +32,6 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "project master/status mismatch: raznoe",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
@@ -182,7 +180,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
+      "sha256": "bad695c4565c3b1966e7c722a80d3f5dea8082438f4f1482788231cf99aa08fa",
       "bytes": 5135
     },
     {
@@ -227,8 +225,8 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "265b4c10fa49c52229d671442291122822d3b4626e176a8d0f0dffa52109e284",
-      "bytes": 15531
+      "sha256": "8153440ccb6909d093093820302d3e68c900046254181cd6aefadad3d66d26b8",
+      "bytes": 15572
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
@@ -257,8 +255,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
-      "bytes": 32937
+      "sha256": "87b29b8f3014e397ecf3271785e9ea417e0037505192d1e9c1e88b334584118e",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -266,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4037
+  "packet_bytes": 3947
 }

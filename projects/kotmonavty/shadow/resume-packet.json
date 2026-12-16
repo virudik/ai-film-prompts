@@ -3,16 +3,15 @@
   "generator": "continue-2.0",
   "project": "kotmonavty",
   "project_name": "Котмонавты",
-  "checked_at": "2026-12-16T16:54:06+00:00",
-  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
-  "source_fingerprint": "198b84d14582b837b4790fdfe0d7de857d6e6a37e8a3c936ae44ce48284f1ea6",
+  "checked_at": "2026-12-16T16:54:23+00:00",
+  "source_head": "bcc52246c571d1865b13fe49c00fea29f7ea0d82",
+  "source_fingerprint": "87f2986b0a13316b2244b28196e5c0ffe7860b99b155c961d7e30925964ac177",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "project master/status mismatch: kotmonavty",
     "recovery evidence changed: projects/kotmonavty/reports/KM09-WAN30-20261030.json"
   ],
   "selected_work": null,
@@ -177,7 +176,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
+      "sha256": "bad695c4565c3b1966e7c722a80d3f5dea8082438f4f1482788231cf99aa08fa",
       "bytes": 5135
     },
     {
@@ -217,8 +216,8 @@
     },
     {
       "file": "projects/kotmonavty/project-status.json",
-      "sha256": "45c3dc039196b1510a36a8733221500b1bb214189f2738cfad9787a0a1fa527a",
-      "bytes": 17154
+      "sha256": "b693107ee76572b864e605ecf722efd80925af40b715186dc8246c0c5152401c",
+      "bytes": 17201
     },
     {
       "file": "projects/kotmonavty/reports/KM04-WAN30-20261030.json",
@@ -257,8 +256,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
-      "bytes": 32937
+      "sha256": "87b29b8f3014e397ecf3271785e9ea417e0037505192d1e9c1e88b334584118e",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -266,5 +265,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 7048
+  "packet_bytes": 7003
 }

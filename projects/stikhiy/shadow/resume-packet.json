@@ -3,16 +3,14 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T16:54:06+00:00",
-  "source_head": "271f5850b9d742474ef497fb07a730870f76f7f1",
-  "source_fingerprint": "020352ba0914325bb32b18d738a84b68afabb5cab18f6e523bbddfc054a9abbb",
+  "checked_at": "2026-12-16T16:54:23+00:00",
+  "source_head": "bcc52246c571d1865b13fe49c00fea29f7ea0d82",
+  "source_fingerprint": "e6fade321dbb8567804d3b423cb7b45d85cc716e837c8f1741003b698d4e830c",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "project master/status mismatch: stikhiy"
   ],
   "selected_work": {
@@ -184,7 +182,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "89c74af73902f8da3176d3ccfee78e9cae3cbfd4a27077860d30c3ad5ce10c3f",
+      "sha256": "bad695c4565c3b1966e7c722a80d3f5dea8082438f4f1482788231cf99aa08fa",
       "bytes": 5135
     },
     {
@@ -229,8 +227,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "edf8d9701f92060b4adcb2b085c4e4bf562f6c8140ff6504352dbec34a68a055",
-      "bytes": 8336
+      "sha256": "cf920a05e7a902dba25ccdda532ef6e45aa90990ae300b00766aecf039badd0f",
+      "bytes": 8384
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
@@ -259,8 +257,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "434e12b728098e0c4fa9aec23548210580a7fb7ba3361b4aff846af326be7ff2",
-      "bytes": 32937
+      "sha256": "87b29b8f3014e397ecf3271785e9ea417e0037505192d1e9c1e88b334584118e",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -268,5 +266,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5512
+  "packet_bytes": 5422
 }
