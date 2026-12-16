@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project raznoe`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-12-16T20:53:01+00:00
+Проверено: 2026-12-16T20:53:17+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -46,7 +46,5 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- brief was invalid at generation
-- instruction certificate mismatch: NEW-CHAT-HANDOFF.md
 - project master/status mismatch: raznoe
 - resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118

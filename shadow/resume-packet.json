@@ -3,11 +3,11 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T20:53:01+00:00",
-  "source_head": "890666314b4975c59f220ebcb0d527dce0ab9392",
-  "source_fingerprint": "1dd5df06b270dad89a16f5dce9aa9d00f3508019104a122bb7c1c6d2ada4094f",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-16T20:53:17+00:00",
+  "source_head": "d4909a9dfcbd8958eb0ff0b445e34ed014a32914",
+  "source_fingerprint": "968ce0d8183a39fd2c0da5eb78358518cc71de5e0bfb0ede5f7bcfa8d9c414e1",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": {
     "receipt_id": "ordinary-continue-20261202-c1b6d86f",
@@ -31,10 +31,7 @@
     },
     "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md"
-  ],
+  "reasons": [],
   "selected_work": {
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
@@ -873,7 +870,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "680fbbb1ba5e26a64f87484be89f6bb33d4a1cf9df42cac9ec54a832f0682e47",
+      "sha256": "b77dca0d06c43743cecebc6df1041ee41cf823b2b6f97b0ce2f5e8717adc8ce3",
       "bytes": 5136
     },
     {
@@ -893,7 +890,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "eb16b2d713d37333da6f4968deb5fe730290c93d2bf247e5eb5f6739449b57f1",
+      "sha256": "297f4351a5c527617d086767338d848d44400a80669969d0acb8f6b9fb76373d",
       "bytes": 30047
     },
     {
@@ -918,8 +915,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "ed5d2b95207c64216c7f1801c75127501d44ff6bf3b1246b5cc8d1e50e2e8a3c",
-      "bytes": 32937
+      "sha256": "2548c31ab20c41d5f1039557932458b725805ba6ea19cd65fd2afa9512140103",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -932,5 +929,5 @@
       "bytes": 96575
     }
   ],
-  "packet_bytes": 7360
+  "packet_bytes": 7379
 }
