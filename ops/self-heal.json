@@ -4,7 +4,7 @@
   "status": "escalated",
   "problems": {
     "run-failed-sync-from-drive": {
-      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49906007118",
+      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49911967275",
       "since": "2026-12-16T20:49:14Z",
       "fixes": 1,
       "last_fix_at": "2026-12-16T20:49:14Z",
@@ -140,5 +140,5 @@
       "text": "Не чинится само: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49904867667 Передал агенту (задача в списке под очередью)."
     }
   ],
-  "changed_at": "2026-12-16T21:19:13Z"
+  "changed_at": "2026-12-16T21:49:13Z"
 }
