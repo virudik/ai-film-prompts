@@ -4,20 +4,21 @@
   "status": "escalated",
   "problems": {
     "run-failed-sync-from-drive": {
-      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49829411478",
+      "text": "Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49836108456",
       "since": "2026-12-16T13:19:13Z",
       "fixes": 1,
       "last_fix_at": "2026-12-16T13:19:13Z",
       "escalated_at": "2026-12-16T13:49:13Z"
+    },
+    "run-failed-canon-health": {
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49835733799",
+      "since": "2026-12-16T15:49:12Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-16T15:49:12Z",
+      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-16T04:49:11Z",
-      "kind": "escalated",
-      "key": "pages-lag",
-      "text": "Не чинится само: Сайт показывает статус от 2026-12-16T04:10:34Z, а в main уже 2026-12-16T04:42:18Z (отставание 31 мин). Передал агенту (задача в списке под очередью)."
-    },
     {
       "at": "2026-12-16T05:19:12Z",
       "kind": "fixed",
@@ -131,7 +132,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-16T13:17:16Z, а в main уже 2026-12-16T13:50:48Z (отставание 33 мин)."
+    },
+    {
+      "at": "2026-12-16T15:49:12Z",
+      "kind": "fixed",
+      "key": "run-failed-canon-health",
+      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49835733799 Сделал: повторил упавший запуск «здоровье канона»."
     }
   ],
-  "changed_at": "2026-12-16T15:19:12Z"
+  "changed_at": "2026-12-16T15:49:12Z"
 }
