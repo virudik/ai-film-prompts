@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T12:13:00+00:00",
-  "source_head": "0fcec5d1b81e5950111c5f5956b595f9b75e02cb",
-  "source_fingerprint": "f9891ab849f50efe7d9b72685d22120a4d96ae2a3cf53f49ba23391044bae989",
+  "checked_at": "2026-12-16T12:28:22+00:00",
+  "source_head": "6f366ffc60aecc875ce0dc71813bc39afefee4d1",
+  "source_fingerprint": "9752fe4606e655441c041c9955b005dfaa00b82ac2a3a69c6fb88a1f69256636",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,6 +32,9 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
+    "instruction certificate mismatch: AI-PROJECT-GUIDE.md",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -144,8 +147,8 @@
   "sources": [
     {
       "file": "AI-PROJECT-GUIDE.md",
-      "sha256": "29b8a5606cee1affb7d3a38e90c25490f702dca14a653c4a99e65f84f0de33e8",
-      "bytes": 42892
+      "sha256": "293536d20f12c3dd9849dd153a911f4817c2810261a6ac94210f61fc173504ec",
+      "bytes": 43174
     },
     {
       "file": "BACKUP-AI-RUNBOOK.md",
@@ -154,8 +157,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
-      "bytes": 34992
+      "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
+      "bytes": 50309
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -249,13 +252,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "2f90f182f8df9b195f1626c9015af6da953dc401d598cfa4eb782979077ee56b",
-      "bytes": 34992
+      "sha256": "0ec2813eaf3b3a1e819a4063516d9887ab18e5ada612a7185a24936fc1cb349b",
+      "bytes": 50309
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "b89fda09b8e2e53f83c0c9de618d675ee894d51fc9fe4b9aebc110a011f6a438",
-      "bytes": 32910
+      "sha256": "23b4307af0f45b8308b7463602ba47428a479bc1a1f4225076130e2a0a157413",
+      "bytes": 32962
     },
     {
       "file": "video-prompts.md",
@@ -263,5 +266,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 3906
+  "packet_bytes": 4052
 }
