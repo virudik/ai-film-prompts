@@ -3,17 +3,14 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-16T16:14:49+00:00",
-  "source_head": "466e3aa6b339d8c49c5c57f7425b903d9f6c9a2f",
-  "source_fingerprint": "7b21380509f390c50abb1bbca6343f1f64d349a6452478109cce05c090a70605",
-  "status": "needs_recovery",
-  "ready_for_resume": false,
+  "checked_at": "2026-12-16T16:15:18+00:00",
+  "source_head": "f7ff5e82796fb0d5ad77dbc64be3c87692108dea",
+  "source_fingerprint": "217019d80ae7e7f98d74b3b1d0265d8ad0154355f472327c502641a7ffd80206",
+  "status": "ready",
+  "ready_for_resume": true,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md"
-  ],
+  "reasons": [],
   "selected_work": {
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
@@ -183,7 +180,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "be1eb702b6babe24e3be40b980ca8f510f759082d0bcfb1b035f5ac13e6517d3",
+      "sha256": "37263c867436e79d6396f3cb0568ab2d8a4e151465e52ad1a7a0802a0a590886",
       "bytes": 5135
     },
     {
@@ -198,8 +195,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "d15117bc7b936d13a70e6b05b01ceb228f9b2398aca015f85ce56df47227e766",
-      "bytes": 30046
+      "sha256": "2feeead4c07ef95cc60a97ce5e0ed6cd5eb704ec2228145909238ff51200f59b",
+      "bytes": 30042
     },
     {
       "file": "projects/README.md",
@@ -228,7 +225,7 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "02901a5507e507e9dbde9e3b4d1d6c856a1de1bb1646f3b3e2669af21e549f58",
+      "sha256": "2453cf8e5f4f766a66c333b3f23d503476f4a93b74c2791fdd4c2c03242fc6c5",
       "bytes": 8336
     },
     {
@@ -258,8 +255,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "641d79638782e023b8e10db25de6a38d1653946f5b02c9218e34401e2ef72a23",
-      "bytes": 32937
+      "sha256": "317ffcb3d8c2bb06609e66955133faecfd4ddc6d636aa1dc767b6c5aa729f3ee",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -267,5 +264,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5470
+  "packet_bytes": 5489
 }
