@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-16T16:15:18+00:00",
-  "source_head": "f7ff5e82796fb0d5ad77dbc64be3c87692108dea",
-  "source_fingerprint": "cdaabaaed96525884b74ea3063f20f27bcdd513bc62cc18bdd6d5f249cb98a77",
+  "checked_at": "2026-12-16T16:16:23+00:00",
+  "source_head": "c3f0dcae4d28b24f37f1f1f5b4c346c99397f483",
+  "source_fingerprint": "654523886752e96be881b9ec952f23c30cc08be87ad9df683d3c3d3681eeaeff",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -841,8 +841,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "ef5e784bc0fbac2ce9277e97303c8b40f36bbbb28d2e95c37d98a8269ffe380e",
-      "bytes": 39033
+      "sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
+      "bytes": 39619
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -866,7 +866,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "37263c867436e79d6396f3cb0568ab2d8a4e151465e52ad1a7a0802a0a590886",
+      "sha256": "f52faac59b92b1c76b50f87e6ba54f24bb7889f0bced4c3f145e5cf77009b86d",
       "bytes": 5135
     },
     {
@@ -886,8 +886,8 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "2feeead4c07ef95cc60a97ce5e0ed6cd5eb704ec2228145909238ff51200f59b",
-      "bytes": 30042
+      "sha256": "c4981719e3f5deba5a5eaccdb1167519a90aa4acc669838c10042256c51dcaec",
+      "bytes": 30046
     },
     {
       "file": "reports/current-work-checkpoint.md",
@@ -906,12 +906,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "ef5e784bc0fbac2ce9277e97303c8b40f36bbbb28d2e95c37d98a8269ffe380e",
-      "bytes": 39033
+      "sha256": "23ce912513e14cd1c40c06468369c9acec90426b608366a08676f9a87fa754ce",
+      "bytes": 39619
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "317ffcb3d8c2bb06609e66955133faecfd4ddc6d636aa1dc767b6c5aa729f3ee",
+      "sha256": "cb7617c689f112f8829ef5788974639ea46a5994e7b93decb72d17f560feba25",
       "bytes": 32910
     },
     {
