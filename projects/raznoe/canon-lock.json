@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": "grok:rosseti-v5-20261211a",
-  "task": "Россети v5: Ш05/Ш06 по фото Стаса, макро Ш09, рубильник Ш10, сверка",
-  "acquired_at": "2026-12-11T11:48:05Z",
-  "expires_at": null,
-  "released_at": "2026-12-11T11:49:30Z",
+  "state": "held",
+  "holder": "chatgpt:ordinary:7c3d9b21-4a6e-4d81-9f32-6a5e8c1b7402",
+  "task": "Исправление счётчиков и форматирования мастера по результатам CI",
+  "acquired_at": "2026-12-16T23:32:40.742Z",
+  "expires_at": "2026-12-17T00:17:40.742Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "raznoe"
 }
