@@ -8870,7 +8870,7 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 
 <!-- scene-meta: {"target_engine":"Grok Imagine (image-to-video)","production_state":"DRAFT","duration_s":60,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_17","radist","varius","ai_showcase","landscape_16_9","video_v1","teaser","trailer"]} -->
 
-**Статус (16.12.2026):** готовы v1 трёх роликов по 1 минуте, тизер 41 с, трейлер 1:42 и комедийный трейлер-боевик «Полный сигнал» 3:01 ([ролик 4](#scene-17-action)); трейлер-боевик v2 1:32 ([ролик 4 v2](#scene-17-action-v2)) и развёртки оборудования VARIUS ([развёртки](#scene-17-equipment-turnarounds)). Всё на Яндекс Диске в [«Нейровидео/Радист»](https://yadi.sk/d/ooZtZjbEZLQBTA). Ролики ещё никому не отправлялись: отправку Евгению решает Виталик.
+**Статус (16.12.2026):** готовы v1 трёх роликов по 1 минуте, тизер 41 с, трейлер 1:42 и комедийный трейлер-боевик «Полный сигнал» 3:01 ([ролик 4](#scene-17-action)); трейлер-боевик v2 1:32 ([ролик 4 v2](#scene-17-action-v2)), v2 трёх роликов, тизера и трейлера в киностиле ([ролики v2](#scene-17-products-v2)) и развёртки оборудования VARIUS ([развёртки](#scene-17-equipment-turnarounds)). Всё на Яндекс Диске в [«Нейровидео/Радист»](https://yadi.sk/d/ooZtZjbEZLQBTA). Ролики ещё никому не отправлялись: отправку Евгению решает Виталик.
 
 **Задача (Виталик, 16.12.2026):** сделать для Евгения Радиста ролики-примеры по его антеннам VARIUS в стиле его канала. Цель — заинтересовать Евгения сотрудничеством: показать, как ИИ улучшит его видео тем, что обычной камерой не снять. Евгений сам в кадре (ролики делаются для него), без кадров из его реальных роликов, только ИИ-кадры.
 
@@ -9086,6 +9086,24 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 - **Неидеально:** лицо Евгения узнаваемо, но местами моложе реального; в плане на тросе антенна стоит на тумбе; на вышке антенна толще канона (похожа на коробку); на крыше дачи антенна к концу клипа заметно вырастает (оставлено как комедийный момент); значок на экране телефона ближе к двум палкам, чем к одной (выручает титр).
 
 <div class="scene-ref-gallery"><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b2-preview.jpg" alt="Скала" loading="lazy"></a><figcaption>Скала · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b5-preview.jpg" alt="Парашют" loading="lazy"></a><figcaption>Парашют · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b3-preview.jpg" alt="Лазеры" loading="lazy"></a><figcaption>Лазеры · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b9-preview.jpg" alt="Вышка в грозу" loading="lazy"></a><figcaption>Вышка в грозу · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b10-preview.jpg" alt="Крыша дачи" loading="lazy"></a><figcaption>Крыша дачи · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure><figure><a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/action2-b12-preview.jpg" alt="Полный сигнал" loading="lazy"></a><figcaption>Полный сигнал · <a href="https://yadi.sk/d/0mronuGJ_9Zx1w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a></figcaption></figure></div>
+
+<a id="scene-17-products-v2"></a>
+
+#### Ролики v2 в киностиле с VARIUS (16.12.2026, вечер)
+
+Все 15 планов (12 продуктовых и 3 героических) сняты заново по клипу 15 с: новые стартовые кадры по фото товаров и Евгения, крупный читаемый овал VARIUS, плёнка 35 мм, анаморфот, живая кожа. В монтаж взяты только активные 3–4 с из каждого клипа. Звук клипов выключен, речи нет; музыка своя (скрипт), титры жёлтым капсом как на канале, общий грейд и полосы 2.1:1. Прежние v1 не тронуты.
+
+| Ролик | Длительность | Яндекс | MD5 |
+|---|---|---|---|
+| Ролик 1 — NanoLink v2 | 0:35 | [открыть](https://yadi.sk/i/vK3i2vn9f_6drg) | `a020b1bd5fbc5fb1db28394c081f84d1` |
+| Ролик 2 — PowerMax 22 v2 | 0:35 | [открыть](https://yadi.sk/i/TPbPzOIdsDcR6Q) | `56c57146691e8c9b3a4b1ad188d63292` |
+| Ролик 3 — Новинки VARIUS v2 | 0:36 | [открыть](https://yadi.sk/i/8fWoE8LDn5OqMQ) | `d6c38075094108eb5b2c2c685738a97f` |
+| Тизер v2 | 0:35 | [открыть](https://yadi.sk/i/dac_tWsMhz-Oiw) | `03fa560a224b30b5c755a2b5645f0308` |
+| Трейлер v2 | 1:39 | [открыть](https://yadi.sk/i/8__cqQKzp9NwMg) | `ab64e1a218186febfde1a876093a0723` |
+
+Клипы: [«3 Видео/Клипы/Ролики v2»](https://yadi.sk/d/1DG9A_9cI47k7A) · кадры: [«2 Картинки/Кадры/Ролики v2»](https://yadi.sk/d/R6e51mqB8623sg) · промты, таймлайны и скрипт: [«1 Промты/Ролики v2»](https://yadi.sk/d/Y7O_uyInOzT4Sg).
+
+Неидеально: в r1_3 к концу клипа лицо меняется на другого человека (в монтаж взяты 0,5–8,5 с); в r3_3 середина клипа распадается на хаотичные формы (вырезана); в r2_4 к 12-й секунде антенна пропадает (вырезано); на значке в некоторых крупных планах (влёт в NanoLink) мелкий нечитаемый текст под VARIUS; x2 показывает PowerMax толще канона; ролики стали короче v1 (35 с вместо 1 мин) — это из-за активных секунд, речи Евгения нет.
 
 <a id="scene-17-equipment-turnarounds"></a>
 
