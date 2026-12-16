@@ -6909,6 +6909,8 @@ Start from the attached image. Slow pull-back and rise over 15 seconds, one cont
 
 **Версия Grok (Grok Imagine, 10.12.2026):** готово 12 клипов по 15 с, 16:9, со звуком, без речи. Ш01–Ш04 и Ш07 в 1080p (по стартовому кадру), остальные в 720p (стартовый кадр плюс референсы Андрея и логотипа). Смотреть: [Ш01](https://yadi.sk/i/0eagn0Te0PuqFQ), [Ш02](https://yadi.sk/i/YiT6-YwObe16vw), [Ш03](https://yadi.sk/i/qQq_iaSNtgvp9w), [Ш04](https://yadi.sk/i/P7qwrdJGfHE-5g), [Ш05](https://yadi.sk/i/Jop5eftFuW1RIQ), [Ш06](https://yadi.sk/i/4osfqqFtNwAmyg), [Ш07](https://yadi.sk/i/aJqDRvNxJAYrEg), [Ш08](https://yadi.sk/i/VCjsoAB_3fbMAw), [Ш09](https://yadi.sk/i/tae0mnzdDDnQ3A), [Ш10](https://yadi.sk/i/7CAOQFdhPmN2vA), [Ш11](https://yadi.sk/i/n4PJh_64ND8mkg), [Ш12](https://yadi.sk/i/XNIHx7S5VFiFQg). Все ролики есть и на [странице роликов](videos.html?project=raznoe), исходники лежат на Яндекс Диске в `Нейровидео/Разное/Россети/.Грок/2026-12-10`. Здесь новые версии после правок Виталика от 10.12.2026 (Ш01 v3, Ш03 v2, Ш04 v2, Ш05 v2, Ш06 v2, Ш07 v3, Ш08 v3, Ш09 v3, Ш10 v3, Ш11 v3, Ш12 v2; Ш02 без изменений). Прежние дубли лежат в `3 Анимация/Попытки`.
 
+**Новые версии Grok v6 и v7 (16.12.2026):** [v6 «Смена от первого лица»](https://yadi.sk/i/Ou-nZh5WYBghkA) — 0:58, нашлемная камера монтёра, документальный реализм; [v7 «Новогодняя сказка»](https://yadi.sk/i/SHQz5WEiJxDiww) — 0:49, кукольная анимация из войлока и пластилина. Обе сгенерированы заново и заметно отличаются от прежних; подробности и промты — [в конце сцены](#scene-15-v6-v7).
+
 **Монтаж Grok v5 (11.12.2026, актуальный):** [«Россети — Свет к курантам — Грок v5»](https://yadi.sk/i/dMZPs9PV90gBxA) — 2:53 (173,1 с), 1920×1080, 24 кадр/с. Собран поверх v4 по решению Виталика (t1367u) по сверке расшифровок: Ш05 «Тревога в гараже» ([клип v3](https://yadi.sk/i/0l2LyGfBzs-XPA)) и Ш06 «Сквозь метель» ([клип v3](https://yadi.sk/i/xMtMHfbvUY7DEQ)) перегенерированы по реальным фото Стаса: белая бригадная машина ГАЗ «Садко Next» с будкой и синей полосой (L02, L10), кабина и водитель (L09), костюм и красная каска с белым логотипом (L13, L15), на фоне решётчатые опоры; Ш09 «Без семи двенадцать» ([клип v4](https://yadi.sk/i/qVv_dPUqVqLxdA)) — сверхкрупные планы: руки в перчатках гнут и затягивают пряди сталеалюминиевого провода в зажиме у стеклянных изоляторов, глаза Андрея с инеем на бровях и ресницах, морщинки, тающие снежинки; затем прежние часы 23:53 и семья при свечах из v3 (старый крупный план фарфорового изолятора убран); Ш10 «Подавайте» ([клип v4](https://yadi.sk/i/uWPCszF5sS89lA)) — на подстанции дежурный вручную включает настоящий рубильник (медные ножи, рукоять, искра), страхующий звонит у решётчатой опоры; FPV-пролёт вдоль ЛЭП взят из v3. Ш01–Ш04, Ш07, Ш08, Ш11, Ш12 без изменений. Путин в телевизоре не появляется (только Спасская башня и куранты), финал Ш12 с ночником — по прежним решениям. Предыдущие монтажи: [v4](https://yadi.sk/i/nan_KACNZGbGiQ), [v3](https://yadi.sk/i/f7QHmYsikez67w), [v2](https://yadi.sk/i/3d4Ch-6Fj5sZ1Q), [v1](https://yadi.sk/i/2uuixMYvSyTgtQ).
 
 **Монтаж Grok v4 (11.12.2026, предыдущий):** [«Россети — Свет к курантам — Грок v4»](https://yadi.sk/i/nan_KACNZGbGiQ) — 2:55 (174,8 с), 1920×1080, 24 кадр/с. Собран поверх v3 (одобрено Виталиком, t1363u): заменён только Ш01 «Посёлок, 23:30» ([клип](https://yadi.sk/i/yNZWmnJ02A7THQ), 0:00–0:15) — в аэросъёмке вместо деревенских бетонных столбов теперь линия высоковольтной ЛЭП на стальных решётчатых опорах с гирляндами изоляторов и обледеневшими проводами (стартовый кадр — посёлок из F01 с решётчатыми опорами по фото Стаса L03); интерьер с семьёй за столом (последние 7 с Ш01) остался прежним, склейка жёсткая. Остальные 11 шотов, растворы по 0,5 с и звук идентичны v3. Предыдущие монтажи остаются рядом: [v3](https://yadi.sk/i/f7QHmYsikez67w), [v2 (с упавшей елью)](https://yadi.sk/i/3d4Ch-6Fj5sZ1Q) и [v1](https://yadi.sk/i/2uuixMYvSyTgtQ). На Яндекс Диске: `Нейровидео/Разное/Россети/4 Финальный ролик`; новый клип Ш01 — `Нейровидео/Разное/Россети/.Грок/2026-12-11/S15_Ш01_lep-metel_grok-v1.mp4`.
@@ -7936,6 +7938,232 @@ Cinematic macro, night, snow falling. [0-4s] Extreme close-up (start frame F09 v
 ```text
 [0-3s] By a tall steel lattice tower in the snow, next to the white bucket truck (L01), the basket descends; the ground safety lineman (royal-blue Rosseti suit, red helmet) lifts a phone to his ear and nods. [3-6s] In the network control centre the dispatcher (G05) nods; the video wall shows invented network schemes; he presses the direct line. [6-9s] At the substation the duty operator grabs the black handle of a big classic knife switch (рубильник) with copper blades and throws it up into the contacts with both hands, a small blue spark, green lamps light up (keyframe K10 at 7.5 s). [9-15s] FPV camera races along the repaired line between steel lattice towers over the snowy clearing; a bluish-white pulse of electricity runs along the wire toward the village (in the montage the FPV part is taken from Ш10 v3). Sound: phone ring, heavy clack of the knife switch, rising transformer hum, electric whoosh. No speech, no subtitles, no watermark.
 ```
+
+<a id="scene-15-v6-v7"></a>
+### Версии v6 и v7 (16.12.2026): «Смена от первого лица» и «Новогодняя сказка»
+
+**Задание Виталика 16.12.2026:** две новые версии, заметно отличающиеся от всех прежних (v1–v5 «Свет к курантам», а также монтажи 13.12: альтернативный, «позитивная концовка» v1–v4, «динамичный» v1–v4) — другая подача, стиль и структура. Все прежние версии не тронуты. Все клипы сгенерированы заново (Grok Imagine, бесплатно), по 15 с, 1080p; в монтаж взяты только активные секунды.
+
+**v6 — «Смена от первого лица»:** [смотреть на Яндекс Диске](https://yadi.sk/i/Ou-nZh5WYBghkA) — 0:58 (57,6 с), 1920×1080, 24 кадр/с, 17 склеек (в среднем 3,4 с на план). Подача — съёмка с нашлемной камеры монтёра, документальный реализм, весь ролик глазами героя; нет семьи за столом, ЦУС и курантов в телевизоре, нет взгляда со стороны. Структура — одна непрерывная смена в реальном времени: каска в руки → машина через метель → к опоре, искрит обрыв → люлька над тёмным посёлком → руки затягивают зажим → свет и салют, «дай пять» → дома дочка бежит навстречу. Звук — живой звук клипов (ветер, мотор, треск, салют), без речи.
+
+**v7 — «Новогодняя сказка»:** [смотреть на Яндекс Диске](https://yadi.sk/i/SHQz5WEiJxDiww) — 0:49 (49,2 с), 1920×1080, 24 кадр/с, 12 планов с короткими растворами. Стиль — кукольная анимация из войлока и пластилина в духе советских мультфильмов, игрушечная деревня на макете. Подача — сказка: деревня у ёлки, метель рвёт провод, окна гаснут, игрушечные машины «Россети» спешат по ватному снегу, кукла-монтёр соединяет провод и искры становятся звёздами, в полночь свет и салют, девочка в окне машет монтёру на опоре. Музыка — музыкальная шкатулка и игрушечный марш из звука клипов, без речи.
+
+**Файлы:** финальные ролики — `Нейровидео/Разное/Россети/4 Финальный ролик/` («Россети — Грок v6 — Смена от первого лица.mp4», «Россети — Грок v7 — Новогодняя сказка.mp4», MD5 сверен); клипы — `.Грок/2026-12-16/`; стартовые кадры — [`2 Референсы/Стартовые кадры/v6-v7 (16.12.2026)`](https://yadi.sk/d/epi6saJ8zteiKw). Референсы: фото Стаса L01, L03, L04, L09–L11, L13, L14, брендбук B01, развёртка Андрея G01, кадры F01, F09 v4, G04, G07.
+
+**Что неидеально:** v6 — логотип на каске и двери машины мелкий и местами упрощён генератором; водитель в кабине в красной куртке без явного логотипа; в П6 к концу клипа монтёр «переезжает» за ящик люльки (этот кусок не взят), в П7 гости за столом второстепенные и не сверены с G04. v7 — логотип на игрушечных машинах условный (круглый синий знак без надписи); в С4 средняя часть клипа с «лежащей» куклой вырезана; С3 перегенерирован (v1 почти без движения сохранён на Яндексе); музыка от клипа к клипу меняется, сплошного трека нет.
+
+#### v6 — шоты (от первого лица)
+
+##### П1 — Гараж: каску в руки и к машине
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/7jD19UcBcjkbZg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P1_garage.jpg" alt="П1 — Гараж: каску в руки и к машине — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/7jD19UcBcjkbZg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/F_Qu_PIceDXEpQ" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. Inside a large industrial garage of a power-grid district at night under cold fluorescent light. In the foreground the viewer's own hands in black work gloves, sleeves of a royal-blue jacket with red cuffs, grab a red hard hat with a white round Rosseti logo from a metal bench. Ahead, two linemen in the Rosseti power-grid lineman uniform: royal-blue jacket and trousers with red shoulder yokes and grey reflective stripes, white 'РОССЕТИ' lettering on the back, red hard hat with the white round Rosseti Centr logo run toward a white GAZ Sadko Next 4x4 crew truck with a box body with windows, a blue stripe and the round blue Rosseti logo on the door, its headlights on. Breath vapour.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. [0-4s] The gloved hands snatch the red Rosseti hard hat off the bench and lift it up out of frame as if putting it on; the camera jolts. [4-9s] The viewer runs fast across the garage floor after the two linemen in royal-blue suits with red shoulders toward the white GAZ crew truck with the blue stripe, breath vapour, fluorescent lights flicker overhead. [9-15s] A gloved hand grabs the truck door handle and yanks the door open, the camera swings inside the cab, the engine roars on. {Echoing garage, cold wind.} [Boots pounding concrete, the truck door slams.] <Tense pulsing instrumental beat.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П2 — Кабина, метель
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/UKb01NzYK2DZAg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P2_cab.jpg" alt="П2 — Кабина, метель — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/UKb01NzYK2DZAg" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/y4m1XXnQhvIA7A" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. View from the front passenger seat inside the cab of a GAZ Sadko Next crew truck at night during a heavy blizzard: snowy windscreen with wipers mid-swipe, headlights cutting through flying snow on a forest track, silhouettes of steel lattice high-voltage towers ahead. On the left the driver, a stocky man about 55 with grey stubble, black knit beanie, red-and-blue Rosseti work jacket, grips the steering wheel, dashboard lit dimly.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. The truck races along the snowy forest track at night through a heavy blizzard; wipers sweep the snow off the windscreen; the headlights cut through flying snow; the truck bounces through deep drifts and the camera shakes; the driver in the black beanie and red-blue jacket turns the wheel hard, then points ahead; steel lattice high-voltage towers loom closer and closer in the headlights. {Howling blizzard, engine roar.} [Wipers thump, tyres crunch snow.] <Driving tense instrumental beat.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П3 — По снегу к опоре, искрит обрыв
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/d9cg4NDrembkgw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P3_tower.jpg" alt="П3 — По снегу к опоре, искрит обрыв — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/d9cg4NDrembkgw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/drwuPjwCqUsGbQ" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. Walking through knee-deep snow at night in a pine forest clearing; a bright headlamp beam lights falling snow. Ahead stands a tall steel lattice high-voltage transmission tower; one thick iced conductor wire has snapped near the glass disc insulator string and hangs down, faint blue sparks at its end. Two linemen walk ahead seen from behind in the Rosseti power-grid lineman uniform: royal-blue jacket and trousers with red shoulder yokes and grey reflective stripes, white 'РОССЕТИ' lettering on the back, red hard hat with the white round Rosseti Centr logo, the white 'РОССЕТИ' lettering on their backs clearly visible. A white bucket truck with lit amber beacons waits at the edge.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. The viewer wades fast through knee-deep snow toward the steel lattice tower, the headlamp beam swinging; the two linemen ahead in royal-blue suits with 'РОССЕТИ' on their backs hurry forward; the broken iced wire hanging from the insulator crackles and throws blue sparks; the camera tilts up the tower to the snapped conductor; the bucket truck's boom starts to rise with amber beacons flashing. {Wind and blizzard.} [Electric crackle, heavy breathing, snow crunching.] Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П4 — Люлька вверх, посёлок без света
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/udtwqaJWtbRXjA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P4_bucket.jpg" alt="П4 — Люлька вверх, посёлок без света — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/udtwqaJWtbRXjA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/uqck-_Ts7-0Xfw" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. From inside the yellow-railed bucket of an aerial lift rising at night beside a steel lattice high-voltage tower, heavy snow falling. In the foreground the viewer's black-gloved hands hold the bucket rail, royal-blue sleeves with red cuffs. Far below lies a completely DARK snowy Russian village in a total blackout: every window of the wooden houses is black, no street lights, the Christmas tree in the square is unlit, the only light anywhere is the small amber beacon on the bucket and the blue moonlight on the snow. Glass disc insulator strings hang on the tower crossarm above.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. The bucket rises steadily up the side of the steel lattice tower in falling snow; the gloved hands grip the rail; the camera looks down at the completely dark village far below, then up at the glass insulator strings getting closer; the bucket sways in the wind; snow streams past. Every window in the village stays dark. {Strong wind at height.} [Hydraulic whine, the bucket rail creaks.] <Low tense instrumental pulse.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П5 — Руки затягивают зажим
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/aQBHJXyFpdtZuw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P5_hands.jpg" alt="П5 — Руки затягивают зажим — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/aQBHJXyFpdtZuw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/Cp6PzChfXZunyA" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. Extreme close-up at night lit by a helmet headlamp: the viewer's hands in thick black work gloves bend the frozen stranded steel-aluminium conductor wire into a bolted clamp at the end of a glass disc insulator string on a steel lattice tower; ice crust cracks and crumbles off the metal strands; a steel wrench in the right hand; falling snowflakes sparkle in the lamp beam.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Extreme close-up first-person, headlamp-lit, handheld. The gloved hands bend the frozen stranded wire into the bolted clamp; the ice crust cracks and falls away in chunks; the wrench turns the bolt hard several times; the strands bite into the clamp and hold; snowflakes sparkle in the lamp beam; one gloved hand gives a firm thumbs-up toward the camera. {Wind.} [Metal creaks, ice cracks, the wrench ratchets.] Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П6 — Свет и салют, «дай пять»
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/p_g_49857uwP5w" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P6_lights.jpg" alt="П6 — Свет и салют, «дай пять» — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/p_g_49857uwP5w" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/1luErt32o6AfNg" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, slightly wide-angle, handheld documentary look, cold night, real Russian winter, 16:9. No on-screen text, no watermark, no HUD. High up in the bucket of an aerial lift beside a steel lattice tower at night: below, a snowy Russian village is fully lit again, warm golden windows in every wooden house, a lit Christmas tree in the square, and colourful New Year fireworks bursting over the village. In the bucket next to the camera, a lineman of about 40, lean, dark moustache and stubble, in the Rosseti power-grid lineman uniform: royal-blue jacket and trousers with red shoulder yokes and grey reflective stripes, white 'РОССЕТИ' lettering on the back, red hard hat with the white round Rosseti Centr logo, laughs and raises his gloved hand toward the camera for a high five, snow on his shoulders.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. High in the bucket at midnight: the lineman with the moustache in the red Rosseti hard hat laughs and slaps the viewer's gloved hand in a high five; the camera swings to the village below, where colourful New Year fireworks burst one after another over the warmly lit wooden houses and the glowing Christmas tree; the lineman points at the fireworks and raises both fists in joy. {Distant cheering from the village.} [Fireworks bang and crackle, gloves slap.] <Joyful uplifting orchestral swell.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### П7 — Дома: дочка бежит навстречу
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/Dk_Qr43f_3B4LA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v6_P7_home.jpg" alt="П7 — Дома: дочка бежит навстречу — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/Dk_Qr43f_3B4LA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/ETCfIlACMrSMow" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Photorealistic first-person POV frame from a lineman's helmet camera, handheld documentary look, 16:9, no text. Warm interior of a wooden Russian village house just after midnight on New Year's night: the front door is open, cold snowy darkness behind; the viewer's hands in royal-blue sleeves with red cuffs, gloves already off, reach down as a little girl about six with two dark braids in a red knitted sweater runs toward the camera with open arms, smiling; behind her a lit Christmas tree, a festive table with salads and tangerines, a wall clock showing a few minutes past twelve, and her mother and grandparents smiling.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Handheld first-person helmet-camera POV, energetic, realistic documentary motion, slight wide-angle. The little girl in the red sweater runs into the viewer's arms and hugs him tightly; the camera lifts her up and turns, showing the lit Christmas tree and the family at the festive table smiling and raising glasses; the girl laughs and puts her small hands on the camera. {Warm room, crackling stove.} [Laughter without words, glasses clink.] <Warm gentle orchestral finale.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+#### v7 — шоты (кукольная сказка)
+
+##### С1 — Игрушечная деревня
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/KQG_xbnjdIZjMQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T1_village.jpg" alt="С1 — Игрушечная деревня — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/KQG_xbnjdIZjMQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/2fm3ZtcrGXdN5Q" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. A miniature winter village at night on a tabletop set: small wooden felt-roofed houses with warm glowing windows, a little Christmas tree with tiny lights in the square, a row of small steel-lattice power towers made of thin metal wire carrying thread power lines into the village; big soft cotton snowflakes fall. In the front house window, a little felt girl puppet about six with two braids and a red knitted sweater looks out.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, charming slightly stepped toy movement, warm miniature-set lighting. Slow gliding camera push-in over the miniature snowy village at night; big cotton snowflakes drift down; the tiny house windows glow and the little Christmas tree twinkles; the felt girl puppet in the window presses her hands to the glass and smiles, looking up at the power lines. {Soft winter hush.} [Tiny bells jingle.] <Gentle music-box New Year waltz.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### С2 — Метель рвёт провод, окна гаснут
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/ehRUdAm0Qckiow" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T2_blizzard.jpg" alt="С2 — Метель рвёт провод, окна гаснут — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/ehRUdAm0Qckiow" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/SySuCV7g-kzpJg" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. The same miniature village in a fierce blizzard made of swirling cotton wool and white yarn; on a small wire-built lattice power tower, a thread power line covered in sugar-like ice has snapped near a tiny glass bead insulator, tiny yellow felt sparks fly; the house windows behind are going dark one by one.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, charming slightly stepped toy movement, warm miniature-set lighting. A fierce blizzard of cotton wool and yarn swirls across the miniature set; the iced thread power line on the little lattice tower snaps with a burst of yellow felt sparks and falls; the house windows go dark one after another until the whole village is dark; the camera shakes slightly with the wind. {Howling toy wind.} [Snap, sparks fizz.] <Music-box melody stops abruptly.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### С3 — Машины «Россети» спешат (v2)
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/33AiIiuuxe-1DQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T3_truck.jpg" alt="С3 — Машины «Россети» спешат (v2) — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/33AiIiuuxe-1DQ" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/_2F2dlkELMPbjg" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. On a cotton-wool snowy road through a miniature felt pine forest at night, a small toy white crew truck with a box body with windows, a blue stripe along the side and a round blue logo on the door drives forward with its tiny headlights on, followed by a toy white bucket truck with a folded yellow boom and an amber beacon. Inside the cab sit little felt puppet linemen in royal-blue suits with red shoulders and red hard hats.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, warm miniature-set lighting. The little white toy crew truck with the blue stripe drives quickly forward toward and past the camera along the cotton-wool snowy road, its wheels clearly turning and throwing up puffs of cotton snow, followed closely by the toy bucket truck with the yellow boom and flashing amber beacon; the camera tracks backward low to the ground then pans as both trucks rush past through the felt pine forest; the puppet linemen in red hard hats bounce in their seats. {Toy wind.} [Little engine putter, snow crunch.] <Brave playful march on toy instruments.> Nobody speaks, no voices, no on-screen text.
+```
+
+##### С4 — Монтёр соединяет провод, искры-звёзды
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/cDHnICQKvwIgDw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T4_repair.jpg" alt="С4 — Монтёр соединяет провод, искры-звёзды — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/cDHnICQKvwIgDw" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/2TGQV8GfKJJzvg" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. Close shot at a small wire-built lattice power tower in the miniature snowy set at night: a little felt puppet lineman with round button eyes and a dark felt moustache, in a royal-blue suit with red shoulders and a red hard hat with a tiny white round logo, stands in the yellow bucket of the toy aerial lift and joins the two ends of the broken thread power line with tiny pliers; a burst of little golden sequin sparks flies up like stars.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, charming slightly stepped toy movement, warm miniature-set lighting. The felt lineman puppet in the royal-blue suit and red hard hat stands in the yellow bucket by the little lattice tower and joins the two ends of the broken thread wire with tiny pliers; a burst of golden sequin sparks flies up and turns into twinkling stars in the sky; he wipes his brow and gives a proud nod. {Wind calming down.} [Tiny click, magical sparkle chime.] <Brave march builds.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### С5 — Полночь: свет и салют
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/Y2tHWVhaLVv1ew" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T5_light.jpg" alt="С5 — Полночь: свет и салют — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/Y2tHWVhaLVv1ew" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/0HJaxaQhAUbqRg" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. The miniature felt village at midnight: all the tiny house windows glow warm again, the little Christmas tree in the square shines with colourful lights, and felt-and-sequin fireworks burst in the dark blue sky above; inside the front house through its window a felt puppet family (mother, grandfather, grandmother) raises tiny glasses at a festive table, a small clock on the wall shows twelve o'clock.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, charming slightly stepped toy movement, warm miniature-set lighting. The camera slowly pushes in on the miniature village at midnight as the windows glow and the Christmas tree sparkles; felt-and-sequin fireworks bloom one after another in the dark blue sky; through the window the felt family raises tiny glasses at the festive table. {Distant cheer.} [Twelve soft bell chimes, fireworks pop.] <Joyful music-box waltz returns, fuller.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
+##### С6 — Девочка машет монтёру
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/fSDYs_R9sTcufA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-15/v6-v7/v7_T6_wave.jpg" alt="С6 — Девочка машет монтёру — стартовый кадр" loading="lazy"></a><figcaption>Стартовый кадр · <a href="https://yadi.sk/i/fSDYs_R9sTcufA" target="_blank" rel="noopener">оригинал на Яндекс Диске</a> · <a href="https://yadi.sk/i/5pt3lCm0eTGAHA" target="_blank" rel="noopener">клип 15 с</a></figcaption></figure></div>
+
+**Промт стартового кадра · Grok Imagine (картинка, 16:9)**
+
+```text
+Handmade stop-motion puppet animation look: felt, knitted wool, plasticine and painted wood miniatures, visible fabric texture and tiny stitches, cotton-wool snow, warm toy-like lighting with tiny LED bulbs, shallow depth of field like a miniature set, in the spirit of classic Soviet puppet cartoons. 16:9, no text, no watermark. Final shot: the little felt girl puppet with two braids and a red knitted sweater stands at the glowing window of the miniature house and waves; outside, on the small wire lattice power tower in the snow, the felt lineman puppet in a royal-blue suit with red shoulders and red hard hat waves back from the yellow bucket of the toy aerial lift; felt fireworks in the sky, the toy white crew truck with a blue stripe parked below.
+```
+
+**Промт видео · Grok Imagine · image-to-video · 15 с · 1080p**
+
+```text
+Stop-motion puppet animation, felt and plasticine miniatures, charming slightly stepped toy movement, warm miniature-set lighting. The little felt girl in the red sweater waves happily from the glowing window; the felt lineman in the yellow bucket on the tower waves back; fireworks bloom overhead; then the camera slowly pulls back and rises to reveal the whole cosy miniature village glowing in the snow under the fireworks. {Soft winter night.} [Fireworks pop softly.] <Warm music-box waltz finale.> Nobody speaks, no voices, no dialogue, no on-screen text.
+```
+
 
 <a id="scene-16"></a>
 
