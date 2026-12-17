@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-17T06:21:51Z",
+  "checked_at": "2026-12-17T06:30:35Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -28,7 +28,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 8,
+    "api_requests": 9,
     "detail_failed": []
   },
   "cursor": {
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3796,
-      "wait_seconds": 170642,
+      "queue_count": 3778,
+      "wait_seconds": 170113,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1669,
-      "wait_seconds": 49682,
+      "queue_count": 1647,
+      "wait_seconds": 49153,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 4085,
-      "wait_seconds": 187921,
+      "queue_count": 4067,
+      "wait_seconds": 187393,
       "process_seconds": null
     },
     {
@@ -108,8 +108,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3218,
-      "wait_seconds": 136081,
+      "queue_count": 3200,
+      "wait_seconds": 135552,
       "process_seconds": null
     },
     {
@@ -121,8 +121,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3507,
-      "wait_seconds": 153361,
+      "queue_count": 3489,
+      "wait_seconds": 152832,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2491,
-      "wait_seconds": 92880,
+      "queue_count": 2473,
+      "wait_seconds": 92351,
       "process_seconds": null
     }
   ],
@@ -144,12 +144,12 @@
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-17T05:30:48Z",
-    "monitor_age_minutes": 51,
+    "monitor_checked_at": "2026-12-17T06:21:51Z",
+    "monitor_age_minutes": 9,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
