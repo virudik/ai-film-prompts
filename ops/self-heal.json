@@ -3,41 +3,15 @@
   "rules": "ops/SELF-HEAL.md",
   "status": "escalated",
   "problems": {
-    "run-failed-validate-site": {
-      "text": "Последний запуск «проверка сайта» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503",
-      "since": "2026-12-16T23:49:23Z",
-      "fixes": 1,
-      "last_fix_at": "2026-12-16T23:49:23Z",
-      "escalated_at": "2026-12-17T00:19:12Z"
-    },
     "run-failed-canon-health": {
       "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49937139152",
       "since": "2026-12-17T00:19:12Z",
       "fixes": 1,
       "last_fix_at": "2026-12-17T00:19:12Z",
       "escalated_at": "2026-12-17T00:49:15Z"
-    },
-    "pages-lag": {
-      "text": "Сайт показывает статус от 2026-12-17T01:42:26Z, а в main уже 2026-12-17T02:32:16Z (отставание 49 мин).",
-      "since": "2026-12-17T02:49:13Z",
-      "fixes": 1,
-      "last_fix_at": "2026-12-17T02:49:13Z",
-      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-16T20:49:14Z",
-      "kind": "fixed",
-      "key": "run-failed-canon-health",
-      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49900359670 Сделал: повторил упавший запуск «здоровье канона»."
-    },
-    {
-      "at": "2026-12-16T21:19:13Z",
-      "kind": "escalated",
-      "key": "run-failed-sync-from-drive",
-      "text": "Не чинится само: Последний запуск «проверка канона и кнопок» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/49906007118 Передал агенту (задача в списке под очередью)."
-    },
     {
       "at": "2026-12-16T21:19:13Z",
       "kind": "escalated",
@@ -145,7 +119,19 @@
       "kind": "fixed",
       "key": "pages-lag",
       "text": "Нашёл: Сайт показывает статус от 2026-12-17T01:42:26Z, а в main уже 2026-12-17T02:32:16Z (отставание 49 мин). Сделал: пересобрал сайт на GitHub Pages."
+    },
+    {
+      "at": "2026-12-17T03:19:16Z",
+      "kind": "resolved",
+      "key": "run-failed-validate-site",
+      "text": "Прошло: Последний запуск «проверка сайта» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503"
+    },
+    {
+      "at": "2026-12-17T03:19:16Z",
+      "kind": "resolved",
+      "key": "pages-lag",
+      "text": "Прошло: Сайт показывает статус от 2026-12-17T01:42:26Z, а в main уже 2026-12-17T02:32:16Z (отставание 49 мин)."
     }
   ],
-  "changed_at": "2026-12-17T02:49:13Z"
+  "changed_at": "2026-12-17T03:19:16Z"
 }
