@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-17T12:30:37Z",
+  "checked_at": "2026-12-17T12:40:46Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -70,7 +70,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 3426,
-      "wait_seconds": 148517,
+      "wait_seconds": 147908,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1102,
-      "wait_seconds": 27557,
+      "queue_count": 1089,
+      "wait_seconds": 26948,
       "process_seconds": null
     },
     {
@@ -96,7 +96,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 3715,
-      "wait_seconds": 165797,
+      "wait_seconds": 165188,
       "process_seconds": null
     },
     {
@@ -109,7 +109,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 2848,
-      "wait_seconds": 113957,
+      "wait_seconds": 113348,
       "process_seconds": null
     },
     {
@@ -122,7 +122,7 @@
       "scene_id": null,
       "mapping": "launch_queue",
       "queue_count": 3137,
-      "wait_seconds": 131237,
+      "wait_seconds": 130628,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2086,
-      "wait_seconds": 70757,
+      "queue_count": 2085,
+      "wait_seconds": 70148,
       "process_seconds": null
     }
   ],
@@ -145,11 +145,11 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-17T11:50:28Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
-    "monitor_may_lag": false,
+    "monitor_may_lag": true,
     "differences": [
       {
         "type": "only_in_robot",
