@@ -3,14 +3,16 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-16T23:24:10+00:00",
-  "source_head": "e8c2fb0d37dd9df31705a38274054eb93b5f731c",
-  "source_fingerprint": "1b793ba70b2e628fc3fe43096a25868ca6d6cd9c429e83af23ba82bfc9abddef",
+  "checked_at": "2026-12-17T00:01:08+00:00",
+  "source_head": "c1db11c5ad7b3011588f79354cbe165de78255eb",
+  "source_fingerprint": "97e6bf1ffc24d5a8c5a2dbb7900499b5cce7737b83991ffaebab885459605c9a",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -133,8 +135,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "bcf9ab67688feb658797112a0347da26f29c361c91520eb2a0ed09daa0283312",
-      "bytes": 51905
+      "sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
+      "bytes": 53337
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -228,13 +230,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "bcf9ab67688feb658797112a0347da26f29c361c91520eb2a0ed09daa0283312",
-      "bytes": 51905
+      "sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
+      "bytes": 53337
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "dc574868cbf4c336b12cafe984f785ee63e28039b1987b63b840612fa4ba0e01",
-      "bytes": 32910
+      "sha256": "62056aa7a1cd9f7ac1edf1b7bdf0801bca620e7a8dd5a3f42691500abaf2b5ab",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -242,5 +244,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4713
+  "packet_bytes": 4803
 }

@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-16T23:33:21+00:00",
-  "source_head": "151bc5096632e5fa0636b67130bd109dc69e0781",
-  "source_fingerprint": "6e97408eb6d81deef21e203f90e8289cd1f18eef1937ce4f7c5a37de0d15144b",
+  "checked_at": "2026-12-17T00:01:08+00:00",
+  "source_head": "c1db11c5ad7b3011588f79354cbe165de78255eb",
+  "source_fingerprint": "b0fd9b2359a9334efb9bb1ca707c6309d35039072a747ff38acc7f0cb878d441",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -32,6 +32,8 @@
     "source_head": "0107904bad80907682f4854768885b56d7d8d8da"
   },
   "reasons": [
+    "brief was invalid at generation",
+    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "resume target is missing or finished: RAZNOE-STAKHIY-SCENE6-20261118"
   ],
   "selected_work": null,
@@ -154,8 +156,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "bcf9ab67688feb658797112a0347da26f29c361c91520eb2a0ed09daa0283312",
-      "bytes": 51905
+      "sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
+      "bytes": 53337
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -249,13 +251,13 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "bcf9ab67688feb658797112a0347da26f29c361c91520eb2a0ed09daa0283312",
-      "bytes": 51905
+      "sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
+      "bytes": 53337
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "dc574868cbf4c336b12cafe984f785ee63e28039b1987b63b840612fa4ba0e01",
-      "bytes": 32910
+      "sha256": "62056aa7a1cd9f7ac1edf1b7bdf0801bca620e7a8dd5a3f42691500abaf2b5ab",
+      "bytes": 32937
     },
     {
       "file": "video-prompts.md",
@@ -263,5 +265,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 3906
+  "packet_bytes": 3996
 }
