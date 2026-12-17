@@ -3,16 +3,14 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-17T00:01:08+00:00",
-  "source_head": "c1db11c5ad7b3011588f79354cbe165de78255eb",
-  "source_fingerprint": "97e6bf1ffc24d5a8c5a2dbb7900499b5cce7737b83991ffaebab885459605c9a",
+  "checked_at": "2026-12-17T00:02:04+00:00",
+  "source_head": "3422e41caec41beaa2e78529fdef6a6d4b6f43b8",
+  "source_fingerprint": "26fd793089035d2e673500ab49d574cc79b60e54089bf01c1d851e4b7659fa76",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "brief was invalid at generation",
-    "instruction certificate mismatch: NEW-CHAT-HANDOFF.md",
     "recovery evidence changed: projects/roscosmos/reports/terratech-revision-2026-11-04.json"
   ],
   "selected_work": null,
@@ -160,7 +158,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "1612b60ce573ef37abf316389a0b8227ec82d3d855437235a6d463ea79effa84",
+      "sha256": "869c87a2cfb1c59ad126a9831c80f6e0b8d2d36045d571f52f9d63455427616c",
       "bytes": 5136
     },
     {
@@ -175,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "605fad550905cdd051a609295a67bc46a9d9e7ab54f17ded1bf3535873277704",
+      "sha256": "5827f5e6c2067bf31c739c1fbf4fb5e7e938caca5f24cde6c684a788223c969e",
       "bytes": 30043
     },
     {
@@ -235,8 +233,8 @@
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "62056aa7a1cd9f7ac1edf1b7bdf0801bca620e7a8dd5a3f42691500abaf2b5ab",
-      "bytes": 32937
+      "sha256": "be91023698dc92d451743475f814504d084961cbad289be8af10744b2d0f5602",
+      "bytes": 32910
     },
     {
       "file": "video-prompts.md",
@@ -244,5 +242,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4803
+  "packet_bytes": 4713
 }
