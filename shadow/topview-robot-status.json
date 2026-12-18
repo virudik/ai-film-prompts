@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-18T20:30:51Z",
+  "checked_at": "2026-12-18T20:40:39Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -28,7 +28,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 7,
+    "api_requests": 6,
     "detail_failed": []
   },
   "cursor": {
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2889,
-      "wait_seconds": 120722,
+      "queue_count": 2875,
+      "wait_seconds": 120136,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 3179,
-      "wait_seconds": 138002,
+      "queue_count": 3164,
+      "wait_seconds": 137415,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2303,
-      "wait_seconds": 86161,
+      "queue_count": 2287,
+      "wait_seconds": 85575,
       "process_seconds": null
     },
     {
@@ -108,26 +108,18 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 2600,
-      "wait_seconds": 103441,
+      "queue_count": 2585,
+      "wait_seconds": 102855,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "f5bc32694f18457aa1dd55de627c95d9",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-18 20:26:56",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-18T20:11:21Z",
-    "monitor_age_minutes": 20,
+    "monitor_checked_at": "2026-12-18T20:30:51Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 4,
     "consistent": false,
