@@ -1,9 +1,8 @@
 {
-  "checked_at": "2026-12-17T09:52:51Z",
+  "checked_at": "2026-12-18T09:38:24Z",
   "mode": "sync",
   "summary": {
-    "current": 8,
-    "written": 2
+    "current": 10
   },
   "files": [
     {
@@ -19,7 +18,7 @@
       "github_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
       "file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
       "drive_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-17T09:52:39.465Z"
     },
     {
@@ -35,7 +34,7 @@
       "github_sha256": "2b570783885028ad9a4e554829a6d4a8f8347545027cd1501b5c7c02ca6dcdd9",
       "file_id": "1fwklz2CLoCBDpGnGyaPfiPnEqlKz8Q2u",
       "drive_sha256": "2b570783885028ad9a4e554829a6d4a8f8347545027cd1501b5c7c02ca6dcdd9",
-      "status": "written",
+      "status": "current",
       "drive_modified": "2026-12-17T09:52:42.723Z"
     },
     {
