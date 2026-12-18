@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-18T10:33:23+00:00",
-  "source_head": "e1aa951368ee4bbb36777b47f42bd7f3a49ec5df",
-  "source_fingerprint": "4b8577bc5fda616cb33e95060861454c4b0b320e7b3799c312bb94485ee69478",
+  "checked_at": "2026-12-18T10:43:10+00:00",
+  "source_head": "0e10e7aed2cafb1b78fd0dfa564cd1ec69b9583e",
+  "source_fingerprint": "9eef4da2b85ea68c14076ff0c53d112d91223c9f2756d572153f6cae72d0df4e",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -231,26 +231,6 @@
         "task_id": "bfdb6d9fad7a4ab29492f7bb95c78033"
       },
       {
-        "item_id": "S90S-WAN30",
-        "task_id": "21014d1befef4d5ab73052bcc789a02d"
-      },
-      {
-        "item_id": "S90O-WAN30-R2",
-        "task_id": "9c54a0e6edb24d20851509b103776bc8"
-      },
-      {
-        "item_id": "15-S01-SEED20",
-        "task_id": "f7c86896e52b476cb9928d70da3d1e8f"
-      },
-      {
-        "item_id": "15v3-S02-SEED20",
-        "task_id": "e8dd0030ccae49bab0d86ae123d5603b"
-      },
-      {
-        "item_id": "15-S03-SEED20",
-        "task_id": "b846717a5e754a4498e81e5e110b9d5d"
-      },
-      {
         "item_id": "15v3-S04-SEED20",
         "task_id": "f8b12a60fae9412a80c51652c5e07241"
       },
@@ -273,6 +253,26 @@
       {
         "item_id": "S51G",
         "task_id": "8c6d92662d1043c7a651168b2b8280ae"
+      },
+      {
+        "item_id": "S90S-WAN30",
+        "task_id": "21014d1befef4d5ab73052bcc789a02d"
+      },
+      {
+        "item_id": "S90O-WAN30-R2",
+        "task_id": "9c54a0e6edb24d20851509b103776bc8"
+      },
+      {
+        "item_id": "15-S01-SEED20",
+        "task_id": "f7c86896e52b476cb9928d70da3d1e8f"
+      },
+      {
+        "item_id": "15v3-S02-SEED20",
+        "task_id": "e8dd0030ccae49bab0d86ae123d5603b"
+      },
+      {
+        "item_id": "15-S03-SEED20",
+        "task_id": "b846717a5e754a4498e81e5e110b9d5d"
       },
       {
         "item_id": "S90E-WAN30-R3",
@@ -885,8 +885,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "21ee995fb88ba78d18cd72642b6b21c6582e7b2e5ca80d6748ab1ea1c76b053d",
-      "bytes": 324209
+      "sha256": "24ff5567f1cbe4bdcd347c3d805417f935da7e997a25f92a1f2b32189f82628a",
+      "bytes": 303187
     },
     {
       "file": "project-status.json",
