@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_queue_sha256": "d398b3a9bb83061c46d1fdfd669814154c59faa0f223dbd061b25d228dc4faa5",
-  "source_task_map_sha256": "9342de352603dba6d81e737077ecd07b1f0c7f4625ca6c8a1a761e6bb6248259",
-  "topview_checked_at": "2026-12-19T10:20:55Z",
+  "source_task_map_sha256": "b974c634261a475f559c804120c3f1be90d6a1e88f322794f045ab1d0ff77c36",
+  "topview_checked_at": "2026-12-19T11:20:29Z",
   "items": [
     {
       "id": "1-W404-WAN30",
@@ -213,5 +213,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-19T10:21:06.899595Z"
+  "checked_at": "2026-12-19T11:20:37.296332Z"
 }
