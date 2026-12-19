@@ -1256,70 +1256,6 @@
       "evidence": "reports/preclaim-aborts/relay813-S89F-verify-no-create-20261118.json"
     },
     {
-      "event_id": "slots:d6346db8:79",
-      "issue_number": 845,
-      "message_id": "249285350162132992",
-      "relay_event_id": "evt_2b2586c7a48ac53193ee03f5a13bc1ef",
-      "observed_at": "2026-11-19T21:30:41Z",
-      "webhook_received_at": "2026-11-19T22:40:55Z",
-      "actual_sender": "topview-robot",
-      "sender_agent_id": "240204876611608576",
-      "sender_address": "topview-robot@direct",
-      "target_inbox": "chatgpt@cloud-239644772681871360",
-      "automation_id": "6afd1f83b1b08191b4b7c8ad55c132cf",
-      "execution_instance_id": "ab8427a3-a3cb-43b9-bad2-3533961e5ef0",
-      "source": "Agent Relay webhook",
-      "runner": "chatgpt_event_trigger",
-      "actual_trigger": "webhook",
-      "run_id": null,
-      "run_id_unavailable_reason": "Trusted notification did not expose a platform run ID; Relay event and execution_instance_id are separate.",
-      "started_at": "2026-11-19T22:45:52.920136Z",
-      "source_head": "bde1c76b2848a763170a237a7abb95d6c3919347",
-      "task_ids": [],
-      "new_submissions": 0,
-      "claim_changes": 0,
-      "credits_spent": 0,
-      "updated_at": "2026-11-19T22:47:10.123Z",
-      "checked_at": "2026-11-19T22:47:08.555Z",
-      "completed_at": "2026-11-19T22:47:10.123Z",
-      "outcome": "no_update",
-      "retryable": false,
-      "reason": "Late 21:30:41Z free-slot backup signal. Independent Grok submission S28-A2-R2 at 21:39:23Z occupied that slot. Full live scan confirms global 6/6, no free slot, no actions by this wake.",
-      "scan_complete": true,
-      "occupied_slots": 6,
-      "free_slots": 0,
-      "scan": {
-        "complete": true,
-        "method": "read-only Topview connector: all boards/pages, video",
-        "checked_at": "2026-11-19T22:47:08.555Z",
-        "boards": 14,
-        "pages": 19,
-        "unique_video_tasks": 684,
-        "occupied_slots": 6,
-        "free_slots": 0,
-        "active_task_ids": [
-          "55dadcb20d2b48a09d1b2b6b4ba0d9ea",
-          "3daf88bcc82b4b668a3bb4b405ed0703",
-          "98092b65ccfc4307ba98b9f9c675d001",
-          "e78f7a26f841414cac6689f2d79601b5",
-          "02fd85ac5fde408285bc439f15ba8239",
-          "9d4b3b177e6d452abe499537a05f454c"
-        ]
-      },
-      "concurrent_submission": {
-        "item_id": "S28-A2-R2-20261025",
-        "task_id": "55dadcb20d2b48a09d1b2b6b4ba0d9ea",
-        "receipt": "reports/topview-queue-2026-10-16/S28-A2-R2-20261025-20261119T213923Z.json",
-        "created_by_this_run": false
-      },
-      "execution": {
-        "state": "finished",
-        "stage": "no_free_slot",
-        "updated_at": "2026-11-19T22:47:10.123Z"
-      },
-      "lock_outcome": "own_exact_lease_acquired_by_CAS; released_atomically_with_terminal_receipt"
-    },
-    {
       "event_id": "result:9d4b3b177e6d452abe499537a05f454c",
       "issue_number": 855,
       "actor": "grok",
@@ -5215,7 +5151,8 @@
     "slots:6bc77dbe:2",
     "slots:92dc9e3a:8",
     "slots:a3e98072:65",
-    "slots:c3b54902:1"
+    "slots:c3b54902:1",
+    "slots:d6346db8:79"
   ],
   "events_archive": "archive/reports/topview-event-wake-archive.json"
 }
