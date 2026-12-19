@@ -8866,6 +8866,8 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 
 <!-- scene-meta: {"target_engine":"Grok Imagine (image-to-video)","production_state":"DRAFT","duration_s":60,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_17","radist","varius","ai_showcase","landscape_16_9","video_v1","teaser","trailer"]} -->
 
+**Ролики v3/v4 (19.12.2026):** по две новые версии каждого ролика — [таблица](#scene-17-v34).
+
 **Статус (16.12.2026):** готовы v1 трёх роликов по 1 минуте, тизер 41 с, трейлер 1:42 и комедийный трейлер-боевик «Полный сигнал» 3:01 ([ролик 4](#scene-17-action)); трейлер-боевик v2 1:32 ([ролик 4 v2](#scene-17-action-v2)), v2 трёх роликов, тизера и трейлера в киностиле ([ролики v2](#scene-17-products-v2)) и развёртки оборудования VARIUS ([развёртки](#scene-17-equipment-turnarounds)); **актуальные — v2.1 всех шести роликов с перегенерированными проблемными фрагментами ([ролики v2.1](#scene-17-v21))**. Всё на Яндекс Диске в [«Нейровидео/Радист»](https://yadi.sk/d/ooZtZjbEZLQBTA). Ролики ещё никому не отправлялись: отправку Евгению решает Виталик.
 
 **Задача (Виталик, 16.12.2026):** сделать для Евгения Радиста ролики-примеры по его антеннам VARIUS в стиле его канала. Цель — заинтересовать Евгения сотрудничеством: показать, как ИИ улучшит его видео тем, что обычной камерой не снять. Евгений сам в кадре (ролики делаются для него), без кадров из его реальных роликов, только ИИ-кадры.
@@ -9126,6 +9128,42 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 Перегенерированные клипы: [«3 Видео/Клипы/Ролики v2.1»](https://yadi.sk/d/FCtbcrJ3DPnxdQ) · таймлайны и скрипты сборки: [«1 Промты/Ролики v2.1»](https://yadi.sk/d/Iegyamtkcp0NPQ).
 
 Неидеально: лицо Евгения в b5 (парашют) и b12 (дача) стало серьёзнее и ближе к канону, но всё ещё выглядит чуть моложе реального; в r2_4 лицо Евгения тоже немного моложе; на значке VARIUS в крупных планах влёта в NanoLink (x1) остаётся мелкий нечитаемый текст под надписью — этот план не перегенерирован; Царь-Пушка в клипах роликов v2 не встречается, поэтому разъёмы на её виде спереди на ролики не влияют (недочёт остаётся только на листе развёртки Царь-Пушки v2).
+
+<a id="scene-17-v34"></a>
+
+#### Ролики v3 и v4: по две новые версии каждого ролика, другой подход (17–19.12.2026)
+
+Виталик: «По радисту сделай ещё по 2 версии каждого ролика, но по-другому». У каждой версии свои концепция, жанр, стиль картинки, ритм монтажа и своя музыка (синтезирована, без мелодий из фильмов); титры по-русски, без английской речи. Канон тот же: лицо Евгения по развёрткам, антенны VARIUS по развёрткам (тонкие профили, один синий значок). 53 новых клипа Grok Imagine по 15 с, стартовые кадры сверены с каноном, брак перегенерирован. v1, v2 и v2.1 не тронуты.
+
+| Ролик | Версия | Концепция | Длительность | Яндекс |
+|---|---|---|---|---|
+| Ролик 1 — NanoLink | v3 | Дачный ситком: сосед смеётся над маленькой антенной, пока не появляется 4G | 0:24 | [«Радист-1 NanoLink v3.mp4»](https://yadi.sk/i/pvaDyjSteHJVSg) |
+| Ролик 1 — NanoLink | v4 | Аниме «Радист-кун»: эпизод о маленькой антенне с большой силой | 0:20 | [«Радист-1 NanoLink v4.mp4»](https://yadi.sk/i/XNBmhdEPZqunmQ) |
+| Ролик 2 — PowerMax 22 | v3 | Ретро-телемагазин 90-х на VHS: «Звоните прямо сейчас!» | 0:24 | [«Радист-2 PowerMax 22 v3.mp4»](https://yadi.sk/i/bHcGIJ7JUcO5dg) |
+| Ролик 2 — PowerMax 22 | v4 | Вертикальный шортс-техноблог: зимний тест «до/после», 9:16 | 0:20 | [«Радист-2 PowerMax 22 v4.mp4»](https://yadi.sk/i/2eS-wyGwfrZQ4Q) |
+| Ролик 3 — Новинки VARIUS | v3 | Нуар «Дело о пропавшем сигнале»: ч/б, цветной только синий значок VARIUS | 0:26 | [«Радист-3 Новинки VARIUS v3.mp4»](https://yadi.sk/i/HDbuV9U_yoioZA) |
+| Ролик 3 — Новинки VARIUS | v4 | Обзор как в техноблоге: белая студия, распаковка, профиль, тест, вердикт | 0:24 | [«Радист-3 Новинки VARIUS v4.mp4»](https://yadi.sk/i/AlIOGdMtiRyftw) |
+| Тизер | v3 | Пластилиновый мультфильм: «лепим сигнал» | 0:20 | [«Радист — тизер v3.mp4»](https://yadi.sk/i/9M7a8zUeBZIAcQ) |
+| Тизер | v4 | Новогодняя реклама: снег, гирлянды, звонок из деревни | 0:20 | [«Радист — тизер v4.mp4»](https://yadi.sk/i/H97YMeRgzeDU6A) |
+| Трейлер | v3 | POV антенны: трейлер, снятый «глазами» VARIUS, фишай | 0:27 | [«Радист — трейлер v3.mp4»](https://yadi.sk/i/-Ga2TdUYzfufFg) |
+| Трейлер | v4 | Советский научпоп 70-х «Радиоволны и люди», плёнка ORWO | 0:29 | [«Радист — трейлер v4.mp4»](https://yadi.sk/i/9n4AvlJgrPHH4Q) |
+| Трейлер-боевик | v3 | Космический блокбастер: орбитальная станция, Земля внизу | 4:23 | [«Радист — боевик v3.mp4»](https://yadi.sk/i/oM1zghV3_1Sr2Q) |
+| Трейлер-боевик | v4 | Спагетти-вестерн «Хороший, плохой, без связи» | 0:30 | [«Радист — боевик v4.mp4»](https://yadi.sk/i/97U5DFv7ROrCWA) |
+
+Все 12 файлов лежат в «Нейровидео/Радист/4 Готовые» рядом с прежними версиями, MD5 сверены. Кадры — «2 Картинки/Кадры/Ролики v3» и «Ролики v4», клипы — «3 Видео/Клипы», промты всех 53 шотов (spec.json) — «1 Промты/Ролики v3» и «Ролики v4». Превью ведут на оригиналы на Яндексе.
+
+<div class="scene-ref-gallery"><figure><a href="https://yadi.sk/i/pvaDyjSteHJVSg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-n3-preview.jpg" alt="Радист-1 NanoLink v3" loading="lazy"></a><figcaption>Радист-1 NanoLink v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/XNBmhdEPZqunmQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-n4-preview.jpg" alt="Радист-1 NanoLink v4" loading="lazy"></a><figcaption>Радист-1 NanoLink v4</figcaption></figure>
+<figure><a href="https://yadi.sk/i/bHcGIJ7JUcO5dg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-p3-preview.jpg" alt="Радист-2 PowerMax 22 v3" loading="lazy"></a><figcaption>Радист-2 PowerMax 22 v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/2eS-wyGwfrZQ4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-p4-preview.jpg" alt="Радист-2 PowerMax 22 v4" loading="lazy"></a><figcaption>Радист-2 PowerMax 22 v4</figcaption></figure>
+<figure><a href="https://yadi.sk/i/HDbuV9U_yoioZA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-o3-preview.jpg" alt="Радист-3 Новинки VARIUS v3" loading="lazy"></a><figcaption>Радист-3 Новинки VARIUS v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/AlIOGdMtiRyftw" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-o4-preview.jpg" alt="Радист-3 Новинки VARIUS v4" loading="lazy"></a><figcaption>Радист-3 Новинки VARIUS v4</figcaption></figure>
+<figure><a href="https://yadi.sk/i/9M7a8zUeBZIAcQ" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-t3-preview.jpg" alt="Радист — тизер v3" loading="lazy"></a><figcaption>Радист — тизер v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/H97YMeRgzeDU6A" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-t4-preview.jpg" alt="Радист — тизер v4" loading="lazy"></a><figcaption>Радист — тизер v4</figcaption></figure>
+<figure><a href="https://yadi.sk/i/-Ga2TdUYzfufFg" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-tr3-preview.jpg" alt="Радист — трейлер v3" loading="lazy"></a><figcaption>Радист — трейлер v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/9n4AvlJgrPHH4Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-tr4-preview.jpg" alt="Радист — трейлер v4" loading="lazy"></a><figcaption>Радист — трейлер v4</figcaption></figure>
+<figure><a href="https://yadi.sk/i/oM1zghV3_1Sr2Q" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-b3-preview.jpg" alt="Радист — боевик v3" loading="lazy"></a><figcaption>Радист — боевик v3</figcaption></figure>
+<figure><a href="https://yadi.sk/i/97U5DFv7ROrCWA" target="_blank" rel="noopener"><img src="projects/raznoe/references/scenes/scene-17/v34/S17-b4-preview.jpg" alt="Радист — боевик v4" loading="lazy"></a><figcaption>Радист — боевик v4</figcaption></figure></div>
 
 <a id="scene-17-equipment-turnarounds"></a>
 
