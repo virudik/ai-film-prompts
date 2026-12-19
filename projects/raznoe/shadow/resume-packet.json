@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-19T22:03:08+00:00",
-  "source_head": "50542410f9f877ec2c0a88da5df9dc149a5514b0",
-  "source_fingerprint": "35ebc4a2c5abe11adc7984b9c314a2b4de0c4f4b38216562f1787a59b4253d25",
+  "checked_at": "2026-12-19T22:05:42+00:00",
+  "source_head": "637e295aa3433c20652e69f241465f47b17370b5",
+  "source_fingerprint": "82f6b5a9dba18c6f94765d8e6f945c6fc39d06e6a82ba73b3e53b190629a5861",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -154,8 +154,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "cfc6e186a54d84330a9b226a54bbb5e3830ee7a36101ffd275dc90233512c06a",
-      "bytes": 54600
+      "sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
+      "bytes": 55228
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -179,7 +179,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "11b6a082fb1226bc854f2a2c332cc8dafa3447287d485ad2f65be6b8d4de0db1",
+      "sha256": "3e1622f642152a92a0876766f7a6ddf13a5f5b81a1a0e64cafad35218aff991e",
       "bytes": 5135
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "07423afdbd7530e05008b3dd1a98724c1a72da52778b9bc3bdeb5a3011bfb83d",
+      "sha256": "0f2ba35a868deb26227650426409a8355ecb52ed52049a9ab2d2e2cd8766ee37",
       "bytes": 30046
     },
     {
@@ -249,12 +249,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "cfc6e186a54d84330a9b226a54bbb5e3830ee7a36101ffd275dc90233512c06a",
-      "bytes": 54600
+      "sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
+      "bytes": 55228
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "570c3da473f9b30b3974a6856d03f2ffcd06dd557fa1655eddd29988e2c575ef",
+      "sha256": "f4e2af5ffe8d0167f9ef46bb0af19d06b2fffe9225e05df483d9370ad9cacb90",
       "bytes": 32910
     },
     {
