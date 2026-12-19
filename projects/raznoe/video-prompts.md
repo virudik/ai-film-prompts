@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**20.12.2026 · 19 сцен к генерации/доработке · 232 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**20.12.2026 · 20 сцен к генерации/доработке · 241 полный текст нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 **16.12.2026 · сцена 16 «Показ мод с принтами ДЗЗ»** (Котмонавты, по идее Саши): раскадровка из 8 сцен по 15 с, 16:9, и референсные фото «до/после». Статус — видео v3 готово 16.12.2026 ([ролик на Яндекс Диске](https://yadi.sk/i/UDZUf3uiatyy7A), 0:52); v1 и v2 — прошлые версии.
 
@@ -37,6 +37,7 @@
 | 17 | [Радист · ИИ-ролики для Евгения Радиста](#scene-17) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. Статус: v1 трёх роликов по 1 мин, тизер 41 с, трейлер 1:42, трейлер-боевик 3:01 и его v2 1:32 готовы 16.12.2026; актуальные v2.1 шести роликов с перегенерированными проблемными фрагментами — [ролики v2.1](#scene-17-v21). |
 | 18 | [Радист новогодний · «Связь для Деда Мороза и дачи»](#scene-18) | Евгений Радист, Дед Мороз, бабушка, антенна VARIUS PowerMax UNIBOX 22 | Добрый шуточный новогодний ролик 2:15 (9 × 15 с, 16:9, Seedance 2.0): Евгений выручает Деда Мороза без связи в лесу, дарит антенну VARIUS бабушке на дачу, видеозвонок оживает, финал с салютом под озвучку Евгения. 1 клип (`t4c.mp4`) готов, 8 кадров в очереди Topview. |
 | 19 | [Радист: Назад в будущее (Дикий Запад → ч/б 30-е)](#scene-19) | Евгений Радист, DeLorean, лошадь, бандит, ковбои, антенны VARIUS | Приключенческий ролик с юмором 2:45 (11 × 15 с, 16:9 без чёрных полей, Seedance 2.0, подготовлен на потом): Евгений на DeLorean с антенной VARIUS улетает из 2026-го в 1885-й, проходит дуэль, салун и скачку на коне, ловит сигнал для возврата — но попадает в ч/б 1930-е. 6 готовых клипов (`b4a/c/d/e/f`, `o3a`), 5 новых шотов в очереди Topview после Сцены 18. |
+| 20 | [Радист: Безумный Макс — Дорога ярости](#scene-20) | Евгений Радист, рейдеры пустоши, V8-перехватчик, антенна VARIUS PowerMax UNIBOX 22 | Постапокалиптический комедийный экшен 2:15 (9 × 15 с, строго full-bleed 16:9 без чёрных полей, Seedance 2.0, подготовлен на потом): погоня рейдеров за стабильным 5G, перехватчик с белой антенной VARIUS, настройка на ходу в песчаной буре и добрый финал в закат под озвучку Евгения. 9 новых шотов в очереди Topview после Сцен 18–19. |
 
 ## Сцены в работе
 
@@ -9640,4 +9641,264 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 **Действие:** Детективный офис 1930-х в глубоком чёрно-белом нуаре, дождь за окном, ретро-автомобиль на улице, тени жалюзи. Евгений уже в плаще и фетровой шляпе (в своих очках) сидит под настольной лампой и задумчиво изучает белую панель VARIUS с единственным цветным пятном в кадре — ярко-синим овалом «VARIUS». Похоже, чтобы выбраться из 30-х, снова придётся ловить связь!
 
 **Файл:** готовый проверенный клип `o3a.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/UNwMIcs5AgwCDQ). Для титров или продолжения также готовы и проверены ч/б клипы `o3b.mp4` ([переулок](https://yadi.sk/i/MpTFXcIHAtGXFw)), `o3c.mp4` ([стена расследования](https://yadi.sk/i/DfSJvujtT1XCxA)) и `o3d.mp4` ([крыша 30-х](https://yadi.sk/i/WMy9AvxJqVw6LA)).
+
+---
+
+<a id="scene-20"></a>
+
+## Сцена 20 — Радист: Безумный Макс — Дорога ярости
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_20","radist","varius","mad_max","fury_road","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее»). Сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (строго **full-bleed 16:9 без чёрных полей**, 720p, Seedance 2.0 Unlimited, 0 кредитов). Готовых постапокалиптических клипов в архиве не оказалось, поэтому все 9 кадров свежие (`20-S01`…`20-S09`); они добавлены в `ops/topview-launch-queue.json` после Сцены 18 и Сцены 19 (приоритет `-1.89`…`-1.81`, `state: waiting_for_slot`, `launch_readiness: deferred_for_later`, **не запускались**). Запуск в Topview — только через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
+
+**Задача (Виталик, 20.12.2026, `pt1556u`):** подготовить на потом ролик в духе «Безумного Макса: Дорога ярости» — огненная рыжая пустошь, ржавые боевые тачки, бешеная погоня за главным ресурсом пустоши (стабильным 5G-интернетом), перехватчик Евгения Радиста с чистой белой антенной **VARIUS PowerMax UNIBOX 22**, настройка на ходу сквозь песчаную бурю и добрый юморной финал под собственную озвучку Евгения.
+
+**Правило кадра и сборки (постоянное правило Виталика, `t1558u`):** все видео генерируются и монтируются **строго без чёрных полей** — полный кадр `16:9` от края до края (`full-bleed 16:9 frame edge-to-edge`), без letterbox, pillarbox и рамок; если в исходнике на монтаже появятся поля, их обязательно обрезать.
+
+### Референсы сцены 20 (все 16:9, 1280×720, <300 КБ, без чёрных полей)
+
+| Код | Файл в репозитории | Оригинал на Яндекс Диске | Назначение |
+|---|---|---|---|
+| `R1` | `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg` | в папке Сцены 17 | Каноническая голова Евгения Радиста (6 ракурсов) |
+| `R2` | `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | в папке Сцены 17 | Каноническая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/RQPt93efGVPzyA) | Постапокалиптический V8-перехватчик в рыжей пустоши с чистой белой антенной VARIUS на каркасе крыши |
+| `R4` | `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/OJthoJFHw6sn4w) | Евгений Радист в потёртой кожаной куртке и песчаном шарфе на фоне перехватчика в пустоши |
+| `R5` | `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/xH2bupzM-KJUxw) | Колонна ржавых рейдерских машин и байкеров в пустоши с рейдером-«роутероносцем» на капоте |
+
+[![Перехватчик с VARIUS](projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg)](https://yadi.sk/i/RQPt93efGVPzyA) [![Евгений в пустоши](projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg)](https://yadi.sk/i/OJthoJFHw6sn4w) [![Колонна рейдеров](projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg)](https://yadi.sk/i/xH2bupzM-KJUxw)
+
+### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей)
+
+<a id="20-S01"></a>
+#### Ш01 — Пустошь без связи — погоня за 5G · 0:00–0:15 · 20-S01
+
+**Действие:** Раскалённая рыжая пустошь в духе «Безумного Макса». По потрескавшемуся солончаку в столбах огненной пыли мчится колонна ржавых рейдерских багги, байков и боевого грузовика. Главный дефицит пустоши — не бензин и не вода, а стабильный интернет: рейдеры в очках и кожаных жилетах отчаянно смотрят в смартфоны, где крутится бесконечный кружок загрузки и горит «Нет сети». На капоте головной машины безумный рейдер размахивает высоким ржавым шестом с примотанным старым роутером, пытаясь поймать хоть одну палку.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, fiery orange wasteland energy with warm playful comedy.
+REFERENCES:
+- @Image1: chaotic convoy of rusted spiked wasteland buggies, dusty desert motorcycles, armored war-truck, and wild raider standing braced on the hood waving a tall rusted metal pole with a crooked three-antenna Wi-Fi router duct-taped to the top across cracked orange-red desert flats.
+
+TIMELINE:
+[0:00–0:05] Low sweeping tracking shot racing alongside the roaring post-apocalyptic raider convoy (match @Image1) kicking up massive glowing plumes of orange dust across a vast cracked salt flat under a blazing amber sky.
+[0:05–0:10] Fast punch-in cuts on the raiders: dusty bikers and truck crew in desert goggles hold up smartphones desperately tapping screens that show an endless spinning loading circle, zero signal bars, and a red no-service icon.
+[0:10–0:15] Heroic-comedic low angle on the wild bearded raider braced on the lead vehicle's hood (match @Image1), furiously shaking his tall rusted Wi-Fi router pole toward the sky like a war banner as the convoy roars forward in search of signal.
+
+END STATE: High-octane dusty chase underway, everyone desperate for mobile internet.
+CAMERA: Dynamic vehicle-mounted tracking camera, slight high-speed vibration, crisp sharp focus, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Blazing golden-orange desert sun, dramatic dusty sun flares, rich teal-and-amber cinematic color grade.
+AUDIO: Roaring V8 engines, revving dirt bikes, howling desert wind, pounding tribal rock war-drums, faint frustrated phone error beeps. No speech.
+NEGATIVE: AI voice, gibberish speech, gore, violence, weapons firing, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S02"></a>
+#### Ш02 — Появление Перехватчика с антенной VARIUS · 0:15–0:30 · 20-S02
+
+**Действие:** Из-за рыжего бархана с рёвом вылетает постапокалиптический матово-чёрный перехватчик с хромированным нагнетателем V8 и силовым каркасом. На крыше перехватчика комично контрастирует с ржавым железом идеально чистая белая квадратная антенна VARIUS PowerMax UNIBOX 22 с чётким круглым синим логотипом. В пыльной кабине за рулём спокойно сидит Евгений Радист в очках и кожаной куртке, уверенно улыбается, переключает передачу и смотрит в зеркало на приближающихся рейдеров.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, high-energy desert action with friendly humor.
+REFERENCES:
+- @Image1: Evgeny Radist (45-50 Russian man, short brown hair, rectangular dark-framed glasses, exact face).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered round blue circular logo reading VARIUS.
+- @Image3: rugged rusted matte-black V8 supercharged wasteland interceptor with roll cage and the spotless white VARIUS antenna mounted cleanly on the roof.
+- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf loosely around his neck.
+
+TIMELINE:
+[0:00–0:05] Dramatic low-angle slow-motion crest shot: the rusted matte-black V8 interceptor (match @Image3) rockets over a fiery orange desert dune in a spray of glowing sand, the spotless white square VARIUS antenna (match @Image2) gleaming cleanly atop its roof roll cage.
+[0:05–0:10] Smooth push-in on the pristine white VARIUS PowerMax UNIBOX 22 panel with its sharp round blue logo contrasting hilariously against the grimy rusted steel roll cage and roaring chrome supercharger.
+[0:10–0:15] Cut inside the dusty cab: Evgeny Radist (exact face, short brown hair, rectangular glasses from @Image1, dusty leather jacket and sandy scarf from @Image4) sits calmly behind the wheel with a warm confident half-smile, glances up at the rearview mirror seeing distant dust plumes, and smoothly shifts gears.
+
+END STATE: Evgeny accelerates smoothly across the desert flats ahead of the convoy.
+CAMERA: Epic low-angle desert tracking shot cutting to steady in-cab medium close-up, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm fiery golden-hour sunlight, dust motes glowing inside the cab, crisp highlight on the white VARIUS panel.
+AUDIO: Deep throaty V8 supercharger purr, tires crunching gravel, crisp mechanical gearshift click, energetic desert rock guitar riff. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S03"></a>
+#### Ш03 — Безумная погоня — роутер на шесте · 0:30–0:45 · 20-S03
+
+**Действие:** Бешеная погоня по потрескавшейся пустоши: перехватчик Евгения легко маневрирует впереди, а за ним вплотную несутся рейдеры на байках и боевом грузовике. Байкеры вытягивают вверх смартфоны с крутящимся кружком загрузки, а рейдер на капоте с роутером на шесте отчаянно тянется в сторону белой антенны VARIUS на крыше перехватчика — всем очевидно, за чем именно идёт охота.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, exhilarating comedic desert chase.
+REFERENCES:
+- @Image1: rusted matte-black V8 wasteland interceptor with the spotless white square VARIUS antenna (round blue logo) mounted cleanly on its roof roll cage.
+- @Image2: pursuing wasteland raider convoy of dusty motorcycles, rusted spiked buggies, armored truck, and the hood-raider waving the tall rusted Wi-Fi router pole.
+
+TIMELINE:
+[0:00–0:05] High-speed wide aerial tracking shot: the V8 interceptor (match @Image1) weaves swiftly across the cracked orange salt flats with the white VARIUS antenna standing out brightly on its roof, closely pursued by the roaring raider convoy (match @Image2) trailing huge amber dust rooster-tails.
+[0:05–0:10] Side-by-side chase shot: two dusty desert motorcyclists pull alongside the interceptor, one hand on the handlebars and the other holding up smartphones showing spinning buffering wheels, pointing eagerly toward the white VARIUS antenna on the roof.
+[0:10–0:15] Rear-angle shot from the interceptor looking back: the armored war-truck surges closer through glowing dust while the comical hood-raider leans forward waving his three-antenna Wi-Fi router pole frantically toward the white VARIUS panel ahead.
+
+END STATE: The convoy closes in right as dark towering orange dust clouds rise on the horizon.
+CAMERA: High-octane Russian-arm vehicle chase cinematography, fast kinetic pacing, sharp motion clarity, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: High-contrast scorching desert sun, shimmering heat haze, glowing orange dust backlit by sunbeams.
+AUDIO: Roaring engines, whining supercharger, dirt bike exhausts, rattling rusted metal, driving percussive chase drums. No speech.
+NEGATIVE: AI voice, gibberish speech, crashes, explosions, gore, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S04"></a>
+#### Ш04 — Песчаная буря накрывает трассу · 0:45–1:00 · 20-S04
+
+**Действие:** На горизонте вырастает гигантская стена огненной песчаной бури и накрывает всю колонну. Видимость падает до густой рыжей мглы, рейдерские байки сносит ветром, ржавый роутер на шесте гнётся под порывами. В кабине перехватчика Евгений остаётся совершенно невозмутим: видит, что на планшете на приборке сигнал просел до одной палки, спокойно усмехается и включает подсветку телеметрии — пора навести антенну.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, dramatic desert sandstorm spectacle with calm comedic contrast.
+REFERENCES:
+- @Image1: Evgeny Radist (short brown hair, rectangular dark-framed glasses, exact likeness).
+- @Image2: rusted matte-black V8 interceptor with white VARIUS antenna on roof.
+- @Image3: Evgeny in weathered dark-brown leather jacket and sandy scarf.
+- @Image4: pursuing raider convoy with Wi-Fi router pole.
+
+TIMELINE:
+[0:00–0:05] Epic wide shot: a colossal glowing wall of orange-red sandstorm sweeps across the wasteland horizon and engulfs both the interceptor (match @Image2) and the pursuing raider convoy (match @Image4) in swirling amber dust clouds.
+[0:05–0:10] Inside the roaring sandstorm: visibility drops into luminous orange mist, headlights pierce the dust, and the hood-raider's rusted Wi-Fi router pole bends wildly in the gale while bikers wobble and shield their goggles.
+[0:10–0:15] Calm contrast inside the interceptor cab: Evgeny Radist (match @Image1 and @Image3, short brown hair, glasses, calm amused half-smile) glances at a rugged dashboard tablet showing signal dropping to one blinking amber bar in the storm, flips a chunky metal toggle switch, and looks up toward the roof mast ready to adjust the antenna.
+
+END STATE: Evgeny prepares to align the VARIUS antenna right inside the sandstorm.
+CAMERA: Sweeping wide spectacle cutting to tight dramatic handheld inside the storm, then rock-steady composed shot inside the cab, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Intense glowing burnt-orange storm ambiance, piercing warm headlights, cool cyan glow of the dashboard telemetry screen on Evgeny's glasses.
+AUDIO: Howling sandstorm wind, sand pelting steel body panels, steady V8 rumble, crisp metallic toggle switch click, tense rising cinematic synth pulse. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S05"></a>
+#### Ш05 — Настройка VARIUS на полном ходу · 1:00–1:15 · 20-S05
+
+**Действие:** Фирменный эффектный и ироничный момент: прямо на ходу сквозь рыжую пылевую бурю Евгений приподнимается из открытого люка/окна перехватчика, держится за каркас безопасности и своим уверенным спокойным движением радиоинженера точно разворачивает чистую белую антенну VARIUS PowerMax UNIBOX 22 к горизонту. Песчаный шарф развевается на ветру, на лице спокойная улыбка — ни капли паники.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, heroic comedic centerpiece shot.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered crisp round blue logo reading VARIUS.
+- @Image3: rusted matte-black V8 wasteland interceptor with roof roll cage and white VARIUS antenna mounted on its sturdy steel mast.
+- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf around his neck.
+
+TIMELINE:
+[0:00–0:05] Heroic dynamic tracking shot beside the speeding interceptor (match @Image3) cutting through glowing orange sandstorm mist: Evgeny Radist (match @Image1 and @Image4, short brown hair, glasses, sandy scarf fluttering wildly in the wind) rises smoothly through the open roof hatch / side roll-cage frame with effortless balance.
+[0:05–0:10] Crisp medium close-up: gripping the roll cage with one hand, Evgeny reaches up with his other hand to the spotless matte-white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, sharp round blue VARIUS logo clearly visible) and smoothly rotates it precisely by thirty degrees toward the horizon with a calm engineer's touch, locking the clamp cleanly.
+[0:10–0:15] Evgeny glances toward camera with his relaxed, confident half-smile as orange desert wind whips past his jacket and the pristine white VARIUS panel gleams steadily atop the roaring war machine.
+
+END STATE: VARIUS antenna perfectly aligned at full speed inside the storm.
+CAMERA: Smooth stabilized gimbal tracking camera mounted alongside the interceptor roof, dramatic shallow depth of field on swirling amber dust, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Glowing amber desert storm rim-light outlining Evgeny and the crisp white VARIUS panel, natural cinematic skin tones.
+AUDIO: Rushing wind, roaring V8 engine, crisp mechanical metallic lock click of the antenna mount, triumphant soaring electric guitar chord. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting or peeling antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S06"></a>
+#### Ш06 — Пять делений 5G в эпицентре бури · 1:15–1:30 · 20-S06
+
+**Действие:** Камера ныряет в кабину: на планшете на приборной панели шкала связи мгновенно прыгает с 1 деления на полные 5 делений 5G, стрелка спидтеста улетает в максимум. Снаружи от белой антенны VARIUS на крыше перехватчика расходится тонкая аккуратная голубоватая волна сигнала, словно маяк разрезающая рыжую пылевую мглу. Евгений довольно кивает.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, satisfying high-tech triumph in the dusty wasteland.
+REFERENCES:
+- @Image1: Evgeny Radist (short brown hair, rectangular dark-framed glasses, exact face).
+- @Image2: spotless matte-white VARIUS PowerMax UNIBOX 22 panel antenna with crisp round blue VARIUS logo.
+- @Image3: rusted matte-black V8 interceptor with white VARIUS antenna on roof roll cage.
+- @Image4: Evgeny in dusty dark-brown leather jacket and sandy scarf.
+
+TIMELINE:
+[0:00–0:05] Tight close-up on the rugged dashboard telemetry screen inside the interceptor cab: the signal meter leaps instantly from one weak bar to five full bright-green bars with a crisp '5G' indicator, while a digital speedtest gauge needle rockets cleanly to maximum speed.
+[0:05–0:10] Quick cut to Evgeny Radist (match @Image1 and @Image4) back behind the wheel, giving a calm satisfied nod and warm smile as green screen light reflects softly in his glasses.
+[0:10–0:15] Sweeping exterior crane shot pulling up and back from the speeding interceptor (match @Image3): a subtle, refined, translucent glowing cyan-white radio wave ring pulses gracefully outward from the pristine white VARIUS antenna (match @Image2) on the roof, slicing cleanly through the swirling orange sandstorm dust toward the pursuing convoy behind.
+
+END STATE: Powerful clean 5G signal wave radiates across the wasteland toward the raiders.
+CAMERA: Crisp macro dashboard close-up cutting to warm portrait, then sweeping aerial pull-back, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Vivid emerald-cyan dashboard glow contrasting with fiery amber sandstorm outside, clean subtle cyan light ripple from the antenna.
+AUDIO: Crisp digital lock-on chime, ascending speedtest whoosh, resonant low-frequency sci-fi radio pulse layered over roaring V8 engine and triumphant drums. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, messy HUD clutter, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S07"></a>
+#### Ш07 — Импульс связи накрывает рейдеров · 1:30–1:45 · 20-S07
+
+**Действие:** Волна стабильной связи накрывает преследующую колонну рейдеров: все смартфоны и планшеты на байках и боевом грузовике хором пиликают и загораются полными 5 делениями 5G! Суровые рейдеры замирают от восторга — на экранах мгновенно прогружаются видеозвонки с улыбающимися родными, карты и смешные ролики. Даже безумный рейдер на капоте с восхищением бросает свой кривой шест с роутером и расплывается в улыбке, глядя в оживший смартфон.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic payoff.
+REFERENCES:
+- @Image1: wasteland raider convoy of rusted spiked buggies, dusty motorcycles, armored war-truck, and the bearded hood-raider with desert goggles and tall rusted Wi-Fi router pole.
+
+TIMELINE:
+[0:00–0:05] Wide tracking shot on the pursuing raider convoy (match @Image1) emerging from thinning orange dust: a subtle translucent cyan signal shimmer sweeps across the vehicles, and dozens of smartphones held up by dusty raiders simultaneously light up bright and chime with full green 5G signal bars.
+[0:05–0:10] Fast joyful reaction cuts: a fierce leather-clad biker laughs in amazement as a lively video call with a smiling family pops onto his phone; truck raiders crowd excitedly around a tablet loading a crisp map and funny cat video.
+[0:10–0:15] Comedic hero close-up on the wild bearded hood-raider (match @Image1): he stares wide-eyed at his buzzing smartphone lighting up with full 5G bars, happily lets go of his useless bent Wi-Fi router pole which clatters aside onto the hood, pushes up his goggles, and beams with pure delight.
+
+END STATE: The entire fierce raider convoy is instantly won over by working 5G internet.
+CAMERA: Dynamic vehicle tracking shot into punchy comedic reaction close-ups, crisp focus, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Clearing golden desert sunlight breaking through orange dust haze, warm bright smartphone glow lighting up the raiders' dusty delighted faces.
+AUDIO: Chorus of cheerful smartphone notification chimes and connection dings, joyful laughter and cheers under fading engine roar, upbeat playful rock riff. No speech.
+NEGATIVE: AI voice, gibberish speech, violence, weapons, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S08"></a>
+#### Ш08 — Торможение в пыли и лайки пустоши · 1:45–2:00 · 20-S08
+
+**Действие:** Комедийная развязка: вся грозная колонна рейдеров дружно бьёт по тормозам в гигантских облаках золотистой пыли и останавливается посреди пустоши. Вместо погони байкеры и экипаж грузовика радостно машут вслед уходящему перехватчику Евгения, поднимают вверх большие пальцы (лайки) и светящиеся смартфоны, приветствуя белую антенну VARIUS на крыше.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, celebratory comedic desert finale.
+REFERENCES:
+- @Image1: rusted matte-black V8 wasteland interceptor with the spotless white square VARIUS antenna (round blue logo) on its roof roll cage.
+- @Image2: wasteland raider convoy of dusty motorcycles, rusted buggies, and armored war-truck.
+
+TIMELINE:
+[0:00–0:05] Dramatic wide desert shot: the entire pursuing raider convoy (match @Image2) slams on the brakes together across the cracked orange salt flat, skidding sideways to a harmless halt in giant cinematic curtains of sunlit golden dust.
+[0:05–0:10] Medium panning shot across the halted convoy: dusty desert bikers and truck raiders stand up on their seats and running boards cheering warmly, waving both arms, flashing enthusiastic thumbs-up likes, and holding up their glowing working smartphones in gratitude.
+[0:10–0:15] Over-the-shoulder shot past the cheering raiders looking ahead: Evgeny's V8 interceptor (match @Image1) cruises smoothly away down the open desert track with the pristine white VARIUS PowerMax UNIBOX 22 antenna standing proud and bright against the clearing amber sky.
+
+END STATE: Happy cheering wasteland crowd saluting the departing interceptor.
+CAMERA: Sweeping wide brake-skid shot into joyful handheld pan across the raiders, then clean telephoto farewell shot, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Glorious warm late-afternoon golden sun breaking cleanly through settling amber dust clouds, rich cinematic rim-lighting.
+AUDIO: Screeching gravel brake skids, engines idling down, enthusiastic crowd cheers and whistles, warm uplifting triumphant rock-folk guitars. No speech.
+NEGATIVE: AI voice, gibberish speech, crashes, weapons, violence, distorted VARIUS logo, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="20-S09"></a>
+#### Ш09 — Финал в закат · под озвучку Евгения · 2:00–2:15 · 20-S09
+
+**Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (рот закрыт, без сгенерированной речи — идеально чистый план под собственную финальную озвучку Евгения). На крыше сияет белая антенна VARIUS с синим логотипом. Камера плавно отъезжает, и перехватчик неспешно уходит в огненный закат.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg`
+
+```text
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, warm confident sunset closing shot designed for owner's own voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp round blue logo reading VARIUS.
+- @Image3: rusted matte-black V8 wasteland interceptor with the white VARIUS antenna on its roof roll cage.
+- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf standing in front of the interceptor in the orange desert.
+
+TIMELINE:
+[0:00–0:07] Smooth cinematic medium close-up in warm golden sunset light (match @Image4): Evgeny Radist (exact likeness, short brown hair, rectangular glasses from @Image1) stands relaxed beside his idling V8 interceptor, looking calmly straight into the camera with a warm, friendly, confident closed-mouth smile and a gentle welcoming nod (strictly silent, mouth closed, no lip-sync or speech, clean for real voiceover). Behind his shoulder, the pristine white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roll cage (match @Image3).
+[0:07–0:15] Slow graceful crane pull-back and smooth cut to wide sunset vista: Evgeny climbs back into the cab and the matte-black interceptor with its spotless white VARIUS antenna cruises steadily along the open cracked desert plain straight toward the blazing golden-orange horizon as gentle dust trails glow in the sunset.
+
+END STATE: Iconic calm farewell into the fiery desert sunset, spotless VARIUS antenna silhouetted against warm sky.
+CAMERA: Silky gimbal medium portrait transitioning into majestic slow aerial pull-back, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Rich blazing golden-hour sunset, long warm desert shadows, crisp clean reflection on the white VARIUS panel and Evgeny's glasses.
+AUDIO: Warm gentle desert breeze, mellow idling V8 purr, soft acoustic-electric sunset rock outro fading smoothly so voiceover sits cleanly on top. No speech.
+NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
 
