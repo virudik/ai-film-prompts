@@ -1,23 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T20:30:35Z",
+  "checked_at": "2026-12-19T20:40:34Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
   "active": [
-    {
-      "project": "raznoe",
-      "scene_id": 15,
-      "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
-      "model": "Seedance 2.0",
-      "status": "running",
-      "started_at": "2026-12-13T20:05:55Z",
-      "queue_count": null,
-      "wait_seconds": null,
-      "label": "15 · Seedance 2.0",
-      "part": "Seedance 2.0",
-      "confidence": "prompt normalized match with project raznoe master block 15 · Seedance 2.0 (robot)"
-    },
     {
       "project": "stikhiy",
       "scene_id": 1,
@@ -25,8 +12,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-15T20:20:20Z",
-      "queue_count": 1245,
-      "wait_seconds": 34560,
+      "queue_count": 1621,
+      "wait_seconds": 51391,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -38,8 +25,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-16T20:18:25Z",
-      "queue_count": 1630,
-      "wait_seconds": 51840,
+      "queue_count": 1955,
+      "wait_seconds": 68671,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -51,14 +38,26 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-14T20:15:51Z",
-      "queue_count": 722,
-      "wait_seconds": 17280,
+      "queue_count": 1236,
+      "wait_seconds": 34110,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
     }
   ],
   "recent": [
+    {
+      "project": "raznoe",
+      "scene_id": 15,
+      "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
+      "model": "Seedance 2.0",
+      "final_status": "success",
+      "finished_at": "2026-12-19T20:33:06Z",
+      "started_at": "2026-12-13T20:05:55Z",
+      "label": "15 · Seedance 2.0",
+      "part": "Seedance 2.0",
+      "recorded_at": "2026-12-19T20:40:37Z"
+    },
     {
       "project": "raznoe",
       "scene_id": 15,
