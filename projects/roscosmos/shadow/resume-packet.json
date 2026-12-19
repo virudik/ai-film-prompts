@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "roscosmos",
   "project_name": "Роскосмос",
-  "checked_at": "2026-12-19T04:23:36+00:00",
-  "source_head": "dcd1bbe251fd9129b479c89504987e92204ec6cf",
-  "source_fingerprint": "9512bb24f89029b5710a0eeae3303d1d775ab97da20b4799eda247ffac3fa2ce",
+  "checked_at": "2026-12-19T04:53:06+00:00",
+  "source_head": "830c24278715145b73d43f14d529fb87c7f9a753",
+  "source_fingerprint": "57a9b8277b2006797b83110d1d4bc0ddc0fe27df9a5171c27963982438a7bfc8",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -173,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "8094ad6c1401c785d9202ad3e377e521759cb40fd1d9ca668ed6855481371285",
+      "sha256": "161a17ec5d3a09d55b19ba0c64f59a5bf5024273113b19d1f2053fd8d94f5ef6",
       "bytes": 30047
     },
     {
