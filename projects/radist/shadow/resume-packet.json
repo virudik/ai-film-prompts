@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "generator": "continue-2.0",
+  "project": "radist",
+  "project_name": "Радист",
+  "checked_at": "2026-12-19T22:51:11+00:00",
+  "source_head": "ca921d3496279d85ad8b3640edda0d91365bc9ed",
+  "source_fingerprint": "90828ce1871dc13aa975985e523c240c5dc020b671ff98cfcaedf9e8ec964904",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
+  "execution_authorized": false,
+  "handoff_receipt": null,
+  "reasons": [
+    "Malformed recovery data: missing or unsafe source: projects/radist/reports/current-work-checkpoint.md",
+    "missing or unsafe source: projects/radist/reports/current-work-checkpoint.md"
+  ],
+  "selected_work": null,
+  "checkpoint_text": "",
+  "invariants": [
+    {
+      "id": "INV-AUTH",
+      "rule": "Since 11.10.2026: GitHub main = canon (master + 7 docs, status, site); Drive / Notion / Library / Project files = read-only backups; Topview = telemetry; Notion = story.",
+      "owner_doc": "NEW-CHAT-HANDOFF.md",
+      "anchor": "^## ИЗМЕНЕНИЕ ИСТОЧНИКА ИСТИНЫ"
+    },
+    {
+      "id": "INV-ONE-MASTER",
+      "rule": "One master: video-prompts.md in GitHub main; no v2/final/copy.",
+      "owner_doc": "AI-PROJECT-GUIDE.md",
+      "anchor": "^## 3\\. Master"
+    },
+    {
+      "id": "INV-FRESH-WRITE",
+      "rule": "Before any master write: fresh git pull of main; minimal commit → SYNC-TRIGGER → validator health=ok → Pages → verification; rejected push = another writer, redo from scratch.",
+      "owner_doc": "NEW-CHAT-HANDOFF.md",
+      "anchor": "^## ИЗМЕНЕНИЕ ИСТОЧНИКА ИСТИНЫ"
+    },
+    {
+      "id": "INV-SERIAL-DOCS",
+      "rule": "Instruction edits: fresh pull → minimal commit → scripts/cert_github.py → push → verify; never replay a stale write.",
+      "owner_doc": "NEW-CHAT-HANDOFF.md",
+      "anchor": "^## ИЗМЕНЕНИЕ ИСТОЧНИКА ИСТИНЫ"
+    },
+    {
+      "id": "INV-SCENE-ID",
+      "rule": "Scene IDs stable; retired IDs never reused; rerender keeps the same Scene ID.",
+      "owner_doc": "AI-PROJECT-GUIDE.md",
+      "anchor": "^## 3\\. Master"
+    },
+    {
+      "id": "INV-SUCCESS-NOT-APPROVAL",
+      "rule": "Topview technical success ≠ editorial approval; never auto approve/rerun/delete/close.",
+      "owner_doc": "SYNC-RUNBOOK.md",
+      "anchor": "^## 10\\. Topview telemetry"
+    },
+    {
+      "id": "INV-SLOTS",
+      "rule": "Slot capacity 6; one active task = one slot; a terminal task frees its slot at once; canonical slow is cleared only by an explicit owner button (11.10.2026), never by a technical terminal.",
+      "owner_doc": "ops/TOPVIEW-CANONICAL-STATE.md",
+      "anchor": "^### Точное ТЗ — Topview slow slots"
+    },
+    {
+      "id": "INV-ONE-MONITOR",
+      "rule": "One writer, decided by monitor-role.json + scripts/monitor_role.py: since 13.10.2026 the GitHub robot (topview-robot.yml → robot_telemetry.py, every 10 min via Supabase pg_cron) is primary, ChatGPT is standby and takes over only after 180 min without a verified healthy robot cycle; the Claude monitor is off; kill switch ROBOT_TELEMETRY=shadow. Old ChatGPT HH:00 monitor and archived Recovery/slot-watcher stay off.",
+      "owner_doc": "NEW-CHAT-HANDOFF.md",
+      "anchor": "^## ИЗМЕНЕНИЕ ИСТОЧНИКА ИСТИНЫ"
+    },
+    {
+      "id": "INV-NO-FAKE-TIME",
+      "rule": "Never fake checked_at/queue/ETA; partial phases keep last confirmed timestamps.",
+      "owner_doc": "ops/TOPVIEW-CANONICAL-STATE.md",
+      "anchor": "^### Background connector degradation"
+    },
+    {
+      "id": "INV-OWNER-BOUNDARY",
+      "rule": "Owner decides only creative/editorial choices, ambiguous task↔Scene mapping, approval, rerender, deletion/closing; deterministic work is done by the agent; never ask for info already in sources.",
+      "owner_doc": "AI-PROJECT-GUIDE.md",
+      "anchor": "^## 14\\. Поведение нового сменщика"
+    },
+    {
+      "id": "INV-PROMPT-AUTONOMY",
+      "rule": "Every copyable prompt is self-contained: identity lock, reference roles/priority, camera/space, timeline, native audio, negatives, FRAME FILL.",
+      "owner_doc": "PROMPT-STYLE-GUIDE.md",
+      "anchor": "^## 16A\\. Автономность"
+    },
+    {
+      "id": "INV-MATERIAL-CHANGE",
+      "rule": "Material workflow/site/authority/recovery change → relevant canonical docs + SAME handoff → cert_github.py certificate → push to main → Notion pointer → backup copies (best-effort).",
+      "owner_doc": "SYNC-RUNBOOK.md",
+      "anchor": "^## 9\\. Material Change Documentation Rule"
+    },
+    {
+      "id": "INV-NO-CREDITS",
+      "rule": "Agents may launch only owner-authorized queue items via the website in Unlimited mode at zero credits. Paid Topview launches are performed only by the owner.",
+      "owner_doc": "SYNC-RUNBOOK.md",
+      "anchor": "^## Scene Reference Pack automation"
+    },
+    {
+      "id": "INV-LIBRARY-NONBLOCKING",
+      "rule": "Library is best-effort, never a completion gate.",
+      "owner_doc": "SYNC-RUNBOOK.md",
+      "anchor": "^## LIBRARY RECOVERY"
+    },
+    {
+      "id": "INV-DONE",
+      "rule": "Never say «готово» before the relevant read-back/verification passed.",
+      "owner_doc": "SYNC-RUNBOOK.md",
+      "anchor": "^## 14\\. Verification before final answer"
+    }
+  ],
+  "read_next": [],
+  "live_checks_required": [
+    "Fresh main and canon lock before writing",
+    "Open owner_decisions and agent inbox; do not infer approval from this packet",
+    "Current capabilities; for a video submit use all-project slot scan, input/QC, Unlimited0 and CAS claim"
+  ],
+  "queue_recovery": {
+    "unresolved": [],
+    "existing_task_count": 0,
+    "existing_tasks": [],
+    "next_candidates": [],
+    "rule": "Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconcile first; no retry."
+  },
+  "sources": [
+    {
+      "file": "AI-PROJECT-GUIDE.md",
+      "sha256": "2b570783885028ad9a4e554829a6d4a8f8347545027cd1501b5c7c02ca6dcdd9",
+      "bytes": 44707
+    },
+    {
+      "file": "BACKUP-AI-RUNBOOK.md",
+      "sha256": "e03990cd9de351423ce9d3075c79826756b08c8741dbb009a44ed5e5805d51c7",
+      "bytes": 23014
+    },
+    {
+      "file": "NEW-CHAT-HANDOFF.md",
+      "sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
+      "bytes": 56079
+    },
+    {
+      "file": "PROMPT-STYLE-GUIDE.md",
+      "sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
+      "bytes": 81939
+    },
+    {
+      "file": "README-AI-SYNC.md",
+      "sha256": "54651c9e8876d6b824a6bea2200aaf948a4f2c3b50fb86b4da50452e6df49e28",
+      "bytes": 18962
+    },
+    {
+      "file": "SYNC-RUNBOOK.md",
+      "sha256": "c7e589b15bdb8f19fd7a0b324f9a8471c67de9a03f8dd4a99e38b90172c9a7fe",
+      "bytes": 88462
+    },
+    {
+      "file": "USER-GUIDE.md",
+      "sha256": "640e2a4a614b8c89173de2ac7911705ac86396a4fce389eea713f0c6691be7ba",
+      "bytes": 85769
+    },
+    {
+      "file": "instruction-sync-status.json",
+      "sha256": "3e1622f642152a92a0876766f7a6ddf13a5f5b81a1a0e64cafad35218aff991e",
+      "bytes": 5135
+    },
+    {
+      "file": "monitor-role.json",
+      "sha256": "47c21b6d9470726545b00fa27d3077fc1d88f5cb3863e94a73237767ed5aafa1",
+      "bytes": 4486
+    },
+    {
+      "file": "ops/CONTINUE-PROTOCOL.md",
+      "sha256": "e69d28320739c3ca6be991d06359f84ac23a4ea589b062022216d5933dd65bde",
+      "bytes": 43825
+    },
+    {
+      "file": "project-status.json",
+      "sha256": "23adb3edbe5a601c3c80d94def2e0faf948ea037e51b788d0380439b972793eb",
+      "bytes": 30046
+    },
+    {
+      "file": "projects/README.md",
+      "sha256": "a134a0f7f66ad26b24c7035b0989423711d896d5b2d43ac26ad3238da83a18c5",
+      "bytes": 18438
+    },
+    {
+      "file": "projects/projects.json",
+      "sha256": "3163336d7e8b0ce33e90ebf42a109b9495e3b5ae9111797c8d1d507c280cbd9e",
+      "bytes": 13334
+    },
+    {
+      "file": "projects/radist/HANDOFF.md",
+      "sha256": "e79794dcd70b8b1283ce6caf8b8669ee118cce6da03cf40acfbe73a6caac5722",
+      "bytes": 1864
+    },
+    {
+      "file": "projects/radist/INSTRUCTIONS.md",
+      "sha256": "aaf71e30a930e649e165ba7a8cc4f4ecb2fe0481d66bc076ba5b56098e31d88b",
+      "bytes": 1595
+    },
+    {
+      "file": "projects/radist/ops/topview-launch-queue.json",
+      "sha256": "2dab8e9001bb3c7481bbb35e69d773b0da223a9d5f1fad959415db86f7f9dcf1",
+      "bytes": 558
+    },
+    {
+      "file": "projects/radist/project-status.json",
+      "sha256": "c5d31a0523ac8c08de638f371b2ae88d3c91c7c3cbdec0b05719fe400babe131",
+      "bytes": 9720
+    },
+    {
+      "file": "projects/radist/video-prompts.md",
+      "sha256": "3469c9f681a127b47a8e86efe85a3b01603f2a40624328b250c46c0466f88fa9",
+      "bytes": 198365
+    },
+    {
+      "file": "projects/radist/work-resume-register.json",
+      "sha256": "c5d1773006e5021ad254e176b08bf803199a3dd7a2bfe85d77ce096282feaf86",
+      "bytes": 837
+    },
+    {
+      "file": "shadow/current-checkpoint.md",
+      "sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
+      "bytes": 56079
+    },
+    {
+      "file": "shadow/takeover-brief.json",
+      "sha256": "abfd2e575f2dbf6d2ddf87d1f9f9fe7b329236d00e372bb2bc34d4156730214f",
+      "bytes": 32937
+    },
+    {
+      "file": "video-prompts.md",
+      "sha256": "864c466d84356ec8b840b2d255b3e02ef61737d66be17fb3f05c2883a19881ca",
+      "bytes": 2462832
+    }
+  ],
+  "packet_bytes": 4018
+}
