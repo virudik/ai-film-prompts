@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T22:51:18Z",
+  "synced_at": "2026-12-19T22:51:30Z",
   "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "20.12.2026 · проект «Радист» выделен из «Разного»; перенесены 4 сцены (ролики v3/v4 и клипы VARIUS, новогодняя история с Дедом Морозом, «Назад в будущее: Дикий Запад → ч/б 30-е», «Безумный Макс — Дорога ярости»), референсы и очередь Topview.",
   "canonical_master_sha256": "3469c9f681a127b47a8e86efe85a3b01603f2a40624328b250c46c0466f88fa9",
@@ -24,20 +24,20 @@
   "latest_scene": 4,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "error",
-    "snapshot_at": "2026-12-19T22:05:29.132Z",
+    "health": "ok",
+    "snapshot_at": "2026-12-19T22:51:28.000Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.764,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
         "drive_copy_checked_at": "2026-12-19T09:15:14.495Z",
         "drive_copy_modified_at": "2026-12-17T09:52:39.465Z",
-        "github_blob": "decba04346f5d141b7f9f72eb1f4d4046ff265d0",
-        "mirror_sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
+        "github_blob": "9f32ced514a0718f6f1d3c6ddd79161f33084e37",
+        "mirror_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
         "match": true,
         "drive_copy_match": false
       },
@@ -103,14 +103,12 @@
       }
     }
   },
-  "warnings": [
-    "instruction_sync_error"
-  ],
+  "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "error",
-      "age_hours": 0.764,
-      "blocking": true
+      "state": "ok",
+      "age_hours": 0.001,
+      "blocking": false
     },
     "topview_task_map": {
       "state": "unverified",
@@ -212,7 +210,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-19T22:51:18Z",
+    "synced_at": "2026-12-19T22:51:30Z",
     "canonical_master_sha256": "3469c9f681a127b47a8e86efe85a3b01603f2a40624328b250c46c0466f88fa9",
     "canonical_revision_sha256": "89b5c85b493dcfea4d54125f239e7e8c8b4c93aa47ef1542fbf3aae21e644365",
     "scene_count": 4,
@@ -225,10 +223,10 @@
     ],
     "work_items": [],
     "slow_scenes": [],
-    "health": "error",
-    "instruction_sync_health": "error"
+    "health": "ok",
+    "instruction_sync_health": "ok"
   },
-  "health": "error",
+  "health": "ok",
   "checks": {
     "declared_scene_count_matches_sections": true,
     "declared_scene_count_matches_toc": true,
@@ -260,7 +258,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": false
+    "instruction_mirrors_match_drive": true
   },
   "project": "radist",
   "project_name": "Радист"

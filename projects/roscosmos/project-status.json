@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/roscosmos/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T22:51:17Z",
+  "synced_at": "2026-12-19T22:51:30Z",
   "revision_date": "26.11.2026",
   "master_declared_last_full_sync": "05.11.2026 · Терра Тех 26–30: пять восстановленных PNG ChatGPT на местах, прежние байты как *-old.png, 15 видеопромтов горизонтальные; очередь не менялась",
   "canonical_master_sha256": "6483a585291928b56b4071c88d7f88d1beb36367b1a3446d4e978fbbcb9a209a",
@@ -50,20 +50,20 @@
   "latest_scene": 30,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "error",
-    "snapshot_at": "2026-12-19T22:05:29.132Z",
+    "health": "ok",
+    "snapshot_at": "2026-12-19T22:51:28.000Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.763,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
         "drive_copy_checked_at": "2026-12-19T09:15:14.495Z",
         "drive_copy_modified_at": "2026-12-17T09:52:39.465Z",
-        "github_blob": "decba04346f5d141b7f9f72eb1f4d4046ff265d0",
-        "mirror_sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
+        "github_blob": "9f32ced514a0718f6f1d3c6ddd79161f33084e37",
+        "mirror_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
         "match": true,
         "drive_copy_match": false
       },
@@ -129,14 +129,12 @@
       }
     }
   },
-  "warnings": [
-    "instruction_sync_error"
-  ],
+  "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "error",
-      "age_hours": 0.763,
-      "blocking": true
+      "state": "ok",
+      "age_hours": 0.001,
+      "blocking": false
     },
     "topview_task_map": {
       "state": "unverified",
@@ -754,7 +752,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "26.11.2026",
-    "synced_at": "2026-12-19T22:51:17Z",
+    "synced_at": "2026-12-19T22:51:30Z",
     "canonical_master_sha256": "6483a585291928b56b4071c88d7f88d1beb36367b1a3446d4e978fbbcb9a209a",
     "canonical_revision_sha256": "ab163ae09a2f54a9687239da1c032e8e64fc93b838f62c1e568e16800fdbbe40",
     "scene_count": 30,
@@ -793,10 +791,10 @@
     ],
     "work_items": [],
     "slow_scenes": [],
-    "health": "error",
-    "instruction_sync_health": "error"
+    "health": "ok",
+    "instruction_sync_health": "ok"
   },
-  "health": "error",
+  "health": "ok",
   "checks": {
     "declared_scene_count_matches_sections": true,
     "declared_scene_count_matches_toc": true,
@@ -828,7 +826,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": false
+    "instruction_mirrors_match_drive": true
   },
   "project": "roscosmos",
   "project_name": "Роскосмос"

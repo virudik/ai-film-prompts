@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T22:51:17Z",
+  "synced_at": "2026-12-19T22:51:30Z",
   "revision_date": "17.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
   "canonical_master_sha256": "59b69483650ef7b4385b480b3332b71ab479a4f7580b9170c31352b13cb5fa8d",
@@ -21,20 +21,20 @@
   "latest_scene": 1,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "error",
-    "snapshot_at": "2026-12-19T22:05:29.132Z",
+    "health": "ok",
+    "snapshot_at": "2026-12-19T22:51:28.000Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.763,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
         "drive_copy_checked_at": "2026-12-19T09:15:14.495Z",
         "drive_copy_modified_at": "2026-12-17T09:52:39.465Z",
-        "github_blob": "decba04346f5d141b7f9f72eb1f4d4046ff265d0",
-        "mirror_sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
+        "github_blob": "9f32ced514a0718f6f1d3c6ddd79161f33084e37",
+        "mirror_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
         "match": true,
         "drive_copy_match": false
       },
@@ -100,14 +100,12 @@
       }
     }
   },
-  "warnings": [
-    "instruction_sync_error"
-  ],
+  "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "error",
-      "age_hours": 0.763,
-      "blocking": true
+      "state": "ok",
+      "age_hours": 0.001,
+      "blocking": false
     },
     "topview_task_map": {
       "state": "unverified",
@@ -140,7 +138,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "17.12.2026",
-    "synced_at": "2026-12-19T22:51:17Z",
+    "synced_at": "2026-12-19T22:51:30Z",
     "canonical_master_sha256": "59b69483650ef7b4385b480b3332b71ab479a4f7580b9170c31352b13cb5fa8d",
     "canonical_revision_sha256": "4cfe60c8b4d60df4b4028aca1492bcce1b2e434131a4b1df25dbc3b2ce77e5d3",
     "scene_count": 1,
@@ -150,10 +148,10 @@
     ],
     "work_items": [],
     "slow_scenes": [],
-    "health": "error",
-    "instruction_sync_health": "error"
+    "health": "ok",
+    "instruction_sync_health": "ok"
   },
-  "health": "error",
+  "health": "ok",
   "checks": {
     "declared_scene_count_matches_sections": true,
     "declared_scene_count_matches_toc": true,
@@ -185,7 +183,7 @@
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
     "scene_meta_target_engine_valid": true,
-    "instruction_mirrors_match_drive": false
+    "instruction_mirrors_match_drive": true
   },
   "project": "stikhiy",
   "project_name": "Стахий"
