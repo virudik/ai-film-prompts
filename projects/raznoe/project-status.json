@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T18:52:21Z",
-  "revision_date": "17.12.2026",
+  "synced_at": "2026-12-19T21:31:23Z",
+  "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
-  "canonical_master_sha256": "0ea76335f4e0765b6db410cd1ba29aabbce4f2ee940b8971c441833ac8249ce7",
-  "canonical_revision_sha256": "a13dac61207410f561afd4ca43583469e869bc11782960f90583376804522078",
-  "canonical_master_bytes": 1287963,
+  "canonical_master_sha256": "81c40295781c0fb4cf3f9d32093defabcc28e2bdc1c33db7651a4b42ac843e19",
+  "canonical_revision_sha256": "83ad8555560bf82920a28168dcea564f5c4f110c4c577895f1ddf9b8dbf46302",
+  "canonical_master_bytes": 1295809,
   "scenes": 17,
   "prompt_texts": 219,
   "work_items": [],
@@ -38,21 +38,21 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-19T09:15:14.495Z",
+    "snapshot_at": "2026-12-19T21:31:19.516Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 9.618,
+    "age_hours_at_status_build": 0.001,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
         "drive_copy_checked_at": "2026-12-19T09:15:14.495Z",
         "drive_copy_modified_at": "2026-12-17T09:52:39.465Z",
-        "github_blob": "858c7eb60ac7b38b4a52a8f9a9553dd8c3bf9932",
-        "mirror_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
+        "github_blob": "744846066ec15f2e0b69f1c021f9f56f3ed29968",
+        "mirror_sha256": "cfc6e186a54d84330a9b226a54bbb5e3830ee7a36101ffd275dc90233512c06a",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -120,7 +120,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 9.618,
+      "age_hours": 0.001,
       "blocking": false
     },
     "topview_task_map": {
@@ -464,10 +464,10 @@
     }
   },
   "audit_fingerprint": {
-    "revision_date": "17.12.2026",
-    "synced_at": "2026-12-19T18:52:21Z",
-    "canonical_master_sha256": "0ea76335f4e0765b6db410cd1ba29aabbce4f2ee940b8971c441833ac8249ce7",
-    "canonical_revision_sha256": "a13dac61207410f561afd4ca43583469e869bc11782960f90583376804522078",
+    "revision_date": "20.12.2026",
+    "synced_at": "2026-12-19T21:31:23Z",
+    "canonical_master_sha256": "81c40295781c0fb4cf3f9d32093defabcc28e2bdc1c33db7651a4b42ac843e19",
+    "canonical_revision_sha256": "83ad8555560bf82920a28168dcea564f5c4f110c4c577895f1ddf9b8dbf46302",
     "scene_count": 17,
     "prompt_count": 219,
     "scene_ids": [
