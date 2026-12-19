@@ -3,17 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-19T22:20:34Z",
+  "checked_at": "2026-12-19T22:30:51Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "board c934cec563ea45e1b37d12657821ebd5 count 94 -> 95"
+    ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 94,
+      "c934cec563ea45e1b37d12657821ebd5": 95,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -26,9 +28,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 5,
+    "pages_scanned": 19,
+    "tasks_seen": 776,
+    "api_requests": 25,
     "detail_failed": []
   },
   "cursor": {
@@ -36,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 94,
+      "c934cec563ea45e1b37d12657821ebd5": 95,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -49,14 +51,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-19T21:20:37Z"
+    "last_full_scan_at": "2026-12-19T22:30:51Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 3,
-    "free": 3,
+    "occupied": 4,
+    "free": 2,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -69,8 +71,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1477,
-      "wait_seconds": 45391,
+      "queue_count": 1463,
+      "wait_seconds": 44763,
       "process_seconds": null
     },
     {
@@ -82,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1824,
-      "wait_seconds": 62670,
+      "queue_count": 1812,
+      "wait_seconds": 62042,
       "process_seconds": null
     },
     {
@@ -95,22 +97,53 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1058,
-      "wait_seconds": 28110,
+      "queue_count": 1041,
+      "wait_seconds": 27482,
+      "process_seconds": null
+    },
+    {
+      "task_id": "f3a288fdd0a8428289190d56615694c7",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-19 22:29:59",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2579,
+      "wait_seconds": 105242,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "f3a288fdd0a8428289190d56615694c7",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-19 22:29:59",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : elderly Russian grandmother (short wavy silver hair, thin glasse"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [],
+  "recent_completions": [
+    {
+      "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
+      "scene_id": null,
+      "mapping": "launch_queue",
+      "final_status": "success",
+      "completed_at": "2026-12-19 20:33:06"
+    }
+  ],
   "comparison": {
-    "monitor_checked_at": "2026-12-19T21:30:35Z",
-    "monitor_age_minutes": 50,
+    "monitor_checked_at": "2026-12-19T22:20:34Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
-    "robot_occupied": 3,
+    "robot_occupied": 4,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
@@ -131,9 +164,15 @@
         "mapping": "launch_queue"
       },
       {
+        "type": "only_in_robot",
+        "task_id": "f3a288fdd0a8428289190d56615694c7",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
         "type": "occupied_differs",
         "monitor": 0,
-        "robot": 3
+        "robot": 4
       }
     ]
   }
