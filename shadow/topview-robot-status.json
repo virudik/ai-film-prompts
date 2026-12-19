@@ -3,19 +3,19 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-19T22:30:51Z",
+  "checked_at": "2026-12-19T22:40:52Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 94 -> 95"
+      "board c934cec563ea45e1b37d12657821ebd5 count 95 -> 97"
     ],
     "boards": 15,
     "board_task_counts": {
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 95,
+      "c934cec563ea45e1b37d12657821ebd5": 97,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -29,8 +29,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
     "pages_scanned": 19,
-    "tasks_seen": 776,
-    "api_requests": 25,
+    "tasks_seen": 778,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +38,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 95,
+      "c934cec563ea45e1b37d12657821ebd5": 97,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,12 +51,12 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-19T22:30:51Z"
+    "last_full_scan_at": "2026-12-19T22:40:52Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 4,
-    "free": 2,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
@@ -71,8 +71,21 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1463,
-      "wait_seconds": 44763,
+      "queue_count": 1448,
+      "wait_seconds": 44158,
+      "process_seconds": null
+    },
+    {
+      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-19 22:30:58",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 3287,
+      "wait_seconds": 147837,
       "process_seconds": null
     },
     {
@@ -84,8 +97,21 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1812,
-      "wait_seconds": 62042,
+      "queue_count": 1798,
+      "wait_seconds": 61437,
+      "process_seconds": null
+    },
+    {
+      "task_id": "9d305b93c890469ab888cf7e45a43080",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-19 22:31:43",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 4008,
+      "wait_seconds": 191037,
       "process_seconds": null
     },
     {
@@ -97,8 +123,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1041,
-      "wait_seconds": 27482,
+      "queue_count": 1023,
+      "wait_seconds": 26876,
       "process_seconds": null
     },
     {
@@ -109,21 +135,30 @@
       "created_at": "2026-12-19 22:29:59",
       "model": "Seedance 2.0",
       "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 2579,
-      "wait_seconds": 105242,
+      "mapping": "project_map",
+      "queue_count": 2565,
+      "wait_seconds": 104635,
       "process_seconds": null
     }
   ],
   "unknown_new": [
     {
-      "task_id": "f3a288fdd0a8428289190d56615694c7",
+      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "status": "init",
-      "created_at": "2026-12-19 22:29:59",
+      "created_at": "2026-12-19 22:30:58",
       "model": "Seedance 2.0",
       "unlimited": true,
-      "prompt_head": "Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : elderly Russian grandmother (short wavy silver hair, thin glasse"
+      "prompt_head": "Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.\nREFERENCES:\n- <<<Image1>>> : authentic traditional Russian Ded Moroz"
+    },
+    {
+      "task_id": "9d305b93c890469ab888cf7e45a43080",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-19 22:31:43",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : Evgeny Radist (exact face, short brown hair, rectangular "
     }
   ],
   "finished_known": [],
@@ -138,10 +173,10 @@
     }
   ],
   "comparison": {
-    "monitor_checked_at": "2026-12-19T22:20:34Z",
+    "monitor_checked_at": "2026-12-19T22:30:51Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
-    "robot_occupied": 4,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
@@ -153,9 +188,21 @@
       },
       {
         "type": "only_in_robot",
+        "task_id": "40de00e69e6c4f8eb990f5aa25134822",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
         "task_id": "59e634345ec743608594cc52f78abff7",
         "scene_id": null,
         "mapping": "launch_queue"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "9d305b93c890469ab888cf7e45a43080",
+        "scene_id": null,
+        "mapping": "unknown_new"
       },
       {
         "type": "only_in_robot",
@@ -167,12 +214,12 @@
         "type": "only_in_robot",
         "task_id": "f3a288fdd0a8428289190d56615694c7",
         "scene_id": null,
-        "mapping": "unknown_new"
+        "mapping": "project_map"
       },
       {
         "type": "occupied_differs",
         "monitor": 0,
-        "robot": 4
+        "robot": 6
       }
     ]
   }
