@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T22:36:46Z",
+  "checked_at": "2026-12-19T22:51:35Z",
   "status": "warn",
   "warnings": 7,
   "info": 4,
@@ -9,7 +9,7 @@
     {
       "level": "warn",
       "code": "handoff-size",
-      "text": "Хендоф 55 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
+      "text": "Хендоф 56 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
       "file": "NEW-CHAT-HANDOFF.md"
     },
     {
@@ -51,13 +51,13 @@
     {
       "level": "warn",
       "code": "queue-scene-gone",
-      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 19. Их элементы очереди закрыть.",
+      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 18, 19, 20. Их элементы очереди закрыть.",
       "file": "ops/topview-launch-queue.json"
     },
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 235 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "reports/topview-event-wake.json: 232 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "reports/topview-event-wake.json"
     },
     {
