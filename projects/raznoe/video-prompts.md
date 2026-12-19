@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**20.12.2026 · 18 сцен к генерации/доработке · 227 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**20.12.2026 · 19 сцен к генерации/доработке · 232 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 **16.12.2026 · сцена 16 «Показ мод с принтами ДЗЗ»** (Котмонавты, по идее Саши): раскадровка из 8 сцен по 15 с, 16:9, и референсные фото «до/после». Статус — видео v3 готово 16.12.2026 ([ролик на Яндекс Диске](https://yadi.sk/i/UDZUf3uiatyy7A), 0:52); v1 и v2 — прошлые версии.
 
@@ -36,6 +36,7 @@
 | 16 | [Показ мод с принтами ДЗЗ](#scene-16) | Модели показа космического мерча | Котмонавты, по идее Саши. Горизонтальный ролик 16:9 около 2 минут: 8 сцен по 15 с на основе реального показа, у моделей одежда заменена на вещи с эскизов с принтами ДЗЗ. Статус: видео v3 готово 16.12.2026, 0:52 (v1 и v2 — прошлые версии). |
 | 17 | [Радист · ИИ-ролики для Евгения Радиста](#scene-17) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. Статус: v1 трёх роликов по 1 мин, тизер 41 с, трейлер 1:42, трейлер-боевик 3:01 и его v2 1:32 готовы 16.12.2026; актуальные v2.1 шести роликов с перегенерированными проблемными фрагментами — [ролики v2.1](#scene-17-v21). |
 | 18 | [Радист новогодний · «Связь для Деда Мороза и дачи»](#scene-18) | Евгений Радист, Дед Мороз, бабушка, антенна VARIUS PowerMax UNIBOX 22 | Добрый шуточный новогодний ролик 2:15 (9 × 15 с, 16:9, Seedance 2.0): Евгений выручает Деда Мороза без связи в лесу, дарит антенну VARIUS бабушке на дачу, видеозвонок оживает, финал с салютом под озвучку Евгения. 1 клип (`t4c.mp4`) готов, 8 кадров в очереди Topview. |
+| 19 | [Радист: Назад в будущее (Дикий Запад → ч/б 30-е)](#scene-19) | Евгений Радист, DeLorean, лошадь, бандит, ковбои, антенны VARIUS | Приключенческий ролик с юмором 2:45 (11 × 15 с, 16:9 без чёрных полей, Seedance 2.0, подготовлен на потом): Евгений на DeLorean с антенной VARIUS улетает из 2026-го в 1885-й, проходит дуэль, салун и скачку на коне, ловит сигнал для возврата — но попадает в ч/б 1930-е. 6 готовых клипов (`b4a/c/d/e/f`, `o3a`), 5 новых шотов в очереди Topview после Сцены 18. |
 
 ## Сцены в работе
 
@@ -9434,3 +9435,209 @@ LIGHTING: Warm golden porch garlands and cabin windows, shimmering multicolored 
 AUDIO: Distant muffled festive fireworks pops, soft twinkling holiday orchestral finale music, gentle winter night ambience. NO generated speech or voice (keep audio clean for owner's own voiceover).
 NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars.
 ```
+
+<a id="scene-19"></a>
+
+## Сцена 19 — Радист: Назад в будущее (Дикий Запад → ч/б 30-е)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":165,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_19","radist","varius","back_to_the_future","delorean","wild_west","noir_1930s","landscape_16_9","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (после Сцены 18 «Радист новогодний»). Сценарий и раскадровка готовы — **11 кадров × 15 с = 2:45** (полный кадр 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов; в монтаже легко сжимается до ~2:15–2:30). **6 готовых клипов уже проверены и входят в основной монтаж** (`Ш04`–`Ш08` из вестерна `b4a/b4c/b4e/b4d/b4f` и финал `Ш11` из ч/б нуара `o3a`, плюс `b4b` и `o3b–o3d` как бонусные вставки); **5 новых связочных кадров** (`19-S01`, `19-S02`, `19-S03`, `19-S09`, `19-S10`) добавлены в `ops/topview-launch-queue.json` сразу после Сцены 18 (приоритет `-1.99`…`-1.95`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
+
+**Правило кадра и монтажа (`t1558u`):** все новые шоты генерируются строго в полный кадр 16:9 без чёрных полей (letterbox/pillarbox/рамок запрещены в каждом промте). Все 10 проверенных исходных клипов имеют полный кадр 1280×720 без чёрных полей. При финальной сборке любой исходник с малейшими полями обязательно подрезается/кадрируется в полный 16:9.
+
+**Задача (Виталик, 20.12.2026, `pt1554u`):** подготовить на потом расширенную версию сцены на Диком Западе в духе «Назад в будущее» — Евгений Радист на DeLorean попадает из нашего времени на Дикий Запад, переживает приключения с антенной VARIUS и лошадью (с органичной вклейкой уже готовых вестерн-клипов), налаживает связь ради обратного прыжка домой — но промахивается мимо 2026-го и попадает в чёрно-белые 1930-е (с пристыковкой готовой ч/б нуар-сцены).
+
+### Инвентаризация и проверка готовых клипов (Дикий Запад `b4a–b4f` и ч/б 30-е `o3a–o3d`)
+
+| Клип | Раздел | Длительность | Оригинал на Яндекс Диске | Роль в Сцене 19 | Проверка кадров |
+|---|---|---:|---|---|---|
+| `b4a.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/wA_gatiAxwTjSg) | ✅ **Ш04** — вход в городок | Евгений в ковбойской шляпе, очках и чёрной футболке с NanoLink у пояса идёт по главной улице, катится перекати-поле. Чисто. |
+| `b4b.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/ZnZve4y9cONOdw) | ➕ Бонус-вставка перед Ш05 | Крупный план бандита со ржавой спутниковой тарелкой за спиной в духе Серджо Леоне (3–4 с нагнетания перед дуэлью `b4c`). |
+| `b4c.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/xF9Zo7BMlAj_wQ) | ✅ **Ш05** — дуэль на главной улице | Евгений выхватывает белую панель VARIUS NanoLink и сбивает бандита с ржавой тарелкой; крупный план очков с синим свечением грани антенны. |
+| `b4d.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/sQmEndPa9onqMw) | ✅ **Ш07** — скачка на коне по прерии | Евгений в шляпе верхом на гнедом коне с привязанной к седлу большой антенной VARIUS PowerMax UNIBOX 22 несётся сквозь красные скалы Долины Монументов на закате. |
+| `b4e.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/Uul-NVbspISAbA) | ✅ **Ш06** — салун (бартер на коня) | Суровые ковбои в восторге столпились вокруг смартфона с синей голограммой VARIUS; Евгений пьёт молоко и с ухмылкой приподнимает шляпу. |
+| `b4f.mp4` | Дикий Запад | 15 с | [Яндекс Диск](https://yadi.sk/i/SfXsBh5Izq64Hg) | ✅ **Ш08** — антенна на одиноком холме | Большая белая антенна VARIUS PowerMax UNIBOX 22 стоит на мачте на вершине холма на закате, одинокий всадник уезжает в сторону каньона. |
+| `o3a.mp4` | ч/б 30-е | 15 с | [Яндекс Диск](https://yadi.sk/i/UNwMIcs5AgwCDQ) | ✅ **Ш11** — финал в ч/б 1930-х | Детективный офис 30-х в ч/б нуаре, дождь за окном, ретро-авто на улице, Евгений в плаще и шляпе изучает белую панель VARIUS (единственный цвет — синий логотип). |
+| `o3b.mp4` | ч/б 30-е | 15 с | [Яндекс Диск](https://yadi.sk/i/MpTFXcIHAtGXFw) | ➕ Бонус / титры / сиквел | Ночной ч/б переулок под дождём: Евгений с фонариком осматривает ромбовидную антенну VARIUS на кирпичной стене (синий логотип в цвете). |
+| `o3c.mp4` | ч/б 30-е | 15 с | [Яндекс Диск](https://yadi.sk/i/DfSJvujtT1XCxA) | ➕ Бонус / титры / сиквел | Ч/б стена расследования с фото и нитками: Евгений в фетровой шляпе изучает антенну VARIUS через лупу. |
+| `o3d.mp4` | ч/б 30-е | 15 с | [Яндекс Диск](https://yadi.sk/i/WMy9AvxJqVw6LA) | ➕ Бонус / титры / сиквел | Ночная ч/б крыша мегаполиса 30-х под дождём: Евгений прикручивает антенну VARIUS к мачте и салютует шляпой. |
+
+### Референсы Сцены 19
+
+| Код | Файл в репозитории | Оригинал на Яндекс Диске | Назначение |
+|---|---|---|---|
+| `R1` | `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg` | в папке Сцены 17 | Каноническая голова Евгения Радиста (6 ракурсов) |
+| `R2` | `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | в папке Сцены 17 | Каноническая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/TtM4acwKlP7KWQ) | Серебристый DeLorean DMC-12 с антенной VARIUS PowerMax UNIBOX 22 на ночной грозовой трассе 2026 |
+| `R4` | `projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/dKG5gEbADd0-Sg) | Евгений в ковбойской шляпе у спрятанного за рыжей скалой DeLorean в каньоне Дикого Запада |
+| `R5` | `projects/raznoe/references/scenes/scene-19/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/iYb1fysz82Q2QQ) | Ч/б дождливая мостовая 1930-х, дымящийся DeLorean и единственный цветной элемент — синий логотип VARIUS |
+
+[![DeLorean 2026 с VARIUS](projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg)](https://yadi.sk/i/TtM4acwKlP7KWQ) [![DeLorean в каньоне Дикого Запада](projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)](https://yadi.sk/i/dKG5gEbADd0-Sg) [![Ч/б улица 1930-х и DeLorean](projects/raznoe/references/scenes/scene-19/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)](https://yadi.sk/i/iYb1fysz82Q2QQ)
+
+### План кадров и промпты (11 × 15 с = 2:45 · 6 готовых клипов + 5 новых шотов Seedance 2.0 Unlimited)
+
+<a id="19-S01"></a>
+#### Ш01 — Тест антенны на DeLorean · 2026 · 0:00–0:15 · 19-S01
+
+**Действие:** Ночная загородная трасса 2026 года под грозовыми тучами и звёздами. Евгений Радист (чёрная футболка, джинсы, очки) решает испытать антенну VARIUS PowerMax UNIBOX 22 «на предельной скорости»: ловко крепит белую квадратную панель с синим логотипом на кронштейн на задней части серебристого DeLorean с поднятой дверью-крылом чайки, садится за руль, щёлкает тумблером временных контуров (на панели загорается «2026») и выжимает газ.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Cinematic sci-fi adventure comedy live-action film in the spirit of Back to the Future, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, crisp 35mm movie look.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, confident playful smile), wearing a plain black t-shirt, dark jeans, sneakers.
+- @Image2: VARIUS PowerMax UNIBOX 22 — solid flat white square panel antenna with rounded corners and crisp round blue VARIUS badge centered on front.
+- @Image3: brushed stainless-steel 1981 DeLorean DMC-12 time machine parked on a wet night asphalt highway under dramatic stormy clouds, open gull-wing door, glowing blue flux cables, white VARIUS antenna mounted upright on the rear deck.
+
+TIMELINE:
+[0:00–0:05] Wet night asphalt highway in 2026 under dark thunderclouds with distant lightning (match @Image3): Evgeny Radist (@Image1, black t-shirt, glasses) tightens the metal bracket holding the white square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo facing outward) upright on the rear engine deck of the stainless-steel DeLorean, then gives it a satisfied pat.
+[0:05–0:10] Evgeny ducks into the driver seat under the open gull-wing door and pulls the door down with a heavy mechanical click. Inside the glowing cockpit, his hand flips a row of retro sci-fi toggle switches; bright LED time-circuit readouts light up showing green and red digits including 2026.
+[0:10–0:15] Close-up on Evgeny's excited grinning face in glasses illuminated by dashboard lights; his foot presses the gas pedal, tires chirp on wet asphalt, and the DeLorean roars forward down the dark highway as the blue flux bands along the fenders begin to pulse.
+
+END STATE: DeLorean accelerating down the stormy night highway with VARIUS antenna mounted on the rear deck.
+CAMERA: Smooth low-angle tracking around the DeLorean, tight cockpit cut, dynamic rear-quarter chase shot, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Wet blue-black stormy night, warm amber dashboard glow, vibrant electric-blue flux highlights.
+AUDIO: Rumble of V6 engine, metallic gull-wing door thud, sci-fi synth hum powering up, distant rolling thunder, upbeat retro-orchestral adventure swell. No speech.
+NEGATIVE: distorted logo, wrong antenna shape, modern SUV, extra fingers, plastic skin, subtitles, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins, glitch artifacts.
+```
+
+<a id="19-S02"></a>
+#### Ш02 — 88 миль/ч и жёсткая посадка в 1885-м · 0:15–0:30 · 19-S02
+
+**Действие:** DeLorean несётся по ночному шоссе: цифровой спидометр долетает до 88, в антенну VARIUS на крыше ударяет синий электрический разряд, за колёсами вспыхивают две огненные полосы, ослепительная вспышка — и машина в клубах рыжей пыли вылетает посреди пустыни Дикого Запада! Евгений в шоке выходит из дымящегося DeLorean, смотрит на приборку: дата сбилась на «1885», а экран навигатора мигает красным «NO SIGNAL» — без связи синхронизация времени невозможна.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+
+```text
+Cinematic sci-fi western comedy live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, 35mm movie cinematography.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, dark jeans).
+- @Image2: stainless-steel DeLorean DMC-12 time machine with white square VARIUS antenna mounted on rear deck, glowing blue flux cables.
+- @Image3: Monument Valley red-rock desert canyon in warm golden Wild West sunlight.
+
+TIMELINE:
+[0:00–0:05] Night highway (match @Image2): the DeLorean rockets forward; quick insert of digital speedometer climbing 85, 86, 87, 88. Blue lightning arcs hit the white VARIUS antenna on the rear deck, twin fiery tire trails ignite on the wet asphalt, and a blinding blue-white temporal flash engulfs the car.
+[0:05–0:10] Instant cut to blinding golden Wild West desert sunlight (match @Image3): with a sonic boom, the DeLorean skids out of a swirling portal flash across red desert sand and sagebrush, kicking up a huge plume of orange dust before screeching to a halt near red sandstone mesas.
+[0:10–0:15] Steam hisses from the rear vents. The gull-wing door rises; Evgeny (@Image1, black t-shirt, glasses, bare head) steps out coughing lightly in dust, looks back inside at the flickering dashboard showing 1885 and a red crossed-out signal bar icon, then stares wide-eyed at the endless Wild West desert around him in comedic disbelief.
+
+END STATE: Evgeny stranded beside the steaming DeLorean in the 1885 Wild West desert with zero signal.
+CAMERA: High-speed tracking chase, explosive flash transition, sweeping crane pull-back revealing the vast Monument Valley desert, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Electric-blue stormy night snapping abruptly into scorching warm golden western afternoon sun.
+AUDIO: Roaring engine, rising electric capacitor whine, thunderous sonic boom, screeching skid on gravel, hissing steam, lone desert wind and distant hawk cry. No speech.
+NEGATIVE: modern buildings in desert, paved road in 1885, distorted face, extra fingers, subtitles, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins, cartoon style.
+```
+
+<a id="19-S03"></a>
+#### Ш03 — Маскировка в каньоне и поход за связью · 0:30–0:45 · 19-S03
+
+**Действие:** Евгений прячет DeLorean за огромной рыжей скалой в каньоне, чтобы не пугать местных. Для маскировки натягивает широкую коричневую ковбойскую шляпу поверх своей чёрной футболки, снимает с машины компактную антенну VARIUS NanoLink на пояс (оставляя большую PowerMax UNIBOX 22 готовой к вылазке) и уверенно шагает к виднеющемуся в долине деревянному городку Дикого Запада — найти лошадь и высокую точку для приёма сигнала.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`
+
+```text
+Cinematic spaghetti western sci-fi comedy live-action film, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, warm golden hour cinematography.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, rectangular dark-rimmed glasses, determined amused expression).
+- @Image2: stainless-steel DeLorean DMC-12 with white square VARIUS antenna hidden beside a towering red sandstone boulder in Monument Valley canyon, Evgeny wearing a wide-brimmed brown cowboy hat, plain black t-shirt, dark jeans, and brown cowboy boots looking toward a distant wooden frontier town.
+- @Image3: VARIUS PowerMax UNIBOX 22 white square flat panel antenna with round blue VARIUS badge.
+
+TIMELINE:
+[0:00–0:05] Golden hour in the red-rock canyon (match @Image2): Evgeny (@Image1, black t-shirt, dark jeans, boots) pulls a dusty canvas tarp partially over the stainless-steel DeLorean tucked behind the red sandstone boulder, leaving the white VARIUS PowerMax antenna (@Image3) visible on the rear deck.
+[0:05–0:10] Medium shot: Evgeny adjusts a wide-brimmed brown cowboy hat onto his head over his glasses, clips a small compact white square VARIUS NanoLink panel onto his leather belt holster like a cowboy sidearm, and pats it with a wry smile.
+[0:10–0:15] Over-the-shoulder wide shot: Evgeny stands beside the hidden DeLorean looking down the sun-drenched valley toward the wooden Wild West frontier town rising in the dust, then strides purposefully down the rocky trail toward town.
+
+END STATE: DeLorean hidden behind canyon rocks; Evgeny in cowboy hat heading toward the frontier town.
+CAMERA: Steady western wide and medium tracking shots, warm lens flare, gentle desert dust motes, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Rich golden-hour western sunlight, warm red sandstone bounce light, crisp rim light on hat and shoulders.
+AUDIO: Rustling canvas, leather belt click, crunching cowboy boots on red gravel, dry desert wind, playful acoustic guitar western twang. No speech.
+NEGATIVE: modern cars in town, distorted hat or glasses, extra hands, plastic skin, subtitles, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+#### Ш04 — Вход в городок Дикого Запада · 0:45–1:00 · ГОТОВЫЙ КЛИП (`b4a.mp4`)
+
+**Действие:** Евгений в ковбойской шляпе, очках и чёрной футболке с компактной антенной VARIUS NanoLink у пояса уверенно шагает по пыльной главной улице городка Дикого Запада, мимо катится перекати-поле.
+
+**Файл:** готовый проверенный клип `b4a.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/wA_gatiAxwTjSg). Перегенерация не требуется.
+
+#### Ш05 — Дуэль на главной улице · 1:00–1:15 · ГОТОВЫЙ КЛИП (`b4c.mp4` + опц. `b4b.mp4`)
+
+**Действие:** Местный бандит с огромной ржавой спутниковой тарелкой за спиной преграждает путь. На главной улице завязывается дуэль в стиле спагетти-вестерна: Евгений выхватывает белую панель VARIUS NanoLink — и синий импульс сигнала сбивает бандита с ног.
+
+**Файл:** готовый проверенный клип `b4c.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/xF9Zo7BMlAj_wQ); для нагнетания на монтаже можно вставить 3–4 с крупного плана бандита из `b4b.mp4` ([Яндекс Диск](https://yadi.sk/i/ZnZve4y9cONOdw)).
+
+#### Ш06 — Салун: бартер на лучшего коня · 1:15–1:30 · ГОТОВЫЙ КЛИП (`b4e.mp4`)
+
+**Действие:** В старом салуне суровые ковбои в изумлении столпились вокруг смартфона с синей голограммой VARIUS, пока Евгений спокойно потягивает молоко и с ухмылкой приподнимает шляпу — за показ «чуда связи» местные уступают ему самого быстрого гнедого коня.
+
+**Файл:** готовый проверенный клип `b4e.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/Uul-NVbspISAbA). Перегенерация не требуется.
+
+#### Ш07 — Скачка по прерии с антенной VARIUS · 1:30–1:45 · ГОТОВЫЙ КЛИП (`b4d.mp4`)
+
+**Действие:** Евгений верхом на гнедом коне с привязанной к седлу большой белой антенной VARIUS PowerMax UNIBOX 22 мчится галопом сквозь красные скалы Долины Монументов на закате к самой высокой сопке.
+
+**Файл:** готовый проверенный клип `b4d.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/sQmEndPa9onqMw). Перегенерация не требуется.
+
+#### Ш08 — Антенна на одиноком холме · 1:45–2:00 · ГОТОВЫЙ КЛИП (`b4f.mp4`)
+
+**Действие:** Закат над прерией: большая белая антенна VARIUS PowerMax UNIBOX 22 уже поднята на высокой мачте на вершине одинокого холма, а всадник возвращается в каньон к спрятанному DeLorean.
+
+**Файл:** готовый проверенный клип `b4f.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/SfXsBh5Izq64Hg). Перегенерация не требуется.
+
+<a id="19-S09"></a>
+#### Ш09 — Сигнал пойман! Разгон DeLorean в прерии · 2:00–2:15 · 19-S09
+
+**Действие:** В каньоне у DeLorean приборка мгновенно оживает: от антенны VARIUS на далёком холме приходит чистый сигнал, на экране загораются полные 5 зелёных палок и «SYNC OK · 2026». Евгений с радостной ухмылкой запрыгивает в машину, бросает ковбойскую шляпу на соседнее сиденье, захлопывает крыло чайки и разгоняет DeLorean по ровной пыльной равнине пустыни до 88 миль/ч: вспыхивают синие разряды, за колёсами горят две огненные колеи на песке — ослепительная вспышка прыжка во времени!
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+
+```text
+Cinematic sci-fi western climax live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, dynamic 35mm movie cinematography.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, triumphant grin, black t-shirt).
+- @Image2: dusty brushed stainless-steel 1981 DeLorean DMC-12 time machine with white square VARIUS antenna mounted on rear deck in Monument Valley red-rock desert at sunset.
+
+TIMELINE:
+[0:00–0:05] Sunset in the red-rock canyon (match @Image2): inside the DeLorean cockpit, the navigation screen suddenly chimes and jumps from zero to five full glowing green signal bars, while the green destination time-circuit locks onto 2026. Evgeny (@Image1) grins triumphantly, tosses his brown cowboy hat onto the passenger seat, and pulls the gull-wing door shut.
+[0:05–0:10] Wide low-angle action shot: the DeLorean bursts out across the flat dusty desert plain at sunset, kicking up massive golden dust clouds as electric-blue plasma arcs crackle along the stainless-steel body and around the white VARIUS antenna on the rear deck.
+[0:10–0:15] Quick cockpit insert of the speedometer hitting 88; cut to sweeping wide shot as twin blazing fire trails erupt behind the tires on the desert dirt and the DeLorean vanishes into a brilliant blinding white-blue temporal flash, leaving only two burning tracks in the sunset dust.
+
+END STATE: DeLorean vanishes in a time-jump flash across the sunset desert, leaving twin fire trails.
+CAMERA: Energetic cockpit close-up, high-speed helicopter-style desert tracking shot, dramatic wide payoff, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm fiery sunset sky contrasting with brilliant electric-blue lightning arcs and blinding white flash.
+AUDIO: Triumphant signal-lock chime, roaring engine accelerating on dirt, crackling plasma arcs, explosive sonic boom, soaring heroic sci-fi orchestral finale. No speech.
+NEGATIVE: modern asphalt road, distorted face, extra hands, subtitles, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins, cartoon look.
+```
+
+<a id="19-S10"></a>
+#### Ш10 — Перелёт мимо 2026-го: мир становится чёрно-белым · 2:15–2:30 · 19-S10
+
+**Действие:** Из белой вспышки и клубов пара DeLorean вылетает на мокрую ночную мостовую под дождём. Евгений вылезает из машины, уверенный, что вернулся в 2026-й — и прямо на наших глазах цвет буквально «вытекает» из кадра, превращая всё вокруг в контрастный чёрно-белый нуар 1930-х (единственным цветным пятном остаётся ярко-синий овал «VARIUS» на белой антенне!). Мимо по брусчатке проезжает чёрный ретро-седан 1930-х, Евгений заглядывает на приборку («1935»), комично снимает очки, протирает их и в недоумении качает головой.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-19/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`
+
+```text
+Cinematic sci-fi comedy transitioning smoothly into classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, baffled comedic expression).
+- @Image2: rain-soaked 1930s black-and-white cobblestone city street at night, vintage 1930s black sedans, brick buildings, glowing streetlamps, steaming stainless-steel DeLorean with white square VARIUS antenna whose bright royal-blue round VARIUS logo is the ONLY color in the monochrome frame.
+
+TIMELINE:
+[0:00–0:05] From a bright white flash and billowing clouds of steam, the DeLorean skids onto a wet night cobblestone street in pouring rain (match @Image2). For the first two seconds the scene is in dim night color, then a smooth wave of desaturation drains all color out of the world into crisp high-contrast 1930s black-and-white noir — EXCEPT the bright royal-blue round VARIUS badge on the white square antenna on the DeLorean stays vividly blue.
+[0:05–0:10] The gull-wing door opens in billowing steam; Evgeny (@Image1, black t-shirt, glasses, now in crisp monochrome) steps out onto the wet cobblestones, smiles thinking he is home — then freezes as a gleaming vintage 1930s black sedan rolls past through the rain with classic round headlights and a honking vintage horn.
+[0:10–0:15] Evgeny glances back at the dashboard readout showing 1935, looks around at the black-and-white 1930s brick street, comedically takes off his glasses to wipe raindrops off the lenses, puts them back on, and shakes his head in helpless bewildered humor as rain falls around him.
+
+END STATE: Evgeny stuck in black-and-white 1930s noir city beside the steaming DeLorean, only the blue VARIUS badge in color, leading directly into the 1930s detective office (o3a.mp4).
+CAMERA: Smooth push-in through steam, medium reaction shot of Evgeny, classic noir low-angle framing, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: High-contrast chiaroscuro noir streetlamps, shimmering rain streaks, gleaming wet cobblestones, selective vivid royal-blue VARIUS badge.
+AUDIO: Hissing steam, steady pouring rain, vintage 1930s car horn passing by, comedic record-scratch transition into smoky lonely noir saxophone and soft muted trumpet. No speech.
+NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, extra fingers, subtitles, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+#### Ш11 — Финал-клиффхэнгер: ч/б 1930-е · 2:30–2:45 · ГОТОВЫЙ КЛИП (`o3a.mp4` + бонус `o3b–o3d`)
+
+**Действие:** Детективный офис 1930-х в глубоком чёрно-белом нуаре, дождь за окном, ретро-автомобиль на улице, тени жалюзи. Евгений уже в плаще и фетровой шляпе (в своих очках) сидит под настольной лампой и задумчиво изучает белую панель VARIUS с единственным цветным пятном в кадре — ярко-синим овалом «VARIUS». Похоже, чтобы выбраться из 30-х, снова придётся ловить связь!
+
+**Файл:** готовый проверенный клип `o3a.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/UNwMIcs5AgwCDQ). Для титров или продолжения также готовы и проверены ч/б клипы `o3b.mp4` ([переулок](https://yadi.sk/i/MpTFXcIHAtGXFw)), `o3c.mp4` ([стена расследования](https://yadi.sk/i/DfSJvujtT1XCxA)) и `o3d.mp4` ([крыша 30-х](https://yadi.sk/i/WMy9AvxJqVw6LA)).
+

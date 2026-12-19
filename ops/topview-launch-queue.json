@@ -604,6 +604,292 @@
       "story_not_music": true
     },
     {
+      "id": "19-S01-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S01",
+      "part": "Ш01",
+      "canonical_block_label": "19 · Ш01 «Тест антенны на DeLorean · 2026» · Seedance 2.0",
+      "canonical_prompt_sha256": "a09e3499449db37c46d9e99c7bc1b21aa6151f7d9592743c8f40b9a6b1582708",
+      "priority": -1.99,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 antenna"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg",
+          "sha256": "16ea6a38e04ddab996b4b8fa52136ad860b69e55661f5805fb4c09d934e6b431",
+          "required": true,
+          "role": "DeLorean DMC-12 time machine with VARIUS antenna at night"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u): запускать в Topview Unlimited после Сцены 18 «Радист новогодний» по отдельному «да» Виталика.",
+      "authorization": "Owner pt1554u 20.12.2026 MSK: «А сцену на диком западе ещё есть у нас. Её подготовь тоже на потом. Но в стиле назад в будущее её расширить...» Подготовлено на потом; запуск только после Сцены 18 и отдельного «да» владельца. Seedance 2.0, 15 s, 720p, 16:9 full-bleed (no black bars), website Unlimited 0 credits only.",
+      "owner_source": "pt1554u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-19T22:30:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "19-S01",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "19-S02-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S02",
+      "part": "Ш02",
+      "canonical_block_label": "19 · Ш02 «88 миль/ч и жёсткая посадка в 1885-м» · Seedance 2.0",
+      "canonical_prompt_sha256": "fec24357f4498ee774dc004a69dcb854b9bc630b75977f10f44d6eeaf420751e",
+      "priority": -1.98,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg",
+          "sha256": "16ea6a38e04ddab996b4b8fa52136ad860b69e55661f5805fb4c09d934e6b431",
+          "required": true,
+          "role": "DeLorean with VARIUS antenna on night highway"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
+          "required": true,
+          "role": "DeLorean in Monument Valley red-rock desert"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u): запускать в Topview Unlimited после Сцены 18 «Радист новогодний» по отдельному «да» Виталика.",
+      "authorization": "Owner pt1554u 20.12.2026 MSK: «А сцену на диком западе ещё есть у нас. Её подготовь тоже на потом. Но в стиле назад в будущее её расширить...» Подготовлено на потом; запуск только после Сцены 18 и отдельного «да» владельца. Seedance 2.0, 15 s, 720p, 16:9 full-bleed (no black bars), website Unlimited 0 credits only.",
+      "owner_source": "pt1554u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-19T22:30:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "19-S02",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "19-S03-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S03",
+      "part": "Ш03",
+      "canonical_block_label": "19 · Ш03 «Маскировка в каньоне и поход за связью» · Seedance 2.0",
+      "canonical_prompt_sha256": "e8260c051993696864610d66e018792be41c36fc0dc3d597b33f160ab3e5143e",
+      "priority": -1.97,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
+          "required": true,
+          "role": "Evgeny in cowboy hat beside hidden DeLorean in red-rock canyon"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 antenna"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u): запускать в Topview Unlimited после Сцены 18 «Радист новогодний» по отдельному «да» Виталика.",
+      "authorization": "Owner pt1554u 20.12.2026 MSK: «А сцену на диком западе ещё есть у нас. Её подготовь тоже на потом. Но в стиле назад в будущее её расширить...» Подготовлено на потом; запуск только после Сцены 18 и отдельного «да» владельца. Seedance 2.0, 15 s, 720p, 16:9 full-bleed (no black bars), website Unlimited 0 credits only.",
+      "owner_source": "pt1554u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-19T22:30:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "19-S03",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "19-S09-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S09",
+      "part": "Ш09",
+      "canonical_block_label": "19 · Ш09 «Сигнал пойман! Разгон DeLorean в прерии» · Seedance 2.0",
+      "canonical_prompt_sha256": "849e73861909b0916df796d18f452cc1d63d4f3591be402961647d6133d5bf87",
+      "priority": -1.96,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
+          "required": true,
+          "role": "DeLorean in Wild West desert canyon with VARIUS antenna"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u): запускать в Topview Unlimited после Сцены 18 «Радист новогодний» по отдельному «да» Виталика.",
+      "authorization": "Owner pt1554u 20.12.2026 MSK: «А сцену на диком западе ещё есть у нас. Её подготовь тоже на потом. Но в стиле назад в будущее её расширить...» Подготовлено на потом; запуск только после Сцены 18 и отдельного «да» владельца. Seedance 2.0, 15 s, 720p, 16:9 full-bleed (no black bars), website Unlimited 0 credits only.",
+      "owner_source": "pt1554u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-19T22:30:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "19-S09",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "19-S10-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S10",
+      "part": "Ш10",
+      "canonical_block_label": "19 · Ш10 «Перелёт мимо 2026-го: мир становится чёрно-белым» · Seedance 2.0",
+      "canonical_prompt_sha256": "c44d678ccb0ca6fba59711a3892b7cc44d876eaf723e90607bdeb106195f8e16",
+      "priority": -1.95,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-19/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+          "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+          "required": true,
+          "role": "1930s black-and-white noir cobblestone street with steaming DeLorean and selective blue VARIUS logo"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u): запускать в Topview Unlimited после Сцены 18 «Радист новогодний» по отдельному «да» Виталика.",
+      "authorization": "Owner pt1554u 20.12.2026 MSK: «А сцену на диком западе ещё есть у нас. Её подготовь тоже на потом. Но в стиле назад в будущее её расширить...» Подготовлено на потом; запуск только после Сцены 18 и отдельного «да» владельца. Seedance 2.0, 15 s, 720p, 16:9 full-bleed (no black bars), website Unlimited 0 credits only.",
+      "owner_source": "pt1554u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-19T22:30:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "19-S10",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
       "id": "1-W401-WAN30",
       "scene_id": 1,
       "part": "1-W401",
