@@ -1256,46 +1256,6 @@
       "evidence": "reports/preclaim-aborts/relay813-S89F-verify-no-create-20261118.json"
     },
     {
-      "event_id": "result:90db5dd309db477eb346e8d82676f7b5",
-      "issue_number": 833,
-      "actor": "grok",
-      "source": "grok issue-assigned wake #833 (primary) + standing owner command t413u; general mandate t719u",
-      "runner": "grok_executor",
-      "run_id": null,
-      "run_id_unavailable_reason": "not exposed",
-      "execution_instance_id": "21a4d8ab-16cf-4197-99ce-bfff92010c4d",
-      "route_generation": 7,
-      "outcome": "submitted",
-      "retryable": false,
-      "item_id": "S89F-WAN30-R3",
-      "task_ids": [
-        "3daf88bcc82b4b668a3bb4b405ed0703"
-      ],
-      "new_submissions": 1,
-      "credits_spent": 0,
-      "owner_command": {
-        "standing_command_id": "t413u-20261109",
-        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
-        "general_mandate": {
-          "host_address": "t719u",
-          "at": "2026-11-19T00:41:00Z",
-          "quote": "Да. все сцены запускай самостоятельно. по каждой моего да не жди"
-        }
-      },
-      "checked_at": "2026-11-19T11:36:12Z",
-      "execution": {
-        "state": "completed",
-        "stage": "submitted",
-        "started_at": "2026-11-19T11:27:43Z",
-        "updated_at": "2026-11-19T11:36:12Z",
-        "completed_at": "2026-11-19T11:36:12Z"
-      },
-      "receipt": "reports/topview-queue-2026-10-16/S89F-WAN30-R3-20261119T113522Z.json",
-      "claim_id": "67df4273-dac1-46c1-81fe-48f2c7254414",
-      "submission_intent_id": "a976fb0f-e52e-4672-bc94-f65582d675fc",
-      "create_click_count": 1
-    },
-    {
       "event_id": "result:5d1f4fc1b4e548a7828892c73b672990",
       "issue_number": 844,
       "actor": "grok",
@@ -5283,6 +5243,7 @@
     "result:4a1061e175054da2810ffef8ad9d31cd",
     "result:4b7b972870a44dfbb29bd6c5e330a633",
     "result:4dc7da2c6bff41b3a8161a6cc427aaa7",
+    "result:90db5dd309db477eb346e8d82676f7b5",
     "result:b15165813c0848939edbe8b3d3aed182",
     "slots:09b02477:74",
     "slots:2f83982f:78",
