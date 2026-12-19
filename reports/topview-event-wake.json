@@ -1218,48 +1218,6 @@
       }
     },
     {
-      "event_id": "slots:09b02477:74",
-      "issue_number": 802,
-      "message_id": "248829805329379328",
-      "relay_event_id": "evt_31906bfab705a43d78de688b8e3ef69d",
-      "checked_at": "2026-11-18T16:01:10.667923+00:00",
-      "outcome": "submitted",
-      "reason": "Independent A1 submitted after D publication blocker and F/G QC blockers; postscan 6/6, no further Create",
-      "task_ids": [
-        "02fd85ac5fde408285bc439f15ba8239"
-      ],
-      "retryable": false,
-      "actor": "dot",
-      "source": "dot Agent Relay webhook",
-      "runner": "dot_event_handler",
-      "run_id": null,
-      "run_id_unavailable_reason": "Platform runtime ID not exposed to delegated handler",
-      "execution": {
-        "state": "completed",
-        "stage": "submitted_postscan_complete",
-        "started_at": "2026-11-18T15:30:34.745Z",
-        "updated_at": "2026-11-18T16:01:10.667923+00:00",
-        "completed_at": "2026-11-18T16:01:10.667923+00:00"
-      },
-      "claim_id": "babd8310-b7e6-44f2-8079-43643651b502",
-      "receipt": "reports/topview-queue-2026-10-16/relay802-S28-A1-R2.json",
-      "attempt_history": [
-        {
-          "outcome": "blocked_publish",
-          "checked_at": "2026-11-18T15:44:28.864971+00:00",
-          "execution": {
-            "state": "blocked",
-            "stage": "intent_publish_failed",
-            "started_at": "2026-11-18T15:30:34.745Z",
-            "updated_at": "2026-11-18T15:44:28.864971+00:00",
-            "completed_at": "2026-11-18T15:44:28.864971+00:00"
-          },
-          "receipt": "reports/topview-queue-2026-10-16/relay802-publish-blocker.json",
-          "claim_id": "5f633ff1-7ecb-45d3-97ca-2a9d24c85bb2"
-        }
-      ]
-    },
-    {
       "event_id": "slots:2f83982f:75",
       "issue_number": 813,
       "message_id": "248925402752761856",
@@ -1296,83 +1254,6 @@
       "create_click_count": 0,
       "blocker": "verify snapshot rejected advancing main before marker; no Create permission issued. Runtime ends; old intent cannot resume.",
       "evidence": "reports/preclaim-aborts/relay813-S89F-verify-no-create-20261118.json"
-    },
-    {
-      "event_id": "slots:2f83982f:78",
-      "issue_number": 820,
-      "actor": "grok",
-      "source": "grok issue-assigned wake + owner command t719u",
-      "runner": "grok_executor",
-      "run_id": null,
-      "run_id_unavailable_reason": "not exposed",
-      "execution_instance_id": "14c0379c-19f2-4dcc-b08f-3c238f1c75c0",
-      "route_generation": 7,
-      "outcome": "submitted",
-      "retryable": false,
-      "item_id": "S89G-WAN30",
-      "task_ids": [
-        "e78f7a26f841414cac6689f2d79601b5"
-      ],
-      "new_submissions": 1,
-      "credits_spent": 0,
-      "owner_command": {
-        "host_address": "t719u",
-        "at": "2026-11-19T00:41:00Z",
-        "quote": "Да. все сцены запускай самостоятельно. по каждой моего да не жди",
-        "scope": "general: launch all scenes autonomously, no per-scene owner yes"
-      },
-      "checked_at": "2026-11-19T00:50:49Z",
-      "execution": {
-        "state": "completed",
-        "stage": "submitted",
-        "started_at": "2026-11-19T00:43:57Z",
-        "updated_at": "2026-11-19T00:50:49Z",
-        "completed_at": "2026-11-19T00:50:49Z"
-      },
-      "receipt": "reports/topview-queue-2026-10-16/S89G-WAN30-20261119T004843Z.json",
-      "claim_id": "65441f77-5c71-4e83-90db-50519b050753",
-      "submission_intent_id": "1b0b6f79-53d0-43e6-b430-05a95eb64845",
-      "create_click_count": 1
-    },
-    {
-      "event_id": "result:425108630b0e48c9a4b299fc89ad88ee",
-      "issue_number": 821,
-      "actor": "grok",
-      "source": "grok issue-assigned wake #821 (primary) + standing owner command t413u; general mandate t719u",
-      "runner": "grok_executor",
-      "run_id": null,
-      "run_id_unavailable_reason": "not exposed",
-      "execution_instance_id": "2b3f0be9-7c34-4cbc-af84-0e2c1463ac89",
-      "route_generation": 7,
-      "outcome": "submitted",
-      "retryable": false,
-      "item_id": "S89D-WAN30-R3",
-      "task_ids": [
-        "98092b65ccfc4307ba98b9f9c675d001"
-      ],
-      "new_submissions": 1,
-      "credits_spent": 0,
-      "owner_command": {
-        "standing_command_id": "t413u-20261109",
-        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
-        "general_mandate": {
-          "host_address": "t719u",
-          "at": "2026-11-19T00:41:00Z",
-          "quote": "Да. все сцены запускай самостоятельно. по каждой моего да не жди"
-        }
-      },
-      "checked_at": "2026-11-19T01:55:42Z",
-      "execution": {
-        "state": "completed",
-        "stage": "submitted",
-        "started_at": "2026-11-19T01:37:49Z",
-        "updated_at": "2026-11-19T01:55:42Z",
-        "completed_at": "2026-11-19T01:55:42Z"
-      },
-      "receipt": "reports/topview-queue-2026-10-16/S89D-WAN30-R3-20261119T015410Z.json",
-      "claim_id": "d4ef17b6-59db-4f26-a001-94854bd4408a",
-      "submission_intent_id": "66a10177-5eab-4ed4-8ad0-5be875b6cba1",
-      "create_click_count": 1
     },
     {
       "event_id": "result:90db5dd309db477eb346e8d82676f7b5",
@@ -5398,10 +5279,13 @@
     "result:16d53ab1a84e4091b8867b7ed5cc8f4c",
     "result:1dcb6fa0628d41b098227ca6c96f1630",
     "result:22dbd25cdd9f47cd9e44300e55f5e44f",
+    "result:425108630b0e48c9a4b299fc89ad88ee",
     "result:4a1061e175054da2810ffef8ad9d31cd",
     "result:4b7b972870a44dfbb29bd6c5e330a633",
     "result:4dc7da2c6bff41b3a8161a6cc427aaa7",
     "result:b15165813c0848939edbe8b3d3aed182",
+    "slots:09b02477:74",
+    "slots:2f83982f:78",
     "slots:6bc77dbe:1",
     "slots:6bc77dbe:2",
     "slots:92dc9e3a:8",
