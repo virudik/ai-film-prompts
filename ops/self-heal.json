@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "run-failed-canon-health": {
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50550152039",
+      "since": "2026-12-19T23:11:32Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-19T23:11:32Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-12-19T13:49:17Z",
-      "kind": "resolved",
-      "key": "run-failed-canon-health",
-      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/50474516401"
-    },
     {
       "at": "2026-12-19T14:19:31Z",
       "kind": "resolved",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "run-failed-canon-health",
       "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50545597363"
+    },
+    {
+      "at": "2026-12-19T23:11:32Z",
+      "kind": "fixed",
+      "key": "run-failed-canon-health",
+      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50550152039 Сделал: повторил упавший запуск «здоровье канона»."
     }
   ],
-  "changed_at": "2026-12-19T22:49:19Z"
+  "changed_at": "2026-12-19T23:11:32Z"
 }
