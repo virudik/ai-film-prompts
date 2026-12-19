@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T21:31:23Z",
+  "synced_at": "2026-12-19T22:23:56Z",
   "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
-  "canonical_master_sha256": "81c40295781c0fb4cf3f9d32093defabcc28e2bdc1c33db7651a4b42ac843e19",
-  "canonical_revision_sha256": "83ad8555560bf82920a28168dcea564f5c4f110c4c577895f1ddf9b8dbf46302",
-  "canonical_master_bytes": 1295809,
-  "scenes": 17,
-  "prompt_texts": 219,
+  "canonical_master_sha256": "75f8a1a25c97371562323876a89096897a87962a0ab4f13d30ebab357924a4c8",
+  "canonical_revision_sha256": "2cc4ee8fb183c1dd1d2a3411c3bd0ade1ec91884fcd39e6684217468c33eaa9b",
+  "canonical_master_bytes": 1327971,
+  "scenes": 18,
+  "prompt_texts": 227,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -32,25 +32,26 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
-  "latest_scene": 17,
+  "latest_scene": 18,
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-19T21:31:19.516Z",
+    "snapshot_at": "2026-12-19T22:05:29.132Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.001,
+    "age_hours_at_status_build": 0.307,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "ba5e829e15a10764c9235afba95e51c4102f46da7e890acf55f9b48155974e72",
         "drive_copy_checked_at": "2026-12-19T09:15:14.495Z",
         "drive_copy_modified_at": "2026-12-17T09:52:39.465Z",
-        "github_blob": "744846066ec15f2e0b69f1c021f9f56f3ed29968",
-        "mirror_sha256": "cfc6e186a54d84330a9b226a54bbb5e3830ee7a36101ffd275dc90233512c06a",
+        "github_blob": "decba04346f5d141b7f9f72eb1f4d4046ff265d0",
+        "mirror_sha256": "6286a7aa23dba907b4c26f8c18aaa44a7f2b5e4b93d66b607fc43433361b847e",
         "match": true,
         "drive_copy_match": false
       },
@@ -120,7 +121,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.001,
+      "age_hours": 0.307,
       "blocking": false
     },
     "topview_task_map": {
@@ -461,15 +462,36 @@
         "trailer"
       ],
       "render_state": "IDLE"
+    },
+    "18": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 135,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "raznoe_scene_18",
+        "radist",
+        "varius",
+        "new_year",
+        "ded_moroz",
+        "landscape_16_9",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
     }
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-19T21:31:23Z",
-    "canonical_master_sha256": "81c40295781c0fb4cf3f9d32093defabcc28e2bdc1c33db7651a4b42ac843e19",
-    "canonical_revision_sha256": "83ad8555560bf82920a28168dcea564f5c4f110c4c577895f1ddf9b8dbf46302",
-    "scene_count": 17,
-    "prompt_count": 219,
+    "synced_at": "2026-12-19T22:23:56Z",
+    "canonical_master_sha256": "75f8a1a25c97371562323876a89096897a87962a0ab4f13d30ebab357924a4c8",
+    "canonical_revision_sha256": "2cc4ee8fb183c1dd1d2a3411c3bd0ade1ec91884fcd39e6684217468c33eaa9b",
+    "scene_count": 18,
+    "prompt_count": 227,
     "scene_ids": [
       1,
       2,
@@ -487,7 +509,8 @@
       14,
       15,
       16,
-      17
+      17,
+      18
     ],
     "work_items": [],
     "slow_scenes": [],

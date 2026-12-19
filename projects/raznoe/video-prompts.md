@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**17.12.2026 · 17 сцен к генерации/доработке · 219 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
+**20.12.2026 · 18 сцен к генерации/доработке · 227 полных текстов нескольких версий (в том числе 8 промтов видео v1 сцены 16 «Показ мод с принтами ДЗЗ», 4 промта версии 5 сцены 15 для Grok Imagine и 7 промтов версии 3 сцены 15 по правкам Стаса от 11.12.2026); сцена 15 «Россети · Свет к курантам» (идея — Стас) — DRAFT: сценарий 12 × 15 с, референсы и промты, видео не запускалось; сцена 14 «Хакатон» — хакатон завершён, финальный ролик собран владельцем, добавлены промты и референсы подсцен 01–09; сцена 3 RESOURCE: native-нарезка 19 клипов / 114 с в той же сцене, исходник 2 × 15 с сохранён; шесть попыток v1 лежат в папке Саши и не приняты; в репозиторий ролики не вкладывались; сцены 4 и 5 HONOR сверены по меню, статусам и границам, промпты не переписывались; все сцены DRAFT.**
 
 **16.12.2026 · сцена 16 «Показ мод с принтами ДЗЗ»** (Котмонавты, по идее Саши): раскадровка из 8 сцен по 15 с, 16:9, и референсные фото «до/после». Статус — видео v3 готово 16.12.2026 ([ролик на Яндекс Диске](https://yadi.sk/i/UDZUf3uiatyy7A), 0:52); v1 и v2 — прошлые версии.
 
@@ -35,6 +35,7 @@
 | 15 | [Россети · «Свет к курантам»](#scene-15) | Андрей (электромонтёр), бригада, пильщик, семья | Идея — Стас. Новогодний ролик 3:00: ель обрывает линию за полчаса до Нового года, бригада «Россети Центр» возвращает свет к курантам. DRAFT, видео не запускалось. |
 | 16 | [Показ мод с принтами ДЗЗ](#scene-16) | Модели показа космического мерча | Котмонавты, по идее Саши. Горизонтальный ролик 16:9 около 2 минут: 8 сцен по 15 с на основе реального показа, у моделей одежда заменена на вещи с эскизов с принтами ДЗЗ. Статус: видео v3 готово 16.12.2026, 0:52 (v1 и v2 — прошлые версии). |
 | 17 | [Радист · ИИ-ролики для Евгения Радиста](#scene-17) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. Статус: v1 трёх роликов по 1 мин, тизер 41 с, трейлер 1:42, трейлер-боевик 3:01 и его v2 1:32 готовы 16.12.2026; актуальные v2.1 шести роликов с перегенерированными проблемными фрагментами — [ролики v2.1](#scene-17-v21). |
+| 18 | [Радист новогодний · «Связь для Деда Мороза и дачи»](#scene-18) | Евгений Радист, Дед Мороз, бабушка, антенна VARIUS PowerMax UNIBOX 22 | Добрый шуточный новогодний ролик 2:15 (9 × 15 с, 16:9, Seedance 2.0): Евгений выручает Деда Мороза без связи в лесу, дарит антенну VARIUS бабушке на дачу, видеозвонок оживает, финал с салютом под озвучку Евгения. 1 клип (`t4c.mp4`) готов, 8 кадров в очереди Topview. |
 
 ## Сцены в работе
 
@@ -9189,3 +9190,247 @@ Keep the original footage exactly: same location, lighting, camera movement, mod
 2. **UNIBOX 1750 PRO 5G: шортс-тизер 9:16.** Белый барабан антенны возникает из частиц, люк открывается, модем влетает внутрь, 5G-волны расходятся кольцами. 4 × 15 с, финал «5G МОНСТР!».
 3. **Репитер в квартире: рентген дома.** Камера проходит сквозь стены многоэтажки, видно, как сигнал гаснет в бетоне и как антенна с репитером «заливает» квартиру. Подходит под его ролики о монтаже репитеров.
 
+[К сцене 17](#scene-17)
+
+<a id="scene-18"></a>
+
+## Сцена 18 — Радист новогодний · «Связь для Деда Мороза и дачи»
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_18","radist","varius","new_year","ded_moroz","landscape_16_9","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (16:9, 720p, Seedance 2.0 Unlimited, 0 кредитов). **1 клип уже готов и проверен** (`Ш08` — `t4c.mp4`, [оригинал на Яндекс Диске](https://yadi.sk/i/wudJceJSTPebtw)); **8 новых кадров** (`18-S01`…`18-S07`, `18-S09`) поставлены в `ops/topview-launch-queue.json` первыми в очереди (приоритет `-2.09`…`-2.01`). Запуск в Topview — через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
+
+**Задача (Виталик, 20.12.2026, `pt1553u`):** развернуть новогоднюю идею из тизера v4 в добрый, семейный и шуточный новогодний ролик на ~2 минуты для канала «Евгений Радист» с антенной VARIUS PowerMax UNIBOX 22 — объединить линию помощи Деду Морозу со связью в лесу и тёплую дачную историю с бабушкой, с финалом под собственную озвучку Евгения.
+
+### Проверка готовых новогодних клипов из тизера v4 (`t4a–t4c`)
+
+| Клип | Длительность | Вердикт | Причина |
+|---|---:|---|---|
+| `t4a.mp4` | 15 с | ❌ Заменён (`18-S05`) | Критический артефакт: из головы Евгения торчит маленькая синяя табличка «VARIUS» на палочке. |
+| `t4b.mp4` | 15 с | ⚠️ Заменён (`18-S06`) | Первые ~5 с хорошие, но с ~6-й секунды у белой антенны отслаивается верхняя кромка, как крышка ноутбука (проходит прямо по лицу бабушки). Можно держать первые 5 с как запасной перебивочный план, в очередь поставлена чистая замена. |
+| `t4c.mp4` | 15 с | ✅ Взят целиком (`Ш08`) | Чистый кадр без артефактов: чёткий синий логотип VARIUS на антенне в гирляндах, точное сходство Евгения и бабушки, дымящиеся кружки и рабочий видеозвонок. [Смотреть оригинал на Яндекс Диске](https://yadi.sk/i/wudJceJSTPebtw). |
+
+### Референсы сцены 18 (все 16:9, 1280×720, <500 КБ)
+
+| Код | Файл в репозитории | Оригинал на Яндекс Диске | Назначение |
+|---|---|---|---|
+| `R1` | `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg` | в папке Сцены 17 | Каноническая голова Евгения Радиста (6 ракурсов) |
+| `R2` | `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | в папке Сцены 17 | Каноническая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/NbtPCNE3QUP7FA) | Традиционный русский Дед Мороз в красной шубе с серебряной вышивкой + расписные сани с лошадьми |
+| `R4` | `projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/g7OJpZjT520mSw) | Бабушка в очках и шали + интерьер уютного деревянного сруба с ёлкой (стыковка с `t4c.mp4`) |
+| `R5` | `projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg` | [Яндекс Диск](https://yadi.sk/i/8fbQRUyptxyoHg) | Чистый кадр-стыковка крыльца, гирлянд и установленной антенны VARIUS из `t4c.mp4` |
+
+[![Дед Мороз и сани](projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg)](https://yadi.sk/i/NbtPCNE3QUP7FA) [![Бабушка и дача](projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg)](https://yadi.sk/i/g7OJpZjT520mSw) [![Крыльцо стыковка t4c](projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg)](https://yadi.sk/i/8fbQRUyptxyoHg)
+
+### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited)
+
+<a id="18-S01"></a>
+#### Ш01 — Дача, 23:40 — одна палка · 0:00–0:15 · 18-S01
+
+**Действие:** Ночная заснеженная русская деревня, уютный деревянный сруб в золотых гирляндах. Внутри у наряженной ёлки добрая бабушка в очках и вязаной шали пытается дозвониться родным по видеосвязи на смартфоне: на экране «квадратики», крутится загрузка, одна мигающая палка сигнала и обрыв вызова. Бабушка грустно вздыхает и смотрит в заснеженное окно. На часах 23:40.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg`
+
+```text
+Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
+REFERENCES:
+- @Image1: elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy sweater, folk patterned wool shawl) and cozy wooden log cabin interior with decorated New Year tree, warm golden fairy lights, frosted window, table with teacups and tangerines.
+- @Image2: exterior wooden log cabin dacha wrapped in warm golden garlands under snowfall.
+
+TIMELINE:
+[0:00–0:05] Slow gliding aerial descent over a quiet snowy Russian dacha village on New Year's Eve night, soft falling snow, warm glowing windows of a wooden log cabin wrapped in golden fairy lights (match @Image2).
+[0:05–0:10] Cut inside the cozy wooden log cabin (match @Image1): the kind silver-haired grandmother in glasses and folk wool shawl sits near the glowing Christmas tree holding a smartphone, trying to make a New Year video call. Close-up over her shoulder: the phone screen shows frozen pixelated video, a spinning loading circle, one weak red signal bar, and a call-dropped red icon.
+[0:10–0:15] The grandmother sighs softly, lowers the phone onto the wooden table beside a bowl of tangerines, and looks wistfully toward the frosted window with falling snow outside. A classic wall clock in the background reads 23:40.
+
+END STATE: Warm cozy room, gentle longing, waiting for a New Year miracle.
+CAMERA: Smooth cinematic dolly and gentle handheld close-up, shallow depth of field, warm bokeh from tree lights.
+LIGHTING: Cool moonlight blue snow outside, rich warm amber practical lamps and fairy lights inside.
+AUDIO: Soft winter wind, quiet ticking wall clock, muffled failed video-call disconnect beep, gentle nostalgic celesta melody. No speech.
+NEGATIVE: American Santa, modern skyscraper, distorted fingers, extra hands, plastic skin, readable gibberish text, subtitles, watermark, black bars, glitch artifacts.
+```
+
+<a id="18-S02"></a>
+#### Ш02 — Дед Мороз без навигатора · 0:15–0:30 · 18-S02
+
+**Действие:** Юморная врезка в заснеженном еловом лесу неподалёку от деревни. Традиционный русский Дед Мороз в длинной красной шубе с серебряной вышивкой стоит у расписных деревянных саней с мешком подарков; лошади спокойно фыркают на морозе. Дед Мороз комично поднимает вверх планшет-навигатор — сигнала нет, маршрут не грузится. Дед Мороз разводит руками.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg`
+
+```text
+Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.
+REFERENCES:
+- @Image1: authentic traditional Russian Ded Moroz (tall kind grandfather, lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash, white mittens) and his painted Russian wooden sleigh with burlap gift sack, warm fairy lights, and two calm grey horses in a snowy pine forest at night.
+
+TIMELINE:
+[0:00–0:05] Wide establishing shot of a deep snowy Russian pine forest road under moonlight (match @Image1): the painted wooden sleigh with warm fairy lights and big sack of wrapped gifts is stopped in the snow, two calm grey horses exhaling white steam in the frosty air.
+[0:05–0:10] Medium shot of Ded Moroz (match @Image1) stepping out of the sleigh holding a glowing modern tablet navigator in his white mittens. Comedically, he raises the tablet high above his head, steps left, then right, tilting it toward the sky trying to catch a mobile signal.
+[0:10–0:15] Close-up of the tablet screen showing a winter route map with a spinning loading circle and zero signal bars with a crossed-out signal icon. Cut back to Ded Moroz lowering the tablet, scratching his beard and shrugging helplessly with a funny perplexed expression at the quiet snowy forest.
+
+END STATE: Ded Moroz stuck in the snowy woods with no mobile signal on his gift navigator.
+CAMERA: Cinematic tracking shot, comedic timing on medium and close-up reactions, crisp snowfall particles.
+LIGHTING: Crisp moonlit blue forest contrasted with warm golden glow from the sleigh fairy lights and bright tablet screen on Ded Moroz's face.
+AUDIO: Soft sleigh bells jingling faintly, horses snorting softly, crunching snow, playful pizzicato strings comedy cue. No speech.
+NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distorted hands, extra fingers, readable gibberish text, subtitles, watermark, cartoon style, plastic skin.
+```
+
+<a id="18-S03"></a>
+#### Ш03 — Радист спешит на помощь · 0:30–0:45 · 18-S03
+
+**Действие:** По лесной дороге к саням подходит Евгений Радист в тёмной зимней куртке, очках и красном шарфе (несёт подарочную коробку и белую квадратную антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом). Увидев мучения Деда Мороза, Евгений с улыбкой кивает и ловко прикручивает антенну VARIUS на резную стойку саней, подключает кабель.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg`
+
+```text
+Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, warm confident smile), wearing a black winter parka, thick knitted red scarf, dark pants, nothing on top of his head.
+- @Image2: VARIUS PowerMax UNIBOX 22 — solid flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge centered on the front face, compact rear U-bolt mount.
+- @Image3: Russian Ded Moroz in crimson embroidered shuba and his painted wooden sleigh with gift sack and horses in the snowy pine forest at night.
+
+TIMELINE:
+[0:00–0:05] Snowy forest path at night: Evgeny Radist (@Image1, black winter jacket, red knitted scarf, glasses, bare head) walks up toward the stopped sleigh (@Image3) carrying a wrapped gift box under one arm and the white square VARIUS PowerMax UNIBOX 22 antenna (@Image2) in the other hand. Ded Moroz turns in surprise.
+[0:05–0:10] Friendly humorous exchange: Ded Moroz holds up his no-signal tablet; Evgeny chuckles warmly, sets the gift box safely on the sleigh seat, gives a confident thumbs-up, and steps to the carved wooden rear rail of the sleigh.
+[0:10–0:15] Close-up of Evgeny's skilled hands clamping the solid white square VARIUS antenna (@Image2, crisp round blue VARIUS logo facing outward) firmly onto the wooden sleigh post with the metal U-bracket and plugging in a neat coax cable, while Ded Moroz watches in delighted amazement.
+
+END STATE: VARIUS antenna cleanly mounted on the wooden sleigh; Evgeny finishes tightening the clamp.
+CAMERA: Medium tracking shot, then crisp close-up on the VARIUS antenna installation, natural film grain.
+LIGHTING: Cool moonlight on snow, warm golden fairy lights from the sleigh illuminating Evgeny, Ded Moroz, and the white VARIUS panel.
+AUDIO: Crunching boots in snow, metallic ratchet click of mounting clamp, cheerful sleigh bells, upbeat warm holiday strings. No speech.
+NEGATIVE: sign or stick on head, floating objects, opening lid on antenna, distorted logo, wrong antenna shape, American Santa, extra fingers, subtitles, watermark, black bars.
+```
+
+<a id="18-S04"></a>
+#### Ш04 — Полный 4G на санях! · 0:45–1:00 · 18-S04
+
+**Действие:** На планшете Деда Мороза шкала сигнала мгновенно прыгает до полных пяти делений, карта доставки подарков ярко загорается зелёными точками. Дед Мороз радостно смеётся, жмёт Евгению руку и садится в сани. Евгений машет вслед: сани с белой антенной VARIUS (с синим логотипом) на задней стойке лихо мчатся по заснеженной лесной дороге в сторону деревни.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg`
+
+```text
+Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, joyful Russian winter magic.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, glasses, black winter jacket, red knitted scarf, bare head).
+- @Image2: VARIUS PowerMax UNIBOX 22 solid white square panel antenna with crisp round blue VARIUS logo centered on front.
+- @Image3: Russian Ded Moroz in crimson embroidered shuba and painted wooden sleigh with gift sack, warm fairy lights, and two grey horses.
+
+TIMELINE:
+[0:00–0:05] Close-up of Ded Moroz's tablet screen: the signal bars jump instantly from zero to full 5 green bars, and the snowy route map lights up brightly with glowing green gift-delivery pins across the village.
+[0:05–0:10] Ded Moroz (@Image3) bursts into a joyful laugh, shakes Evgeny's (@Image1) hand warmly, claps him on the shoulder, and climbs happily onto the sleigh seat, picking up the reins.
+[0:10–0:15] Wide cinematic shot: Evgeny stands by the snowy road holding his wrapped gift box and waving goodbye as Ded Moroz's painted sleigh takes off swiftly along the moonlit forest road toward the glowing village, kicking up sparkling snow dust; the white square VARIUS antenna (@Image2, crisp round blue VARIUS logo) is clearly visible mounted on the back of the sleigh framed by warm fairy lights.
+
+END STATE: Sleigh speeding joyfully toward the village with VARIUS antenna mounted; Evgeny smiles and turns toward the dacha.
+CAMERA: Crisp screen insert, warm medium two-shot, sweeping wide follow-pan as the sleigh glides away.
+LIGHTING: Moonlit snowy pines, golden glowing sleigh lights, shimmering snow spray.
+AUDIO: Bright positive chime on signal lock, hearty jovial laugh, crisp jingling sleigh bells, horses trotting briskly through snow, uplifting festive orchestral swell. No speech.
+NEGATIVE: sign or stick on head, distorted logo, melting antenna, American Santa, reindeer, extra fingers, readable gibberish text, subtitles, watermark, black bars.
+```
+
+<a id="18-S05"></a>
+#### Ш05 — Подарок в сугробах · 1:00–1:15 · 18-S05
+
+**Действие:** Чистая замена бракованного t4a.mp4. Ночная заснеженная дачная улица, мягко падает снег. Евгений в чёрной зимней куртке и красном вязаном шарфе идёт по сугробам к деревянному срубу с золотыми гирляндами, несёт большую подарочную коробку с красным бантом (чистый кадр, ничего лишнего над головой). Поднимается на крыльцо и стучит в украшенную венком дверь.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg`
+
+```text
+Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter evening.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, friendly warm smile), wearing a black winter jacket, thick red knitted scarf, dark trousers, completely bare head with nothing behind or above his head.
+- @Image2: traditional Russian wooden log cabin dacha with warm golden garlands, pine boughs, glowing windows, snow-covered wooden porch railings.
+
+TIMELINE:
+[0:00–0:06] Medium tracking shot following Evgeny Radist (@Image1, black winter jacket, red knitted scarf, glasses) walking cheerfully along a snowy dacha lane at night under gently falling snowflakes, carrying a large festive gift box wrapped in holiday craft paper with a big red ribbon bow. Behind him glows the wooden log cabin wrapped in golden fairy lights (match @Image2).
+[0:06–0:11] Evgeny steps onto the snow-dusted wooden porch steps of the log cabin (@Image2), brushes snow gently off his shoulders, and smiles warmly toward the glowing windows.
+[0:11–0:15] Medium close-up: Evgeny reaches the wooden front door decorated with a pine wreath and warm porch lantern, shifts the gift box to one arm, and knocks cheerfully on the door as warm golden light spills out.
+
+END STATE: Evgeny knocking on the festive dacha door with the gift box.
+CAMERA: Smooth steadicam follow shot moving into a warm medium close-up on the porch, shallow depth of field.
+LIGHTING: Deep winter night blue snow contrasted with rich warm golden fairy lights and glowing cabin windows.
+AUDIO: Soft crunching footsteps in fresh snow, gentle winter breeze, cheerful wooden door knock, warm nostalgic holiday strings. No speech.
+NEGATIVE: sign on head, stick on head, floating logo, text above head, distorted face, extra fingers, subtitles, watermark, black bars, plastic skin.
+```
+
+<a id="18-S06"></a>
+#### Ш06 — Лучший подарок под ёлкой · 1:15–1:30 · 18-S06
+
+**Действие:** Чистая замена t4b.mp4 (без артефакта отслоения кромки). В уютной комнате с ёлкой Евгений (в чёрной футболке и красном шарфе — точная стыковка с t4c.mp4) стоит рядом с бабушкой. Бабушка радостно разворачивает подарок и достаёт монолитную белую квадратную антенну VARIUS PowerMax UNIBOX 22 с чётким синим логотипом. Удивляется, смеётся и тепло обнимает Евгения.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg`
+
+```text
+Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, heartwarming family moment.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses), indoors wearing a plain black short-sleeve t-shirt with his thick knitted red scarf loosely draped around his neck (exact wardrobe match for the next scene).
+- @Image2: VARIUS PowerMax UNIBOX 22 — ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center (rigid monolithic plastic enclosure, does NOT open like a laptop or box).
+- @Image3: elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy knitted sweater, patterned folk wool shawl) inside the cozy wooden log cabin with glowing Christmas tree and snowy window.
+
+TIMELINE:
+[0:00–0:05] Warm medium two-shot inside the cozy log cabin by the glowing New Year tree (match @Image3): the grandmother unties the red ribbon and tears open the craft wrapping paper on the gift box while Evgeny (@Image1, black t-shirt, red knitted scarf) watches with an affectionate smile.
+[0:05–0:10] The grandmother lifts out the solid white square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo clearly visible on the flat white front, completely solid rigid body with no moving lids or detached edges). She looks at it with playful surprise, then laughs warmly realizing what it is.
+[0:10–0:15] Evgeny wraps a warm arm around the grandmother's shoulders and hugs her gently while she beams happily, holding the white VARIUS antenna neatly in front of her as snow falls softly outside the frosted window.
+
+END STATE: Warm embrace by the Christmas tree, grandmother smiling brightly holding the solid VARIUS antenna.
+CAMERA: Intimate medium two-shot, gentle slow push-in, cinematic 50mm lens bokeh on Christmas tree lights.
+LIGHTING: Warm golden indoor cabin glow, fairy lights bokeh, soft cool blue snowfall visible through the window.
+AUDIO: Crinkling wrapping paper, warm genuine laughter, gentle cozy fireplace crackle, tender acoustic guitar and celesta holiday melody. No speech.
+NEGATIVE: opening laptop lid, detached plastic strip, floating white bar, morphing antenna, distorted VARIUS logo, extra fingers, subtitles, watermark, black bars.
+```
+
+<a id="18-S07"></a>
+#### Ш07 — Монтаж с гирляндой · 1:30–1:45 · 18-S07
+
+**Действие:** Крыльцо сруба. Евгений (в чёрной футболке и красном шарфе, как в t4c.mp4) быстро и аккуратно крепит белую квадратную антенну VARIUS PowerMax UNIBOX 22 на деревянный столб крыльца; бабушка в шали подаёт ему еловую гирлянду с золотыми огоньками. Евгений обвивает столб гирляндой вокруг антенны и проверяет смартфон — полный 4G/5G сигнал!
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg`
+
+```text
+Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter holiday mood.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, glasses, black short-sleeve t-shirt, thick red knitted scarf).
+- @Image2: VARIUS PowerMax UNIBOX 22 solid white square panel antenna with crisp round blue VARIUS badge.
+- @Image3: exact wooden log cabin porch, thick wooden corner post wrapped in pine garlands with warm golden fairy lights, and exact mounting position of the white VARIUS antenna on that post.
+- @Image4: elderly Russian grandmother in glasses and patterned folk wool shawl.
+
+TIMELINE:
+[0:00–0:05] On the snow-dusted wooden porch (match @Image3): Evgeny (@Image1, black t-shirt, red scarf) firmly mounts the solid white square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo) onto the thick wooden porch post, tightening the mount with confident craftsman precision.
+[0:05–0:10] Standing warmly beside him, the grandmother (@Image4, burgundy sweater and folk wool shawl) hands him a lush pine garland twinkling with golden fairy lights; laughing together, Evgeny neatly wraps the glowing garland around the wooden post framing the white VARIUS antenna (matching the final look of @Image3).
+[0:10–0:15] Evgeny steps back, taps his smartphone — quick insert shows full 5 signal bars lighting up crisp and strong — and gives the grandmother a proud happy grin as they look toward the glowing cabin door.
+
+END STATE: VARIUS antenna neatly mounted on the garland-wrapped porch post (exact match to @Image3), full signal restored.
+CAMERA: Medium shot on the porch, crisp detail insert of the antenna and phone signal, smooth natural movement.
+LIGHTING: Warm golden fairy lights and cabin window glow against crisp blue snowy night.
+AUDIO: Light wrench clicks, happy soft chuckles, crisp positive phone notification chime, joyful festive strings building up. No speech.
+NEGATIVE: sign on head, floating parts, warped VARIUS logo, distorted hands, extra fingers, subtitles, watermark, black bars.
+```
+
+<a id="18-S08"></a>
+#### Ш08 — Чай на крыльце и видеозвонок · 1:45–2:00 · 18-S08 (ГОТОВЫЙ КЛИП `t4c.mp4`)
+
+**Статус:** ✅ **готов, в очередь Topview не ставится.** Используется проверенный 15-секундный клип `t4c.mp4` (1280×720): антенна VARIUS PowerMax UNIBOX 22 с чётким синим логотипом на столбе в гирляндах, Евгений и бабушка с кружками горячего чая на крыльце и живой видеозвонок с родными. [Оригинал `t4c.mp4` на Яндекс Диске](https://yadi.sk/i/wudJceJSTPebtw).
+
+<a id="18-S09"></a>
+#### Ш09 — Финальное поздравление Евгения и салют · 2:00–2:15 · 18-S09
+
+**Действие:** Финал под собственную переозвучку Евгения. Над заснеженной деревней в ночном небе распускаются золотые новогодние салюты. На крыльце рядом с антенной VARIUS в гирляндах Евгений с дымящейся кружкой чая поворачивается прямо в камеру, тепло улыбается и спокойно произносит короткое поздравление (ровный средний план, естественная мимика под дубляж голосом Евгения, без сгенерированной речи). В глубине неба среди салюта вдалеке пролетает светящийся силуэт саней Деда Мороза.
+
+**Референсы:** `@Image1` = `projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image3` = `projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image4` = `projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg`
+
+```text
+Cinematic festive New Year finale live-action film, 16:9, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, warm genuine smile, black t-shirt, thick knitted red scarf).
+- @Image2: exact wooden dacha porch wrapped in glowing pine garlands, white VARIUS PowerMax UNIBOX 22 antenna mounted on the foreground left porch post, warm glowing cabin windows, steaming white ceramic tea mug.
+- @Image3: crisp round blue VARIUS logo on the white square panel antenna.
+- @Image4: Russian Ded Moroz's painted sleigh with warm fairy lights (only as a tiny magical glowing silhouette far in the distant night sky).
+
+TIMELINE:
+[0:00–0:05] Continuation from @Image2 on the snowy wooden porch: golden and colorful New Year fireworks blossom across the dark winter sky over the snowy village. In the warm porch light, the white VARIUS antenna (@Image2, @Image3) stands crisply on the garland-wrapped post on the left; Evgeny (@Image1, red scarf, holding a steaming mug of tea) turns smoothly to face directly into the camera with a warm, proud, friendly smile.
+[0:05–0:11] Steady medium close-up of Evgeny looking directly into the lens as golden firework reflections shimmer on his glasses; he speaks naturally and calmly to the viewer (gentle natural lip movement, warm expressive nods, slight raise of his tea mug in a festive toast — clean visual pacing ideal for his own voiceover). In the soft-focus background beside the glowing window, the grandmother waves happily.
+[0:11–0:15] Camera pulls back slightly as a grand burst of golden fireworks lights up the snowy night sky; far in the upper right distance among the twinkling sparks, the tiny glowing fairy-lit silhouette of Ded Moroz's sleigh (@Image4) glides gracefully across the moonlit sky as a whimsical New Year Easter egg. Evgeny smiles warmly at the camera.
+
+END STATE: Festive snowy porch, glowing VARIUS antenna, golden fireworks fading into twinkling snowfall.
+CAMERA: Steady eye-level medium close-up on Evgeny (tripod-stable for clean presenter delivery), gentle pull-back at the end.
+LIGHTING: Warm golden porch garlands and cabin windows, shimmering multicolored firework reflections on snow and faces.
+AUDIO: Distant muffled festive fireworks pops, soft twinkling holiday orchestral finale music, gentle winter night ambience. NO generated speech or voice (keep audio clean for owner's own voiceover).
+NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars.
+```
