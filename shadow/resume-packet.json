@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-19T22:43:08+00:00",
-  "source_head": "97cae9df7d2b034bd7abeae76712a77c4ab7b758",
-  "source_fingerprint": "76d6ab906b2f4457a2eedabfb4f784a0e5fb0525892534e73c997e36864b0120",
+  "checked_at": "2026-12-19T22:45:48+00:00",
+  "source_head": "cf55356fae085bbba302aeda7dc2f89ad5b75ea5",
+  "source_fingerprint": "234b3bf279885059037fb5f2bfce8e82ece0cb60b24e99bd7706a1d2a7e959b9",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -885,8 +885,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "73b39f994bc5162ff4ee8533d071c876207fff95fda289d5a8b27dd8e9411d20",
-      "bytes": 331725
+      "sha256": "68b657801c37e63d9c47133246cfc0d16c2f1400cdef3d8a73a59036756710b6",
+      "bytes": 365405
     },
     {
       "file": "project-status.json",
