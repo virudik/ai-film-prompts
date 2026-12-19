@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "1eeb1bd32473e8127a81adb502c20b814f6d8a3c6980981252535652ff69d5e2",
+  "source_queue_sha256": "73b39f994bc5162ff4ee8533d071c876207fff95fda289d5a8b27dd8e9411d20",
   "source_task_map_sha256": "500ea79ec2616e45f73a7f4204cd43e12701e7353c4c1682cf9e9058d0867416",
   "topview_checked_at": "2026-12-19T22:30:51Z",
   "items": [
@@ -75,6 +75,51 @@
       "ready": true,
       "text": "Готова по входам, ждёт свободный слот",
       "queue_state": "waiting_for_slot"
+    },
+    {
+      "id": "19-S01-SEED20",
+      "scene_id": 19,
+      "part_label": "19 · Ш01 «Тест антенны на DeLorean · 2026» · Seedance 2.0",
+      "code": "blocked_owner_decision",
+      "ready": false,
+      "text": "Нужно решение владельца",
+      "queue_state": "blocked_owner_decision"
+    },
+    {
+      "id": "19-S02-SEED20",
+      "scene_id": 19,
+      "part_label": "19 · Ш02 «88 миль/ч и жёсткая посадка в 1885-м» · Seedance 2.0",
+      "code": "blocked_owner_decision",
+      "ready": false,
+      "text": "Нужно решение владельца",
+      "queue_state": "blocked_owner_decision"
+    },
+    {
+      "id": "19-S03-SEED20",
+      "scene_id": 19,
+      "part_label": "19 · Ш03 «Маскировка в каньоне и поход за связью» · Seedance 2.0",
+      "code": "blocked_owner_decision",
+      "ready": false,
+      "text": "Нужно решение владельца",
+      "queue_state": "blocked_owner_decision"
+    },
+    {
+      "id": "19-S09-SEED20",
+      "scene_id": 19,
+      "part_label": "19 · Ш09 «Сигнал пойман! Разгон DeLorean в прерии» · Seedance 2.0",
+      "code": "blocked_owner_decision",
+      "ready": false,
+      "text": "Нужно решение владельца",
+      "queue_state": "blocked_owner_decision"
+    },
+    {
+      "id": "19-S10-SEED20",
+      "scene_id": 19,
+      "part_label": "19 · Ш10 «Перелёт мимо 2026-го: мир становится чёрно-белым» · Seedance 2.0",
+      "code": "blocked_owner_decision",
+      "ready": false,
+      "text": "Нужно решение владельца",
+      "queue_state": "blocked_owner_decision"
     },
     {
       "id": "1-W404-WAN30",
@@ -285,5 +330,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-19T22:31:14.164049Z"
+  "checked_at": "2026-12-19T22:36:36.376412Z"
 }
