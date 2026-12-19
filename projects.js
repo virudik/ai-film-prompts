@@ -14,6 +14,7 @@ var PROJECTS=[
  {id:'kot-detektiv',name:'Кот детектив',emoji:'🕵️🐈',root:'projects/kot-detektiv/',about:'кот-сыщик'},
  {id:'roscosmos',name:'Роскосмос',emoji:'🚀',root:'projects/roscosmos/',about:'космические организации'},
  {id:'stikhiy',name:'Стахий',emoji:'📷',root:'projects/stikhiy/',about:'Ради этого стоит жить'},
+ {id:'radist',name:'Радист',emoji:'📡',root:'projects/radist/',about:'Евгений Радист · антенны VARIUS'},
  {id:'raznoe',name:'Разное',emoji:'🎲',root:'projects/raznoe/',about:'независимые ролики'}
 ];
 var ROOT='seregius',SLOTS=6;
@@ -43,7 +44,11 @@ try {
  if(want==='raznoe'){
   var oldHash=String(location.hash||'');
   var moved=oldHash==='#legacy-stakhiy-scene-6'?'#scene-1':oldHash.replace(/^#6-([AB][0-9]{2})$/,'#1-$1');
-  if(moved!==oldHash){
+  var radistMap={'#scene-17':'#scene-1','#scene-18':'#scene-2','#scene-19':'#scene-3','#scene-20':'#scene-4'};
+  if(radistMap[oldHash]){
+   qs.delete('p');qs.set('project','radist');want='radist';
+   window.history.replaceState(null,'',location.pathname+'?'+qs.toString()+radistMap[oldHash]);
+  } else   if(moved!==oldHash){
    qs.delete('p');qs.set('project','stikhiy');want='stikhiy';
    window.history.replaceState(null,'',location.pathname+'?'+qs.toString()+moved);
   }

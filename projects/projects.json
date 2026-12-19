@@ -166,6 +166,34 @@
       }
     },
     {
+      "id": "radist",
+      "name": "Радист",
+      "emoji": "📡",
+      "root": "projects/radist",
+      "state": "active",
+      "description": "ИИ-ролики для канала «Евгений Радист» (антенны VARIUS): боевики v3/v4, новогодняя история с Дедом Морозом, «Назад в будущее» и «Безумный Макс».",
+      "aliases": [
+        "радист",
+        "евгений радист",
+        "вариус",
+        "varius",
+        "radist"
+      ],
+      "master": "projects/radist/video-prompts.md",
+      "handoff": "projects/radist/HANDOFF.md",
+      "instructions": "projects/radist/INSTRUCTIONS.md",
+      "references": "projects/radist/character-references.json",
+      "queue": "projects/radist/ops/topview-launch-queue.json",
+      "lock": "projects/radist/canon-lock.json",
+      "status": "projects/radist/project-status.json",
+      "topview_board": {
+        "board_id": null,
+        "name": "Радист",
+        "state": "not_configured",
+        "note": "Собственная доска Topview ещё не создана; текущие шоты проекта в общей очереди ops/topview-launch-queue.json идут на доску c934cec563ea45e1b37d12657821ebd5."
+      }
+    },
+    {
       "id": "raznoe",
       "name": "Разное",
       "emoji": "🎲",
@@ -209,6 +237,7 @@
     "kot-detektiv",
     "roscosmos",
     "stikhiy",
+    "radist",
     "raznoe"
   ],
   "launch_order_note": "Если готовы элементы очередей нескольких проектов, а слот один: сначала проект выше в launch_order, внутри проекта — наименьший priority. Порядок меняет владелец («в проекте X запускать первым»).",

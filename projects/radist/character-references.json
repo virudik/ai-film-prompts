@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "project": "radist",
+  "updated_at": "2026-12-19T22:49:01Z",
+  "source": "Канонические референсы проекта «Радист», перенесённые из projects/raznoe/references/scenes/scene-17..20 20.12.2026.",
+  "characters": [
+    {
+      "id": "evgeny-radist",
+      "name": "Евгений Радист",
+      "aliases": [
+        "Евгений",
+        "Радист",
+        "Evgeny Radist"
+      ],
+      "scenes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "public_image": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "images": [
+        {
+          "label": "Лист головы (ракурсы)",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "varius-powermax-unibox-22",
+      "name": "Антенна VARIUS PowerMax UNIBOX 22",
+      "scenes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "images": [
+        {
+          "label": "4 ракурса PowerMax UNIBOX 22",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        }
+      ]
+    }
+  ]
+}

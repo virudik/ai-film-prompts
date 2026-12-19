@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/raznoe/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T22:44:34Z",
+  "synced_at": "2026-12-19T22:49:29Z",
   "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "10.11.2026 · сцены 4–5 HONOR: меню, якоря и статусы сверены; канонических продуктовых PNG нет; заявка конкурса не отправлена; видео не запускалось. Сцена 3 RESOURCE без изменений: native-нарезка 19 клипов / 114 с; исходные вкладки 2 × 15 с сохранены; шесть попыток v1 в папке Саши не приняты.",
-  "canonical_master_sha256": "54b4dd8140e0eda66097cbbb1405796e1106343651f436b7ff8a56ad0b230efd",
-  "canonical_revision_sha256": "83fd8d7414c3962910d6eda40fc43dcf46fc4c4932c498687947efab9ff99f8a",
-  "canonical_master_bytes": 1396512,
-  "scenes": 20,
-  "prompt_texts": 241,
+  "canonical_master_sha256": "9ec1b61e94fb77f3e43128744a1b58cb604da3e9115cae488fda7dafde1c4b34",
+  "canonical_revision_sha256": "6369b64e414b6e1b351141e7628cfbbba93bf6932b3cc0fb9747f249a39cbe08",
+  "canonical_master_bytes": 1200522,
+  "scenes": 16,
+  "prompt_texts": 219,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -31,13 +31,9 @@
     13,
     14,
     15,
-    16,
-    17,
-    18,
-    19,
-    20
+    16
   ],
-  "latest_scene": 20,
+  "latest_scene": 16,
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
@@ -45,7 +41,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.651,
+    "age_hours_at_status_build": 0.733,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -123,7 +119,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.651,
+      "age_hours": 0.733,
       "blocking": false
     },
     "topview_task_map": {
@@ -442,104 +438,15 @@
         "landscape_16_9"
       ],
       "render_state": "IDLE"
-    },
-    "17": {
-      "target_engine": "Grok Imagine (image-to-video)",
-      "production_state": "DRAFT",
-      "duration_s": 60,
-      "dialogue": {
-        "enabled": true,
-        "language": "ru"
-      },
-      "dependencies": [],
-      "tags": [
-        "owner_requested",
-        "raznoe_scene_17",
-        "radist",
-        "varius",
-        "ai_showcase",
-        "landscape_16_9",
-        "video_v1",
-        "teaser",
-        "trailer"
-      ],
-      "render_state": "IDLE"
-    },
-    "18": {
-      "target_engine": "Seedance 2.0 (Topview Unlimited)",
-      "production_state": "DRAFT",
-      "duration_s": 135,
-      "dialogue": {
-        "enabled": false,
-        "language": "ru"
-      },
-      "dependencies": [],
-      "tags": [
-        "owner_requested",
-        "raznoe_scene_18",
-        "radist",
-        "varius",
-        "new_year",
-        "ded_moroz",
-        "landscape_16_9",
-        "topview_seedance_2_0"
-      ],
-      "render_state": "IDLE"
-    },
-    "19": {
-      "target_engine": "Seedance 2.0 (Topview Unlimited)",
-      "production_state": "DRAFT",
-      "duration_s": 165,
-      "dialogue": {
-        "enabled": false,
-        "language": "ru"
-      },
-      "dependencies": [],
-      "tags": [
-        "owner_requested",
-        "raznoe_scene_19",
-        "radist",
-        "varius",
-        "back_to_the_future",
-        "delorean",
-        "wild_west",
-        "noir_1930s",
-        "landscape_16_9",
-        "topview_seedance_2_0"
-      ],
-      "render_state": "IDLE"
-    },
-    "20": {
-      "target_engine": "Seedance 2.0 (Topview Unlimited)",
-      "production_state": "DRAFT",
-      "duration_s": 135,
-      "dialogue": {
-        "enabled": false,
-        "language": "ru"
-      },
-      "dependencies": [],
-      "tags": [
-        "owner_requested",
-        "raznoe_scene_20",
-        "radist",
-        "varius",
-        "mad_max",
-        "fury_road",
-        "deferred_for_later",
-        "landscape_16_9",
-        "no_black_bars",
-        "topview_seedance_2_0"
-      ],
-      "render_state": "IDLE"
     }
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-19T22:44:34Z",
-    "canonical_master_sha256": "54b4dd8140e0eda66097cbbb1405796e1106343651f436b7ff8a56ad0b230efd",
-    "canonical_revision_sha256": "83fd8d7414c3962910d6eda40fc43dcf46fc4c4932c498687947efab9ff99f8a",
-    "scene_count": 20,
-    "prompt_count": 241,
+    "synced_at": "2026-12-19T22:49:29Z",
+    "canonical_master_sha256": "9ec1b61e94fb77f3e43128744a1b58cb604da3e9115cae488fda7dafde1c4b34",
+    "canonical_revision_sha256": "6369b64e414b6e1b351141e7628cfbbba93bf6932b3cc0fb9747f249a39cbe08",
+    "scene_count": 16,
+    "prompt_count": 219,
     "scene_ids": [
       1,
       2,
@@ -556,11 +463,7 @@
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20
+      16
     ],
     "work_items": [],
     "slow_scenes": [],

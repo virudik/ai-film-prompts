@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "queue_id": "RADIST-QUEUE",
+  "updated_at": "2026-12-19T22:49:01Z",
+  "state": "paused_by_owner",
+  "workflow": "ops/TOPVIEW-FREE-LAUNCH.md",
+  "note": "Активные элементы запуска проекта «Радист» (Сцены 2–4: 18-S*, 19-S*, 20-S*) ведутся в общей очереди ops/topview-launch-queue.json (доска c934cec563ea45e1b37d12657821ebd5, строго Unlimited 0 кредитов).",
+  "items": [],
+  "board_id": null,
+  "board_name": "Радист"
+}

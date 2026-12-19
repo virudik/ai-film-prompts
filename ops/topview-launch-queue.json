@@ -84,20 +84,20 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg",
           "sha256": "95fcecee757cd68b0788831a97e227cfb2d5cc7fe8dee2fed543b842504d95a8",
           "required": true,
           "role": "Grandma + Dacha interior"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg",
           "sha256": "3c76ecf16dfac5eab0038702bf6bb13c5e176dc2b62d4884d41ff9828e87d9ce",
           "required": true,
           "role": "Dacha exterior log cabin style"
@@ -113,7 +113,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S01",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -147,13 +147,13 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
           "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
           "required": true,
           "role": "Russian Ded Moroz + painted wooden sleigh"
@@ -169,7 +169,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S02",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -203,27 +203,27 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
           "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
           "required": true,
           "role": "Russian Ded Moroz + wooden sleigh"
@@ -239,7 +239,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S03",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -273,27 +273,27 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
           "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
           "required": true,
           "role": "Russian Ded Moroz + wooden sleigh"
@@ -309,7 +309,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S04",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -343,20 +343,20 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg",
           "sha256": "3c76ecf16dfac5eab0038702bf6bb13c5e176dc2b62d4884d41ff9828e87d9ce",
           "required": true,
           "role": "Dacha wooden porch & garlands continuity"
@@ -372,7 +372,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S05",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -406,27 +406,27 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg",
           "sha256": "95fcecee757cd68b0788831a97e227cfb2d5cc7fe8dee2fed543b842504d95a8",
           "required": true,
           "role": "Grandma + Dacha interior continuity"
@@ -442,7 +442,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S06",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -476,34 +476,34 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg",
           "sha256": "3c76ecf16dfac5eab0038702bf6bb13c5e176dc2b62d4884d41ff9828e87d9ce",
           "required": true,
           "role": "Exact porch post, garlands & antenna placement from t4c"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-GRANDMA-DACHA-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg",
           "sha256": "95fcecee757cd68b0788831a97e227cfb2d5cc7fe8dee2fed543b842504d95a8",
           "required": true,
           "role": "Grandma likeness"
@@ -519,7 +519,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S07",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -553,34 +553,34 @@
       "automatic_retry": false,
       "depends_on_submitted": [],
       "depends_on_completed": [],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist likeness"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-PORCH-CONTINUITY-t4c.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg",
           "sha256": "3c76ecf16dfac5eab0038702bf6bb13c5e176dc2b62d4884d41ff9828e87d9ce",
           "required": true,
           "role": "Exact porch, garlands, VARIUS antenna & tea mug continuity from t4c"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 badge sharpness"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-18/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
           "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
           "required": true,
           "role": "Ded Moroz sleigh silhouette reference for distant sky cameo"
@@ -596,7 +596,7 @@
       "result_group": "Сцена 18 · Радист новогодний · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "18-S09",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -626,21 +626,21 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
           "sha256": "16ea6a38e04ddab996b4b8fa52136ad860b69e55661f5805fb4c09d934e6b431",
           "required": true,
           "role": "DeLorean DMC-12 time machine with VARIUS antenna at night"
@@ -656,12 +656,13 @@
       "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "19-S01",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "project": "radist"
     },
     {
       "id": "19-S02-SEED20",
@@ -686,21 +687,21 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-DELOREAN-VARIUS-2026-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
           "sha256": "16ea6a38e04ddab996b4b8fa52136ad860b69e55661f5805fb4c09d934e6b431",
           "required": true,
           "role": "DeLorean with VARIUS antenna on night highway"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
           "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
           "required": true,
           "role": "DeLorean in Monument Valley red-rock desert"
@@ -716,12 +717,13 @@
       "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "19-S02",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "project": "radist"
     },
     {
       "id": "19-S03-SEED20",
@@ -746,21 +748,21 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
           "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
           "required": true,
           "role": "Evgeny in cowboy hat beside hidden DeLorean in red-rock canyon"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 antenna"
@@ -776,12 +778,13 @@
       "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "19-S03",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "project": "radist"
     },
     {
       "id": "19-S09-SEED20",
@@ -806,14 +809,14 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
           "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
           "required": true,
           "role": "DeLorean in Wild West desert canyon with VARIUS antenna"
@@ -829,12 +832,13 @@
       "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "19-S09",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "project": "radist"
     },
     {
       "id": "19-S10-SEED20",
@@ -859,14 +863,14 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-19/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
           "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
           "required": true,
           "role": "1930s black-and-white noir cobblestone street with steaming DeLorean and selective blue VARIUS logo"
@@ -882,12 +886,13 @@
       "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "19-S10",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "project": "radist"
     },
     {
       "id": "20-S01-SEED20",
@@ -930,13 +935,13 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy with Wi-Fi router pole in orange desert"
@@ -952,7 +957,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S01",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1000,34 +1005,34 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist exact facial likeness and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 white panel antenna with round blue logo"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Rusted V8 wasteland interceptor with white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf"
@@ -1043,7 +1048,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S02",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1091,20 +1096,20 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Raider convoy with Wi-Fi router pole and bikers"
@@ -1120,7 +1125,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S03",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1168,34 +1173,34 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with VARIUS antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
           "required": true,
           "role": "Evgeny in wasteland jacket and scarf"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Raider convoy in desert"
@@ -1211,7 +1216,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S04",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1259,34 +1264,34 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 white panel antenna with round blue logo"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with VARIUS antenna on roof roll cage"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
           "required": true,
           "role": "Evgeny in wasteland leather jacket and sandy scarf"
@@ -1302,7 +1307,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S05",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1350,34 +1355,34 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 white panel antenna"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
           "required": true,
           "role": "Evgeny in wasteland jacket and scarf"
@@ -1393,7 +1398,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S06",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1441,13 +1446,13 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy with Wi-Fi router pole and bikers"
@@ -1463,7 +1468,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S07",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1511,20 +1516,20 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy and bikers"
@@ -1540,7 +1545,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S08",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
@@ -1588,34 +1593,34 @@
         "19-S09-SEED20",
         "19-S10-SEED20"
       ],
-      "project": "raznoe",
+      "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
       "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
           "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
           "required": true,
           "role": "Evgeny Radist exact face and glasses"
         },
         {
           "slot": "@Image2",
-          "path": "projects/raznoe/references/scenes/scene-17/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
           "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
           "required": true,
           "role": "VARIUS PowerMax UNIBOX 22 white panel antenna with round blue logo"
         },
         {
           "slot": "@Image3",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-INTERCEPTOR-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
           "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
           "required": true,
           "role": "Wasteland interceptor with white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/raznoe/references/scenes/scene-20/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
           "required": true,
           "role": "Evgeny Radist standing by interceptor in wasteland sunset"
@@ -1631,7 +1636,7 @@
       "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
-        "path": "projects/raznoe/video-prompts.md",
+        "path": "projects/radist/video-prompts.md",
         "anchor": "20-S09",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
