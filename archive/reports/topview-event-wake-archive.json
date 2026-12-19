@@ -3,6 +3,43 @@
   "description": "Completed Relay receipts and old wake-journal test sections, verbatim. History only.",
   "events": [
     {
+      "event_id": "result:5d1f4fc1b4e548a7828892c73b672990",
+      "issue_number": 844,
+      "actor": "grok",
+      "source": "grok issue-assigned wake #844 + owner card answer t746s3893",
+      "runner": "grok_executor",
+      "run_id": null,
+      "run_id_unavailable_reason": "not exposed",
+      "execution_instance_id": "291fb5d7-580a-4feb-8c3e-4fbd7ee2727a",
+      "route_generation": 7,
+      "outcome": "submitted",
+      "retryable": false,
+      "item_id": "S28-A2-R2-20261025",
+      "task_ids": [
+        "55dadcb20d2b48a09d1b2b6b4ba0d9ea"
+      ],
+      "new_submissions": 1,
+      "credits_spent": 0,
+      "owner_command": {
+        "host_address": "t746s3893 answer",
+        "at": "2026-11-19T21:32:00Z",
+        "quote": "Да, запускай S28-A2-R2",
+        "scope": "this item only"
+      },
+      "checked_at": "2026-11-19T21:40:46Z",
+      "execution": {
+        "state": "completed",
+        "stage": "submitted",
+        "started_at": "2026-11-19T21:34:54Z",
+        "updated_at": "2026-11-19T21:40:46Z",
+        "completed_at": "2026-11-19T21:40:46Z"
+      },
+      "receipt": "reports/topview-queue-2026-10-16/S28-A2-R2-20261025-20261119T213923Z.json",
+      "claim_id": "3fe88f12-930a-4123-93ea-0c45c866b8f2",
+      "submission_intent_id": "b8630301-69a4-4c96-b7cc-1b97ad72996c",
+      "create_click_count": 1
+    },
+    {
       "event_id": "result:90db5dd309db477eb346e8d82676f7b5",
       "issue_number": 833,
       "actor": "grok",
