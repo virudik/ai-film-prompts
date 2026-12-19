@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T10:20:09Z",
+  "checked_at": "2026-12-19T21:28:20Z",
   "status": "warn",
-  "warnings": 5,
+  "warnings": 6,
   "info": 4,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
@@ -10,6 +10,12 @@
       "level": "warn",
       "code": "handoff-size",
       "text": "Хендоф 53 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
+    {
+      "level": "warn",
+      "code": "handoff-now-stale",
+      "text": "Верхний блок хендофа от 16.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
       "file": "NEW-CHAT-HANDOFF.md"
     },
     {
@@ -51,13 +57,13 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (10).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (11).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (10).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (11).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
