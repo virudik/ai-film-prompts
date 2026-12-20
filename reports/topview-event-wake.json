@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:19:30Z",
+  "updated_at": "2026-12-20T06:27:13Z",
   "status": "relay_production_enabled",
   "event_automation_id": "6adc585e7ac08191bb93825117dc7213",
   "hourly_fallback_id": "6acae6ab433481919e88665c520b8ef2",
@@ -4515,6 +4515,22 @@
         "receipt": "reports/topview-queue-2026-12-16/1-W403-WAN30-20261216T201825Z.json",
         "create_click_count": 1
       }
+    },
+    {
+      "event_id": "result:d6129446bc6e4fbea8d456aaec3e4959",
+      "issue_number": 1831,
+      "checked_at": "2026-12-20T06:27:13Z",
+      "observed_at": "2026-12-20T06:20:37Z",
+      "outcome": "submitted",
+      "reason": "Submitted 18-S04-SEED20 (Radist Scene 2 / scene_id 18) via browser Seedance 2.0 Unlimited (0 credits, balance 63.75 unchanged) on board Разное; 18-S01..03 still queued (~1578-3018 min), 18-S04 queued (~3738 min).",
+      "submitted_ids": [
+        "18-S04-SEED20"
+      ],
+      "new_submissions": 1,
+      "credits_before": 63.75,
+      "credits_after": 63.75,
+      "runner": "grok_primary",
+      "dispatch_actor": "grok"
     }
   ],
   "implementation_commit": "77e2ef35b380d7e6f0e1f8bb949ac11f79e86f0e",

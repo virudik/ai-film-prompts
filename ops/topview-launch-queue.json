@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-20T01:55:00Z",
+  "updated_at": "2026-12-20T06:27:13Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -65,7 +65,7 @@
       "canonical_block_label": "18 · Ш01 «Дача, 23:40 — одна палка» · Seedance 2.0",
       "canonical_prompt_sha256": "18e3bce763b7efc07f828616fe4ff9194ec77a88f15c2666f9552901f41ff77d",
       "priority": -2.09,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -118,7 +118,10 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-19T22:31:00Z",
+      "submitted_by": "grok",
+      "submission_note": "Submitted 20.12.2026 01:31 MSK via browser Unlimited Mode (0 credits) on board Разное; verified in queue 09:26 MSK."
     },
     {
       "id": "18-S02-SEED20",
@@ -128,7 +131,7 @@
       "canonical_block_label": "18 · Ш02 «Дед Мороз без навигатора» · Seedance 2.0",
       "canonical_prompt_sha256": "15458092d5913a39ddb57738d5d4e04bca2d2f2e92410c0231d5ae2448714cc7",
       "priority": -2.08,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -174,7 +177,10 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-19T22:31:00Z",
+      "submitted_by": "grok",
+      "submission_note": "Submitted 20.12.2026 01:31 MSK via browser Unlimited Mode (0 credits) on board Разное; verified in queue 09:26 MSK."
     },
     {
       "id": "18-S03-SEED20",
@@ -184,7 +190,7 @@
       "canonical_block_label": "18 · Ш03 «Радист спешит на помощь» · Seedance 2.0",
       "canonical_prompt_sha256": "eb199ef3b0e9ca668276cdaa1e060cf1c1389768c58f4bde1c07651fa0992504",
       "priority": -2.07,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -244,7 +250,10 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-19T22:31:00Z",
+      "submitted_by": "grok",
+      "submission_note": "Submitted 20.12.2026 01:31 MSK via browser Unlimited Mode (0 credits) on board Разное; verified in queue 09:26 MSK."
     },
     {
       "id": "18-S04-SEED20",
@@ -254,7 +263,7 @@
       "canonical_block_label": "18 · Ш04 «Полный 4G на санях!» · Seedance 2.0",
       "canonical_prompt_sha256": "4323a7407131232dc72f1a909b3eb8433073524629613fa26dd627b9c829de07",
       "priority": -2.06,
-      "state": "waiting_for_slot",
+      "state": "submitted",
       "launch_readiness": "authorized_inputs_available",
       "model": "Seedance 2.0",
       "model_id": "seedance-2.0-style",
@@ -314,7 +323,10 @@
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true
+      "story_not_music": true,
+      "submitted_at": "2026-12-20T06:27:13Z",
+      "submitted_by": "grok",
+      "submission_note": "Submitted via browser Unlimited Mode (0 credits, balance 63.75 unchanged) on board Разное (c934cec563ea45e1b37d12657821ebd5) for issue #1831; queue ~3738 min."
     },
     {
       "id": "18-S05-SEED20",
