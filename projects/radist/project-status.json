@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-20T04:02:26Z",
+  "synced_at": "2026-12-20T07:12:17Z",
   "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "20.12.2026 · утверждён и полностью расписан весь 11-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–13, Эпохи 1/11–11/11, 64 новых промта в Сценах 6–13); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1578u`).",
   "canonical_master_sha256": "d861bfa4717931587700e5706385233c75221b252ecca52a487103e37a97c042",
@@ -38,7 +38,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 5.183,
+    "age_hours_at_status_build": 8.347,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -116,7 +116,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 5.183,
+      "age_hours": 8.347,
       "blocking": false
     },
     "topview_task_map": {
@@ -431,7 +431,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-20T04:02:26Z",
+    "synced_at": "2026-12-20T07:12:17Z",
     "canonical_master_sha256": "d861bfa4717931587700e5706385233c75221b252ecca52a487103e37a97c042",
     "canonical_revision_sha256": "721ad5b0f257565576b89851fa036a59761fc07ed8a0f3ba70c92f6d415699a2",
     "scene_count": 13,
