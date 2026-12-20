@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T06:27:50Z",
+  "checked_at": "2026-12-20T08:29:07Z",
   "status": "warn",
   "warnings": 8,
   "info": 5,
@@ -57,19 +57,19 @@
     {
       "level": "warn",
       "code": "queue-scene-gone",
-      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29. Их элементы очереди закрыть.",
+      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35. Их элементы очереди закрыть.",
       "file": "ops/topview-launch-queue.json"
     },
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "ops/topview-launch-queue.json: 707 КБ (предел 400 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "ops/topview-launch-queue.json: 1018 КБ (предел 400 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "ops/topview-launch-queue.json"
     },
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 233 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "reports/topview-event-wake.json: 231 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "reports/topview-event-wake.json"
     },
     {
