@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "radist",
   "queue_id": "RADIST-QUEUE",
-  "updated_at": "2026-12-20T01:40:00Z",
+  "updated_at": "2026-12-20T01:55:00Z",
   "state": "paused_by_owner",
   "workflow": "ops/TOPVIEW-FREE-LAUNCH.md",
-  "note": "Активные элементы запуска проекта «Радист» (Сцена 2: 18-S*, Сцена 3 Дикий Запад: 19-S*, Сцена 4 ч/б 1930-е: 21-S*, Сцена 5 Безумный Макс: 20-S*) ведутся в общей очереди ops/topview-launch-queue.json (доска c934cec563ea45e1b37d12657821ebd5, строго Unlimited 0 кредитов).",
+  "note": "Активные и отложенные элементы запуска проекта «Радист» (Сцена 2: 18-S*, Сцена 3 Дикий Запад: 19-S*, Сцена 4 ч/б 1930-е: 21-S*, Сцена 5 Безумный Макс: 20-S*, Сцены 6–13 Эпохи 4–11: 22-S*..29-S*) ведутся в общей очереди ops/topview-launch-queue.json (доска c934cec563ea45e1b37d12657821ebd5, строго Unlimited 0 кредитов).",
   "items": [],
   "board_id": null,
   "board_name": "Радист"

@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-20T00:38:47Z",
+  "synced_at": "2026-12-20T00:55:21Z",
   "revision_date": "20.12.2026",
-  "master_declared_last_full_sync": "20.12.2026 · арка путешествий Евгения на DeLorean разбита на 3 полноценные самодостаточные серии (Сцена 3 «Дикий Запад» 2:30, Сцена 4 «ч/б 1930-е · Нуар» 2:15, Сцена 5 «Безумный Макс» 2:15); все референсы, очередь Topview и хендоф синхронизированы.",
-  "canonical_master_sha256": "6a734e99021ed4cd5525a5c125c3239278d820bc605d9d4eb5c85eb1351ed5dd",
-  "canonical_revision_sha256": "48b187e179008c4c6d792bad546713ff5aaa2a1bddb3e4546f53a1ca8e22132e",
-  "canonical_master_bytes": 234927,
-  "scenes": 5,
-  "prompt_texts": 27,
+  "master_declared_last_full_sync": "20.12.2026 · утверждён и полностью расписан весь 11-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–13, Эпохи 1/11–11/11, 64 новых промта в Сценах 6–13); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1578u`).",
+  "canonical_master_sha256": "d861bfa4717931587700e5706385233c75221b252ecca52a487103e37a97c042",
+  "canonical_revision_sha256": "721ad5b0f257565576b89851fa036a59761fc07ed8a0f3ba70c92f6d415699a2",
+  "canonical_master_bytes": 471866,
+  "scenes": 13,
+  "prompt_texts": 91,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -20,9 +20,17 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
   ],
-  "latest_scene": 5,
+  "latest_scene": 13,
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
@@ -30,7 +38,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 1.789,
+    "age_hours_at_status_build": 2.065,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -108,7 +116,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 1.789,
+      "age_hours": 2.065,
       "blocking": false
     },
     "topview_task_map": {
@@ -234,21 +242,214 @@
         "topview_seedance_2_0"
       ],
       "render_state": "IDLE"
+    },
+    "6": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_4",
+        "cyberpunk_2049",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "7": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_5",
+        "jurassic_dinosaurs",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "8": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_6",
+        "deep_space_galaxy",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "9": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_7",
+        "medieval_fantasy",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "10": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_8",
+        "ancient_egypt",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "11": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_9",
+        "eighties_retrowave",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "12": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_10",
+        "ocean_underwater_storm",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "13": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_11",
+        "season_finale",
+        "post_apocalypse_cyborgs",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
     }
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-20T00:38:47Z",
-    "canonical_master_sha256": "6a734e99021ed4cd5525a5c125c3239278d820bc605d9d4eb5c85eb1351ed5dd",
-    "canonical_revision_sha256": "48b187e179008c4c6d792bad546713ff5aaa2a1bddb3e4546f53a1ca8e22132e",
-    "scene_count": 5,
-    "prompt_count": 27,
+    "synced_at": "2026-12-20T00:55:21Z",
+    "canonical_master_sha256": "d861bfa4717931587700e5706385233c75221b252ecca52a487103e37a97c042",
+    "canonical_revision_sha256": "721ad5b0f257565576b89851fa036a59761fc07ed8a0f3ba70c92f6d415699a2",
+    "scene_count": 13,
+    "prompt_count": 91,
     "scene_ids": [
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
     ],
     "work_items": [],
     "slow_scenes": [],

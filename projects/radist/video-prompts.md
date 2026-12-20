@@ -4,11 +4,11 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**20.12.2026 · 5 сцен к генерации/доработке · 27 полных текстов нескольких версий (сквозная арка DeLorean расширена до 3 самодостаточных серий с клиффхэнгерами: Дикий Запад → ч/б 1930-е Нуар → Безумный Макс, легко склеиваются в один «Полный фильм»); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
+**20.12.2026 · 13 сцен к генерации/доработке · 91 полный текст промта (сквозная арка DeLorean расширена до полного 11-серийного сезона с клиффхэнгерами: Дикий Запад → ч/б 1930-е Нуар → Безумный Макс → Киберпанк 2049 → Динозавры → Далёкая галактика → Средневековье → Древний Египет → 80-е Майами → Подводный мир → Постапокалипсис киборгов, легко склеиваются в «Полный фильм»); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
-- **Последняя полная синхронизация:** **20.12.2026 · арка путешествий Евгения на DeLorean разбита на 3 полноценные самодостаточные серии (Сцена 3 «Дикий Запад» 2:30, Сцена 4 «ч/б 1930-е · Нуар» 2:15, Сцена 5 «Безумный Макс» 2:15); все референсы, очередь Topview и хендоф синхронизированы.**
+- **Последняя полная синхронизация:** **20.12.2026 · утверждён и полностью расписан весь 11-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–13, Эпохи 1/11–11/11, 64 новых промта в Сценах 6–13); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1578u`).**
 
 ## Оглавление сцен
 
@@ -16,9 +16,17 @@
 |---|---|---|---|
 | 1 | [Радист · ИИ-ролики для Евгения Радиста (v3/v4 и клипы VARIUS)](#scene-1) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. |
 | 2 | [Радист новогодний · «Связь для Деда Мороза и дачи»](#scene-2) | Евгений Радист, Дед Мороз, бабушка, антенна VARIUS PowerMax UNIBOX 22 | Добрый шуточный новогодний ролик 2:15 (9 × 15 с, 16:9, Seedance 2.0): Евгений выручает Деда Мороза без связи в лесу, дарит антенну VARIUS бабушке на дачу, видеозвонок оживает, финал с салютом под озвучку Евгения. 1 клип (`t4c.mp4`) готов, 8 кадров в очереди Topview (3 уже запущены). |
-| 3 | [Радист: Назад в будущее — Дикий Запад (Эпоха 1/3: 2026 → 1885)](#scene-3) | Евгений Радист, ковбои, бандит, конь, DeLorean, антенна VARIUS | **Самодостаточная серия 1/3 (2:30, 10 × 15 с, 16:9 без чёрных полей):** тест антенны VARIUS на DeLorean в 2026 → прыжок в 1885 → дуэль, салун, скачка по прерии, связь на холме → клиффхэнгер: разгон до 88 миль/ч, вспышка портала, и мир теряет цвета, превращаясь в ч/б 1930-е (цветной только синий логотип VARIUS). 5 клипов (`b4a/b4c/b4e/b4d/b4f`) готовы + 5 новых шотов в очереди после Сцены 2. |
-| 4 | [Радист: Назад в будущее — Чёрно-белые 1930-е · Нуар (Эпоха 2/3)](#scene-4) | Евгений Радист в плаще и шляпе, нуар-сыщик, гангстеры, DeLorean, антенна VARIUS | **Самодостаточная серия 2/3 (2:15, 9 × 15 с, 16:9 без чёрных полей):** ч/б нуар 1930-х с единственным цветным акцентом (синий логотип VARIUS и синие дуги): прибытие из портала Сцены 3, детективный офис, расследование, погоня гангстеров в переулке, установка антенны на крыше и синий импульс связи над городом → клиффхэнгер: разгон до 88 миль/ч и взрыв цвета в рыжий песок пустоши. 4 клипа (`o3a–o3d`) готовы + 5 новых шотов в очереди после Сцены 3. |
-| 5 | [Радист: Безумный Макс — Дорога ярости (Эпоха 3/3 · DeLorean × V8-Перехватчик)](#scene-5) | Евгений Радист, колонна рейдеров пустоши, ржавый DeLorean × V8-Перехватчик, антенна VARIUS | **Самодостаточная серия 3/3 (2:15, 9 × 15 с, 16:9 без чёрных полей):** прямой стык с порталом Сцены 4 (`21-S09`)! Ржавый гибрид DeLorean DMC-12 × V8-Перехватчик с торчащим нагнетателем и чистой белой антенной VARIUS вылетает в пустошь, погоня в песчаной буре, 5G для рейдеров и финал в закат под озвучку Евгения (с заделом на Эпоху 4). 9 новых шотов в очереди после Сцен 2–4. |
+| 3 | [Радист: Назад в будущее — Дикий Запад (Эпоха 1/11: 2026 → 1885)](#scene-3) | Евгений Радист, ковбои, бандит, конь, DeLorean, антенна VARIUS | **Самодостаточная серия 1/11 (2:30, 10 × 15 с, 16:9 без чёрных полей):** тест антенны VARIUS на DeLorean в 2026 → прыжок в 1885 → дуэль, салун, скачка по прерии, связь на холме → клиффхэнгер: разгон до 88 миль/ч, вспышка портала, и мир теряет цвета, превращаясь в ч/б 1930-е (цветной только синий логотип VARIUS). 5 клипов (`b4a/b4c/b4e/b4d/b4f`) готовы + 5 новых шотов в очереди после Сцены 2. |
+| 4 | [Радист: Назад в будущее — Чёрно-белые 1930-е · Нуар (Эпоха 2/11)](#scene-4) | Евгений Радист в плаще и шляпе, нуар-сыщик, гангстеры, DeLorean, антенна VARIUS | **Самодостаточная серия 2/11 (2:15, 9 × 15 с, 16:9 без чёрных полей):** ч/б нуар 1930-х с единственным цветным акцентом (синий логотип VARIUS и синие дуги): прибытие из портала Сцены 3, детективный офис, расследование, погоня гангстеров в переулке, установка антенны на крыше и синий импульс связи над городом → клиффхэнгер: разгон до 88 миль/ч и взрыв цвета в рыжий песок пустоши. 4 клипа (`o3a–o3d`) готовы + 5 новых шотов в очереди после Сцены 3. |
+| 5 | [Радист: Безумный Макс — Дорога ярости (Эпоха 3/11 · DeLorean × V8-Перехватчик)](#scene-5) | Евгений Радист, колонна рейдеров пустоши, ржавый DeLorean × V8-Перехватчик, антенна VARIUS | **Самодостаточная серия 3/11 (2:15, 9 × 15 с, 16:9 без чёрных полей):** прямой стык с порталом Сцены 4 (`21-S09`)! Ржавый гибрид DeLorean DMC-12 × V8-Перехватчик с торчащим нагнетателем и чистой белой антенной VARIUS вылетает в пустошь, погоня в песчаной буре, 5G для рейдеров и финал в закат под озвучку Евгения (с заделом на Эпоху 4). 9 новых шотов в очереди после Сцен 2–4. |
+| 6 | [Радист: Неоновый киберпанк 2049 (Эпоха 4/11 · «Бегущий по лезвию» / «Матрица»)](#scene-6) | Евгений Радист, жители неонового мегаполиса, корпоративные дроны, парящий DeLorean, антенна VARIUS | **Самодостаточная серия 4/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** из пыльной пустоши Безумного Макса портал выбрасывает DeLorean прямо под проливной неоновый дождь 2049 года; мегакорпорация глушит всю связь города, но Евгений разворачивает VARIUS PowerMax UNIBOX 22, синий импульс взламывает цифровую завесу и возвращает связь мегаполису → клиффхэнгер: разгон до 88 миль/ч уносит в сочные джунгли мелового периода. 8 шотов (`22-S01..08`) в очереди после Сцены 5. |
+| 7 | [Радист: Эпоха динозавров (Эпоха 5/11 · «Парк Юрского периода»)](#scene-7) | Евгений Радист, тираннозавр, велоцирапторы, DeLorean в джунглях, антенна VARIUS | **Самодостаточная серия 5/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** портал выбрасывает DeLorean из 2049-го прямо в меловые джунгли под тропический ливень; машина увязла в грязи, приближается тираннозавр, а для открытия обратного портала нужен стабильный сигнал сквозь грозу — Евгений разворачивает VARIUS PowerMax UNIBOX 22, ловит импульс сквозь бурю и уходит от динозавра → клиффхэнгер: прыжок в звёздную орбиту далёкой галактики. 8 шотов (`23-S01..08`) в очереди после Сцены 6. |
+| 8 | [Радист: Далёкая галактика — Орбита (Эпоха 6/11 · «Звёздные войны» / «Интерстеллар»)](#scene-8) | Евгений Радист, астронавты орбитальной базы, космический корабль, DeLorean, антенна VARIUS | **Самодостаточная серия 6/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** портал выбрасывает DeLorean на ледяную планету у орбитальной станции далёкой галактики, где магнитная буря наглухо отрезала посадочный корабль от базы; Евгений разворачивает белую антенну VARIUS PowerMax UNIBOX 22 прямо среди ледяных торосов и соединяет экипаж сквозь космический шторм → клиффхэнгер: гиперпрыжок уносит в туманный двор средневекового замка. 8 шотов (`24-S01..08`) в очереди после Сцены 7. |
+| 9 | [Радист: Средневековье — Сигнальные башни (Эпоха 7/11 · «Властелин колец» / «Игра престолов»)](#scene-9) | Евгений Радист, средневековые рыцари и стража замка, DeLorean («железная колесница»), антенна VARIUS | **Самодостаточная серия 7/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** DeLorean вылетает из космоса прямо в туманный двор каменного замка; проливной туман и ливень гасят сигнальные костры крепости, и стража не может предупредить соседние башни — Евгений поднимает белую антенну VARIUS PowerMax UNIBOX 22 на главную башню и передаёт сигнал быстрее всех сигнальных огней → клиффхэнгер: вспышка портала переносит в раскалённые пески Древнего Египта. 8 шотов (`25-S01..08`) в очереди после Сцены 8. |
+| 10 | [Радист: Древний Египет — Пески времени (Эпоха 8/11 · «Мумия» / «Индиана Джонс»)](#scene-10) | Евгений Радист, египетские колесницы, археологи/путешественники, DeLorean, антенна VARIUS | **Самодостаточная серия 8/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** из северного тумана Средневековья портал переносит DeLorean в песчаную бурю у строящихся пирамид Древнего Египта; гонка с золотыми колесницами, завал в гробнице и стена песка глушат любой сигнал — Евгений поднимает VARIUS PowerMax UNIBOX 22 на вершине дюны/обелиска и пробивает связь в сердце пустыни → клиффхэнгер: золотой вихрь песка сменяется розово-бирюзовым неоном Майами 1980-х. 8 шотов (`26-S01..08`) в очереди после Сцены 9. |
+| 11 | [Радист: 80-е — VHS-боевик и ретро-вейв (Эпоха 9/11 · «Терминатор» / «Полиция Майами»)](#scene-11) | Евгений Радист, ночной преследователь на маслкаре, ночной Майами 1980-х, «родной» DeLorean, антенна VARIUS | **Самодостаточная серия 9/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** DeLorean возвращается в свою родную эпоху 1980-х на ночное шоссе Майами в розово-бирюзовом неоне! Ночная погоня в духе «Терминатора» и «Полиции Майами», аналоговые рации трещат помехами, а современная белая антенна VARIUS PowerMax UNIBOX 22 на крыше DeLorean выглядит как чудо из будущего и спасает перехват → клиффхэнгер: DeLorean срывается с пирса в портал и ныряет прямо в глубины океана. 8 шотов (`27-S01..08`) в очереди после Сцены 10. |
+| 12 | [Радист: Подводный мир — Бездна и шторм (Эпоха 10/11 · «Аватар: Путь воды» / «Титаник»)](#scene-12) | Евгений Радист, экипаж океанского лайнера/батискафа, DeLorean-амфибия, антенна VARIUS | **Самодостаточная серия 10/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** DeLorean-амфибия выныривает из портала в биолюминесцентных глубинах океана и поднимается в штормовую Атлантику, где океанское судно потеряло связь среди гигантских волн и тумана; герметичная белая антенна VARIUS PowerMax UNIBOX 22 даёт безупречную связь посреди открытого океана → клиффхэнгер: вырываясь из шторма в портал, DeLorean попадает в багровые руины будущего, захваченные киборгами-убийцами. 8 шотов (`28-S01..08`) в очереди после Сцены 11. |
+| 13 | [Радист: Постапокалипсис — Война с киборгами-убийцами (Эпоха 11/11 · Финал сезона)](#scene-13) | Евгений Радист, бойцы человеческого сопротивления, киборги-убийцы и дроны ИИ, DeLorean, антенна VARIUS | **Грандиозный финал сезона · Самодостаточная серия 11/11 (2:00, 8 × 15 с, full-bleed 16:9 без чёрных полей):** планета захвачена киборгами-убийцами, руины мегаполиса патрулируют красные сканеры дронов, а подполье человечества полностью отрезано от связи глушилками ИИ-сети; Евгений прорывается на DeLorean под огнём, разворачивает белую антенну VARIUS PowerMax UNIBOX 22, сокрушает глушилки машин и объединяет все очаги сопротивления единым синим сигналом победы → финальный портрет Евгения под озвучку и грандиозный прыжок домой в солнечный 2026 год (с лёгким намёком на 2-й сезон!). 8 шотов (`29-S01..08`) в очереди после Сцены 12. |
 
 ## Сцены в работе
 
@@ -601,11 +609,11 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 <a id="scene-3"></a>
 
-## Сцена 3 — Радист: Назад в будущее — Дикий Запад (Эпоха 1/3: 2026 → 1885)
+## Сцена 3 — Радист: Назад в будущее — Дикий Запад (Эпоха 1/11: 2026 → 1885)
 
 <!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":150,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_19","radist","varius","back_to_the_future","delorean","delorean_arc_part_1","wild_west","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
 
-**Статус (20.12.2026):** подготовлено **на потом** (второй в очереди — после Сцены 2 «Радист новогодний»). **Эпоха 1/3 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → клиффхэнгер в ч/б 1930-е (Сцена 4) → Пустошь Безумного Макса (Сцена 5)** (`pt1568u`, `pt1575u`). Самодостаточная серия для отдельного выпуска на YouTube и первая глава будущего «Полного фильма»: **10 кадров × 15 с = 2:30** (в монтаже легко уплотняется до ~2:00–2:15; строго full-bleed 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов). **5 готовых клипов уже проверены и входят в основной монтаж** (`Ш04`–`Ш08` из вестерна `b4a/b4c/b4e/b4d/b4f`, плюс `b4b` как опциональная бонус-вставка перед дуэлью); **5 новых связочных кадров** (`19-S01`, `19-S02`, `19-S03`, `19-S09`, `19-S10`) добавлены в `ops/topview-launch-queue.json` сразу после Сцены 2 (приоритет `-1.99`…`-1.95`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
+**Статус (20.12.2026):** подготовлено **на потом** (второй в очереди — после Сцены 2 «Радист новогодний»). **Эпоха 1/11 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → клиффхэнгер в ч/б 1930-е (Сцена 4) → Пустошь Безумного Макса (Сцена 5)** (`pt1568u`, `pt1575u`). Самодостаточная серия для отдельного выпуска на YouTube и первая глава будущего «Полного фильма»: **10 кадров × 15 с = 2:30** (в монтаже легко уплотняется до ~2:00–2:15; строго full-bleed 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов). **5 готовых клипов уже проверены и входят в основной монтаж** (`Ш04`–`Ш08` из вестерна `b4a/b4c/b4e/b4d/b4f`, плюс `b4b` как опциональная бонус-вставка перед дуэлью); **5 новых связочных кадров** (`19-S01`, `19-S02`, `19-S03`, `19-S09`, `19-S10`) добавлены в `ops/topview-launch-queue.json` сразу после Сцены 2 (приоритет `-1.99`…`-1.95`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
 
 **Правило кадра и монтажа (`t1558u`):** все новые шоты генерируются строго в полный кадр 16:9 без чёрных полей (letterbox/pillarbox/рамок запрещены в каждом промте). Все 6 проверенных исходных вестерн-клипов имеют полный кадр 1280×720 без чёрных полей.
 
@@ -634,7 +642,7 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 [![DeLorean 2026 с VARIUS](projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)](https://yadi.sk/i/TtM4acwKlP7KWQ) [![DeLorean в каньоне Дикого Запада](projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)](https://yadi.sk/i/dKG5gEbADd0-Sg) [![Ч/б улица 1930-х и DeLorean](projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)](https://yadi.sk/i/iYb1fysz82Q2QQ)
 
-### План кадров и промпты (10 × 15 с = 2:30 · 5 готовых клипов + 5 новых шотов Seedance 2.0 Unlimited · Эпоха 1/3 сквозной арки DeLorean)
+### План кадров и промпты (10 × 15 с = 2:30 · 5 готовых клипов + 5 новых шотов Seedance 2.0 Unlimited · Эпоха 1/11 сквозной арки DeLorean)
 
 <a id="19-S01"></a>
 #### Ш01 — Тест антенны на DeLorean · 2026 · 0:00–0:15 · 19-S01
@@ -798,11 +806,11 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 <a id="scene-4"></a>
 
-## Сцена 4 — Радист: Назад в будущее — Чёрно-белые 1930-е · Нуар (Эпоха 2/3)
+## Сцена 4 — Радист: Назад в будущее — Чёрно-белые 1930-е · Нуар (Эпоха 2/11)
 
 <!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","back_to_the_future","delorean","delorean_arc_part_2","noir_1930s","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
 
-**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 2 «Радист новогодний» и Сцены 3 «Дикий Запад»). **Эпоха 2/3 сквозной арки путешествий Евгения на DeLorean: прямой стык с финалом Сцены 3 (`19-S10`) → полноценный ч/б детективный нуар 1930-х с единственным цветным акцентом (синий логотип VARIUS и синие электрические дуги) → клиффхэнгер-прыжок в пустошь Безумного Макса (Сцена 5, `20-S02`)** (`pt1575u`). Самодостаточная серия для отдельного выпуска на YouTube и вторая глава будущего «Полного фильма»: **9 кадров × 15 с = 2:15** (строго full-bleed 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов). **4 готовых нуар-клипа уже проверены и полностью интегрированы в сюжет** (`Ш02` `o3a.mp4`, `Ш03` `o3c.mp4`, `Ш04` `o3b.mp4`, `Ш06` `o3d.mp4`); **5 новых нуарных шотов** (`21-S01`, `21-S05`, `21-S07`, `21-S08`, `21-S09`) поставлены в `ops/topview-launch-queue.json` сразу после Сцены 3 и перед Сценой 5 (приоритет `-1.94`…`-1.90`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
+**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 2 «Радист новогодний» и Сцены 3 «Дикий Запад»). **Эпоха 2/11 сквозной арки путешествий Евгения на DeLorean: прямой стык с финалом Сцены 3 (`19-S10`) → полноценный ч/б детективный нуар 1930-х с единственным цветным акцентом (синий логотип VARIUS и синие электрические дуги) → клиффхэнгер-прыжок в пустошь Безумного Макса (Сцена 5, `20-S02`)** (`pt1575u`). Самодостаточная серия для отдельного выпуска на YouTube и вторая глава будущего «Полного фильма»: **9 кадров × 15 с = 2:15** (строго full-bleed 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов). **4 готовых нуар-клипа уже проверены и полностью интегрированы в сюжет** (`Ш02` `o3a.mp4`, `Ш03` `o3c.mp4`, `Ш04` `o3b.mp4`, `Ш06` `o3d.mp4`); **5 новых нуарных шотов** (`21-S01`, `21-S05`, `21-S07`, `21-S08`, `21-S09`) поставлены в `ops/topview-launch-queue.json` сразу после Сцены 3 и перед Сценой 5 (приоритет `-1.94`…`-1.90`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
 
 **Правило кадра и стиля (`t1558u`):** все новые шоты генерируются строго в полный кадр 16:9 без чёрных полей (letterbox/pillarbox/рамок запрещены в каждом промте). Весь выпуск выдержан в контрастном чёрно-белом нуаре 1930-х с **выборочным цветом**: цветными остаются **ТОЛЬКО** круглый синий логотип **VARIUS**, синие электрические дуги потока времени и синий радиоимпульс — до самого финала `21-S09`, где вспышка портала рывком возвращает цвет в рыжий песок пустоши.
 
@@ -829,7 +837,7 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 [![Ч/б улица 1930-х и DeLorean](projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)](https://yadi.sk/i/iYb1fysz82Q2QQ) [![Нуарный переулок: Евгений с VARIUS и гангстерские седаны](projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)](https://yadi.sk/i/Yt8tJbzTSt5ijg)
 
-### План кадров и промпты (9 × 15 с = 2:15 · 4 готовых клипа + 5 новых шотов Seedance 2.0 Unlimited · Эпоха 2/3 сквозной арки DeLorean)
+### План кадров и промпты (9 × 15 с = 2:15 · 4 готовых клипа + 5 новых шотов Seedance 2.0 Unlimited · Эпоха 2/11 сквозной арки DeLorean)
 
 <a id="21-S01"></a>
 #### Ш01 — Прибытие из портала в дождливый нуар 1930-х · 0:00–0:15 · 21-S01
@@ -988,11 +996,11 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 <a id="scene-5"></a>
 
-## Сцена 5 — Радист: Безумный Макс — Дорога ярости (Эпоха 3/3 · DeLorean × V8-Перехватчик)
+## Сцена 5 — Радист: Безумный Макс — Дорога ярости (Эпоха 3/11 · DeLorean × V8-Перехватчик)
 
 <!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_20","radist","varius","mad_max","fury_road","delorean","delorean_arc_part_3","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
 
-**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 2 «Радист новогодний» и Сцены 3 «Радист: Назад в будущее»). **Эпоха 3/3 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → ч/б 1930-е → Пустошь Безумного Макса** (`pt1568u`, `pt1569u`, `pt1570u`, `pt1571u`). Сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (строго **full-bleed 16:9 без чёрных полей**, 720p, Seedance 2.0 Unlimited, 0 кредитов). Все 9 кадров свежие (`20-S01`…`20-S09`); они добавлены в `ops/topview-launch-queue.json` после Сцены 2 и Сцены 3 (приоритет `-1.89`…`-1.81`, `state: waiting_for_slot`, `launch_readiness: deferred_for_later`, **не запускались**). Запуск в Topview — только через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
+**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 2 «Радист новогодний» и Сцены 3 «Радист: Назад в будущее»). **Эпоха 3/11 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → ч/б 1930-е → Пустошь Безумного Макса** (`pt1568u`, `pt1569u`, `pt1570u`, `pt1571u`). Сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (строго **full-bleed 16:9 без чёрных полей**, 720p, Seedance 2.0 Unlimited, 0 кредитов). Все 9 кадров свежие (`20-S01`…`20-S09`); они добавлены в `ops/topview-launch-queue.json` после Сцены 2 и Сцены 3 (приоритет `-1.89`…`-1.81`, `state: waiting_for_slot`, `launch_readiness: deferred_for_later`, **не запускались**). Запуск в Topview — только через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
 
 **Задача и дизайн машины (Виталик, 20.12.2026, `pt1556u` + `pt1568u`–`pt1571u`):** прямое продолжение Сцены 3 — Евгений на своём **DeLorean DMC-12** после ч/б 1930-х попадает через временной портал в раскалённую пустошь «Безумного Макса». Его машина в этой сцене — **сильно потрёпанный и ржавый постапокалиптический гибрид DeLorean DMC-12 × V8-Перехватчик**: мгновенно узнаваемый клиновидный силуэт DeLorean, двери-крылья чайки, задние жалюзи и сопла машины времени, светящиеся электрически-синие флюкс-контуры, но в духе «Дороги ярости» — глубокая ржавая патина, следы сварки и пустынной копоти, приподнятая внедорожная подвеска, массивные зубастые колёса на турбинных дисках, трубчатый кенгурятник, защитные сетки на боковых окнах и **массивный хромированный двигатель V8 с тройным воздухозаборником-нагнетателем (supercharger blower), торчащий прямо из капота**. На резком контрасте с ржавой потрёпанной сталью на каркасе крыши сияет **чистая белая антенна VARIUS PowerMax UNIBOX 22** с чётким синим логотипом.
 
@@ -1010,7 +1018,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 [![Ржавый DeLorean × V8-Перехватчик с VARIUS](projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg)](https://yadi.sk/i/v4vX2s0U0CIuQw) [![Евгений в пустоши у DeLorean × V8](projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)](https://yadi.sk/i/OJthoJFHw6sn4w) [![Колонна рейдеров](projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)](https://yadi.sk/i/xH2bupzM-KJUxw)
 
-### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 3/3 сквозной арки DeLorean)
+### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 3/11 сквозной арки DeLorean)
 
 <a id="20-S01"></a>
 #### Ш01 — Пустошь без связи — погоня за 5G · 0:00–0:15 · 20-S01
@@ -1221,7 +1229,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted VARIUS 
 <a id="20-S09"></a>
 #### Ш09 — Финал в закат · под озвучку Евгения · 2:00–2:15 · 20-S09
 
-**Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Ржавый DeLorean × V8-Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и песчаном шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без сгенерированной речи** — идеально чистый план под собственную финальную озвучку Евгения). За плечом сияет чистая белая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом на крыше ржавого DeLorean с хромированным V8-нагнетателем. Камера плавно отъезжает: Евгений садится обратно через дверь-крыло чайки, вдоль ржавого кузова мягко разгораются синие флюкс-контуры машины времени, и DeLorean × V8 неспешно уходит в огненный закат — готовый к следующему прыжку во времени!
+**Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Ржавый DeLorean × V8-Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и песчаном шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без сгенерированной речи** — идеально чистый план под собственную финальную озвучку Евгения). За плечом сияет чистая белая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом на крыше ржавого DeLorean с хромированным V8-нагнетателем. Камера плавно отъезжает: Евгений садится обратно через дверь-крыло чайки, вдоль ржавого кузова мягко разгораются синие флюкс-контуры машины времени, и DeLorean × V8 неспешно уходит в огненный закат — разгоняется до 88 миль/ч, и ослепительная электрически-синяя вспышка портала уносит машину из сухой оранжевой пустоши прямо под проливной неоновый дождь мегаполиса 2049 года (стык со Сценой 6, `22-S01`)!
 
 **Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
 
@@ -1235,11 +1243,1843 @@ REFERENCES:
 
 TIMELINE:
 [0:00–0:07] Smooth cinematic medium close-up in warm golden sunset light (match @Image4): Evgeny Radist (exact likeness, short brown hair, rectangular glasses from @Image1) stands relaxed beside his idling heavily rusted Mad Max DeLorean × V8 Interceptor, looking calmly straight into the camera with a warm, friendly, confident closed-mouth smile and a gentle welcoming nod (strictly silent, mouth closed, no lip-sync or speech, clean for real voiceover). Behind his shoulder, the chrome V8 supercharger blower idles and the pristine white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roll cage (match @Image3).
-[0:07–0:15] Slow graceful crane pull-back and smooth cut to wide sunset vista: Evgeny climbs back through the gull-wing door, the electric-blue time-flux bands along the rusted DeLorean's steel body pulse softly to life ready for the next time jump, and the rusted DeLorean × V8 Interceptor with its spotless white VARIUS antenna cruises steadily along the open cracked desert plain straight toward the blazing golden-orange horizon as gentle dust trails glow in the sunset.
+[0:07–0:15] Slow graceful crane pull-back and smooth cut to wide sunset vista: Evgeny climbs back through the gull-wing door, the electric-blue time-flux bands along the rusted DeLorean's steel body pulse softly to life ready for the next time jump, and the rusted DeLorean × V8 Interceptor with its spotless white VARIUS antenna accelerates down the open cracked desert plain toward the blazing golden-orange horizon, hits 88 mph, and flashes through a crackling electric-blue temporal portal straight out of the dusty orange wasteland into the pouring blue neon rain of Cyberpunk 2049 (bridge to Scene 6, 22-S01).
 
 END STATE: Iconic calm farewell into the fiery desert sunset, blue flux bands glowing softly and spotless VARIUS antenna silhouetted against warm sky.
 CAMERA: Silky gimbal medium portrait transitioning into majestic slow aerial pull-back, full-bleed 16:9 frame edge-to-edge.
 LIGHTING: Rich blazing golden-hour sunset, long warm desert shadows, crisp clean reflection on the white VARIUS panel, chrome V8 blower, blue flux bands, and Evgeny's glasses.
 AUDIO: Warm gentle desert breeze, mellow idling V8 purr, soft electric flux hum, acoustic-electric sunset rock outro fading smoothly so voiceover sits cleanly on top. No speech.
 NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
+<a id="scene-6"></a>
+## Сцена 6 — Радист: Неоновый киберпанк 2049 (Эпоха 4/11 · «Бегущий по лезвию» / «Матрица»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_4","cyberpunk_2049","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 5 «Безумный Макс», `pt1578u`). **Эпоха 4/11 сквозной арки путешествий Евгения на DeLorean:** прямой контрастный стык с финалом Сцены 5 (`20-S09` — из сухой оранжевой пустоши сразу в синий ночной ливень мегаполиса 2049) → самодостаточная серия в духе «Бегущего по лезвию 2049» и «Матрицы» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок прямо в тропические джунгли Эпохи динозавров (Сцена 7, `23-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**, спец-референсы эпохи сгенерируем прицельно перед стартом.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов генерируются строго в полный кадр 16:9 без чёрных полей (letterbox/pillarbox запрещены). Глубокая ночная киберпанк-палитра (синий, циан, маджента, мокрый асфальт и голограммы), на которой чисто-белая панель **VARIUS PowerMax UNIBOX 22** с круглым синим логотипом сияет как маяк настоящей связи.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать резкий визуальный контраст после пустоши — проливной дождь, гигантские голограммы, парящий/неоновый DeLorean, тотальные цифровые глушилки корпораций и прорыв связи через антенну VARIUS, заканчивающийся спокойным портретом Евгения (рот закрыт, под его озвучку) и прыжком на 88 миль/ч в джунгли мелового периода.
+
+### Референсы Сцены 6 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 4/11 сквозной арки DeLorean)
+
+<a id="22-S01"></a>
+#### Ш01 — Вылет из портала под неоновый дождь 2049 · 0:00–0:15 · 22-S01
+
+**Действие:** Прямой стык с финалом Сцены 5 (`20-S09`): оранжевый закат пустоши мгновенно взрывается электрически-синим порталом, и DeLorean с белой антенной VARIUS вылетает прямо в проливной ночной дождь гигантского киберпанк-мегаполиса 2049 года. Пыль пустоши смывает ливнем с нержавеющей стали, вокруг сияют небоскрёбы с голограммами, Евгений выходит в тёмном дождевом плаще и оглядывает неоновый город.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic live-action sci-fi cyberpunk cinema in Blade Runner 2049 meets Matrix style, full-bleed 16:9 frame edge-to-edge, 720p, rain-soaked neon metropolis at night.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] Direct portal arrival from Scene 5: an electric-blue temporal rift tears open above a rain-slicked futuristic 2049 highway overpass, spitting out the steaming stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) as torrential night rain instantly washes desert dust off the brushed steel.
+[0:05–0:10] The DeLorean skids smoothly through neon-reflecting puddles beneath towering skyscrapers covered in colossal cyan and magenta holograms; blue flux arcs fade along the fenders while flying spinner cars streak through the rainy smog above.
+[0:10–0:15] The gull-wing door lifts in the downpour; Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses reflecting neon lights, wearing a sleek dark futuristic rain trench coat) steps out, wipes rain off his glasses, and looks up in awe at the vast neon city.
+
+END STATE: Evgeny standing beside the rain-gleaming DeLorean and white VARIUS antenna under towering 2049 neon holograms.
+CAMERA: Low-angle wide arrival tracking shot gliding smoothly into a dramatic hero tilt-up revealing the massive cyberpunk skyline, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Wet asphalt neon reflections in electric cyan, deep blue, and magenta, volumetric rain haze, crisp white gleam on the VARIUS antenna.
+AUDIO: Thunderous temporal portal boom, rushing cyber-city downpour, distant futuristic synth hum, sizzling hot metal in rain. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S02"></a>
+#### Ш02 — Цифровая блокада: город без связи · 0:15–0:30 · 22-S02
+
+**Действие:** На неоновой площади мегаполиса гигантские голографические экраны и смартфоны прохожих синхронно покрываются красными помехами «NO SIGNAL» — корпоративная башня-глушилка в небе накрыла район глухим цифровым куполом. Евгений проверяет свой анализатор спектра на приборной панели DeLorean: весь эфир забит жёстким красным шумом.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic cyberpunk cinema in Blade Runner 2049 style, full-bleed 16:9 frame edge-to-edge, 720p, moody rainy neon street tension.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] On a bustling rainy 2049 street market beneath glowing holographic billboards, crowds of cyberpunk pedestrians stop in frustration as their translucent holo-phones and street screens glitch with harsh red static and zero signal bars.
+[0:05–0:10] High above the smog, a monolithic dark corporate jamming spire pulses with an ominous red digital interference wave that ripples across the rainy sky, blacking out local comms.
+[0:10–0:15] Inside the DeLorean cockpit, Evgeny (@Image1, rectangular glasses reflecting red glitch graphs) checks his spectrum analyzer showing total signal blackout, then taps the glowing royal-blue VARIUS PowerMax UNIBOX 22 icon (@Image2) with a calm determined nod.
+
+END STATE: Evgeny locked onto the corporate jamming frequency inside the DeLorean, ready to deploy VARIUS.
+CAMERA: Fluid street-level dolly through rainy crowd cutting to towering tilt-up at the jamming spire and tight cockpit close-up, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Harsh pulsing red glitch light contrasting with deep cyan rain shadows and clean blue dashboard instruments.
+AUDIO: Digital static bursts, low ominous corporate jammer drone, heavy rain on umbrella canopies and car windshield. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S03"></a>
+#### Ш03 — Погоня корпоративных дронов по неоновому хайвею · 0:30–0:45 · 22-S03
+
+**Действие:** Заметив несанкционированный радиосигнал от машины времени, стая чёрных корпоративных дронов с красными сканерами бросается в погоню! DeLorean переводит колёса в парящий режим, срывается с места и на бешеной скорости уходит между неоновыми опорами и каскадами дождя.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+High-octane photorealistic cyberpunk chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, wet neon reflections and kinetic speed.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] Sleek black corporate security drones with sweeping red laser scanners lock onto the DeLorean (@Image3) on the wet 2049 street; Evgeny (@Image1) grips the wheel as the DeLorean's wheels fold horizontally with glowing cyan hover-thrusters.
+[0:05–0:10] The hover-DeLorean blasts upward and weaves at high speed between towering neon highway pillars and massive translucent holograms, slicing through curtains of glowing rain while corporate drones bank tightly behind.
+[0:10–0:15] Evgeny executes a razor-sharp drift around a rain-drenched skyscraper skybridge, leaving two pursuing drones tangled in swirling steam vents as the white VARIUS antenna (@Image2) gleams untouched on the roof.
+
+END STATE: Hover-DeLorean breaking clear toward a high rain-swept rooftop overlook above the neon canyon.
+CAMERA: Adrenaline low-angle tracking camera weaving through neon traffic and rain spray, dynamic FPV-style sweep, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Streaking cyan and magenta neon trails, sharp red drone laser beams cutting through wet mist.
+AUDIO: Electric hover-turbine whine, screeching drone rotors, roaring wind and rain, pulsing dark cyberpunk synth-bass. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S04"></a>
+#### Ш04 — Установка VARIUS на крыше небоскрёба · 0:45–1:00 · 22-S04
+
+**Действие:** DeLorean мягко приземляется на мокрую вертолётную площадку высотного небоскрёба над морем голограмм. Евгений выходит под проливной ливень, достаёт чистую белую антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом и надёжно закрепляет её на телескопической мачте на крыше DeLorean, направляя прямо на корпоративную глушилку.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic Blade Runner 2049 rooftop hero sequence, full-bleed 16:9 frame edge-to-edge, 720p, dramatic rain and neon horizon.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] The hover-DeLorean (@Image3) touches down smoothly on a rain-lashed skyscraper rooftop helipad high above the glowing 2049 metropolis, mist and neon light swirling below.
+[0:05–0:10] Evgeny (@Image1, wet dark tech trench coat, rectangular glasses) climbs out into the pouring rain holding the spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round royal-blue VARIUS logo centered).
+[0:10–0:15] With practiced radio-engineer precision, Evgeny locks the white VARIUS panel onto the elevated roof mast of the DeLorean, plugs in the shielded coaxial feed, and aims it straight across the rainy skyline toward the red jamming spire.
+
+END STATE: White VARIUS PowerMax UNIBOX 22 locked on the DeLorean roof mast facing the corporate jamming tower in pouring rain.
+CAMERA: Heroic circling gimbal shot around Evgeny and the gleaming white VARIUS panel with sweeping city abyss behind, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Backlit rain sheets in electric blue and magenta, crisp hero key light highlighting the spotless white VARIUS housing and blue logo.
+AUDIO: Howling high-altitude wind and rain, crisp metallic clamp clicks, coaxial connector snap, rising heroic synth tension. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S05"></a>
+#### Ш05 — Настройка сквозь шторм цифровых помех · 1:00–1:15 · 22-S05
+
+**Действие:** Корпоративные дроны подлетают к крыше и усиливают красную волну глушения — воздух вокруг искрит цифровым шумом. Евгений спокойно поворачивает антенну VARIUS на пару градусов, ловя идеальный резонанс: на экране прибора красные помехи стремительно уступают чистому синему пику 5G/6G.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic cyberpunk suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, intense rain and electromagnetic energy.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] Three dark corporate drones hover at the rooftop edge blasting a dense wall of red static interference across the helipad; rain drops shimmer as red glitch sparks crackle around the DeLorean.
+[0:05–0:10] Unfazed, Evgeny (@Image1, rain beading on his rectangular glasses) fine-tunes the azimuth of the white VARIUS PowerMax UNIBOX 22 (@Image2) by a few precise degrees, watching his handheld signal meter.
+[0:10–0:15] On the spectrum meter, the chaotic red jamming bars collapse as a razor-sharp vivid royal-blue VARIUS carrier peak rockets to maximum strength; the round blue VARIUS logo begins to glow with clean electric power.
+
+END STATE: VARIUS antenna locked at peak resonance, glowing bright royal blue against the red corporate jamming field.
+CAMERA: Tight intense close-ups cutting between Evgeny's calm focused eyes, hands adjusting the white VARIUS panel, and the surging blue signal meter, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dramatic duel between pulsing red interference glow and rapidly intensifying clean royal-blue VARIUS radiance.
+AUDIO: Crackling electromagnetic static yielding to a pure rising harmonic lock-on tone, steady pouring rain. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S06"></a>
+#### Ш06 — Прорыв: синий импульс VARIUS взламывает цифровую завесу · 1:15–1:30 · 22-S06
+
+**Действие:** Кульминация! От белой антенны VARIUS PowerMax UNIBOX 22 срывается мощнейшая концентрическая волна чистого королевско-синего радиосигнала — словно в «Матрице», она разрывает красную цифровую матрицу глушилки на миллионы светящихся осколков и прокатывается по всему ночному мегаполису!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Epic photorealistic cyberpunk VFX blockbuster climax, full-bleed 16:9 frame edge-to-edge, 720p, breathtaking scale over neon metropolis.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2) atop the DeLorean (@Image3), a massive, razor-clean royal-blue electromagnetic wave bursts outward across the rainy rooftop.
+[0:05–0:10] The royal-blue VARIUS pulse slams into the corporate jamming spire and shatters the red digital interference dome into dissolving luminous data shards, sweeping like a tidal wave of pure signal across the entire 2049 skyline.
+[0:10–0:15] Corporate jammer drones power down and drift harmlessly back into the mist as every skyscraper holographic display flips from red static back to crystal-clear vibrant blue-and-cyan connectivity.
+
+END STATE: A giant radiant royal-blue signal ring expanding smoothly over the restored neon metropolis from the VARIUS rooftop.
+CAMERA: Sweeping epic aerial pull-back from the glowing VARIUS antenna out across the skyscraper canyon as the blue signal wave washes over the city, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Blazing clean royal-blue electromagnetic pulse illuminating rain clouds and glass towers across the entire horizon.
+AUDIO: Deep resonant bass-drop signal boom, shimmering crystalline chime as the red jammer shatters, triumphant sweeping cyberpunk orchestra. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S07"></a>
+#### Ш07 — Мегаполис снова на связи! · 1:30–1:45 · 22-S07
+
+**Действие:** Внизу на дождливых улицах 2049 года тысячи людей радостно смотрят на ожившие голо-экраны с полными делениями связи и звонят близким; на гигантской голограмме над перекрёстком мелькает чистый синий индикатор полного сигнала. Евгений на крыше с улыбкой наблюдает за ожившим городом и снимает прибор.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Warm uplifting photorealistic cyberpunk resolution, full-bleed 16:9 frame edge-to-edge, 720p, vibrant restored neon city life.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] Down on the rain-washed cyberpunk street, relieved futuristic citizens smile and cheer as their translucent holo-phones snap to full blue signal bars and crisp holographic video calls with loved ones spring to life.
+[0:05–0:10] Across the rainy avenue, massive neon billboards and street terminals glow smoothly with clean blue connectivity waves, traffic glides effortlessly, and the oppressive red static is completely gone.
+[0:10–0:15] Back on the skyscraper rooftop, Evgeny (@Image1, warm satisfied smile behind his rectangular glasses) pats the gleaming white VARIUS PowerMax UNIBOX 22 (@Image2) on the DeLorean (@Image3) roof as rain softens into a shimmering neon mist.
+
+END STATE: Restored glowing 2049 metropolis humming with full connection below Evgeny and his DeLorean.
+CAMERA: Joyful street-level montage gliding smoothly up to a warm hero medium shot of Evgeny on the rooftop, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm inviting cyan, royal-blue, and soft golden neon glow reflecting off wet umbrellas and smiles.
+AUDIO: Softening rain, gentle futuristic chime notifications, uplifting warm synth-orchestral theme. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="22-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в Эпоху динозавров · 1:45–2:00 · 22-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста под неоновым дождём рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, DeLorean разгоняется до **88 миль/ч** по неоновой эстакаде — вспышка синего портала мгновенно сменяет синий мегаполис сочными зелёными джунглями мелового периода и грозным рёвом вдалеке (стык со Сценой 7)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic cinematic cyberpunk outro transitioning seamlessly into lush prehistoric jungle cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up on the neon-lit rooftop: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark rain trench coat) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm confident closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny steps inside the gull-wing door; the DeLorean rockets down a rain-slicked neon skyway hitting 88 mph as blazing electric-blue flux arcs wrap the brushed steel body and twin trails of blue plasma ignite on the wet asphalt.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 7: A blinding electric-blue temporal portal flash swallows the neon skyscrapers and instantly spits the steaming DeLorean out onto a muddy sunlit-and-misty prehistoric jungle clearing of the Cretaceous period — giant ferns sway in tropical rain as a massive dinosaur footprint fills with water and distant ground-shaking thumps echo through the emerald canopy.
+
+END STATE: DeLorean emerging from the blue portal into lush emerald Cretaceous jungle mud under tropical rain, leading directly into Scene 7 (23-S01).
+CAMERA: Silky gimbal portrait cutting to exhilarating 88 mph speed-ramp and seamless portal match-cut straight into prehistoric jungle canopy, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Neon cyan-magenta night flashing through pure electric-blue portal light into rich humid emerald jungle daylight.
+AUDIO: Gentle synth outro under silent portrait, roaring 88 mph turbine acceleration, massive temporal portal bang, sudden tropical jungle rain, insect chorus, and a deep distant T-Rex rumble. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-7"></a>
+## Сцена 7 — Радист: Эпоха динозавров (Эпоха 5/11 · «Парк Юрского периода»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_5","jurassic_dinosaurs","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 6 «Неоновый киберпанк 2049», `pt1578u`). **Эпоха 5/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 6 (`22-S08`) → приключение в духе «Парка Юрского периода» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок прямо на ледяную планету / орбиту далёкой галактики (Сцена 8, `24-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Сочные первобытные джунгли, тропический ливень, мокрая грязь и реалистичные динозавры, на фоне которых нержавеющий DeLorean и белая антенна **VARIUS PowerMax UNIBOX 22** выглядят фантастическим маяком технологии.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать выживание Евгения в меловых джунглях под ливнем, напряжённую встречу и уход от тираннозавра, установку антенны VARIUS на высоком утёсе/крыше машины для пробития тропической грозы и синхронизации портала, спокойный финальный портрет Евгения (рот закрыт) и прыжок в космос далёкой галактики.
+
+### Референсы Сцены 7 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 5/11 сквозной арки DeLorean)
+
+<a id="23-S01"></a>
+#### Ш01 — Посадка в меловые джунгли под тропический ливень · 0:00–0:15 · 23-S01
+
+**Действие:** Прямой стык с финалом Сцены 6 (`22-S08`): из затухающей синей вспышки портала DeLorean вылетает на грязную тропу среди гигантских папоротников и первобытных секвой. Над долиной пролетают птерозавры, начинается тропический ливень, а Евгений выходит из машины с удивлённым взглядом.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic live-action adventure cinema in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, lush prehistoric Cretaceous rainforest in mist and rain.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 6: electric-blue portal sparks dissipate in a dense emerald Cretaceous jungle as the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) skids to a muddy stop among giant prehistoric ferns.
+[0:05–0:10] The gull-wing door rises; Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, olive-khaki field explorer jacket) steps onto the wet jungle moss and gazes across a misty primordial valley where pterosaurs glide above volcanic peaks.
+[0:10–0:15] Suddenly heavy tropical rain begins to pour; a puddle beside the DeLorean's front tire vibrates with rhythmic concentric ripples as a deep earth-shaking footstep thuds somewhere inside the dense green canopy.
+
+END STATE: Evgeny alert beside the mud-splattered DeLorean as rhythmic ripples tremble in the jungle puddle.
+CAMERA: Lush wide jungle reveal pushing smoothly into Evgeny's amazed expression and down to the vibrating puddle, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Humid misty emerald daylight breaking through storm clouds, glistening wet fern leaves, crisp white VARIUS panel.
+AUDIO: Fading temporal sparks, lush jungle birds and prehistoric ambience, sudden tropical downpour, iconic deep rhythmic thudding footsteps. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S02"></a>
+#### Ш02 — Тропическая гроза глушит маяк портала — и выходит тираннозавр · 0:15–0:30 · 23-S02
+
+**Действие:** Мощная магнитная гроза мелового периода обрушивается на долину: навигатор портала в салоне DeLorean мигает красным — нет внешнего синхросигнала! В ту же секунду гигантские деревья трещат, и из тропического ливня на поляну выходит огромный реалистичный тираннозавр.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic Jurassic Park blockbuster suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, heavy tropical thunderstorm.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Inside the rain-beaten DeLorean cockpit, Evgeny (@Image1) taps the flashing red time-beacon display showing zero sync signal through the fierce tropical electrical storm overhead.
+[0:05–0:10] Through the rain-streaked windshield, massive fern fronds split apart and a colossal photorealistic Tyrannosaurus Rex steps onto the muddy clearing, rain streaming off its textured scales as lightning illuminates its silhouette.
+[0:10–0:15] Evgeny freezes calmly behind his rectangular glasses, turns off the DeLorean headlights, and sees the towering T-Rex sniff curiously near the gleaming stainless-steel hood before letting out a thunderous roar into the storm.
+
+END STATE: Colossal T-Rex roaring in the rain beside the darkened DeLorean while Evgeny plans his escape.
+CAMERA: Classic suspenseful cockpit POV through rain-streaked glass cutting to awe-inspiring low-angle reveal of the T-Rex in lightning, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dark stormy tropical twilight pierced by dramatic white-blue lightning flashes and faint red dashboard warnings.
+AUDIO: Pouring tropical storm, thunderclaps, cracking giant trees, earth-shaking T-Rex roar, soft electronic warning beeps. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S03"></a>
+#### Ш03 — Уход от тираннозавра по грязным джунглям · 0:30–0:45 · 23-S03
+
+**Действие:** Евгений запускает двигатель — DeLorean с пробуксовкой вырывается из грязи и несётся по узкой тропе джунглей под проливным дождём! Тираннозавр мчится следом, сотрясая землю, ветки хлещут по стеклу, но машина времени ловко проскакивает под каменной аркой ущелья, где хищник не может пройти.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+High-stakes photorealistic Jurassic Park chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, mud spray and torrential rain.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The DeLorean (@Image3) engine roars to life, tires slinging thick jungle mud as Evgeny (@Image1) floors the accelerator and darts down a narrow rain-flooded ravine trail.
+[0:05–0:10] In the side mirror and wide tracking shot, the massive T-Rex sprints relentlessly behind the speeding DeLorean, crushing fallen logs while mud and rain spray across the lens and the white VARIUS antenna (@Image2) holds rock-steady on the roof.
+[0:10–0:15] Evgeny drifts hard under a low mossy natural stone arch into a protected rocky ridge clearing; the huge T-Rex slams to a halt outside the narrow arch, roaring in frustration as the DeLorean climbs to higher ground.
+
+END STATE: DeLorean safely climbing a high misty rock outcrop above the jungle canopy while the T-Rex patrols below.
+CAMERA: Thrilling side-mirror POV and muddy low-angle tracking camera racing ahead of the charging T-Rex, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Stormy green jungle canopy, bright mud-splashed headlights cutting through heavy rain curtains.
+AUDIO: Roaring DeLorean engine, splashing mud and puddles, pounding T-Rex footsteps, crashing foliage, dramatic orchestral chase percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S04"></a>
+#### Ш04 — Развёртывание VARIUS на скальном утёсе над джунглями · 0:45–1:00 · 23-S04
+
+**Действие:** На вершине скального плато над морем доисторического леса Евгений поднимает телескопическую мачту с белой антенной **VARIUS PowerMax UNIBOX 22** прямо на крыше DeLorean. Грозовые молнии бьют вдали, капли дождя стекают по чисто-белому корпусу и круглому синему логотипу VARIUS.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Heroic photorealistic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, windswept prehistoric cliff overlooking endless rainforest.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The mud-splattered DeLorean (@Image3) halts atop a dramatic windswept cliff ledge towering above an endless misty Cretaceous jungle canopy under swirling storm clouds.
+[0:05–0:10] Evgeny (@Image1, wet olive field jacket, rectangular glasses) climbs onto the rock beside the car, unfolds the spotless matte-white VARIUS PowerMax UNIBOX 22 panel (@Image2, crisp round blue logo), and extends the roof mast high into the stormy air.
+[0:10–0:15] He connects the shielded cable into the DeLorean's temporal flux transceiver and aims the white VARIUS panel directly at a break in the swirling thunderclouds.
+
+END STATE: Spotless white VARIUS antenna elevated high above the stormy Cretaceous rainforest on the DeLorean roof.
+CAMERA: Sweeping heroic gimbal orbit revealing the vast prehistoric valley and volcanoes behind Evgeny and the VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dramatic stormy silver-blue sky with distant volcanic glow and crisp rim light on the white VARIUS antenna.
+AUDIO: Rushing cliff wind, tropical rain pattering on the white antenna housing, metallic mast lock clicks, distant thunder. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S05"></a>
+#### Ш05 — Поиск сигнала сквозь первобытную грозу · 1:00–1:15 · 23-S05
+
+**Действие:** Снизу по склону к утёсу осторожно подкрадываются любопытные велоцирапторы, а гроза достигает пика. Евгений не теряет хладнокровия: под раскатами грома он точно наводит VARIUS PowerMax UNIBOX 22 по компасу и анализатору — шкала синхронизации портала стремительно заполняется синим!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Tense photorealistic Jurassic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm tension and precision engineering.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Below the wet ferns at the cliff edge, two agile photorealistic velociraptors emerge from the mist, eyeing the humming DeLorean (@Image3) as lightning forks across the sky.
+[0:05–0:10] Standing calmly beside the gull-wing door, Evgeny (@Image1) rotates the white VARIUS PowerMax UNIBOX 22 (@Image2) smoothly with one hand while monitoring his glowing blue signal meter.
+[0:10–0:15] Through the roaring thunderstorm static, the VARIUS panel locks cleanly onto the temporal beacon frequency; the meter surges to 100% solid royal blue and the DeLorean's flux coils hum powerfully to life.
+
+END STATE: Full royal-blue temporal signal lock achieved on the VARIUS antenna while raptors pause at the glowing energy.
+CAMERA: Tight suspenseful cross-cutting between the stalking raptors in wet ferns, Evgeny's calm adjustment of VARIUS, and the surging blue signal bars, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Lightning flashes contrasting with the growing clean royal-blue radiance from the VARIUS logo and DeLorean flux bands.
+AUDIO: Raptor clicks and rain-muffled rustling, thunder, rising clean electronic lock-on hum. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S06"></a>
+#### Ш06 — Синий луч VARIUS пробивает тропическую бурю! · 1:15–1:30 · 23-S06
+
+**Действие:** Мощный чистый королевско-синий радиоимпульс от антенны VARIUS пробивает плотные грозовые тучи мелового периода вертикально вверх — небо над джунглями раздвигается, тучи расступаются, а яркий электрический синий маяк освещает долину. Велоцирапторы и далёкий тираннозавр заворожённо отступают в тень леса!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Awe-inspiring photorealistic blockbuster VFX climax in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, monumental sky breakthrough.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2) on the DeLorean (@Image3), a brilliant royal-blue electromagnetic pulse shoots cleanly upward through the pouring tropical storm.
+[0:05–0:10] The royal-blue VARIUS wave pierces the dark thunderclouds, parting the storm ceiling in a dramatic concentric ring of glowing blue light that bathes the entire prehistoric jungle valley below.
+[0:10–0:15] Startled yet awestruck by the harmless luminous blue wave and clean harmonic pulse, the velociraptors dart back into the ferns and the distant T-Rex stops on the ridge, watching the glowing beacon in silence.
+
+END STATE: Storm clouds parting above the prehistoric valley around a clean royal-blue VARIUS signal beam.
+CAMERA: Epic crane rise and wide aerial sweep from the glowing white VARIUS panel up into the parting storm clouds, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Radiant royal-blue signal beam illuminating rain droplets, parting clouds, and misty emerald treetops.
+AUDIO: Deep resonant signal pulse, thunder softening into a majestic soaring adventure orchestral swell. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S07"></a>
+#### Ш07 — Затишье после бури: мирная долина гигантов · 1:30–1:45 · 23-S07
+
+**Действие:** Ливень стихает, сквозь тучи пробиваются золотые лучи солнца. В долине под утёсом мирно шагают гигантские брахиозавры в тумане, а на приборной панели DeLorean горит зелёный статус «PORTAL SYNC 100%». Евгений с улыбкой делает глоток из термоса и любуется доисторическим рассветом.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Majestic warm photorealistic Jurassic Park wonder moment, full-bleed 16:9 frame edge-to-edge, 720p, golden sunbeams after rain.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Golden sunbeams break through the clearing clouds over the lush Cretaceous valley; below the cliff, a peaceful herd of towering brachiosaurs wades slowly across a misty river surrounded by rainbow mist.
+[0:05–0:10] Inside the open DeLorean (@Image3), the temporal compass glows steady royal-blue and green at full signal strength thanks to the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) gleaming on the roof.
+[0:10–0:15] Evgeny (@Image1, warm wonder-filled smile behind his rectangular glasses) leans casually against the stainless-steel fender, admiring the prehistoric panorama before preparing for the next jump.
+
+END STATE: Golden sunlit Cretaceous valley with peaceful giant dinosaurs behind Evgeny and the ready DeLorean.
+CAMERA: Slow sweeping majestic panorama of the sunlit dinosaur valley gliding smoothly back to Evgeny beside the DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm golden-hour sunbeams cutting through post-rain jungle mist, sparkling water drops on brushed steel and white VARIUS housing.
+AUDIO: Gentle post-rain jungle ambience, distant peaceful dinosaur calls, soaring warm Spielbergian strings. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="23-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в далёкую галактику · 1:45–2:00 · 23-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста на скальном утёсе на фоне доисторической долины, DeLorean и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** по длинному каменному плато — синяя вспышка портала уносит из зелёных джунглей прямо в бескрайнюю звёздную пустоту и космический ангар/ледяную орбиту далёкой галактики (стык со Сценой 8)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic cinematic adventure outro transitioning into epic deep-space sci-fi cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up on the sunlit jungle cliff: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, olive field jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny climbs through the gull-wing door; the DeLorean accelerates across the flat volcanic stone ridge to 88 mph as fierce electric-blue flux arcs wrap the steel hull and twin blue plasma trails streak across the wet rock.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 8: A blinding electric-blue temporal portal erupts at the cliff edge and instantly flings the DeLorean out of the green jungle straight onto the crystalline ice plateau of an alien planet beneath a colossal ringed gas giant and an orbiting starship hangar in deep space.
+
+END STATE: DeLorean skidding across alien blue ice beneath a giant ringed planet and distant starship silhouette, leading directly into Scene 8 (24-S01).
+CAMERA: Silky medium portrait cutting to exhilarating 88 mph cliff-run acceleration and seamless portal match-cut into vast cosmic sci-fi vista, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm golden jungle sunlight flashing through electric-blue portal light into crisp silver-blue starlight and alien aurora.
+AUDIO: Warm adventure outro under silent portrait, roaring 88 mph acceleration, massive portal flash, sudden crisp cosmic wind and distant starship hum. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-8"></a>
+## Сцена 8 — Радист: Далёкая галактика — Орбита (Эпоха 6/11 · «Звёздные войны» / «Интерстеллар»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_6","deep_space_galaxy","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 7 «Эпоха динозавров», `pt1578u`). **Эпоха 6/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 7 (`23-S08`) → космическая одиссея в духе «Звёздных войн» и «Интерстеллара» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок прямо в туманный средневековый замок (Сцена 9, `25-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Величественная палитра космоса и ледяной экзопланеты (глубокий индиго, серебристый лёд, гигантская планета с кольцами, огни орбитального корабля) и чистая белая панель **VARIUS PowerMax UNIBOX 22** с синим логотипом.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать космический масштаб (ледяная планета + орбитальный корабль в магнитной буре), спасение связи между кораблём и базой с помощью VARIUS PowerMax UNIBOX 22, спокойный портрет Евгения под его озвучку и гиперпространственный прыжок в Средневековье.
+
+### Референсы Сцены 8 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 6/11 сквозной арки DeLorean)
+
+<a id="24-S01"></a>
+#### Ш01 — Посадка на ледяную планету далёкой галактики · 0:00–0:15 · 24-S01
+
+**Действие:** Прямой стык с финалом Сцены 7 (`23-S08`): из ослепительного синего портала DeLorean вылетает на зеркальную ледяную равнину далёкой планеты. Над горизонтом висит гигантский газовый гигант с кольцами и сияет орбитальный ангар; Евгений в утеплённой экспедиционной куртке выходит на лёд и восхищённо осматривает чужое небо.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Epic photorealistic sci-fi space cinema in Interstellar meets Star Wars style, full-bleed 16:9 frame edge-to-edge, 720p, alien ice planet beneath giant ringed gas giant.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 7: electric-blue portal lightning flashes across a crystalline alien ice plain as the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) slides gracefully to a stop in kicking snow spray.
+[0:05–0:10] The gull-wing door opens into crisp alien mist; Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses clearly visible, wearing a sleek insulated charcoal-silver sci-fi expedition jacket) steps onto the glowing blue ice.
+[0:10–0:15] Camera sweeps up past Evgeny to reveal a breathtaking colossal ringed gas giant filling half the starry sky and a sleek sci-fi outpost hangar nestled beside jagged ice spires.
+
+END STATE: Evgeny beside the DeLorean gazing up at the giant ringed planet and distant sci-fi ice outpost.
+CAMERA: Sweeping IMAX-style wide crane reveal gliding from the skidding DeLorean up to the monumental cosmic horizon, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Crisp silver-blue starlight, shimmering alien aurora, clean white gleam on the VARIUS panel and brushed steel.
+AUDIO: Fading temporal boom, crisp icy alien wind, ethereal deep-space synth resonance. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S02"></a>
+#### Ш02 — Космическая магнитная буря отрезает корабль от базы · 0:15–0:30 · 24-S02
+
+**Действие:** В небе вспыхивает яростная ионная магнитная буря: огромный исследовательский челнок пытается зайти на посадку в ангар ледяной базы, но все радиоканалы заглушены белым шумом. В центре управления базы астронавты в тревоге смотрят на погасшие радары — корабль теряет курс в ледяной мгле.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic Interstellar-grade sci-fi drama, full-bleed 16:9 frame edge-to-edge, 720p, intense cosmic magnetic storm.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Violent violet-and-amber solar magnetic storm ribbons erupt across the alien sky, lashing the ice outpost with crackling electromagnetic interference.
+[0:05–0:10] High above the blizzard, a sleek white-and-steel orbital shuttle tilts precariously through swirling ice clouds, its landing beacons blinking blindly without guidance.
+[0:10–0:15] Inside the illuminated outpost hangar bay, crew members in futuristic flight suits stare anxiously at static-filled holographic comms screens showing complete signal loss; outside, Evgeny (@Image1) drives the DeLorean (@Image3) straight toward the base beacon tower.
+
+END STATE: Lost orbital shuttle circling blindly in the magnetic storm while Evgeny races the DeLorean to the outpost.
+CAMERA: Dramatic sky-to-hangar cross-cutting with sweeping sci-fi scale and urgent handheld tension, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Crackling storm aurora, blinking amber distress beacons, cold cyan hangar lighting.
+AUDIO: Roaring cosmic ion wind, harsh radio white noise, urgent distress pings, deep Hans-Zimmer-style organ pulse. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S03"></a>
+#### Ш03 — Рывок на DeLorean сквозь ледяной каньон и ионные разряды · 0:30–0:45 · 24-S03
+
+**Действие:** Чтобы выйти из радиотени ледяного хребта, Евгений бросает DeLorean в головокружительный заезд по узкому ледяному каньону на гребень обсерватории. Вокруг бьют ионные разряды, ледяные глыбы обрушиваются позади, но DeLorean с антенной VARIUS прорывается на открытую вершину!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Thrilling photorealistic sci-fi action cinema, full-bleed 16:9 frame edge-to-edge, 720p, high-speed ice canyon run.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The DeLorean (@Image3) rockets across a glassy blue glacier canyon, headlights cutting through blowing snow while ion lightning strikes the jagged ice walls on either side.
+[0:05–0:10] Evgeny (@Image1, calm focused gaze behind rectangular glasses) counter-steers through a breathtaking power-slide around falling translucent ice shards, keeping the spotless white VARIUS antenna (@Image2) intact on the roof.
+[0:10–0:15] The DeLorean bursts onto a high crystalline ridge overlooking both the storm-bound outpost hangar and the struggling orbital shuttle descending through the clouds.
+
+END STATE: DeLorean perched heroically on the high glacier ridge directly under the circling starship.
+CAMERA: Dynamic low-angle glacier pursuit camera sweeping into a dramatic ridge-top reveal, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Glowing blue glacier ice, streaking ion flashes, bright crisp DeLorean headlights.
+AUDIO: High-revving engine echoing off ice walls, shattering ice crystals, roaring cosmic blizzard, driving sci-fi percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S04"></a>
+#### Ш04 — Установка VARIUS на ледяном гребне под орбитой · 0:45–1:00 · 24-S04
+
+**Действие:** На вершине ледяного хребта, где ветер сдувает снежную пыль, Евгений разворачивает белую панельную антенну **VARIUS PowerMax UNIBOX 22** на крыше DeLorean, поднимает её к звёздному небу и подключает к ретранслятору базы — чистый белый квадрат с синим логотипом контрастирует с космической бурей.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Heroic photorealistic deep-space cinema, full-bleed 16:9 frame edge-to-edge, 720p, crisp cosmic scale.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Atop the windswept alien glacier ridge, snow crystals whip past the stainless-steel DeLorean (@Image3) with the colossal ringed planet looming directly behind.
+[0:05–0:10] Evgeny (@Image1, exact face, rectangular glasses, silver-charcoal expedition parka) steps onto the ice, firmly mounts the spotless matte-white VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo) atop the extended roof mast.
+[0:10–0:15] He snaps the high-gain feed cable into the outpost relay uplink and tilts the white VARIUS panel smoothly skyward toward the circling orbital shuttle.
+
+END STATE: White VARIUS PowerMax UNIBOX 22 aimed directly at the storm-tossed starship against the ringed planet.
+CAMERA: Majestic circular tracking shot framing Evgeny, the spotless white VARIUS panel, and the giant ringed planet in one iconic composition, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Silver starlight, shimmering ice reflections, crisp hero key light on the white VARIUS housing and royal-blue logo.
+AUDIO: Whistling alien gale, solid mechanical clamp locks, subtle rising space-organ chord. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S05"></a>
+#### Ш05 — Точная юстировка сквозь ионный шторм · 1:00–1:15 · 24-S05
+
+**Действие:** Космическая буря усиливается — ионные искры пляшут вокруг мачты. Евгений с инженерным спокойствием юстирует угол возвышения VARIUS PowerMax UNIBOX 22, отсекая боковой шум бури: на портативном спектрометре чистый синий луч захвата мгновенно пробивает стену помех!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Suspenseful photorealistic sci-fi engineering cinema, full-bleed 16:9 frame edge-to-edge, 720p, luminous ion storm.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Crackling violet ion-storm wisps swirl across the ridge as the orbital shuttle's thrusters flare dangerously close to the jagged glacier peaks.
+[0:05–0:10] Evgeny (@Image1, focused expression behind his rectangular glasses) makes micro-adjustments to the elevation of the white VARIUS PowerMax UNIBOX 22 (@Image2), watching the real-time waveform on his wrist/handheld analyzer.
+[0:10–0:15] The chaotic noise floor vanishes as a razor-sharp royal-blue VARIUS carrier lock surges to 100%, lighting up the round blue VARIUS logo like a beacon in the dark cosmic storm.
+
+END STATE: VARIUS locked onto the orbital shuttle's transponder with full royal-blue power.
+CAMERA: Crisp macro-to-medium cuts between Evgeny's gloved hands adjusting VARIUS, his focused eyes, and the blazing blue signal lock, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Flickering violet storm arcs conquered by steady luminous royal-blue VARIUS glow.
+AUDIO: Crackling solar static giving way to a crystal-clear ascending telemetry lock tone. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S06"></a>
+#### Ш06 — Синий коридор VARIUS связывает корабль и станцию · 1:15–1:30 · 24-S06
+
+**Действие:** От белой антенны VARIUS в звёздное небо уходит чистый королевско-синий импульс-коридор, пронзающий ионную бурю прямо до орбитального корабля! В кабине челнока и в центре управления станции мгновенно загораются чёткие голографические коридоры посадки — связь восстановлена на 100%!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Breathtaking photorealistic sci-fi VFX climax in Star Wars / Interstellar style, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] A focused, radiant royal-blue radio wave pulses cleanly from the white VARIUS PowerMax UNIBOX 22 (@Image2) on the DeLorean (@Image3), slicing straight through the swirling magnetic storm clouds into orbit.
+[0:05–0:10] The luminous blue VARIUS beam reaches the struggling shuttle, illuminating its hull with clean telemetry rings; inside the outpost control room, every holo-screen snaps crystal-clear with full blue signal bars and a locked landing corridor.
+[0:10–0:15] Guided by the rock-solid VARIUS link, the massive starship levels out gracefully and descends along the illuminated blue beacon path straight toward the open hangar bay.
+
+END STATE: Orbital starship gliding smoothly down through the parting storm guided by the royal-blue VARIUS signal.
+CAMERA: Monumental upward tracking shot following the blue VARIUS wave from the glacier ridge to the descending starship, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Pure royal-blue telemetry radiance piercing stormy aurora and gleaming off the white starship hull.
+AUDIO: Deep resonant cosmic pulse, triumphant soaring sci-fi orchestral brass and organ swell, smooth landing thrusters. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S07"></a>
+#### Ш07 — Безупречная посадка и салют экипажа · 1:30–1:45 · 24-S07
+
+**Действие:** Космический корабль мягко садится в ангар ледяной базы. Экипаж в скафандрах и офицеры станции выходят на площадку и благодарно салютуют Евгению, а на главном экране ангара сияет чистый синий сигнал. Евгений с улыбкой машет экипажу у своего DeLorean.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Warm triumphant photorealistic sci-fi resolution, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The sleek orbital shuttle touches down effortlessly inside the bright ice-outpost hangar bay as landing steam billows outward and blue guidance lights turn steady green.
+[0:05–0:10] Relieved astronauts and flight controllers step onto the observation deck, cheering and raising a respectful salute toward the glowing DeLorean (@Image3) and white VARIUS antenna (@Image2).
+[0:10–0:15] Evgeny (@Image1, warm proud smile behind rectangular glasses) raises a friendly wave back as the alien aurora settles into a calm starry tapestry overhead.
+
+END STATE: Saved starship crew saluting Evgeny and his DeLorean beneath peaceful alien stars.
+CAMERA: Graceful hangar wide shot gliding into a warm hero medium of Evgeny smiling beside the DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm golden hangar bay lights contrasting beautifully with serene deep-blue alien starlight.
+AUDIO: Soft landing hydraulics settling, gentle celebratory orchestral strings, peaceful cosmic ambience. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="24-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в Средневековье · 1:45–2:00 · 24-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста на фоне звёздного неба, кольца газового гиганта, DeLorean и белой антенны VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняется до **88 миль/ч** по ледяной взлётной полосе — гиперпространственная вспышка портала мгновенно переносит DeLorean в туманный каменный двор средневекового замка, освещённый факелами (стык со Сценой 9)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic cosmic sci-fi outro transitioning seamlessly into misty medieval fantasy cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up beneath the starry ringed planet: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, sci-fi expedition parka) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm confident closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny climbs inside the gull-wing door; the DeLorean rockets down the crystalline ice runway hitting 88 mph as blazing electric-blue flux arcs and star-streaking hyperspace light wrap the steel body.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 9: A dazzling electric-blue hyperspace portal bursts open and drops the steaming DeLorean directly onto the wet cobblestones of a fog-shrouded medieval stone castle courtyard lit by flickering iron torches, as armored knights in cloaks gasp and step back in awe at the glowing iron chariot.
+
+END STATE: DeLorean steaming in a misty torch-lit medieval castle courtyard surrounded by stunned knights, leading directly into Scene 9 (25-S01).
+CAMERA: Silky portrait cutting to hyperspace 88 mph acceleration and seamless portal match-cut into moody medieval castle courtyard, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Crisp silver-blue starlight flashing through pure electric-blue portal light into warm flickering medieval torchlight and cold stone mist.
+AUDIO: Serene cosmic outro under silent portrait, roaring 88 mph hyperspace jump, portal thunder, sudden crackling medieval torches, clanking armor, and distant castle wind. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-9"></a>
+## Сцена 9 — Радист: Средневековье — Сигнальные башни (Эпоха 7/11 · «Властелин колец» / «Игра престолов»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_7","medieval_fantasy","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 8 «Далёкая галактика: Орбита», `pt1578u`). **Эпоха 7/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 8 (`24-S08`) → атмосферное средневековое фэнтези в духе «Властелина колец» и «Игры престолов» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок прямо к строящимся пирамидам Древнего Египта (Сцена 10, `26-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Кинематографичный туманный северный замок, камень, факелы, рыцарские доспехи и контрастный чистый белый корпус **VARIUS PowerMax UNIBOX 22** с синим логотипом на вершине каменной башни.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать изумление рыцарей перед «железной колесницей с молниями», проблему потухших от тумана и дождя сигнальных костров, установку VARIUS на башне замка, передачу синего импульса быстрее любых костров по горной цепи, спокойный портрет Евгения и прыжок в Древний Египет.
+
+### Референсы Сцены 9 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 7/11 сквозной арки DeLorean)
+
+<a id="25-S01"></a>
+#### Ш01 — «Железная колесница с молниями» во дворе замка · 0:00–0:15 · 25-S01
+
+**Действие:** Прямой стык с финалом Сцены 8 (`24-S08`): из угасающих синих молний портала DeLorean останавливается на мокрой каменной брусчатке средневекового замка в густом тумане. Стража с факелами и алебардами замирает в изумлении; дверь-крыло чайки поднимается, и Евгений спокойно выходит в очках, показывая мирный жест.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic epic medieval fantasy cinema in Lord of the Rings meets Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty stone castle courtyard at dusk.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 8: electric-blue portal arcs fade around the steaming stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) parked on wet cobblestones inside a towering medieval stone castle courtyard.
+[0:05–0:10] Armored medieval knights and guards holding flickering torches freeze in stunned awe at the glowing 'iron chariot of lightning'; the gull-wing door rises gracefully through swirling mist.
+[0:10–0:15] Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark field jacket with a wool cloak over his shoulders) steps out with a calm friendly smile and raises an open peaceful hand toward the astonished castle captain.
+
+END STATE: Knights lowering their spears in curiosity around Evgeny and the gleaming DeLorean in the misty courtyard.
+CAMERA: Dramatic low-angle courtyard dolly gliding past torch-lit knights toward the rising gull-wing door, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm flickering orange torchlight clashing with cool misty twilight blue and fading electric-blue flux sparks.
+AUDIO: Dissipating portal thunder, clanking medieval armor, crackling torches, distant mountain wind. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S02"></a>
+#### Ш02 — Погасшие сигнальные костры в густом тумане · 0:15–0:30 · 25-S02
+
+**Действие:** На вершине крепостной стены капитан стражи тщетно пытается разжечь сигнальный костёр — густой ледяной туман и моросящий дождь гасят пламя, а соседние горные башни скрыты за белой стеной мглы. Посыльный голубь не летит в бурю; замок полностью отрезан от союзников.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic moody medieval drama in Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty mountain fortress.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] High on the castle's stone battlements, medieval watchmen frantically hold torches to a rain-soaked wooden beacon pyre, but dense fog and freezing drizzle snuff out the flames into wet gray smoke.
+[0:05–0:10] Across the misty mountain valley, distant stone signal towers vanish completely behind an impenetrable wall of swirling white fog — no firelight can pass through.
+[0:10–0:15] The weathered castle captain shakes his head grimly beside the dead beacon; Evgeny (@Image1) steps up onto the stone wall, peers through his rectangular glasses into the fog, and points confidently back toward the white VARIUS panel (@Image2) on his DeLorean below.
+
+END STATE: Evgeny offering a modern radio solution to the bewildered medieval castle captain beside the dead beacon.
+CAMERA: Sweeping battlement tracking shot revealing the fog-choked mountain valley and cutting to Evgeny's confident smile, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Cold moody mountain fog twilight with dying amber embers from the wet beacon.
+AUDIO: Hissing wet wood, howling mountain valley wind, muffled medieval horn in the distance, somber cello motif. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S03"></a>
+#### Ш03 — Подъём на главную башню с «белым щитом связи» · 0:30–0:45 · 25-S03
+
+**Действие:** Евгений снимает чистую белую антенну **VARIUS PowerMax UNIBOX 22** с крыши DeLorean и вместе с двумя поражёнными рыцарями поднимается по винтовой каменной лестнице и мокрым переходам на самую высокую дозорную башню замка, неся антенну как легендарный «белый щит».
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Atmospheric photorealistic medieval adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit stone staircases and dramatic mountain height.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] In the courtyard, Evgeny (@Image1) detaches the spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue logo) from the DeLorean (@Image3) while amazed squires marvel at its pristine smooth finish.
+[0:05–0:10] Carrying the white VARIUS panel and compact portable relay pack, Evgeny climbs a winding torch-lit medieval stone staircase flanked by two armored knights holding iron lanterns.
+[0:10–0:15] They emerge onto the dizzying open peak of the highest stone watchtower above the swirling clouds, medieval banners snapping fiercely in the mountain gale.
+
+END STATE: Evgeny and the knights reaching the summit of the tallest medieval tower with the white VARIUS antenna.
+CAMERA: Fluid Steadicam ascent up the ancient stone steps bursting into a breathtaking summit reveal, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm flickering stairway torches transitioning to dramatic silver-blue mountain twilight at the tower peak.
+AUDIO: Echoing boots and armor on stone steps, snapping cloth banners, rushing high-altitude wind, rising adventure strings. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S04"></a>
+#### Ш04 — Монтаж VARIUS на зубцах каменной башни · 0:45–1:00 · 25-S04
+
+**Действие:** Прямо рядом с потухшей железной жаровней сигнального огня Евгений ловко закрепляет белую антенну **VARIUS PowerMax UNIBOX 22** на стальном кронштейне между древними каменными зубцами. Рыцари смотрят на гладкий белый корпус с синим логотипом как на чудо магии.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Iconic photorealistic fantasy-meets-tech cinema, full-bleed 16:9 frame edge-to-edge, 720p, dramatic medieval tower crest.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Atop the rain-darkened stone crenellations beside the cold iron beacon brazier, Evgeny (@Image1, rectangular glasses, dark wool cloak fluttering) clamps a sturdy mounting bracket directly onto the medieval stonework.
+[0:05–0:10] He locks the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2, vivid royal-blue round VARIUS logo) squarely onto the mount, aiming it across the fog-filled mountain gorge toward the distant allied fortress.
+[0:10–0:15] Two bearded knights lean closer in hushed amazement, exchanging incredulous glances as Evgeny plugs in the compact field transceiver powered by a glowing blue flux battery cell.
+
+END STATE: Spotless white VARIUS antenna mounted proudly on the ancient medieval watchtower facing the misty peaks.
+CAMERA: Heroic circling close-to-medium shot contrasting ancient mossy stone and knight armor against the pristine white VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Cool misty twilight rim light, warm distant castle torches below, clean spotlight gleam on the white VARIUS panel.
+AUDIO: Solid metallic wrench clicks on stone, whistling wind, subtle electric hum of the blue flux pack powering on. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S05"></a>
+#### Ш05 — Наводка сквозь горный туман · 1:00–1:15 · 25-S05
+
+**Действие:** Туман сгущается до нулевой видимости. Евгений аккуратно поворачивает панель VARIUS по азимуту, сверяясь с экраном прибора — даже сквозь сплошную горную мглу антенна ловит чистый отклик ретранслятора и наливается уверенным королевско-синим свечением.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Atmospheric photorealistic medieval-sci-fi suspense, full-bleed 16:9 frame edge-to-edge, 720p, swirling fog and luminous blue signal.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Thick mountain fog rolls right across the tower battlements, completely swallowing the horizon as the knights clutch their cloaks against the chill.
+[0:05–0:10] Calm and focused, Evgeny (@Image1) turns the white VARIUS PowerMax UNIBOX 22 (@Image2) smoothly by hand; his handheld signal meter climbs steadily from weak flicker to full solid royal-blue bars.
+[0:10–0:15] The round royal-blue VARIUS logo glows crisply through the mist as the transmitter reaches peak charge — the knights' eyes widen in pure wonder.
+
+END STATE: VARIUS fully charged and locked through the dense mountain fog, ready to transmit.
+CAMERA: Tight atmospheric close-ups of Evgeny's calm focus, the glowing blue VARIUS logo in swirling mist, and the awestruck knights, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Swirling gray-blue fog illuminated from within by the clean royal-blue glow of VARIUS.
+AUDIO: Muffled fog wind, rising pure harmonic signal tone, subtle heartbeat percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S06"></a>
+#### Ш06 — Импульс VARIUS обгоняет сигнальные костры по всей горной цепи! · 1:15–1:30 · 25-S06
+
+**Действие:** Грандиозный «Властелин колец» момент! От белой антенны VARIUS на башне срывается ослепительно чистая королевско-синяя волна связи — она мгновенно пронзает туманную долину со скоростью света, долетая до далёких горных крепостей и зажигая на их башнях ответные огни и флаги быстрее любых сигнальных костров!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Monumental photorealistic Lord of the Rings beacon-chain cinema, full-bleed 16:9 frame edge-to-edge, 720p, sweeping mountain range VFX.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) perched on the medieval watchtower, a breathtaking royal-blue radio wave pulses outward, slicing effortlessly straight through the thick white mountain fog.
+[0:05–0:10] Camera races like an eagle across towering snow-dusted mountain peaks as the luminous royal-blue VARIUS wave leaps from ridge to ridge instantaneously, parting the mist in shimmering blue rings.
+[0:10–0:15] At a faraway allied stone citadel across the range, the signal arrives in a heartbeat — watchmen cheer, ring the great bronze bells, and ignite bright triumphant beacons along the mountain chain in answer.
+
+END STATE: Distant mountain fortresses answering in unison as the royal-blue VARIUS wave unites the entire misty realm.
+CAMERA: Soaring sweeping helicopter-style aerial flight racing with the blue signal wave over jagged misty peaks, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Brilliant royal-blue electromagnetic wave illuminating fog valleys followed by warm golden distant beacon fires.
+AUDIO: Resonant blue signal surge, soaring epic fantasy orchestral brass and choir, distant triumphant fortress bells. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S07"></a>
+#### Ш07 — Торжество в замке: рыцари салютуют «мастеру связи» · 1:30–1:45 · 25-S07
+
+**Действие:** Внизу во дворе замка рыцари и жители ликуют, поднимая факелы и знамёна в честь Евгения. Капитан стражи с глубоким почтением склоняет голову перед «мастером молний и связи», пока Евгений с доброй улыбкой возвращает антенну VARIUS на крышу DeLorean.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Warm triumphant photorealistic medieval cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit celebration.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Back in the torch-lit castle courtyard, knights raise their swords and banners in jubilant salute while castle bells ring out across the clearing evening sky.
+[0:05–0:10] The armored castle captain bows respectfully to Evgeny (@Image1, warm modest smile behind his rectangular glasses) beside the gleaming stainless-steel DeLorean (@Image3).
+[0:10–0:15] Evgeny secures the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) back onto the DeLorean's roof rack as amazed villagers and guards gather at a respectful distance cheering.
+
+END STATE: Medieval castle celebrating Evgeny as he prepares the DeLorean for the next time jump.
+CAMERA: Warm sweeping courtyard gimbal shot moving from cheering knights to Evgeny smiling beside the DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Rich warm golden torchlight across ancient stone walls and gleaming stainless steel.
+AUDIO: Ringing castle bells, joyful crowd cheers, warm triumphant medieval-orchestral melody. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="25-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в Древний Египет · 1:45–2:00 · 25-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста у ворот средневекового замка рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, выезжает через подъёмный мост, разгоняется до **88 миль/ч** — синяя вспышка портала мгновенно переносит из туманного севера прямо в золотую песчаную бурю у строящихся пирамид Древнего Египта (стык со Сценой 10)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic medieval fantasy outro transitioning seamlessly into sun-baked Ancient Egypt cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up by the torch-lit castle gate: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark cloak over field jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny climbs inside the gull-wing door; the DeLorean thunders across the wooden drawbridge and straight down the misty stone causeway hitting 88 mph as dazzling electric-blue flux arcs ignite along the steel body.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 10: A blinding electric-blue temporal portal flash tears through the cold northern fog and instantly drops the steaming DeLorean onto sun-scorched golden Sahara dunes right beside colossal half-built limestone pyramids of Ancient Egypt as golden sand swirls in the scorching wind.
+
+END STATE: DeLorean skidding onto golden Egyptian desert sand beside colossal ancient pyramids under blazing sun, leading directly into Scene 10 (26-S01).
+CAMERA: Silky portrait cutting to exhilarating 88 mph drawbridge run and seamless portal match-cut into sweeping sun-baked Egyptian desert vista, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Cold misty torchlit dusk flashing through electric-blue portal light into blazing golden Sahara desert sunlight.
+AUDIO: Warm medieval strings under silent portrait, roaring 88 mph acceleration across wooden bridge, portal bang, sudden hot desert wind and exotic ancient percussion. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-10"></a>
+## Сцена 10 — Радист: Древний Египет — Пески времени (Эпоха 8/11 · «Мумия» / «Индиана Джонс»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_8","ancient_egypt","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 9 «Средневековье: Сигнальные башни», `pt1578u`). **Эпоха 8/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 9 (`25-S08`) → приключение в духе «Мумии» и «Индианы Джонса» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок прямо на ночное неоновое шоссе Майами 1980-х (Сцена 11, `27-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Раскалённая золотая палитра Древнего Египта (песчаные дюны, строящиеся пирамиды, резные обелиски, золотые колесницы) с ярким акцентом чистой белой антенны **VARIUS PowerMax UNIBOX 22** и круглого синего логотипа.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать приключенческий размах Древнего Египта — песчаную бурю у пирамид, динамичную гонку DeLorean с колесницами, пробитие связи прямо в сердце пустыни и древней гробницы с помощью VARIUS, финальный портрет Евгения (рот закрыт) и прыжок в 1980-е.
+
+### Референсы Сцены 10 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 8/11 сквозной арки DeLorean)
+
+<a id="26-S01"></a>
+#### Ш01 — Прибытие к строящимся пирамидам Древнего Египта · 0:00–0:15 · 26-S01
+
+**Действие:** Прямой стык с финалом Сцены 9 (`25-S08`): из синей вспышки портала DeLorean вылетает на раскалённые золотые пески долины Гизы прямо напротив величественных строящихся пирамид и гигантских каменных статуй. Евгений выходит в светлой пустынной рубашке и очках, прищуриваясь от яркого египетского солнца.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Grand photorealistic adventure cinema in The Mummy meets Indiana Jones style, full-bleed 16:9 frame edge-to-edge, 720p, sun-drenched Ancient Egypt desert.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 9: an electric-blue temporal portal flashes above sweeping golden Sahara dunes, dropping the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) into a billowing plume of golden sand.
+[0:05–0:10] The gull-wing door rises against a blazing blue desert sky; Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, light-tan desert adventure shirt and khaki field vest) steps out onto the warm sand.
+[0:10–0:15] Camera sweeps dramatically around Evgeny to unveil colossal ancient limestone pyramids under construction with wooden scaffolding, massive stone obelisks, and gleaming golden capstones shimmering in desert heat haze.
+
+END STATE: Evgeny standing beside the DeLorean facing the monumental pyramids of Ancient Egypt.
+CAMERA: Sweeping Lawrence-of-Arabia wide crane reveal gliding from the skidding DeLorean to the towering pyramids, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Blazing golden Egyptian sunlight, warm ochre sand reflections, crisp white gleam on the VARIUS panel.
+AUDIO: Dissipating portal boom, hot rushing Sahara wind, distant exotic Egyptian drums and oud motif. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S02"></a>
+#### Ш02 — Стена песчаной бури накрывает долину и глушит связь · 0:15–0:30 · 26-S02
+
+**Действие:** На горизонте поднимается колоссальная стена песчаной бури, несущаяся прямо на долину храмов и древнюю гробницу. Внутри каменной гробницы и на приборной панели DeLorean пропадает всякий сигнал — плотный наэлектризованный песок и толстые известняковые стены полностью блокируют радиоволны.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Epic photorealistic The Mummy disaster suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, colossal desert sandstorm.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] On the desert horizon behind the great pyramids, a towering colossal wall of swirling golden-amber sandstorm rolls rapidly toward the valley, darkening the sun.
+[0:05–0:10] Inside a torch-lit ancient sandstone tomb chamber lined with hieroglyphs, sand pours through ceiling cracks and a stranded expedition's radio receiver crackles dead with zero bars.
+[0:10–0:15] Outside by the DeLorean (@Image3), Evgeny (@Image1, shielding his rectangular glasses from blowing grit) checks his signal analyzer showing total desert static blackout, then pats the white VARIUS PowerMax UNIBOX 22 (@Image2) with quiet resolve.
+
+END STATE: Massive sandstorm closing in while Evgeny prepares to outrun it and deploy VARIUS.
+CAMERA: Monumental wide shot of the advancing sand wall cutting to claustrophobic tomb interior and tight hero close-up of Evgeny, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Ominous amber sandstorm sky contrasting with flickering golden tomb torches.
+AUDIO: Deep roaring wall of desert wind, hissing blown sand, dead radio static, tense Middle-Eastern adventure percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S03"></a>
+#### Ш03 — Гонка DeLorean с древнеегипетскими колесницами! · 0:30–0:45 · 26-S03
+
+**Действие:** Эффектный блокбастерный экшен! DeLorean несётся по песчаной долине мимо величественных сфинксов и колоннад — рядом в клубах золотой пыли мчатся стремительные древнеегипетские колесницы, запряжённые конями. Колесничие с изумлением смотрят на сверкающую серебристую «колесницу без коней» с белой антенной VARIUS на крыше!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Exhilarating photorealistic Indiana Jones / The Mummy action chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, golden dust and kinetic speed.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The stainless-steel DeLorean (@Image3) blasts across the hard-packed desert road past giant carved limestone sphinxes, kicking up dramatic golden rooster-tails of sand ahead of the approaching sandstorm.
+[0:05–0:10] Flanking the DeLorean in thunderous motion, ornate wooden-and-gold Ancient Egyptian war chariots pulled by galloping Arabian horses race neck-and-neck across the dunes as charioteers stare wide-eyed at the horseless silver car.
+[0:10–0:15] Evgeny (@Image1, grinning calmly behind his rectangular glasses) shifts gears and surges smoothly ahead up a sweeping sandstone ramp toward a high temple obelisk terrace, white VARIUS antenna (@Image2) gleaming cleanly above the dust.
+
+END STATE: DeLorean outpacing the racing chariots and ascending the high sandstone temple terrace ahead of the storm.
+CAMERA: Low-angle dynamic chariot-wheel tracking shot gliding smoothly past galloping hooves onto the speeding DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm backlit golden desert dust, glittering sunlight on brushed steel and chariot bronze.
+AUDIO: Thundering horse hooves, rattling chariot wheels, roaring DeLorean engine, thrilling adventure brass score. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S04"></a>
+#### Ш04 — Установка VARIUS на террасе древнего обелиска · 0:45–1:00 · 26-S04
+
+**Действие:** На высокой каменной террасе у резного египетского обелиска, возвышающегося над бурей, Евгений разворачивает белую панельную антенну **VARIUS PowerMax UNIBOX 22** на крыше DeLorean, направляя её одновременно к входу в древнюю гробницу и открытому горизонту.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Heroic photorealistic desert adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, ancient stone obelisk in swirling sand.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The DeLorean (@Image3) halts atop a grand carved sandstone terrace beside a towering hieroglyph-covered Egyptian obelisk overlooking the swirling golden valley.
+[0:05–0:10] Evgeny (@Image1, desert shirt fluttering in hot gusts, rectangular glasses) extends the roof mast and locks the spotless matte-white VARIUS PowerMax UNIBOX 22 panel (@Image2, crisp round blue VARIUS logo) squarely into position.
+[0:10–0:15] Even as fine golden sand whips past, the clean white VARIUS housing stands sharp and unblemished while Evgeny connects the high-gain feed cable and angles the panel down toward the buried tomb shaft and out across the desert.
+
+END STATE: Spotless white VARIUS antenna locked atop the DeLorean beside the towering Egyptian obelisk.
+CAMERA: Sweeping heroic gimbal orbit pairing ancient hieroglyphs, the towering pyramid backdrop, and the gleaming white VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Rich dramatic amber-gold sandstorm rim light highlighting the crisp white VARIUS housing and royal-blue logo.
+AUDIO: Howling hot desert gusts, solid metallic mast clicks, rising exotic adventure strings. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S05"></a>
+#### Ш05 — Юстировка сквозь электрический песок бури · 1:00–1:15 · 26-S05
+
+**Действие:** Песчаная буря накрывает террасу плотной золотой завесой — статика трещит в воздухе. Евгений спокойно наводит VARIUS PowerMax UNIBOX 22 на оптимальный угол отражения, и сквозь толщу песка и камня на приборе вспыхивает чистый королевско-синий пик сигнала!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Intense photorealistic desert storm cinema, full-bleed 16:9 frame edge-to-edge, 720p, swirling golden sand and electric blue signal.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Dense golden sand gusts sweep across the sandstone terrace, reducing visibility around the DeLorean (@Image3) as static sand-sparks crackle in the dry desert air.
+[0:05–0:10] Steady and unshaken, Evgeny (@Image1, squinting calmly through rectangular glasses) rotates the white VARIUS PowerMax UNIBOX 22 (@Image2) precisely into the wind while watching his handheld analyzer.
+[0:10–0:15] The harsh desert noise floor drops away instantly as a pure, razor-sharp royal-blue VARIUS signal bar shoots to 100%, lighting up the round blue VARIUS logo like a sapphire through the golden storm.
+
+END STATE: VARIUS locked at full royal-blue strength right through the heart of the Egyptian sandstorm.
+CAMERA: Crisp close-ups cutting between swirling golden sand, Evgeny's focused hands on the white VARIUS panel, and the glowing blue signal lock, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dense swirling golden amber dust pierced by pure radiant royal-blue VARIUS glow.
+AUDIO: Roaring sandstorm static yielding to a clear triumphant harmonic lock tone. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S06"></a>
+#### Ш06 — Синий импульс VARIUS пронзает пустыню и древнюю гробницу! · 1:15–1:30 · 26-S06
+
+**Действие:** Мощная концентрическая волна королевско-синего радиосигнала срывается с белой антенны VARIUS, легко прорезая золотую стену песчаной бури и проникая в самую глубину каменной гробницы и по всей долине пирамид — буря отступает, а связь оживает повсюду!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Monumental photorealistic adventure VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, golden pyramids illuminated by royal-blue signal wave.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the DeLorean (@Image3), a radiant concentric royal-blue electromagnetic wave bursts outward across the golden sandstone valley.
+[0:05–0:10] The pure royal-blue VARIUS pulse slices effortlessly through the swirling sandstorm around the great pyramids and penetrates straight down through the ancient stone corridors of the underground tomb.
+[0:10–0:15] Inside the deep hieroglyph-lined chamber, the dead field receiver springs instantly to life with full glowing blue signal bars as the sandstorm outside parts into bright calm golden sunshine.
+
+END STATE: Royal-blue VARIUS wave uniting the desert valley and deep ancient tomb as the sandstorm clears.
+CAMERA: Epic sweeping crane-to-aerial shot racing with the luminous blue wave past the great pyramids and diving smoothly toward the glowing tomb entrance, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Striking royal-blue signal rings shimmering against warm golden limestone pyramids and sunlit Sahara dunes.
+AUDIO: Deep resonant signal wave boom, sandstorm subsiding into warm desert breeze, soaring triumphant Egyptian-adventure orchestra. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S07"></a>
+#### Ш07 — Ясное небо над пирамидами и салют колесничих · 1:30–1:45 · 26-S07
+
+**Действие:** Буря полностью улеглась — над величественными пирамидами снова чистое синее небо. Колесничие у подножия террасы с восторгом поднимают копья и флаги в знак приветствия, а Евгений с доброй улыбкой смахивает пыль с капота DeLorean.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Warm glorious photorealistic adventure resolution, full-bleed 16:9 frame edge-to-edge, 720p, clear golden Egyptian afternoon.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Under a crystal-clear deep-blue Egyptian sky, the golden pyramids stand majestic and calm as the last wisps of sand settle across the sunlit dunes.
+[0:05–0:10] Below the temple terrace, the Egyptian charioteers rein in their horses and raise their banners in awe and joyful salute toward the gleaming silver DeLorean (@Image3) and white VARIUS antenna (@Image2).
+[0:10–0:15] Evgeny (@Image1, warm happy smile behind rectangular glasses) brushes a light layer of sand off the stainless-steel fender and waves cheerfully back across the sunlit valley.
+
+END STATE: Sunlit pyramids and saluting charioteers behind Evgeny and his gleaming DeLorean.
+CAMERA: Graceful golden-hour panorama gliding from the majestic pyramids down to Evgeny smiling beside the DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm radiant late-afternoon Egyptian gold, crisp shadows, gleaming brushed steel and spotless white VARIUS panel.
+AUDIO: Peaceful desert breeze, distant joyful cheering and horse whinnies, warm sweeping adventure strings. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="26-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в неоновые 1980-е Майами · 1:45–2:00 · 26-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста на фоне золотых пирамид, DeLorean и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** по длинной песчаной дороге — золотой вихрь песка взрывается синим порталом и мгновенно сменяется розово-бирюзовым неоном и пальмами ночного шоссе Майами 1980-х (стык со Сценой 11)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic Ancient Egypt outro transitioning seamlessly into vibrant 1980s Miami Vice retrowave cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up before the sunlit golden pyramids: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, tan desert adventure shirt and vest) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny climbs through the gull-wing door; the DeLorean tears down the sunlit desert causeway hitting 88 mph as blazing electric-blue flux arcs wrap the steel body and twin trails of blue plasma ignite across the golden sand.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 11: A blinding electric-blue temporal portal swallows the golden swirling sandstorm and instantly spits the gleaming DeLorean onto a glossy night-time palm-lined 1980s Miami ocean highway bathed in glowing hot-pink and turquoise neon reflections.
+
+END STATE: DeLorean cruising onto a vibrant pink-and-teal neon 1980s Miami highway lined with palm trees, leading directly into Scene 11 (27-S01).
+CAMERA: Silky portrait cutting to exhilarating 88 mph desert acceleration and seamless portal match-cut straight into glossy 1980s neon highway tracking shot, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Golden Sahara afternoon flashing through electric-blue portal light into vibrant 1980s hot-pink, turquoise, and amber neon night.
+AUDIO: Warm adventure outro under silent portrait, roaring 88 mph engine, massive portal flash, sudden crisp 1980s analog synthwave bassline and ocean highway ambience. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-11"></a>
+## Сцена 11 — Радист: 80-е — VHS-боевик и ретро-вейв (Эпоха 9/11 · «Терминатор» / «Полиция Майами»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_9","eighties_retrowave","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 10 «Древний Египет: Пески времени», `pt1578u`). **Эпоха 9/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 10 (`26-S08`) → стильный ночной боевик 1980-х в духе «Терминатора» и «Полиции Майами» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок с пирса прямо в биолюминесцентные глубины океана (Сцена 12, `28-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей (без VHS-рамок и без чёрных полос по краям — только чистая кинематографичная 35mm-картинка 1980-х в розово-бирюзовом неоне). На «родном» DeLorean 1980-х современная белая панель **VARIUS PowerMax UNIBOX 22** смотрится как фантастическая технология будущего.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать культовую эстетику ночного Майами 1980-х, динамичную ночную погоню, контраст громоздких кирпичных раций 80-х без связи против чистой белой антенны VARIUS PowerMax UNIBOX 22, спокойный портрет Евгения и эффектный прыжок с пирса в подводный мир.
+
+### Референсы Сцены 11 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 9/11 сквозной арки DeLorean)
+
+<a id="27-S01"></a>
+#### Ш01 — Родная эпоха DeLorean: ночное шоссе Майами 1984 · 0:00–0:15 · 27-S01
+
+**Действие:** Прямой стык с финалом Сцены 10 (`26-S08`): из затухающей синей вспышки портала DeLorean вылетает на ночной прибрежный проспект Майами 1980-х под сиянием розовых и бирюзовых неоновых вывесок и пальм. Машина чувствует себя дома, а Евгений в стильной куртке 80-х с улыбкой ловит ритм эпохи.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic 1980s 35mm anamorphic action cinema in Miami Vice meets Terminator style, full-bleed 16:9 frame edge-to-edge, 720p, vibrant pink and turquoise neon night.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 10: electric-blue portal lightning dissolves into gleaming reflections on wet 1980s Miami asphalt as the stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) rolls smoothly onto Ocean Drive.
+[0:05–0:10] Silhouetted palm trees sway beneath glowing hot-pink and cyan retro hotel neon signs; classic 1980s convertibles pass by while pedestrians turn their heads admiring the futuristic white VARIUS panel on the DeLorean's roof.
+[0:10–0:15] Inside the glowing cockpit, Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses reflecting pink-and-teal neon, sleek 1980s dark bomber jacket) smiles warmly, right at home in the DeLorean's native era.
+
+END STATE: Evgeny cruising smoothly down neon-lit 1980s Miami Ocean Drive in the DeLorean.
+CAMERA: Silky low-angle rolling car-to-car tracking shot gleaming with neon reflections, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Iconic 1980s hot-pink, electric-turquoise, and warm amber neon lighting on brushed stainless steel.
+AUDIO: Fading portal crackle, purring 1980s sports car engine, lush analog synthwave groove, distant ocean surf. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S02"></a>
+#### Ш02 — Мёртвые рации 80-х и появление ночного преследователя · 0:15–0:30 · 27-S02
+
+**Действие:** У ночного полицейского поста на эстакаде огромные «кирпичные» мобильники и аналоговые рации 80-х захлёбываются хрипом помех — городские вышки перегружены, а в переулке за углом ревёт чёрный бронированный маслкар-преследователь в духе «Терминатора», выезжающий прямо на след DeLorean!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic 1980s Terminator-style neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p, moody night street tension.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] At a neon-lit 1980s coastal checkpoint, a patrol officer in a pastel suit shakes a bulky brick-sized 1980s cellular phone and static-filled walkie-talkie with dead reception.
+[0:05–0:10] From a steam-filled neon alley, a menacing matte-black 1980s muscle-car interceptor revs its V8 engine, headlights piercing the mist as a stoic leather-jacketed pursuer in dark sunglasses locks onto the DeLorean's futuristic signal.
+[0:10–0:15] In his rearview mirror, Evgeny (@Image1, rectangular glasses) spots the blazing headlights surging forward and shifts smoothly into high gear as the white VARIUS antenna (@Image2) catches the neon glow.
+
+END STATE: Menacing black 1980s muscle car launching into night pursuit behind Evgeny's DeLorean.
+CAMERA: Sharp 1980s thriller cross-cutting from dead brick radio to revving black muscle car and Evgeny's rearview mirror, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Steamy alley backlighting, harsh white headlights, pulsing pink-blue neon signage.
+AUDIO: Harsh analog walkie-talkie static, deep menacing V8 revving, tense pulsing 1980s dark synth bass. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S03"></a>
+#### Ш03 — Ночная погоня по мостам и эстакадам Майами · 0:30–0:45 · 27-S03
+
+**Действие:** Чистый адреналин 80-х! DeLorean уходит от чёрного преследователя по многоуровневым неоновым эстакадам и разводному мосту Майами, пролетая мимо пальм и неоновых мотелей с визгом шин и искрами. Антенна VARIUS держится на крыше как влитая!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+High-octane photorealistic 1980s action chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, neon night highway.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The stainless-steel DeLorean (@Image3) tears across a neon-lit Miami bay causeway with the menacing black muscle car roaring inches from its rear bumper, tires screeching through wet palm-lined turns.
+[0:05–0:10] Evgeny (@Image1, calm precision behind rectangular glasses) whips the DeLorean through a dramatic sideways drift beneath glowing turquoise bridge arches, sparks dancing under the chassis.
+[0:10–0:15] The DeLorean rockets up a steep spiral parking-deck ramp overlooking the glowing Miami skyline, gaining precious seconds while the white VARIUS PowerMax UNIBOX 22 (@Image2) gleams untouched on the roof.
+
+END STATE: DeLorean reaching the neon-lit rooftop deck overlooking Miami Bay ahead of the pursuer.
+CAMERA: Kinetic low-to-the-asphalt chase camera weaving between neon bridge pillars and tire smoke, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Streaking magenta and teal neon lights reflecting across polished chrome, wet asphalt, and drifting smoke.
+AUDIO: Screeching tires, roaring engines, driving 1980s synthwave action percussion and electric guitar riff. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S04"></a>
+#### Ш04 — Технология будущего в 1984-м: развёртывание VARIUS · 0:45–1:00 · 27-S04
+
+**Действие:** На крыше прибрежной парковки под сияющим небом Майами Евгений мгновенно поднимает и фиксирует современную белую панельную антенну **VARIUS PowerMax UNIBOX 22** на крыше DeLorean. Для 1984 года этот гладкий белый корпус с синим логотипом выглядит как артефакт из далёкого будущего!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Stylish photorealistic 1980s sci-fi action cinema, full-bleed 16:9 frame edge-to-edge, 720p, Miami skyline rooftop at night.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Atop the open coastal parking garage overlooking sparkling Miami Bay, the DeLorean (@Image3) slides to a sharp stop framed by glowing pink-and-cyan skyline towers.
+[0:05–0:10] Evgeny (@Image1, 1980s bomber jacket, rectangular glasses) leaps out and raises the spotless matte-white VARIUS PowerMax UNIBOX 22 panel (@Image2, crisp centered royal-blue VARIUS logo) atop the roof mount.
+[0:10–0:15] With crisp clicks, he links the futuristic white panel to his compact signal booster while the approaching headlights of the black muscle car sweep up the ramp below.
+
+END STATE: Futuristic white VARIUS panel raised high over 1980s Miami as the pursuer climbs the ramp.
+CAMERA: Sleek circling 1980s hero shot contrasting retro neon skyline against the ultra-clean modern white VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Glowing magenta and turquoise skyline backdrop with crisp clean key light on the white VARIUS housing.
+AUDIO: Distant revving V8 echo on concrete ramp, crisp mechanical clicks, soaring 1980s synth arpeggio. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S05"></a>
+#### Ш05 — Настройка сквозь аналоговый эфир 80-х · 1:00–1:15 · 27-S05
+
+**Действие:** Чёрный маслкар вырывается на крышу, но Евгений уже поймал чистую несущую на VARIUS PowerMax UNIBOX 22: устаревшие аналоговые помехи 80-х мгновенно подавлены, и синий индикатор связи взлетает до 100%!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Tense photorealistic 1980s neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The black muscle car bursts onto the far end of the rooftop deck, its blinding headlights sweeping across the concrete toward the DeLorean (@Image3).
+[0:05–0:10] Calm and unhurried, Evgeny (@Image1) nudges the white VARIUS PowerMax UNIBOX 22 (@Image2) by two degrees; his modern digital meter slices straight through the noisy 1980s analog band.
+[0:10–0:15] The round royal-blue VARIUS logo blazes to full electric radiance as a clean high-speed signal lock snaps to 100%, lighting up the entire rooftop in pure royal blue.
+
+END STATE: VARIUS fully locked and glowing bright royal blue on the rooftop facing the oncoming muscle car.
+CAMERA: Dramatic 1980s action close-ups cutting between oncoming headlights, Evgeny's calm eyes behind glasses, and the blazing blue VARIUS logo, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Harsh white car headlights overtaken by vivid royal-blue VARIUS glow and pink neon rim light.
+AUDIO: Screaming muscle-car tires, pure electronic lock-on tone cutting through analog hiss. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S06"></a>
+#### Ш06 — Синий импульс VARIUS озаряет весь ночной Майами! · 1:15–1:30 · 27-S06
+
+**Действие:** От белой антенны VARIUS срывается чистая королевско-синяя волна связи, накрывая всё побережье Майами! Все полицейские рации, телефоны и перехваты мгновенно оживают кристально чистым сигналом — патрульные машины 80-х синхронно перехватывают ночного преследователя на выезде!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Spectacular photorealistic 1980s blockbuster VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, Miami coastline at night.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] A dazzling royal-blue electromagnetic ring bursts outward from the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the DeLorean (@Image3), sweeping across the entire neon Miami skyline and bay.
+[0:05–0:10] Across the city, retro 1980s patrol radios and coastal stations snap from fuzzy static to crystal-clear reception as blue signal bars light up every dashboard.
+[0:10–0:15] Coordinated 1980s police cruisers with flashing red-and-blue lightbars smoothly box in and block the black muscle-car pursuer on the ramp while the DeLorean glides effortlessly free toward the oceanfront pier.
+
+END STATE: Restored 1980s Miami comms coordinating the intercept while the DeLorean speeds free along the bay.
+CAMERA: Sweeping aerial pull-back following the royal-blue signal wave over neon Miami Bay and down to the flashing patrol intercept, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Radiant royal-blue signal pulse blending with hot-pink neon reflections and flashing cruiser lights.
+AUDIO: Epic 1980s synth-brass fanfare, resonant blue pulse boom, distant retro sirens and triumphant guitar solo. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S07"></a>
+#### Ш07 — Победа ретро-вейва у ночного океана · 1:30–1:45 · 27-S07
+
+**Действие:** У длинного освещённого неоном пирса Майами патрульные офицеры 80-х благодарно салютуют Евгению, с восхищением разглядывая белую антенну VARIUS на крыше DeLorean. Ночной океан переливается огнями, и Евгений с улыбкой готовится к новому прыжку.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Cool nostalgic photorealistic 1980s oceanfront resolution, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Beside the palm-lined oceanfront pier, relieved 1980s patrol officers grin and give an enthusiastic thumbs-up over their now crystal-clear radios toward the gleaming DeLorean (@Image3).
+[0:05–0:10] The spotless white VARIUS PowerMax UNIBOX 22 (@Image2) gleams cleanly on the DeLorean roof, its round blue logo reflecting the sparkling dark Atlantic waters.
+[0:10–0:15] Evgeny (@Image1, relaxed confident smile behind rectangular glasses) gives a cool wave back as gentle tropical night breeze rustles the palms.
+
+END STATE: Peaceful neon-lit Miami pier with Evgeny and the DeLorean poised facing the open ocean.
+CAMERA: Smooth nostalgic dolly along the oceanfront pier framing palms, neon reflections, and Evgeny smiling, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm nostalgic pastel-pink and turquoise pier lights shimmering on calm dark ocean waves.
+AUDIO: Gentle Atlantic waves, smooth warm 1980s saxophone and synthwave chillout motif. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="27-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер с пирса в глубины океана · 1:45–2:00 · 27-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста на неоновом пирсе Майами рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** прямо по деревянному пирсу — на самом краю вспыхивает синий портал, и герметичный DeLorean-амфибия ныряет прямо в светящиеся биолюминесцентные глубины океана (стык со Сценой 12)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic 1980s Miami outro transitioning seamlessly into breathtaking bioluminescent underwater ocean cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up on the neon-lit Miami pier: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, 1980s dark bomber jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny steps inside the gull-wing door; the DeLorean blasts straight down the long ocean pier hitting 88 mph as electric-blue flux arcs wrap the steel hull and twin trails of blue plasma race toward the water's edge.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 12: Launching off the end of the pier straight into a blinding electric-blue temporal portal, the DeLorean seals tight into amphibian mode and plunges seamlessly into a breathtaking deep bioluminescent ocean teeming with glowing blue-turquoise jellyfish and towering underwater coral reefs.
+
+END STATE: Hermetically sealed DeLorean-amphibian gliding through a luminous bioluminescent underwater reef, leading directly into Scene 12 (28-S01).
+CAMERA: Silky portrait cutting to exhilarating 88 mph pier launch and seamless portal plunge straight beneath the glowing ocean surface, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Pink-turquoise 1980s pier neon flashing through pure electric-blue portal light into magical bioluminescent deep-sea cyan and indigo.
+AUDIO: Smooth 1980s synthwave fade under silent portrait, roaring 88 mph pier launch, portal flash, sudden muffled underwater plunge and ethereal oceanic sonar resonance. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-12"></a>
+## Сцена 12 — Радист: Подводный мир — Бездна и шторм (Эпоха 10/11 · «Аватар: Путь воды» / «Титаник»)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_10","ocean_underwater_storm","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (в очереди после Сцены 11 «80-е: VHS-боевик и ретро-вейв», `pt1578u`). **Эпоха 10/11 сквозной арки DeLorean:** прямой стык с финалом Сцены 11 (`27-S08`) → океанская эпопея в духе «Аватара: Путь воды» и «Титаника» (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → клиффхэнгер-прыжок в финальную эпоху сезона: постапокалипсис и война с киборгами-убийцами (Сцена 13, `29-S01`). Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Завораживающий контраст сказочных биолюминесцентных глубин и драматичного ночного шторма в открытом океане, где всепогодный белый корпус **VARIUS PowerMax UNIBOX 22** с синим логотипом держит связь сквозь солёные брызги и грозу.
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать герметичный DeLorean-амфибию в биолюминесцентной бездне и в штормовом океане, спасение связи терпящего бедствие судна посреди открытой воды через антенну VARIUS, спокойный финальный портрет Евгения и драматичный прыжок в багровый постапокалипсис киборгов.
+
+### Референсы Сцены 12 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 10/11 сквозной арки DeLorean)
+
+<a id="28-S01"></a>
+#### Ш01 — Погружение в биолюминесцентную бездну океана · 0:00–0:15 · 28-S01
+
+**Действие:** Прямой стык с финалом Сцены 11 (`27-S08`): герметичный DeLorean-амфибия с синими гидро-турбинами и белой всепогодной антенной VARIUS парит сквозь сказочный подводный мир, полный светящихся медуз, кораллов и огромных мирных скатов. Внутри сухой кабины Евгений в очках восхищённо разглядывает океанскую бездну.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Breathtaking photorealistic underwater cinema in Avatar: The Way of Water style, full-bleed 16:9 frame edge-to-edge, 720p, luminous bioluminescent deep ocean.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 11: shimmering electric-blue portal bubbles trail behind the hermetically sealed amphibious stainless-steel DeLorean (@Image3) with folded glowing hydro-thruster wheels and its waterproof white VARIUS PowerMax UNIBOX 22 antenna (@Image2) gliding gracefully through a deep bioluminescent ocean.
+[0:05–0:10] Schools of glowing cyan fish, translucent bioluminescent jellyfish, and giant graceful manta rays drift past the DeLorean's headlights across towering luminous coral canyons.
+[0:10–0:15] Inside the dry warmly lit cockpit, Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark maritime storm jacket) smiles in quiet awe as glowing deep-sea light dances across the windshield.
+
+END STATE: Amphibious DeLorean gliding smoothly upward from the glowing reef toward the dark stormy surface above.
+CAMERA: Graceful weightless underwater tracking shot circling the gliding DeLorean and pushing cleanly into Evgeny's amazed face, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Magical bioluminescent turquoise, cobalt, and violet deep-sea glow with crisp DeLorean headlight beams.
+AUDIO: Muffled deep-ocean ambience, gentle hydro-thruster hum, ethereal whale-like resonance and shimmering underwater score. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S02"></a>
+#### Ш02 — Всплытие в штормовую Атлантику: судно без связи · 0:15–0:30 · 28-S02
+
+**Действие:** DeLorean-амфибия пробивает поверхность воды и выныривает прямо посреди бушующей ночной Атлантики! Вдали сквозь ливень и туман качается на гигантских волнах большой океанский лайнер/исследовательское судно с мигающими красными огнями бедствия — шторм полностью вырубил его радар и связь.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Dramatic photorealistic maritime storm cinema in Titanic meets Perfect Storm style, full-bleed 16:9 frame edge-to-edge, 720p, raging night ocean.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] The amphibious DeLorean (@Image3) breaches dramatically out of the ocean depths into a raging stormy night sea, water cascading off its brushed steel hull and spotless white VARIUS antenna (@Image2).
+[0:05–0:10] Across towering dark Atlantic swells and driving rain, a grand ocean liner / expedition vessel pitches through thick fog, its bridge distress lamps flashing while a jagged iceberg field looms dimly in the mist ahead.
+[0:10–0:15] On the ship's storm-lashed radio bridge, the captain stares grimly at dead sparking radio consoles with zero signal; back inside the floating DeLorean, Evgeny (@Image1) locks onto the ship's faint distress ping and engages full hydro-boost.
+
+END STATE: Evgeny steering the amphibious DeLorean across towering storm waves toward the cut-off ocean vessel.
+CAMERA: Epic ocean-breach wide shot cutting to pitching bridge tension and tight determined close-up of Evgeny, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dark stormy ocean night illuminated by lightning flashes, warm ship porthole lights, and flashing red distress beacons.
+AUDIO: Roaring Atlantic gale, crashing giant waves, distant mournful ship foghorn, dead radio crackle. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S03"></a>
+#### Ш03 — Прорыв DeLorean-амфибии сквозь гигантские штормовые волны · 0:30–0:45 · 28-S03
+
+**Действие:** DeLorean-амфибия на полном ходу рассекает гребни десятиметровых волн, подлетая в солёных брызгах и уклоняясь от дрейфующих льдин. Всепогодная белая антенна VARIUS на крыше легко выдерживает шквальный ветер и потоки воды!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Thrilling photorealistic maritime action cinema, full-bleed 16:9 frame edge-to-edge, 720p, crashing storm waves and sea spray.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Hydro-thrusters blazing bright cyan beneath the chassis, the amphibious DeLorean (@Image3) skims at thrilling speed across massive rolling dark-blue storm swells, slicing cleanly through towering walls of white foam.
+[0:05–0:10] Evgeny (@Image1, gripping the wheel calmly behind his rectangular glasses) weaves deftly between jagged drifting ice floes as thunder cracks directly overhead.
+[0:10–0:15] A colossal wave breaks over the hood, yet the spotless waterproof white VARIUS PowerMax UNIBOX 22 (@Image2) sheds the sea spray effortlessly as the DeLorean pulls alongside the leeward deck of the distressed vessel.
+
+END STATE: Amphibious DeLorean riding the storm swell smoothly beside the distressed ocean ship.
+CAMERA: Visceral wave-level tracking camera drenched in sea spray racing beside the skimming DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Brilliant lightning bolts backlighting walls of ocean spray, glowing cyan hydro-thrusters under dark water.
+AUDIO: Thunderous crashing waves, howling storm wind, humming hydro-turbines, driving maritime orchestral percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S04"></a>
+#### Ш04 — Подъём всепогодной антенны VARIUS посреди открытого океана · 0:45–1:00 · 28-S04
+
+**Действие:** Встав на стабилизаторах прямо на вершине штормовой волны, Евгений выдвигает усиленную мачту с белой всепогодной антенной **VARIUS PowerMax UNIBOX 22** высоко над солёными брызгами и включает морской ретранслятор — герметичный корпус VARIUS сияет чистой белизной посреди бури!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Heroic photorealistic ocean rescue cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm-lashed sea.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Stabilized on glowing hydro-foils atop the rolling Atlantic swell, the stainless-steel DeLorean (@Image3) holds steady beside the towering storm-lit hull of the ocean vessel.
+[0:05–0:10] Through the upper roof hatch, Evgeny (@Image1, waterproof maritime jacket, rain streaming off his rectangular glasses) extends the stainless mast raising the spotless white VARIUS PowerMax UNIBOX 22 (@Image2, crisp round blue VARIUS logo) high above the ocean spray.
+[0:10–0:15] Sea water beads cleanly off the sealed white VARIUS radome as Evgeny aligns the directional panel toward the distant coastal rescue horizon and activates the ship's relay link.
+
+END STATE: Waterproof white VARIUS antenna standing proud above raging Atlantic waves on the amphibious DeLorean.
+CAMERA: Dramatic upward hero shot framing Evgeny and the pristine white VARIUS panel against lightning-lit storm clouds, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dramatic storm-cloud lightning rim light, warm golden ship lights reflecting on wet steel, crisp white VARIUS glow.
+AUDIO: Howling maritime gale, pattering rain on waterproof radome, solid mechanical mast lock, rising heroic brass. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S05"></a>
+#### Ш05 — Стабилизация сигнала на качке сквозь шторм · 1:00–1:15 · 28-S05
+
+**Действие:** Шторм ревёт на максимуме, волны раскачивают океан, но автоподстройка и точная юстировка Евгения держат VARIUS PowerMax UNIBOX 22 строго на горизонте — сквозь сотни километров открытой воды и ливня прибор ловит 100% стабильный королевско-синий сигнал берегового маяка!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Suspenseful photorealistic maritime engineering cinema, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Towering storm swells rock the horizon as dense fog and rain lash the DeLorean (@Image3) and the ocean liner's towering funnels.
+[0:05–0:10] Inside the dry glowing cockpit, Evgeny (@Image1) smoothly dials the motorized azimuth control of the white VARIUS PowerMax UNIBOX 22 (@Image2), watching the marine telemetry graph cut straight through the storm static.
+[0:10–0:15] The signal meter locks rock-solid at 100% vivid royal blue; atop the DeLorean, the round blue VARIUS logo glows steadily through the pouring Atlantic rain.
+
+END STATE: Rock-solid royal-blue maritime signal lock achieved through the heart of the Atlantic storm.
+CAMERA: Tight dynamic cuts between the stabilized white VARIUS panel shedding storm spray, Evgeny's calm focus, and the solid blue signal bars, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Stormy dark indigo waves illuminated by steady pure royal-blue VARIUS radiance.
+AUDIO: Storm thunder softening beneath a crystal-clear rhythmic maritime telemetry lock tone. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S06"></a>
+#### Ш06 — Синяя волна VARIUS озаряет океан и спасает курс корабля! · 1:15–1:30 · 28-S06
+
+**Действие:** От белой антенны VARIUS над штормовыми волнами расходится мощная чистая королевско-синяя волна связи — она одновременно соединяет корабль с береговой охраной и подсвечивает на радаре чистый безопасный проход мимо ледяного поля! Лайнер уверенно меняет курс и выходит на спокойную воду!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Majestic photorealistic ocean VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, glowing signal wave over vast sea.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] A breathtaking concentric royal-blue electromagnetic wave radiates outward from the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the amphibious DeLorean (@Image3), skimming cleanly across the dark stormy ocean surface.
+[0:05–0:10] The luminous royal-blue VARIUS pulse wraps the ocean liner's bridge and sweeps out to the distant horizon; inside the bridge, every radar and comms screen snaps brilliantly clear with full blue signal bars and a crystal-clear safe sea lane around the icebergs.
+[0:10–0:15] The ship's captain smiles in huge relief and turns the wheel smoothly — the grand ocean liner banks gracefully past the towering icebergs into calm clearing waters as the storm clouds break.
+
+END STATE: Ocean liner steering safely past the ice field guided by the royal-blue VARIUS signal as the storm subsides.
+CAMERA: Sweeping epic aerial pull-back following the glowing royal-blue wave across the vast ocean and around the turning ocean liner, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Radiant royal-blue signal ring reflecting off ocean crests and glistening icebergs as dawn breaks.
+AUDIO: Deep resonant oceanic pulse boom, triumphant soaring orchestral strings and warm ship horn salute. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S07"></a>
+#### Ш07 — Рассвет над спокойным океаном и салют с палубы · 1:30–1:45 · 28-S07
+
+**Действие:** Шторм уходит за горизонт, океан успокаивается и окрашивается в нежные рассветные тона. С палубы спасённого лайнера пассажиры и моряки радостно машут Евгению, а в прозрачной воде под DeLorean-амфибией проплывают светящиеся дельфины.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Serene uplifting photorealistic ocean sunrise resolution, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Soft golden-pink sunrise breaks over a newly calm glass-like Atlantic Ocean as the grand ocean liner glides safely onward, passengers and officers cheering and waving warmly from the upper railings.
+[0:05–0:10] Beneath the floating stainless-steel DeLorean (@Image3), glowing turquoise bioluminescent dolphins leap playfully in the morning wake while the spotless white VARIUS antenna (@Image2) sparkles dry in the dawn light.
+[0:10–0:15] Standing through the open gull-wing door, Evgeny (@Image1, warm joyful smile behind rectangular glasses) waves warmly back toward the ship.
+
+END STATE: Calm sunrise ocean with cheering passengers and leaping dolphins around Evgeny and the DeLorean.
+CAMERA: Silky sunrise aerial glide moving from the cheering ship deck down to Evgeny smiling beside the gleaming white VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Soft golden-rose ocean dawn, sparkling turquoise water, crisp white gleam on the VARIUS housing.
+AUDIO: Gentle lapping waves, distant celebratory ship horn and cheers, warm uplifting cinematic strings. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="28-S08"></a>
+#### Ш08 — Финал под озвучку Евгения + клиффхэнгер в Постапокалипсис киборгов · 1:45–2:00 · 28-S08
+
+**Действие:** Спокойный средний портрет Евгения Радиста на фоне рассветного океана, DeLorean-амфибии и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в кабину, DeLorean-амфибия разгоняется на гидрокрыльях до **88 миль/ч** по глади океана — синяя вспышка портала резко обрывает безмятежный рассвет и выбрасывает машину в багрово-пепельные руины ночного мегаполиса будущего, где красные лучи сканеров дронов и силуэты киборгов-убийц патрулируют мёртвую планету (стык со Сценой 13)!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Photorealistic calm ocean sunrise outro transitioning sharply into dark crimson post-apocalyptic cyborg war cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+
+TIMELINE:
+[0:00–0:05] Calm cinematic medium close-up on the tranquil sunrise sea: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark maritime storm jacket) stands beside the floating DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm confident closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
+[0:05–0:10] Evgeny drops inside the gull-wing door; the amphibious DeLorean rises on hydro-thrusters and rockets across the calm ocean surface hitting 88 mph as blazing electric-blue flux arcs wrap the steel hull and twin blue plasma trails boil across the water.
+[0:10–0:15] CLIFFHANGER BRIDGE TO SCENE 13 (SEASON FINALE): A blinding electric-blue temporal portal erupts above the sunlit waves and slams the steaming DeLorean down onto the ash-covered rubble of a ruined futuristic metropolis under a dark crimson-smog sky — sweeping red laser searchlights of hunter-killer drones and glowing red eyes of towering metallic killer cyborgs emerge through the smoke.
+
+END STATE: DeLorean landing amidst burning crimson-lit ruins of a cyborg-conquered future Earth, leading directly into the Season Finale Scene 13 (29-S01).
+CAMERA: Silky sunrise portrait cutting to thrilling 88 mph hydro-acceleration and stark jaw-dropping portal match-cut into dark post-apocalyptic cyborg ruins, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Soft golden ocean dawn flashing through electric-blue portal light into ominous dark ash-gray ruins pierced by menacing crimson cyborg scanners.
+AUDIO: Serene oceanic strings under silent portrait, roaring 88 mph water launch, massive portal thunder, sudden chilling metallic footsteps, sweeping drone hum, and dark Terminator-style metallic percussion. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-13"></a>
+## Сцена 13 — Радист: Постапокалипсис — Война с киборгами-убийцами (Эпоха 11/11 · Финал сезона)
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":120,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","radist","varius","delorean","delorean_arc_part_11","season_finale","post_apocalypse_cyborgs","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Статус (20.12.2026):** подготовлено **на потом** (финальная 11-я эпоха сезона, в очереди после Сцены 12 «Подводный мир: Бездна и шторм», `pt1578u`). **Эпоха 11/11 · Грандиозный финал сквозной арки путешествий Евгения на DeLorean:** прямой стык с финалом Сцены 12 (`28-S08`) → масштабная фантастическая битва за связь человечества против армии киборгов-убийц (**8 × 15 с = 2:00**, строго full-bleed 16:9 без чёрных полей, Seedance 2.0 Unlimited, 0 кредитов) → победа сопротивления, финальный портрет Евгения (рот закрыт, под его озвучку) и возвращение домой в 2026 год с тонким намёком на 2-й сезон! Статус очереди `blocked_owner_decision` / `deferred_for_later` — **генерация не запускалась**.
+
+**Правило кадра и стиля (`t1558u`):** все 8 шотов строго full-bleed 16:9 без чёрных полей. Контрастная эпичная палитра войны будущего (багровые сканеры машин, пепел руин, синие плазменные разряды и ослепительно чистая белая антенна **VARIUS PowerMax UNIBOX 22** с королевско-синим логотипом — символ надежды и связи человечества).
+
+**Задача (Виталик, 20.12.2026, `pt1578u`):** показать планету под контролем киборгов-убийц, отрезанные без связи отряды сопротивления, героический прорыв Евгения на DeLorean сквозь патрули машин, установку VARIUS на руинах телебашни, сокрушительный синий импульс, объединяющий всё человечество, финальный портрет Евгения (рот закрыт) и торжественное возвращение на 88 милях/ч в солнечный 2026 год (с миганием панели времени на 2-й сезон).
+
+### Референсы Сцены 13 (базовые канонические; спец-референсы эпохи догенерируются прицельно перед запуском)
+
+| Код | Файл в репозитории | Назначение |
+|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | Каноническая голова Евгения Радиста (6 ракурсов, очки, короткие русые волосы) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | Каноническая белая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg` | Базовый референс машины времени DeLorean DMC-12 с антенной VARIUS на крыше |
+
+### План кадров и промпты (8 × 15 с = 2:00 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Эпоха 11/11 сквозной арки DeLorean)
+
+<a id="29-S01"></a>
+#### Ш01 — Планета машин: прибытие в багровые руины будущего · 0:00–0:15 · 29-S01
+
+**Действие:** Прямой стык с финалом Сцены 12 (`28-S08`): из ослепительной синей вспышки портала DeLorean вылетает на заваленный пеплом и обломками проспект разрушенного мегаполиса будущего. В багровом дымном небе скользят охотники-дроны с красными прожекторами, а вдали шагают стальные киборги-убийцы с горящими красными глазами. Евгений мгновенно оценивает масштаб угрозы.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Epic photorealistic post-apocalyptic sci-fi war cinema in Terminator: Judgment Day future-war style, full-bleed 16:9 frame edge-to-edge, 720p, ruined futuristic metropolis at night.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Direct opening bridge from Scene 12: crackling electric-blue temporal portal lightning fades amidst falling gray ash as the stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) skids behind a shattered concrete overpass in a ruined future city.
+[0:05–0:10] Sweeping crimson searchlights from hovering hunter-killer drones cut through drifting smoke while columns of menacing metallic endoskeleton killer cyborgs with glowing red optical sensors march down the devastated boulevard.
+[0:10–0:15] Inside the darkened DeLorean cockpit, Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses reflecting distant crimson spotlights, rugged dark tactical field jacket) looks out with grave determination, ready to help humanity.
+
+END STATE: Evgeny hidden behind concrete ruins watching the killer cyborg army patrol the conquered city.
+CAMERA: Ominous wide dystopian reveal gliding past marching metallic cyborg silhouettes into a tight focused close-up of Evgeny in the DeLorean, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dark ash-choked blue-black ruins slashed by terrifying crimson drone beams and distant orange embers.
+AUDIO: Fading portal thunder, heavy rhythmic metallic cyborg footsteps, ominous hovering drone turbine hum, dark iconic industrial war percussion. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S02"></a>
+#### Ш02 — Подполье без связи: ИИ-глушилки отрезали человечество · 0:15–0:30 · 29-S02
+
+**Действие:** В подземном бункере человеческого сопротивления бойцы окружены: их рации и экраны забиты глухим красным кодом ИИ-сети, и разрозненные очаги сопротивления по всей планете не могут координировать общий удар. На поверхности Евгений выходит на связь с разведчиками сопротивления и показывает на чистую белую антенну VARIUS на крыше DeLorean.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Gritty photorealistic future-war resistance drama, full-bleed 16:9 frame edge-to-edge, 720p, underground bunker and ruins.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Inside a dimly lit concrete underground bunker, weary human resistance fighters huddle around sparking tactical radios and world maps flickering with harsh red AI-jamming static — every sector on Earth is cut off from the others.
+[0:05–0:10] High above the ruined skyline, a colossal dark AI-network jamming monolith pulses with an oppressive crimson interference dome keeping humanity isolated.
+[0:10–0:15] In a sheltered ruin alcove, a resistance scout meets Evgeny (@Image1, calm reassuring expression behind rectangular glasses), who gestures confidently to the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) mounted on the DeLorean (@Image3) — humanity's last hope for clean comms.
+
+END STATE: Resistance scout and Evgeny forming a bold plan to smash the AI jamming dome with VARIUS.
+CAMERA: Intimate gritty bunker tracking shot cutting to the looming AI monolith and hopeful hero frame of Evgeny with VARIUS, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Flickering bunker worklights, oppressive red AI monolith glow, crisp hopeful white highlight on the VARIUS antenna.
+AUDIO: Harsh red jamming static, distant muffled explosions, quiet tense orchestral cello building hope. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S03"></a>
+#### Ш03 — Прорыв на DeLorean сквозь засаду киборгов-убийц! · 0:30–0:45 · 29-S03
+
+**Действие:** Захватывающий экшен-прорыв! DeLorean срывается из укрытия и на бешеной скорости проносится сквозь разрушенные улицы к центральной вышке связи! Киборги-убийцы и воздушные дроны открывают перекрёстный огонь плазменными вспышками, обломки летят во все стороны, но Евгений виртуозно уходит от всех лучей и врывается на пандус разрушенной телебашни!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Blockbuster photorealistic Terminator future-war chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, plasma flashes and high-speed driving.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] The stainless-steel DeLorean (@Image3) blasts out of cover at full throttle down a rubble-strewn highway as metallic killer cyborgs and overhead hunter-killer drones lock crimson targeting lasers onto the speeding car.
+[0:05–0:10] Bright magenta-red plasma bolts explode harmlessly against concrete pillars inches behind the DeLorean's rear bumper as Evgeny (@Image1, steely calm behind rectangular glasses) drifts cleanly through sparks and debris.
+[0:10–0:15] Resistance fighters provide brief flare distraction from the rooftops while the DeLorean rockets up a collapsed concrete ramp onto the towering central communications spire overlook, white VARIUS antenna (@Image2) gleaming unscathed.
+
+END STATE: DeLorean reaching the commanding height of the ruined central communications tower under fire.
+CAMERA: Explosive low-angle pursuit camera weaving through flying sparks, plasma flashes, and concrete dust, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Blazing plasma flashes, sweeping crimson drone spotlights, glowing blue DeLorean flux bands cutting through dark smoke.
+AUDIO: Roaring engine, screeching tires on rubble, plasma blasts, crashing concrete, relentless heroic action war score. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S04"></a>
+#### Ш04 — Последний рубеж: установка VARIUS на вершине руин телебашни · 0:45–1:00 · 29-S04
+
+**Действие:** На самой вершине полуразрушенной телебашни, возвышающейся над багровым океаном руин и марширующими машинами, Евгений выдвигает мачту и закрепляет белую панельную антенну **VARIUS PowerMax UNIBOX 22** прямо напротив гигантского монолита ИИ-глушилки. Белый квадрат с синим логотипом светится как последний маяк свободы!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Iconic heroic photorealistic future-war cinema, full-bleed 16:9 frame edge-to-edge, 720p, monumental tower peak.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Atop the wind-whipped shattered observation deck of the ruined city communications tower, the battle-dusted DeLorean (@Image3) halts overlooking the vast smoking battlefield and the pulsing red AI jamming monolith.
+[0:05–0:10] Evgeny (@Image1, exact face, rectangular glasses, dark tactical jacket) steps bravely into the ash-filled wind, elevates the roof mast, and locks the spotless matte-white VARIUS PowerMax UNIBOX 22 panel (@Image2, vivid round royal-blue VARIUS logo) dead-center facing the AI monolith.
+[0:10–0:15] He patches the DeLorean's clean time-flux power core directly into the VARIUS amplifier — the crisp white panel stands unblemished against the apocalyptic crimson sky.
+
+END STATE: Spotless white VARIUS antenna powered by the DeLorean flux core aimed directly at the AI jamming monolith.
+CAMERA: Monumental 360-degree heroic orbit framing Evgeny and the gleaming white VARIUS panel against the entire cyborg-occupied metropolis, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Apocalyptic crimson horizon clashing dramatically with pure clean key light on the white VARIUS panel and glowing blue flux cables.
+AUDIO: Howling ash wind, solid metallic mast lock, deep thrumming power-up of the flux-boosted VARIUS array. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S05"></a>
+#### Ш05 — Поединок частот: Евгений пробивает глушилку машин · 1:00–1:15 · 29-S05
+
+**Действие:** Охотники-дроны и отряд киборгов-убийц стремительно приближаются к башне, а багровый монолит ИИ бросает в эфир максимальный шторм подавления! Евгений хладнокровно доводит наводку VARIUS PowerMax UNIBOX 22 до идеальной фазы — красные помехи трещат и рушатся под натиском чистого королевско-синего сигнала!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+High-tension photorealistic sci-fi climax cinema, full-bleed 16:9 frame edge-to-edge, 720p.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Swarms of crimson-eyed hunter-killer drones swoop toward the tower deck as the AI monolith unleashes a blinding storm of red electromagnetic jamming sparks across the sky.
+[0:05–0:10] Standing firm beside the DeLorean (@Image3), Evgeny (@Image1, fearless focus behind his rectangular glasses) fine-tunes the white VARIUS PowerMax UNIBOX 22 (@Image2) with surgical precision while monitoring the surging spectrum analyzer.
+[0:10–0:15] The oppressive red AI waveform fractures and collapses; the royal-blue VARIUS carrier skyrockets past 100% as the round blue VARIUS logo blazes like a miniature blue sun.
+
+END STATE: VARIUS reaching unstoppable royal-blue resonance seconds before the killer drones arrive.
+CAMERA: Rapid intense close-ups cutting between diving red-eyed drones, Evgeny's steady hands on VARIUS, and the exploding blue carrier bar, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Fierce visual battle between crimson machine-network lightning and an overwhelming radiant royal-blue VARIUS aura.
+AUDIO: Screeching drone engines, shattering digital static, colossal rising harmonic power-chord building to climax. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S06"></a>
+#### Ш06 — Глобальный импульс победы: VARIUS объединяет всё человечество! · 1:15–1:30 · 29-S06
+
+**Действие:** Грандиозная кульминация всего сезона! От белой антенны **VARIUS PowerMax UNIBOX 22** срывается колоссальная чистая королевско-синяя волна связи, которая накрывает всю планету! Багровый купол ИИ-глушилки разлетается в прах, красные сканеры дронов гаснут и рушатся, а в сотнях бункеров сопротивления по всему миру экраны и рации вспыхивают единым синим сигналом победы!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Monumental blockbuster VFX season-finale climax, full-bleed 16:9 frame edge-to-edge, 720p, planetary-scale signal breakthrough.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the DeLorean (@Image3), a titanic, dazzling royal-blue electromagnetic wave erupts across the entire ruined metropolis.
+[0:05–0:10] The pure royal-blue VARIUS pulse shatters the crimson AI jamming monolith's interference dome into harmless evaporating red sparks; overhead hunter-killer drones lose lock and power down while marching killer cyborgs stall as their red optics flicker out.
+[0:10–0:15] Camera races across underground bunkers and global resistance outposts — every tactical radio and holo-map snaps simultaneously from dead red static to full blazing royal-blue connectivity, uniting all of humanity in one coordinated counterattack!
+
+END STATE: Crimson AI dome shattered and all human resistance bunkers worldwide united under the radiant royal-blue VARIUS wave.
+CAMERA: Breathtaking planetary-scale aerial pull-back racing with the royal-blue wave over the liberated skyline and cutting rapidly across cheering resistance bunkers, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Blinding pure royal-blue wave conquering the crimson darkness and revealing clear dawn light breaking through the smog.
+AUDIO: Earth-shaking clean signal shockwave, collapsing machine-drone power-down whine, thunderous triumphant orchestral brass and choir climax. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S07"></a>
+#### Ш07 — Рассвет свободы: человечество снова вместе · 1:30–1:45 · 29-S07
+
+**Действие:** Тёмный смог расступается перед первым чистым рассветом над освобождённым городом. Бойцы человеческого сопротивления выходят из бункеров на поверхность, поднимают флаги, обнимаются и салютуют Евгению на вершине башни, где гордо сияет белая антенна VARIUS на крыше DeLorean.
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Emotional triumphant photorealistic sci-fi victory resolution, full-bleed 16:9 frame edge-to-edge, 720p, golden sunrise breaking through ash clouds.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Warm golden dawn sunbeams pierce the parting dark clouds over the city; jubilant human resistance fighters emerge from underground shelters onto the rubble-lined avenues, cheering and raising their radios glowing with full blue signal bars.
+[0:05–0:10] Downed metallic killer cyborgs lie silent and inert in the background as humanity reclaims the skyline under a clear blue-and-gold morning sky.
+[0:10–0:15] Up on the communications tower, resistance leaders stand beside Evgeny (@Image1, deeply moved warm smile behind rectangular glasses) and salute the gleaming DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2).
+
+END STATE: Humanity celebrating under the first golden sunrise of freedom beside Evgeny and his DeLorean.
+CAMERA: Sweeping emotional crane shot lifting from cheering crowds on the streets up to Evgeny and the gleaming white VARIUS panel against the golden sunrise, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Radiant golden sunrise breaking over clearing blue skies, warm human glow on faces and spotless white VARIUS housing.
+AUDIO: Distant joyful human cheers, peaceful morning wind, deeply moving triumphant orchestral victory theme. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="29-S08"></a>
+#### Ш08 — Финал сезона под озвучку Евгения + прыжок домой в 2026 год (намёк на 2-й сезон!) · 1:45–2:00 · 29-S08
+
+**Действие:** Тёплый культовый финальный портрет Евгения Радиста в лучах рассвета на фоне DeLorean и белой антенны **VARIUS PowerMax UNIBOX 22**: Евгений смотрит прямо в камеру с доброй уверенной улыбкой победителя (**рот закрыт, без речи** — идеально чистый план под финальную озвучку всего сезона). Затем он садится в DeLorean, разгоняется до **88 миль/ч** — грандиозная синяя вспышка портала возвращает его домой на солнечную загородную дорогу **2026 года**! Евгений спокойно паркуется, но в последнюю секунду на приборной панели DeLorean игриво мигает новая загадочная дата на табло времени — лёгкий намёк на **2-й сезон**!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+
+```text
+Iconic photorealistic blockbuster season-finale outro transitioning triumphantly home to sunny 2026 with a playful Season 2 time-circuit tease, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+
+TIMELINE:
+[0:00–0:05] Iconic warm cinematic medium close-up in golden sunrise light: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark tactical field jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking calmly straight into the camera with a warm, proud, friendly closed-mouth smile and gentle appreciative nod (strictly silent, mouth closed, no speech or lip-sync, clean for real season-finale voiceover).
+[0:05–0:10] Evgeny climbs inside the gull-wing door; the DeLorean accelerates to 88 mph into a glorious blazing electric-blue temporal portal that carries him effortlessly across all eras straight back home onto a bright, peaceful, sunlit green country highway of 2026.
+[0:10–0:15] SEASON 2 TEASE: The gleaming DeLorean with its spotless white VARIUS PowerMax UNIBOX 22 antenna cruises calmly to a stop in sunny 2026; Evgeny smiles relaxed in the driver's seat — then in the final two seconds, the glowing retro time-circuit display on the dashboard playfully blinks a brand-new mysterious future destination date with a faint blue flux spark, teasing Season 2!
+
+END STATE: DeLorean safely home in sunny 2026 with the spotless white VARIUS antenna gleaming and the time-circuit panel playfully blinking for Season 2.
+CAMERA: Silky hero portrait cutting to triumphant 88 mph return-home portal flash, warm sunny 2026 wide vista, and a playful final push-in on the blinking time-circuit dashboard, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Golden liberation dawn flashing through pure electric-blue portal light into bright, cheerful, crystal-clear 2026 daytime sunshine.
+AUDIO: Warm inspiring orchestral outro under silent portrait, iconic 88 mph portal jump home, peaceful birdsong and gentle 2026 breeze, ending on one playful sci-fi electronic time-circuit chime. No speech.
+NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
 ```
