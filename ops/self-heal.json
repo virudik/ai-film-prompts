@@ -1,29 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "escalated",
+  "status": "fixing",
   "problems": {
-    "pages-lag": {
-      "text": "Сайт показывает статус от 2026-12-20T05:40:34Z, а в main уже 2026-12-20T06:10:44Z (отставание 30 мин).",
-      "since": "2026-12-20T03:19:17Z",
-      "fixes": 3,
-      "last_fix_at": "2026-12-20T05:49:20Z",
-      "escalated_at": "2026-12-20T03:49:19Z"
+    "run-failed-canon-health": {
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50591160295",
+      "since": "2026-12-20T06:49:22Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-20T06:49:22Z",
+      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-19T21:49:30Z",
-      "kind": "fixed",
-      "key": "run-failed-canon-health",
-      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50542223996 Сделал: повторил упавший запуск «здоровье канона»."
-    },
-    {
-      "at": "2026-12-19T21:49:30Z",
-      "kind": "resolved",
-      "key": "pages-lag",
-      "text": "Прошло: Сайт показывает статус от 2026-12-19T20:40:37Z, а в main уже 2026-12-19T21:12:17Z (отставание 31 мин)."
-    },
     {
       "at": "2026-12-19T22:19:17Z",
       "kind": "escalated",
@@ -131,7 +119,19 @@
       "kind": "fixed",
       "key": "pages-lag",
       "text": "Сайт всё ещё отстаёт: Сайт показывает статус от 2026-12-20T03:10:38Z, а в main уже 2026-12-20T05:40:34Z (отставание 149 мин). Снова пересобрал сайт на GitHub Pages (попытка 3, каждый час, пока сайт не догонит)."
+    },
+    {
+      "at": "2026-12-20T06:49:22Z",
+      "kind": "fixed",
+      "key": "run-failed-canon-health",
+      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/50591160295 Сделал: повторил упавший запуск «здоровье канона»."
+    },
+    {
+      "at": "2026-12-20T06:49:22Z",
+      "kind": "resolved",
+      "key": "pages-lag",
+      "text": "Прошло: Сайт показывает статус от 2026-12-20T05:40:34Z, а в main уже 2026-12-20T06:10:44Z (отставание 30 мин)."
     }
   ],
-  "changed_at": "2026-12-20T06:19:16Z"
+  "changed_at": "2026-12-20T06:49:22Z"
 }
