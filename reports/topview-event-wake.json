@@ -1256,54 +1256,6 @@
       "evidence": "reports/preclaim-aborts/relay813-S89F-verify-no-create-20261118.json"
     },
     {
-      "event_id": "result:9d4b3b177e6d452abe499537a05f454c",
-      "issue_number": 855,
-      "actor": "grok",
-      "source": "grok issue-assigned wake #855 (primary) + standing owner command t413u; general mandate t719u",
-      "runner": "grok_executor",
-      "run_id": null,
-      "run_id_unavailable_reason": "not exposed",
-      "execution_instance_id": "b9d9940c-9567-40f9-9ba1-387c936afb7d",
-      "route_generation": 7,
-      "outcome": "submitted",
-      "retryable": false,
-      "item_id": "S28-A4-20261023",
-      "task_ids": [
-        "3644ab40a51c428b9e733aaba2c1c24b"
-      ],
-      "new_submissions": 1,
-      "credits_spent": 0,
-      "owner_command": {
-        "standing_command_id": "t413u-20261109",
-        "quote": "Говорю запускай значит запускай. Зачем спрашивать по 10 раз если есть уже согласованная очередь запуска",
-        "general_mandate": {
-          "host_address": "t719u",
-          "at": "2026-11-19T00:41:00Z",
-          "quote": "Да. все сцены запускай самостоятельно. по каждой моего да не жди"
-        }
-      },
-      "preliminary_scan": {
-        "method": "read-only Topview MCP: board list counts unchanged vs robot 07:00:29Z + detail of every known-active task",
-        "checked_at": "2026-11-20T07:06:12Z",
-        "occupied_slots": 5,
-        "free_slots": 1,
-        "complete": false,
-        "note": "full robot scan required before claim and before intent"
-      },
-      "checked_at": "2026-11-20T07:21:29Z",
-      "execution": {
-        "state": "completed",
-        "stage": "submitted",
-        "started_at": "2026-11-20T07:09:15Z",
-        "updated_at": "2026-11-20T07:21:29Z",
-        "completed_at": "2026-11-20T07:21:29Z"
-      },
-      "receipt": "reports/topview-queue-2026-10-16/S28-A4-20261023-20261120T072040Z.json",
-      "claim_id": "bd65db7f-d46c-47f3-a9df-c54db55e8599",
-      "submission_intent_id": "2ffe82ab-1a1b-450d-9691-5b4f695f236f",
-      "create_click_count": 1
-    },
-    {
       "event_id": "slots:0eeb7668:81",
       "issue_number": 886,
       "message_id": "249811250017558528",
@@ -5160,6 +5112,7 @@
     "result:4dc7da2c6bff41b3a8161a6cc427aaa7",
     "result:5d1f4fc1b4e548a7828892c73b672990",
     "result:90db5dd309db477eb346e8d82676f7b5",
+    "result:9d4b3b177e6d452abe499537a05f454c",
     "result:b15165813c0848939edbe8b3d3aed182",
     "slots:09b02477:74",
     "slots:2f83982f:78",
