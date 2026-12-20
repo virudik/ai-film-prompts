@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-20T08:06:04Z",
+  "synced_at": "2026-12-20T08:27:43Z",
   "revision_date": "20.12.2026",
-  "master_declared_last_full_sync": "20.12.2026 · утверждён и полностью расписан весь 11-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–13, Эпохи 1/11–11/11, 64 новых промта в Сценах 6–13); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1578u`).",
-  "canonical_master_sha256": "1ab834ec267dee01da6f29d89119963a099cc448512974aca8d3bce65ff758cf",
-  "canonical_revision_sha256": "b0a5a4ada2df50e06ee1f5a0af942e4627e891fa98354c80c1f41dfe27e4f8fe",
-  "canonical_master_bytes": 471863,
-  "scenes": 13,
-  "prompt_texts": 91,
+  "master_declared_last_full_sync": "20.12.2026 · расширен и полностью расписан весь 17-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–19, Эпохи 1/17–17/17): усилены образы Хана Соло (Сцена 8) и Индианы Джонса (Сцена 10), добавлены 6 новых серий (Сцены 14–19, 48 новых промтов); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1580u`).",
+  "canonical_master_sha256": "2d6b2bafe97f51eafa6e539db94a06ecd891ee0e2b31592b9ea416d3772e3344",
+  "canonical_revision_sha256": "610e9bcb54482684bfacce1b6fbeeff4b25b48240d5c89a6b0e723ee0ab5b94b",
+  "canonical_master_bytes": 653340,
+  "scenes": 19,
+  "prompt_texts": 139,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -28,9 +28,15 @@
     10,
     11,
     12,
-    13
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
   ],
-  "latest_scene": 13,
+  "latest_scene": 19,
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
@@ -38,7 +44,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 9.243,
+    "age_hours_at_status_build": 9.604,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -116,7 +122,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 9.243,
+      "age_hours": 9.604,
       "blocking": false
     },
     "topview_task_map": {
@@ -305,6 +311,7 @@
         "delorean",
         "delorean_arc_part_6",
         "deep_space_galaxy",
+        "han_solo_vibe",
         "deferred_for_later",
         "landscape_16_9",
         "no_black_bars",
@@ -351,6 +358,7 @@
         "delorean",
         "delorean_arc_part_8",
         "ancient_egypt",
+        "indiana_jones_vibe",
         "deferred_for_later",
         "landscape_16_9",
         "no_black_bars",
@@ -427,15 +435,166 @@
         "topview_seedance_2_0"
       ],
       "render_state": "IDLE"
+    },
+    "14": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_12",
+        "simpsons_futurama_combo",
+        "2d_cartoon_animation",
+        "cryo_3000",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "15": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_13",
+        "stierlitz_vibe",
+        "soviet_bw_espionage",
+        "retro_spy_thriller",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "16": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_14",
+        "mechanic_zeleny_vibe",
+        "soviet_2d_scifi",
+        "watercolor_animation",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "17": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_15",
+        "postman_pechkin_vibe",
+        "soviet_2d_village",
+        "tower_diagnostics",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "18": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_16",
+        "jules_verne_80_days",
+        "victorian_steampunk",
+        "around_the_world",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
+    },
+    "19": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 120,
+      "dialogue": {
+        "enabled": false,
+        "language": "ru"
+      },
+      "dependencies": [],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "delorean",
+        "delorean_arc_part_17",
+        "jules_verne_balloon",
+        "captain_vrungel_cutout_style",
+        "season_finale",
+        "return_home_2026",
+        "deferred_for_later",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
     }
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-20T08:06:04Z",
-    "canonical_master_sha256": "1ab834ec267dee01da6f29d89119963a099cc448512974aca8d3bce65ff758cf",
-    "canonical_revision_sha256": "b0a5a4ada2df50e06ee1f5a0af942e4627e891fa98354c80c1f41dfe27e4f8fe",
-    "scene_count": 13,
-    "prompt_count": 91,
+    "synced_at": "2026-12-20T08:27:43Z",
+    "canonical_master_sha256": "2d6b2bafe97f51eafa6e539db94a06ecd891ee0e2b31592b9ea416d3772e3344",
+    "canonical_revision_sha256": "610e9bcb54482684bfacce1b6fbeeff4b25b48240d5c89a6b0e723ee0ab5b94b",
+    "scene_count": 19,
+    "prompt_count": 139,
     "scene_ids": [
       1,
       2,
@@ -449,7 +608,13 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
     ],
     "work_items": [],
     "slow_scenes": [],
