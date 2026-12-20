@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-20T08:10:30Z",
+  "checked_at": "2026-12-20T08:20:45Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 986,
-      "wait_seconds": 27930,
+      "queue_count": 973,
+      "wait_seconds": 27315,
       "process_seconds": null
     },
     {
@@ -83,7 +83,7 @@
       "scene_id": null,
       "mapping": "project_map",
       "queue_count": 2975,
-      "wait_seconds": 131610,
+      "wait_seconds": 130994,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1415,
-      "wait_seconds": 45210,
+      "queue_count": 1410,
+      "wait_seconds": 44594,
       "process_seconds": null
     },
     {
@@ -109,7 +109,7 @@
       "scene_id": null,
       "mapping": "project_map",
       "queue_count": 3696,
-      "wait_seconds": 174810,
+      "wait_seconds": 174194,
       "process_seconds": null
     },
     {
@@ -122,7 +122,7 @@
       "scene_id": null,
       "mapping": "project_map",
       "queue_count": 4417,
-      "wait_seconds": 218009,
+      "wait_seconds": 217394,
       "process_seconds": null
     },
     {
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2242,
-      "wait_seconds": 88409,
+      "queue_count": 2241,
+      "wait_seconds": 87794,
       "process_seconds": null
     }
   ],
@@ -145,7 +145,7 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-20T07:20:51Z",
-    "monitor_age_minutes": 50,
+    "monitor_age_minutes": 60,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
