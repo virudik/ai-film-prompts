@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project seregius`; разрешением на запуск не является.
 
 Состояние: ready
-Проверено: 2026-12-20T06:23:06+00:00
+Проверено: 2026-12-20T06:27:32+00:00
 Задача: SEREGIUS-SHIFT-20261113-T611U — Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok
 
 Последний подтверждённый этап: 08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.
@@ -56,6 +56,10 @@ checked_at: 2026-12-08T15:04:00+00:00
 
 Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconcile first; no retry.
 Задач с сохранённым task ID: 153
+- 18-S01-SEED20: reconcile_without_resubmitting
+- 18-S02-SEED20: reconcile_without_resubmitting
+- 18-S03-SEED20: reconcile_without_resubmitting
+- 18-S04-SEED20: reconcile_without_resubmitting
 - S28-A5-20261023: reconcile_without_resubmitting
 - S89D-WAN30-R2: reconcile_without_resubmitting
 - S89F-WAN30: reconcile_without_resubmitting
