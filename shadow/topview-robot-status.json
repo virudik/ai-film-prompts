@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-20T06:00:39Z",
+  "checked_at": "2026-12-20T06:10:40Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -69,8 +69,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 700,
-      "wait_seconds": 17786,
+      "queue_count": 685,
+      "wait_seconds": 17280,
       "process_seconds": null
     },
     {
@@ -82,8 +82,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2802,
-      "wait_seconds": 121466,
+      "queue_count": 2795,
+      "wait_seconds": 120960,
       "process_seconds": null
     },
     {
@@ -95,8 +95,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 1185,
-      "wait_seconds": 35066,
+      "queue_count": 1176,
+      "wait_seconds": 34560,
       "process_seconds": null
     },
     {
@@ -108,22 +108,22 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3523,
-      "wait_seconds": 164666,
+      "queue_count": 3516,
+      "wait_seconds": 164160,
       "process_seconds": null
     },
     {
       "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
       "board_id": "e4156a8c422a4904b88b7bce6018b796",
-      "status": "init",
+      "status": "running",
       "unlimited": true,
       "created_at": "2026-12-14 20:15:51",
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "launch_queue",
-      "queue_count": 44,
-      "wait_seconds": 505,
-      "process_seconds": null
+      "queue_count": null,
+      "wait_seconds": null,
+      "process_seconds": 5400
     },
     {
       "task_id": "f3a288fdd0a8428289190d56615694c7",
@@ -134,8 +134,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2060,
-      "wait_seconds": 78266,
+      "queue_count": 2052,
+      "wait_seconds": 77760,
       "process_seconds": null
     }
   ],
@@ -145,7 +145,7 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-20T05:40:31Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 0,
     "robot_occupied": 6,
     "consistent": false,
