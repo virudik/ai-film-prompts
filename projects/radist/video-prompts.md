@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**20.12.2026 · 4 сцены к генерации/доработке · 22 полных текстов нескольких версий (сцены перенесены из проекта «Разное» 20.12.2026: бывшие сцены 17–20 → сцены 1–4); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
+**20.12.2026 · 4 сцены к генерации/доработке · 23 полных текстов нескольких версий (сцены перенесены из проекта «Разное» 20.12.2026: бывшие сцены 17–20 → сцены 1–4); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -16,8 +16,8 @@
 |---|---|---|---|
 | 1 | [Радист · ИИ-ролики для Евгения Радиста (v3/v4 и клипы VARIUS)](#scene-1) | Евгений Радист (по фото с превью канала), антенны VARIUS | Ролики-примеры для канала «Евгений Радист»: NanoLink, PowerMax UNIBOX 22, новинки VARIUS (OmniFlex Ultra 360, TurboNet UNIBOX, Street Link). ИИ-приёмы: влёт в корпус, разлёт на детали, 360°, видимые радиоволны, дрон, смена фона и погоды. |
 | 2 | [Радист новогодний · «Связь для Деда Мороза и дачи»](#scene-2) | Евгений Радист, Дед Мороз, бабушка, антенна VARIUS PowerMax UNIBOX 22 | Добрый шуточный новогодний ролик 2:15 (9 × 15 с, 16:9, Seedance 2.0): Евгений выручает Деда Мороза без связи в лесу, дарит антенну VARIUS бабушке на дачу, видеозвонок оживает, финал с салютом под озвучку Евгения. 1 клип (`t4c.mp4`) готов, 8 кадров в очереди Topview (3 уже запущены). |
-| 3 | [Радист: Назад в будущее (Дикий Запад → ч/б 30-е)](#scene-3) | Евгений Радист, DeLorean, лошадь, бандит, ковбои, антенны VARIUS | Приключенческий ролик с юмором 2:45 (11 × 15 с, 16:9 без чёрных полей, Seedance 2.0, подготовлен на потом): Евгений на DeLorean с антенной VARIUS улетает из 2026-го в 1885-й, проходит дуэль, салун и скачку на коне, ловит сигнал для возврата — но попадает в ч/б 1930-е. 6 готовых клипов (`b4a/c/d/e/f`, `o3a`), 5 новых шотов в очереди Topview после Сцены 2. |
-| 4 | [Радист: Безумный Макс — Дорога ярости](#scene-4) | Евгений Радист, рейдеры пустоши, V8-перехватчик, антенна VARIUS PowerMax UNIBOX 22 | Постапокалиптический комедийный экшен 2:15 (9 × 15 с, строго full-bleed 16:9 без чёрных полей, Seedance 2.0, подготовлен на потом): погоня рейдеров за стабильным 5G, перехватчик с белой антенной VARIUS, настройка на ходу в песчаной буре и добрый финал в закат под озвучку Евгения. 9 новых шотов в очереди Topview после Сцен 2–3. |
+| 3 | [Радист: Назад в будущее (Дикий Запад → ч/б 30-е → прыжок в пустошь)](#scene-3) | Евгений Радист, DeLorean, лошадь, бандит, ковбои, антенны VARIUS | **Часть 1/2 сквозной арки DeLorean** (3:00, 12 × 15 с, 16:9 без чёрных полей, Seedance 2.0, на потом): Евгений на DeLorean с антенной VARIUS летит 2026 → Дикий Запад (1885) → ч/б 1930-е, а в финальном Ш12 разгоняется до 88 миль/ч и прыгает через временной портал прямо в пустошь Безумного Макса (Сцена 4). 6 готовых клипов (`b4a/c/d/e/f`, `o3a`), 6 новых шотов в очереди Topview после Сцены 2. |
+| 4 | [Радист: Безумный Макс — Дорога ярости (DeLorean × V8-Перехватчик)](#scene-4) | Евгений Радист, рейдеры пустоши, ржавый DeLorean × V8-Перехватчик, антенна VARIUS PowerMax UNIBOX 22 | **Часть 2/2 сквозной арки DeLorean** (2:15, 9 × 15 с, строго full-bleed 16:9 без чёрных полей, Seedance 2.0, на потом): прямое продолжение Сцены 3 — ржавый постапокалиптический DeLorean × V8-Перехватчик (с хромированным нагнетателем V8 из капота, синими флюкс-контурами и чистой белой антенной VARIUS) вылетает из временного портала в пустошь, вступает в погоню за 5G, настраивает связь в песчаной буре и уходит в закат под озвучку Евгения. 9 новых шотов в очереди Topview после Сцен 2–3. |
 
 ## Сцены в работе
 
@@ -603,9 +603,9 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 ## Сцена 3 — Радист: Назад в будущее (Дикий Запад → ч/б 30-е)
 
-<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":165,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_19","radist","varius","back_to_the_future","delorean","wild_west","noir_1930s","landscape_16_9","topview_seedance_2_0"]} -->
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":180,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_19","radist","varius","back_to_the_future","delorean","delorean_arc_part_1","wild_west","noir_1930s","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
 
-**Статус (20.12.2026):** подготовлено **на потом** (после Сцены 18 «Радист новогодний»). Сценарий и раскадровка готовы — **11 кадров × 15 с = 2:45** (полный кадр 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов; в монтаже легко сжимается до ~2:15–2:30). **6 готовых клипов уже проверены и входят в основной монтаж** (`Ш04`–`Ш08` из вестерна `b4a/b4c/b4e/b4d/b4f` и финал `Ш11` из ч/б нуара `o3a`, плюс `b4b` и `o3b–o3d` как бонусные вставки); **5 новых связочных кадров** (`19-S01`, `19-S02`, `19-S03`, `19-S09`, `19-S10`) добавлены в `ops/topview-launch-queue.json` сразу после Сцены 18 (приоритет `-1.99`…`-1.95`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
+**Статус (20.12.2026):** подготовлено **на потом** (после Сцены 2 «Радист новогодний»). **Часть 1/2 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → ч/б 1930-е → Пустошь Безумного Макса (Сцена 4)** (`pt1568u`). Сценарий и раскадровка готовы — **12 кадров × 15 с = 3:00** (строго full-bleed 16:9 без чёрных полей, 720p, Seedance 2.0 Unlimited, 0 кредитов; в монтаже легко сжимается до ~2:30). **6 готовых клипов уже проверены и входят в основной монтаж** (`Ш04`–`Ш08` из вестерна `b4a/b4c/b4e/b4d/b4f` и `Ш11` из ч/б нуара `o3a`, плюс `b4b` и `o3b–o3d` как бонусные вставки); **6 новых связочных кадров** (`19-S01`, `19-S02`, `19-S03`, `19-S09`, `19-S10` и новый финальный прыжок-мостик **`19-S12`** из ч/б 30-х в пустошь Сцены 4) добавлены в `ops/topview-launch-queue.json` сразу после Сцены 2 (приоритет `-1.99`…`-1.94`, статус `blocked_owner_decision` — **генерация сейчас не запускалась**, старт только после отдельного «да» владельца).
 
 **Правило кадра и монтажа (`t1558u`):** все новые шоты генерируются строго в полный кадр 16:9 без чёрных полей (letterbox/pillarbox/рамок запрещены в каждом промте). Все 10 проверенных исходных клипов имеют полный кадр 1280×720 без чёрных полей. При финальной сборке любой исходник с малейшими полями обязательно подрезается/кадрируется в полный 16:9.
 
@@ -638,7 +638,7 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 [![DeLorean 2026 с VARIUS](projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)](https://yadi.sk/i/TtM4acwKlP7KWQ) [![DeLorean в каньоне Дикого Запада](projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)](https://yadi.sk/i/dKG5gEbADd0-Sg) [![Ч/б улица 1930-х и DeLorean](projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)](https://yadi.sk/i/iYb1fysz82Q2QQ)
 
-### План кадров и промпты (11 × 15 с = 2:45 · 6 готовых клипов + 5 новых шотов Seedance 2.0 Unlimited)
+### План кадров и промпты (12 × 15 с = 3:00 · 6 готовых клипов + 6 новых шотов Seedance 2.0 Unlimited · Часть 1/2 сквозной арки DeLorean)
 
 <a id="19-S01"></a>
 #### Ш01 — Тест антенны на DeLorean · 2026 · 0:00–0:15 · 19-S01
@@ -804,33 +804,59 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 **Файл:** готовый проверенный клип `o3a.mp4` (15 с, 1280×720) — [оригинал на Яндекс Диске](https://yadi.sk/i/UNwMIcs5AgwCDQ). Для титров или продолжения также готовы и проверены ч/б клипы `o3b.mp4` ([переулок](https://yadi.sk/i/MpTFXcIHAtGXFw)), `o3c.mp4` ([стена расследования](https://yadi.sk/i/DfSJvujtT1XCxA)) и `o3d.mp4` ([крыша 30-х](https://yadi.sk/i/WMy9AvxJqVw6LA)).
 
+<a id="19-S12"></a>
+#### Ш12 — Мостик в Сцену 4: разгон DeLorean до 88 миль/ч и прыжок из ч/б 1930-х в пустошь Безумного Макса · 2:45–3:00 · 19-S12
+
+**Действие:** Прямой зрелищный клиффхэнгер-мостик в Сцену 4 («Безумный Макс — Дорога ярости»). Ночная чёрно-белая дождливая мостовая 1930-х: Евгений Радист решительно садится в свой дымящийся DeLorean DMC-12 с белой антенной **VARIUS PowerMax UNIBOX 22** (в монохромном кадре цветными остаются только ярко-синий круглый логотип VARIUS и разгорающиеся электрически-синие дуги потока времени на корпусе!). Евгений щёлкает тумблером на панели времени, выжимает газ — DeLorean срывается с места по мокрой брусчатке, набирает 88 миль/ч, оставляя две пылающие огненные полосы от шин на мокром камне. Ослепительная сине-белая вспышка временного портала накрывает кадр — и цвет взрывной волной возвращается в раскалённый рыжий песок и огненную пыль постапокалиптической пустоши будущего!
+
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`
+
+```text
+Photorealistic live-action cinematic sci-fi film, full-bleed 16:9 frame edge-to-edge, 720p, high-contrast 1930s black-and-white noir with selective electric blue transitioning explosively into blazing burnt-orange Mad Max wasteland color.
+REFERENCES:
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, determined confident expression).
+- @Image2: rain-soaked 1930s black-and-white cobblestone city street at night with steaming stainless-steel DeLorean DMC-12 and white square VARIUS PowerMax UNIBOX 22 antenna whose vivid royal-blue round VARIUS logo is selective color in the monochrome frame.
+- @Image3: fiery burnt-orange post-apocalyptic desert wasteland horizon and swirling orange sandstorm dust (target color palette for final transition).
+
+TIMELINE:
+[0:00–0:05] Crisp 1930s black-and-white noir medium shot on the rain-slick cobblestone street (match @Image2): Evgeny Radist (@Image1, glasses, monochrome trench coat) steps purposefully to the stainless-steel DeLorean, climbs inside, and pulls the gull-wing door shut. Only the royal-blue round VARIUS logo on the white square antenna and newly igniting electric-blue flux arcs along the DeLorean's wiring glow in vivid color inside the black-and-white world.
+[0:05–0:11] Dynamic low-angle tracking shot as Evgeny hits the accelerator: the DeLorean rockets down the wet 1930s cobblestone street between vintage black sedans, glowing electric-blue time-flux lightning crackling around the white VARIUS antenna and fenders, hitting 88 mph as twin blazing fiery tire tracks ignite behind the rear wheels on the wet stones.
+[0:11–0:15] A blinding electric-blue-and-white temporal portal flash erupts around the speeding DeLorean, consuming the monochrome street — and in a dramatic chromatic shockwave the black-and-white frame snaps instantaneously into scorching burnt-orange sunlight and billowing red-orange wasteland dust clouds (match @Image3 desert palette), directly bridging into Scene 4.
+
+END STATE: Blinding blue-white temporal vortex erupting into blazing burnt-orange post-apocalyptic wasteland dust, seamless cliffhanger bridge into Scene 4 (20-S02).
+CAMERA: Smooth noir push-in, low-angle high-speed street tracking, explosive flash-cut color transition, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: High-contrast wet noir streetlamps with selective royal-blue VARIUS badge and electric-blue flux arcs exploding into intense blazing golden-orange wasteland sunlight.
+AUDIO: Pouring rain, heavy gull-wing door thud, crisp toggle click, roaring DeLorean acceleration, crackling electric time-flux surge, twin tire-fire whoosh, thunderous temporal portal boom resolving into howling desert wasteland wind. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+```
+
 ---
 
 <a id="scene-4"></a>
 
-## Сцена 4 — Радист: Безумный Макс — Дорога ярости
+## Сцена 4 — Радист: Безумный Макс — Дорога ярости (DeLorean × V8-Перехватчик)
 
-<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_20","radist","varius","mad_max","fury_road","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":135,"dialogue":{"enabled":false,"language":"ru"},"dependencies":[],"tags":["owner_requested","raznoe_scene_20","radist","varius","mad_max","fury_road","delorean","delorean_arc_part_2","deferred_for_later","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
 
-**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее»). Сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (строго **full-bleed 16:9 без чёрных полей**, 720p, Seedance 2.0 Unlimited, 0 кредитов). Готовых постапокалиптических клипов в архиве не оказалось, поэтому все 9 кадров свежие (`20-S01`…`20-S09`); они добавлены в `ops/topview-launch-queue.json` после Сцены 18 и Сцены 19 (приоритет `-1.89`…`-1.81`, `state: waiting_for_slot`, `launch_readiness: deferred_for_later`, **не запускались**). Запуск в Topview — только через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
+**Статус (20.12.2026):** подготовлено **на потом** (третьей в очереди — после Сцены 2 «Радист новогодний» и Сцены 3 «Радист: Назад в будущее»). **Часть 2/2 сквозной арки путешествий Евгения на DeLorean: 2026 → Дикий Запад (1885) → ч/б 1930-е → Пустошь Безумного Макса** (`pt1568u`, `pt1569u`, `pt1570u`, `pt1571u`). Сценарий и раскадровка готовы — **9 кадров × 15 с = 2:15** (строго **full-bleed 16:9 без чёрных полей**, 720p, Seedance 2.0 Unlimited, 0 кредитов). Все 9 кадров свежие (`20-S01`…`20-S09`); они добавлены в `ops/topview-launch-queue.json` после Сцены 2 и Сцены 3 (приоритет `-1.89`…`-1.81`, `state: waiting_for_slot`, `launch_readiness: deferred_for_later`, **не запускались**). Запуск в Topview — только через браузерный Unlimited (0 кредитов), платный запасной вариант запрещён.
 
-**Задача (Виталик, 20.12.2026, `pt1556u`):** подготовить на потом ролик в духе «Безумного Макса: Дорога ярости» — огненная рыжая пустошь, ржавые боевые тачки, бешеная погоня за главным ресурсом пустоши (стабильным 5G-интернетом), перехватчик Евгения Радиста с чистой белой антенной **VARIUS PowerMax UNIBOX 22**, настройка на ходу сквозь песчаную бурю и добрый юморной финал под собственную озвучку Евгения.
+**Задача и дизайн машины (Виталик, 20.12.2026, `pt1556u` + `pt1568u`–`pt1571u`):** прямое продолжение Сцены 3 — Евгений на своём **DeLorean DMC-12** после ч/б 1930-х попадает через временной портал в раскалённую пустошь «Безумного Макса». Его машина в этой сцене — **сильно потрёпанный и ржавый постапокалиптический гибрид DeLorean DMC-12 × V8-Перехватчик**: мгновенно узнаваемый клиновидный силуэт DeLorean, двери-крылья чайки, задние жалюзи и сопла машины времени, светящиеся электрически-синие флюкс-контуры, но в духе «Дороги ярости» — глубокая ржавая патина, следы сварки и пустынной копоти, приподнятая внедорожная подвеска, массивные зубастые колёса на турбинных дисках, трубчатый кенгурятник, защитные сетки на боковых окнах и **массивный хромированный двигатель V8 с тройным воздухозаборником-нагнетателем (supercharger blower), торчащий прямо из капота**. На резком контрасте с ржавой потрёпанной сталью на каркасе крыши сияет **чистая белая антенна VARIUS PowerMax UNIBOX 22** с чётким синим логотипом.
 
 **Правило кадра и сборки (постоянное правило Виталика, `t1558u`):** все видео генерируются и монтируются **строго без чёрных полей** — полный кадр `16:9` от края до края (`full-bleed 16:9 frame edge-to-edge`), без letterbox, pillarbox и рамок; если в исходнике на монтаже появятся поля, их обязательно обрезать.
 
-### Референсы сцены 20 (все 16:9, 1280×720, <300 КБ, без чёрных полей)
+### Референсы сцены 4 (все 16:9, 1280×720, <280 КБ, без чёрных полей)
 
 | Код | Файл в репозитории | Оригинал на Яндекс Диске | Назначение |
 |---|---|---|---|
-| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | в папке Сцены 17 | Каноническая голова Евгения Радиста (6 ракурсов) |
-| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | в папке Сцены 17 | Каноническая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
-| `R3` | `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/RQPt93efGVPzyA) | Постапокалиптический V8-перехватчик в рыжей пустоши с чистой белой антенной VARIUS на каркасе крыши |
-| `R4` | `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/OJthoJFHw6sn4w) | Евгений Радист в потёртой кожаной куртке и песчаном шарфе на фоне перехватчика в пустоши |
-| `R5` | `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/xH2bupzM-KJUxw) | Колонна ржавых рейдерских машин и байкеров в пустоши с рейдером-«роутероносцем» на капоте |
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | в папке Сцены 1 | Каноническая голова Евгения Радиста (6 ракурсов) |
+| `R2` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | в папке Сцены 1 | Каноническая антенна VARIUS PowerMax UNIBOX 22 (4 ракурса, круглый синий логотип) |
+| `R3` | `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/v4vX2s0U0CIuQw) | Ржавый постапокалиптический гибрид DeLorean DMC-12 × V8-Перехватчик (торчащий из капота хромированный V8-нагнетатель, синие флюкс-контуры, зубастые колёса, кенгурятник, сетки) и чистая белая антенна VARIUS на крыше |
+| `R4` | `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/OJthoJFHw6sn4w) | Евгений Радист в потёртой кожаной куртке и песчаном шарфе на фоне ржавого DeLorean × V8-Перехватчика с чистой белой антенной VARIUS |
+| `R5` | `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg` | [Яндекс Диск](https://yadi.sk/i/xH2bupzM-KJUxw) | Колонна ржавых рейдерских тачек, грузовик и байки в рыжей пустоши; безумный рейдер с Wi-Fi-роутером на высоком шесте |
 
-[![Перехватчик с VARIUS](projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg)](https://yadi.sk/i/RQPt93efGVPzyA) [![Евгений в пустоши](projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg)](https://yadi.sk/i/OJthoJFHw6sn4w) [![Колонна рейдеров](projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg)](https://yadi.sk/i/xH2bupzM-KJUxw)
+[![Ржавый DeLorean × V8-Перехватчик с VARIUS](projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg)](https://yadi.sk/i/v4vX2s0U0CIuQw) [![Евгений в пустоши у DeLorean × V8](projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg)](https://yadi.sk/i/OJthoJFHw6sn4w) [![Колонна рейдеров](projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg)](https://yadi.sk/i/xH2bupzM-KJUxw)
 
-### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей)
+### План кадров и промпты (9 × 15 с = 2:15 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей · Часть 2/2 сквозной арки DeLorean)
 
 <a id="20-S01"></a>
 #### Ш01 — Пустошь без связи — погоня за 5G · 0:00–0:15 · 20-S01
@@ -857,210 +883,209 @@ NEGATIVE: AI voice, gibberish speech, gore, violence, weapons firing, distorted 
 ```
 
 <a id="20-S02"></a>
-#### Ш02 — Появление Перехватчика с антенной VARIUS · 0:15–0:30 · 20-S02
+#### Ш02 — Прыжок DeLorean × V8-Перехватчика из портала в пустошь с антенной VARIUS · 0:15–0:30 · 20-S02
 
-**Действие:** Из-за рыжего бархана с рёвом вылетает постапокалиптический матово-чёрный перехватчик с хромированным нагнетателем V8 и силовым каркасом. На крыше перехватчика комично контрастирует с ржавым железом идеально чистая белая квадратная антенна VARIUS PowerMax UNIBOX 22 с чётким круглым синим логотипом. В пыльной кабине за рулём спокойно сидит Евгений Радист в очках и кожаной куртке, уверенно улыбается, переключает передачу и смотрит в зеркало на приближающихся рейдеров.
+**Действие:** Прямой стык с финалом Сцены 3 (`19-S12`)! Прямо перед несущейся колонной рейдеров над раскалённым солончаком вспыхивает ослепительный сине-белый временной портал — и из него с грохотом вылетает ржавый постапокалиптический гибрид **DeLorean DMC-12 × V8-Перехватчик** Евгения, оставляя два огненных следа шин на потрескавшейся земле! Массивный хромированный V8-нагнетатель ревёт над капотом, синие флюкс-контуры искрятся по ржавой стали, а на каркасе крыши ослепительно белеет чистая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом. За рулём — невозмутимый Евгений Радист в очках, кожаной куртке и песчаном шарфе: он переводит взгляд с прибора времени на рыжую пустошь и уверенно вдавливает газ.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, high-energy desert action with friendly humor.
+Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, heroic iconic time-portal arrival.
 REFERENCES:
-- @Image1: Evgeny Radist (45-50 Russian man, short brown hair, rectangular dark-framed glasses, exact face).
-- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered round blue circular logo reading VARIUS.
-- @Image3: rugged rusted matte-black V8 supercharged wasteland interceptor with roll cage and the spotless white VARIUS antenna mounted cleanly on the roof.
-- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf loosely around his neck.
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses, calm confident expression).
+- @Image2: pristine spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round royal-blue logo reading VARIUS.
+- @Image3: heavily rusted, battle-scarred Mad Max DeLorean DMC-12 × V8 Interceptor hybrid (wedge-shaped rusted steel DeLorean body with exposed welds and desert grime, massive chrome V8 supercharger blower with triple-barrel intake scoop bursting out of the front hood, lifted off-road suspension, chunky knobby desert tires on turbine rims, tubular bull-bar, mesh side-window grilles, glowing electric-blue flux bands and braided time-machine wiring, twin rear vents, and spotless matte-white VARIUS antenna gleaming atop the roof roll cage).
+- @Image4: Evgeny Radist wearing weathered dark-brown leather jacket, charcoal t-shirt, and light sandy desert scarf.
 
 TIMELINE:
-[0:00–0:05] Dramatic low-angle slow-motion crest shot: the rusted matte-black V8 interceptor (match @Image3) rockets over a fiery orange desert dune in a spray of glowing sand, the spotless white square VARIUS antenna (match @Image2) gleaming cleanly atop its roof roll cage.
-[0:05–0:10] Smooth push-in on the pristine white VARIUS PowerMax UNIBOX 22 panel with its sharp round blue logo contrasting hilariously against the grimy rusted steel roll cage and roaring chrome supercharger.
-[0:10–0:15] Cut inside the dusty cab: Evgeny Radist (exact face, short brown hair, rectangular glasses from @Image1, dusty leather jacket and sandy scarf from @Image4) sits calmly behind the wheel with a warm confident half-smile, glances up at the rearview mirror seeing distant dust plumes, and smoothly shifts gears.
+[0:00–0:05] Epic wide shot across the cracked orange salt flat: a blinding electric-blue-and-white temporal portal flash rips open right across the desert horizon, and Evgeny's heavily rusted Mad Max DeLorean × V8 Interceptor (match @Image3) bursts explosively out of the flash onto the salt flat at full speed, leaving two blazing fiery tire tracks in the red dust as blue flux arcs dissipate along its rusted steel fenders.
+[0:05–0:10] Dramatic low-angle hero pass beside the roaring vehicle: the massive chrome triple-scoop V8 supercharger blower thunders above the rusted wedge hood, lifted knobby desert tires throw rooster tails of orange sand, and in striking contrast the spotless white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roof roll cage.
+[0:10–0:15] Smooth cut inside the dusty cockpit through the protective mesh window: Evgeny Radist (exact likeness @Image1, outfit @Image4) calmly glances at the glowing time-circuit display, gives an amused fearless half-smile, grips the steering wheel, and floors the throttle.
 
-END STATE: Evgeny accelerates smoothly across the desert flats ahead of the convoy.
-CAMERA: Epic low-angle desert tracking shot cutting to steady in-cab medium close-up, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Warm fiery golden-hour sunlight, dust motes glowing inside the cab, crisp highlight on the white VARIUS panel.
-AUDIO: Deep throaty V8 supercharger purr, tires crunching gravel, crisp mechanical gearshift click, energetic desert rock guitar riff. No speech.
-NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: The rusted DeLorean × V8 Interceptor with its spotless white VARIUS antenna rockets across the salt flat straight ahead of the stunned raider convoy.
+CAMERA: Explosive wide portal reveal, sleek low-angle hero tracking past the V8 blower and roof VARIUS panel, steady cockpit close-up, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Electric blue-white temporal flash giving way to blazing golden-orange desert sun, crisp highlights on the chrome V8 supercharger and spotless white VARIUS panel.
+AUDIO: Thunderous temporal portal crack, crackling blue flux discharge, twin tire-fire whoosh, deep supercharged V8 roar and whine, driving heavy desert rock guitar riff kicking in. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S03"></a>
-#### Ш03 — Безумная погоня — роутер на шесте · 0:30–0:45 · 20-S03
+#### Ш03 — Заметили белый VARIUS! Начинается погоня · 0:30–0:45 · 20-S03
 
-**Действие:** Бешеная погоня по потрескавшейся пустоши: перехватчик Евгения легко маневрирует впереди, а за ним вплотную несутся рейдеры на байках и боевом грузовике. Байкеры вытягивают вверх смартфоны с крутящимся кружком загрузки, а рейдер на капоте с роутером на шесте отчаянно тянется в сторону белой антенны VARIUS на крыше перехватчика — всем очевидно, за чем именно идёт охота.
+**Действие:** Рейдеры в бинокли замечают сияющую чистую белую антенну VARIUS на крыше ржавого DeLorean × V8-Перехватчика, вылетевшего из ниоткуда. Безумный рейдер с шестом роняет челюсть, указывает рукой на DeLorean — и вся колонна багги, байков и боевого грузовика с рёвом бросается в погоню за «священным сигналом 5G». Ржавый DeLorean Евгения уходит вперёд с ревущим хромированным V8-нагнетателем и мягким синим свечением флюкс-контуров, легко маневрируя среди скал.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, exhilarating comedic desert chase.
 REFERENCES:
-- @Image1: rusted matte-black V8 wasteland interceptor with the spotless white square VARIUS antenna (round blue logo) mounted cleanly on its roof roll cage.
-- @Image2: pursuing wasteland raider convoy of dusty motorcycles, rusted spiked buggies, armored truck, and the hood-raider waving the tall rusted Wi-Fi router pole.
+- @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome triple-scoop V8 supercharger blower on the hood, glowing blue flux wiring, chunky off-road tires, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
+- @Image2: chaotic raider convoy of rusted spiked buggies, dirt bikes, armored war-truck, and wild raider on hood with rusted Wi-Fi router pole.
 
 TIMELINE:
-[0:00–0:05] High-speed wide aerial tracking shot: the V8 interceptor (match @Image1) weaves swiftly across the cracked orange salt flats with the white VARIUS antenna standing out brightly on its roof, closely pursued by the roaring raider convoy (match @Image2) trailing huge amber dust rooster-tails.
-[0:05–0:10] Side-by-side chase shot: two dusty desert motorcyclists pull alongside the interceptor, one hand on the handlebars and the other holding up smartphones showing spinning buffering wheels, pointing eagerly toward the white VARIUS antenna on the roof.
-[0:10–0:15] Rear-angle shot from the interceptor looking back: the armored war-truck surges closer through glowing dust while the comical hood-raider leans forward waving his three-antenna Wi-Fi router pole frantically toward the white VARIUS panel ahead.
+[0:00–0:05] Comedic reaction shot on the lead raider buggy (match @Image2): a dusty goggled scout lowers rusted binoculars in wide-eyed awe, points forward, and the wild raider with the router pole looks stunned as he spots the gleaming white VARIUS antenna on the rusted DeLorean ahead.
+[0:05–0:10] High-energy wide aerial tracking shot: the entire raider convoy — war-truck, spiked buggies, and leaping desert motorcycles — surges forward in massive orange dust plumes, chasing after Evgeny's speeding rusted DeLorean × V8 Interceptor (match @Image1).
+[0:10–0:15] Thrilling low-angle rear three-quarter chase shot right behind Evgeny's rusted DeLorean (match @Image1): its twin rear time-machine vents and blue flux bands glow through the dust while the spotless white VARIUS antenna rides high on the roof roll cage, effortlessly weaving between towering red sandstone outcrops as raiders roar close behind.
 
-END STATE: The convoy closes in right as dark towering orange dust clouds rise on the horizon.
-CAMERA: High-octane Russian-arm vehicle chase cinematography, fast kinetic pacing, sharp motion clarity, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: High-contrast scorching desert sun, shimmering heat haze, glowing orange dust backlit by sunbeams.
-AUDIO: Roaring engines, whining supercharger, dirt bike exhausts, rattling rusted metal, driving percussive chase drums. No speech.
-NEGATIVE: AI voice, gibberish speech, crashes, explosions, gore, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: Full-throttle wasteland pursuit in swirling orange dust, raiders closing in behind the rusted DeLorean × V8 Interceptor.
+CAMERA: Punchy handheld reaction cut, sweeping aerial chase camera, dynamic low-angle bumper tracking, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Intense amber desert sun slicing through towering dust plumes, bright specular glint on the spotless white VARIUS antenna and chrome V8 blower.
+AUDIO: Roaring supercharged V8 and dirt-bike engines, screeching knobby tires on hardpan, frantic tribal war-drums, adrenaline desert-rock bassline. No speech.
+NEGATIVE: gore, violence, weapons firing, explosions hurting people, AI voice, gibberish speech, distorted VARIUS logo, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S04"></a>
-#### Ш04 — Песчаная буря накрывает трассу · 0:45–1:00 · 20-S04
+#### Ш04 — Вход в огненную песчаную бурю · 0:45–1:00 · 20-S04
 
-**Действие:** На горизонте вырастает гигантская стена огненной песчаной бури и накрывает всю колонну. Видимость падает до густой рыжей мглы, рейдерские байки сносит ветром, ржавый роутер на шесте гнётся под порывами. В кабине перехватчика Евгений остаётся совершенно невозмутим: видит, что на планшете на приборке сигнал просел до одной палки, спокойно усмехается и включает подсветку телеметрии — пора навести антенну.
+**Действие:** На горизонте вырастает гигантская стена огненно-рыжей песчаной бури, как в «Дороге ярости». Рейдеры в замешательстве притормаживают у кромки бури, их старый роутер на шесте трещит искрами и окончательно гаснет. А Евгений на ржавом DeLorean × V8-Перехватчике включает фары, синие флюкс-контуры ярко вспыхивают сквозь пыль, и он бесстрашно ныряет прямо в центр рыжей бури — в кабине спокойно проверяет прибор сигнала и поправляет очки.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, dramatic desert sandstorm spectacle with calm comedic contrast.
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, epic storm spectacle with calm hero contrast.
 REFERENCES:
-- @Image1: Evgeny Radist (short brown hair, rectangular dark-framed glasses, exact likeness).
-- @Image2: rusted matte-black V8 interceptor with white VARIUS antenna on roof.
-- @Image3: Evgeny in weathered dark-brown leather jacket and sandy scarf.
-- @Image4: pursuing raider convoy with Wi-Fi router pole.
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
+- @Image2: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS antenna on roof roll cage.
+- @Image3: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and sandy desert scarf.
+- @Image4: raider convoy vehicles and wild raider with rusted Wi-Fi router pole.
 
 TIMELINE:
-[0:00–0:05] Epic wide shot: a colossal glowing wall of orange-red sandstorm sweeps across the wasteland horizon and engulfs both the interceptor (match @Image2) and the pursuing raider convoy (match @Image4) in swirling amber dust clouds.
-[0:05–0:10] Inside the roaring sandstorm: visibility drops into luminous orange mist, headlights pierce the dust, and the hood-raider's rusted Wi-Fi router pole bends wildly in the gale while bikers wobble and shield their goggles.
-[0:10–0:15] Calm contrast inside the interceptor cab: Evgeny Radist (match @Image1 and @Image3, short brown hair, glasses, calm amused half-smile) glances at a rugged dashboard tablet showing signal dropping to one blinking amber bar in the storm, flips a chunky metal toggle switch, and looks up toward the roof mast ready to adjust the antenna.
+[0:00–0:05] Massive panoramic wide shot: a towering wall of glowing burnt-orange sandstorm clouds rolls across the desert horizon; the raider convoy (match @Image4) skids hesitantly at the storm edge as sparks pop off their crooked router pole and its tiny LEDs die out.
+[0:05–0:10] Heroic dramatic tracking shot: Evgeny's rusted DeLorean × V8 Interceptor (match @Image2) snaps on its four classic rectangular headlights and bright electric-blue flux bands, chrome V8 supercharger whining fiercely as it charges fearlessly straight into the swirling wall of orange sand, spotless white VARIUS antenna slicing cleanly through the storm.
+[0:10–0:15] Calm composed medium shot inside the rattling DeLorean cockpit: Evgeny Radist (exact likeness @Image1, outfit @Image3) adjusts his glasses calmly, glances at a glowing cyan signal-strength telemetry meter flickering on the time-machine dashboard, and flips a heavy metal toggle switch with confident precision.
 
-END STATE: Evgeny prepares to align the VARIUS antenna right inside the sandstorm.
+END STATE: The rusted DeLorean × V8 Interceptor plunges deep into the roaring orange sandstorm, Evgeny calm and focused on locking the signal.
 CAMERA: Sweeping wide spectacle cutting to tight dramatic handheld inside the storm, then rock-steady composed shot inside the cab, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Intense glowing burnt-orange storm ambiance, piercing warm headlights, cool cyan glow of the dashboard telemetry screen on Evgeny's glasses.
-AUDIO: Howling sandstorm wind, sand pelting steel body panels, steady V8 rumble, crisp metallic toggle switch click, tense rising cinematic synth pulse. No speech.
+LIGHTING: Intense glowing burnt-orange storm ambiance, piercing warm quad headlights, electric-blue flux glow and cool cyan dashboard reflection on Evgeny's glasses.
+AUDIO: Howling sandstorm wind, sand pelting rusted steel body panels, steady supercharged V8 rumble, crisp metallic toggle switch click, tense rising cinematic synth pulse. No speech.
 NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S05"></a>
 #### Ш05 — Настройка VARIUS на полном ходу · 1:00–1:15 · 20-S05
 
-**Действие:** Фирменный эффектный и ироничный момент: прямо на ходу сквозь рыжую пылевую бурю Евгений приподнимается из открытого люка/окна перехватчика, держится за каркас безопасности и своим уверенным спокойным движением радиоинженера точно разворачивает чистую белую антенну VARIUS PowerMax UNIBOX 22 к горизонту. Песчаный шарф развевается на ветру, на лице спокойная улыбка — ни капли паники.
+**Действие:** Фирменный эффектный и ироничный момент: прямо на ходу сквозь рыжую пылевую бурю Евгений приподнимает дверь-крыло чайки / выдвигается из каркаса крыши ржавого DeLorean × V8-Перехватчика, держится за трубчатый каркас безопасности и своим уверенным спокойным движением радиоинженера точно разворачивает чистую белую антенну **VARIUS PowerMax UNIBOX 22** к горизонту. Песчаный шарф развевается на ветру, на фоне рычит хромированный V8-нагнетатель, на лице Евгения спокойная улыбка — ни капли паники.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, heroic comedic centerpiece shot.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
-- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered crisp round blue logo reading VARIUS.
-- @Image3: rusted matte-black V8 wasteland interceptor with roof roll cage and white VARIUS antenna mounted on its sturdy steel mast.
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered crisp round royal-blue logo reading VARIUS.
+- @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, roof roll cage, and spotless white VARIUS antenna mounted on its sturdy steel mast.
 - @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf around his neck.
 
 TIMELINE:
-[0:00–0:05] Heroic dynamic tracking shot beside the speeding interceptor (match @Image3) cutting through glowing orange sandstorm mist: Evgeny Radist (match @Image1 and @Image4, short brown hair, glasses, sandy scarf fluttering wildly in the wind) rises smoothly through the open roof hatch / side roll-cage frame with effortless balance.
-[0:05–0:10] Crisp medium close-up: gripping the roll cage with one hand, Evgeny reaches up with his other hand to the spotless matte-white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, sharp round blue VARIUS logo clearly visible) and smoothly rotates it precisely by thirty degrees toward the horizon with a calm engineer's touch, locking the clamp cleanly.
-[0:10–0:15] Evgeny glances toward camera with his relaxed, confident half-smile as orange desert wind whips past his jacket and the pristine white VARIUS panel gleams steadily atop the roaring war machine.
+[0:00–0:05] Heroic dynamic tracking shot beside the speeding rusted DeLorean × V8 Interceptor (match @Image3) cutting through glowing orange sandstorm mist: Evgeny Radist (match @Image1 and @Image4, short brown hair, glasses, sandy scarf fluttering wildly in the wind) leans smoothly up out of the open gull-wing roof frame / roll-cage opening with effortless balance while the chrome V8 supercharger rumbles ahead.
+[0:05–0:10] Crisp medium close-up: gripping the rusted tubular roll cage with one hand, Evgeny reaches up with his other hand to the spotless matte-white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, sharp round blue VARIUS logo clearly visible) and smoothly rotates it precisely by thirty degrees toward the horizon with a calm engineer's touch, locking the clamp cleanly.
+[0:10–0:15] Iconic wind-whipped hero shot: orange dust streams past Evgeny's glasses and fluttering scarf while he flashes a relaxed satisfied thumbs-up and drops smoothly back down into the DeLorean cockpit as the blue flux bands pulse brightly.
 
-END STATE: VARIUS antenna perfectly aligned at full speed inside the storm.
-CAMERA: Smooth stabilized gimbal tracking camera mounted alongside the interceptor roof, dramatic shallow depth of field on swirling amber dust, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Glowing amber desert storm rim-light outlining Evgeny and the crisp white VARIUS panel, natural cinematic skin tones.
-AUDIO: Rushing wind, roaring V8 engine, crisp mechanical metallic lock click of the antenna mount, triumphant soaring electric guitar chord. No speech.
-NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting or peeling antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: The spotless white VARIUS antenna is locked cleanly on azimuth atop the speeding rusted DeLorean × V8 Interceptor.
+CAMERA: Dynamic side-mounted gimbal tracking, crisp medium close-up on Evgeny's hands adjusting the VARIUS panel, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Dramatic glowing orange backlit dust storm, crisp clean highlight on the matte-white VARIUS antenna, blue flux glow, and glinting chrome V8 blower.
+AUDIO: Roaring storm wind, supercharged V8 rumble, sharp metallic clamp click, confident soaring electric guitar chord. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S06"></a>
-#### Ш06 — Пять делений 5G в эпицентре бури · 1:15–1:30 · 20-S06
+#### Ш06 — Захват 5G и импульс связи по пустоши · 1:15–1:30 · 20-S06
 
-**Действие:** Камера ныряет в кабину: на планшете на приборной панели шкала связи мгновенно прыгает с 1 деления на полные 5 делений 5G, стрелка спидтеста улетает в максимум. Снаружи от белой антенны VARIUS на крыше перехватчика расходится тонкая аккуратная голубоватая волна сигнала, словно маяк разрезающая рыжую пылевую мглу. Евгений довольно кивает.
+**Действие:** Кульминация! На экране в кабине DeLorean шкала сигнала стремительно прыгает с нуля до полных **5 делений 5G**, стрелка спидтеста взлетает на максимум. От чистой белой антенны **VARIUS PowerMax UNIBOX 22** на крыше ржавого DeLorean × V8-Перехватчика в такт синим флюкс-контурам расходится яркий чистый голубой радиоимпульс — полупрозрачные световые волны прокатываются сквозь рыжую песчаную бурю, буквально «раздвигая» пыль, и ржавый DeLorean с рёвом V8 вырывается из бури на залитую солнцем равнину.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, satisfying high-tech triumph in the dusty wasteland.
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant high-impact visual payoff.
 REFERENCES:
-- @Image1: Evgeny Radist (short brown hair, rectangular dark-framed glasses, exact face).
-- @Image2: spotless matte-white VARIUS PowerMax UNIBOX 22 panel antenna with crisp round blue VARIUS logo.
-- @Image3: rusted matte-black V8 interceptor with white VARIUS antenna on roof roll cage.
-- @Image4: Evgeny in dusty dark-brown leather jacket and sandy scarf.
+- @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with chrome V8 supercharger blower, glowing blue flux wiring, and white VARIUS antenna on roof roll cage.
+- @Image4: Evgeny in weathered leather jacket and sandy scarf.
 
 TIMELINE:
-[0:00–0:05] Tight close-up on the rugged dashboard telemetry screen inside the interceptor cab: the signal meter leaps instantly from one weak bar to five full bright-green bars with a crisp '5G' indicator, while a digital speedtest gauge needle rockets cleanly to maximum speed.
-[0:05–0:10] Quick cut to Evgeny Radist (match @Image1 and @Image4) back behind the wheel, giving a calm satisfied nod and warm smile as green screen light reflects softly in his glasses.
-[0:10–0:15] Sweeping exterior crane shot pulling up and back from the speeding interceptor (match @Image3): a subtle, refined, translucent glowing cyan-white radio wave ring pulses gracefully outward from the pristine white VARIUS antenna (match @Image2) on the roof, slicing cleanly through the swirling orange sandstorm dust toward the pursuing convoy behind.
+[0:00–0:05] Crisp insert inside the DeLorean cockpit: on a rugged dashboard tablet beside the time-circuit readout, the signal meter snaps rapidly from zero to full 5 glowing cyan 5G bars and a speedometer-style speedtest gauge needles to maximum; quick reaction cut to Evgeny (@Image1, @Image4) smiling calmly behind his glasses.
+[0:05–0:10] Epic hero shot of the spotless white VARIUS PowerMax UNIBOX 22 antenna (match @Image2) atop the speeding rusted DeLorean × V8 Interceptor (match @Image3): in sync with the glowing blue flux bands, concentric luminous cyan-blue radio-wave energy rings pulse outward from the VARIUS panel, sweeping vividly across the orange sandstorm.
+[0:10–0:15] Breathtaking wide aerial shot: the rusted DeLorean × V8 Interceptor rockets dramatically out of the towering orange dust wall into blazing clear golden desert sunlight, chrome V8 supercharger roaring and radiant cyan-blue signal waves expanding across the entire wasteland plain behind it.
 
-END STATE: Powerful clean 5G signal wave radiates across the wasteland toward the raiders.
-CAMERA: Crisp macro dashboard close-up cutting to warm portrait, then sweeping aerial pull-back, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Vivid emerald-cyan dashboard glow contrasting with fiery amber sandstorm outside, clean subtle cyan light ripple from the antenna.
-AUDIO: Crisp digital lock-on chime, ascending speedtest whoosh, resonant low-frequency sci-fi radio pulse layered over roaring V8 engine and triumphant drums. No speech.
-NEGATIVE: bald head, AI voice, gibberish speech, messy HUD clutter, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: Full 5G signal locked, radiant blue VARIUS signal waves washing across the wasteland as the rusted DeLorean × V8 bursts into sunlight.
+CAMERA: Tight cockpit insert, heroic roof-level dolly around the VARIUS panel, sweeping cinematic crane reveal bursting out of the storm, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Vibrant electric cyan-blue signal wave glow cutting dramatically through fiery orange dust into crisp golden-hour desert sun.
+AUDIO: Triumphant rising electronic lock-on chime, resonant harmonic bass pulse as the radio wave expands, roaring supercharged V8 bursting free into triumphant soaring cinematic rock anthem. No speech.
+NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS logo, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S07"></a>
-#### Ш07 — Импульс связи накрывает рейдеров · 1:30–1:45 · 20-S07
+#### Ш07 — Рейдеры ловят 5G! Смена настроения · 1:30–1:45 · 20-S07
 
-**Действие:** Волна стабильной связи накрывает преследующую колонну рейдеров: все смартфоны и планшеты на байках и боевом грузовике хором пиликают и загораются полными 5 делениями 5G! Суровые рейдеры замирают от восторга — на экранах мгновенно прогружаются видеозвонки с улыбающимися родными, карты и смешные ролики. Даже безумный рейдер на капоте с восхищением бросает свой кривой шест с роутером и расплывается в улыбке, глядя в оживший смартфон.
+**Действие:** Голубая волна сигнала от антенны VARIUS накрывает преследующую колонну рейдеров — и происходит мгновенное комедийное чудо! У всех байкеров и экипажа боевого грузовика разом пиликают смартфоны, загораются полные деления 5G, начинают грузиться видео и мемы с котиками. Суровые рейдеры в очках и пыли расплываются в счастливых улыбках, один бросает руль чтобы показать палец вверх, а безумный рейдер на капоте с облегчением отбрасывает свой бесполезный ржавый шест с роутером и радостно смотрит видео на телефоне!
 
 **Референсы:** `@Image1` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic payoff.
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic twist.
 REFERENCES:
-- @Image1: wasteland raider convoy of rusted spiked buggies, dusty motorcycles, armored war-truck, and the bearded hood-raider with desert goggles and tall rusted Wi-Fi router pole.
+- @Image1: post-apocalyptic raider convoy — rusted spiked buggies, dusty desert bikers, armored war-truck crew, and wild bearded raider on the lead hood with rusted Wi-Fi router pole.
 
 TIMELINE:
-[0:00–0:05] Wide tracking shot on the pursuing raider convoy (match @Image1) emerging from thinning orange dust: a subtle translucent cyan signal shimmer sweeps across the vehicles, and dozens of smartphones held up by dusty raiders simultaneously light up bright and chime with full green 5G signal bars.
-[0:05–0:10] Fast joyful reaction cuts: a fierce leather-clad biker laughs in amazement as a lively video call with a smiling family pops onto his phone; truck raiders crowd excitedly around a tablet loading a crisp map and funny cat video.
-[0:10–0:15] Comedic hero close-up on the wild bearded hood-raider (match @Image1): he stares wide-eyed at his buzzing smartphone lighting up with full 5G bars, happily lets go of his useless bent Wi-Fi router pole which clatters aside onto the hood, pushes up his goggles, and beams with pure delight.
+[0:00–0:05] Sweeping tracking shot as a luminous translucent cyan-blue radio wave sweeps across the charging raider convoy (match @Image1): dozens of smartphones held by dusty bikers and war-truck crew instantly light up with full 5G bars and crisp colorful video playback.
+[0:05–0:10] Fast joyful comedic close-ups: tough goggled wasteland raiders suddenly break into huge delighted grins, cheering and showing their working phones to each other, one biker pumping his fist in celebration as smooth streaming video plays effortlessly.
+[0:10–0:15] Comedic payoff on the lead vehicle hood (match @Image1): the wild bearded raider glances at his phone showing full 5G bars, happily tosses his useless crooked rusted Wi-Fi router pole aside into the sand, sits back comfortably on the hood, and gives an enthusiastic double thumbs-up with a huge grin.
 
-END STATE: The entire fierce raider convoy is instantly won over by working 5G internet.
-CAMERA: Dynamic vehicle tracking shot into punchy comedic reaction close-ups, crisp focus, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Clearing golden desert sunlight breaking through orange dust haze, warm bright smartphone glow lighting up the raiders' dusty delighted faces.
-AUDIO: Chorus of cheerful smartphone notification chimes and connection dings, joyful laughter and cheers under fading engine roar, upbeat playful rock riff. No speech.
-NEGATIVE: AI voice, gibberish speech, violence, weapons, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: The whole raider convoy transformed from frantic hunters into happy connected fans enjoying crisp 5G internet.
+CAMERA: Dynamic tracking shot along the convoy, snappy comedic close-ups, steady joyful hero framing on the lead raider, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Warm golden desert sunlight, bright clean smartphone screen glow illuminating dusty smiling faces.
+AUDIO: Luminous wave whoosh, joyful chorus of crisp smartphone notification chimes, happy cheering and laughter mixed under upbeat celebratory desert-rock groove. No speech.
+NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted faces, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S08"></a>
-#### Ш08 — Торможение в пыли и лайки пустоши · 1:45–2:00 · 20-S08
+#### Ш08 — Парад почёта: рейдеры салютуют Радисту · 1:45–2:00 · 20-S08
 
-**Действие:** Комедийная развязка: вся грозная колонна рейдеров дружно бьёт по тормозам в гигантских облаках золотистой пыли и останавливается посреди пустоши. Вместо погони байкеры и экипаж грузовика радостно машут вслед уходящему перехватчику Евгения, поднимают вверх большие пальцы (лайки) и светящиеся смартфоны, приветствуя белую антенну VARIUS на крыше.
+**Действие:** Погоня превращается в дружеский парад почёта по пустоши! Ржавый DeLorean × V8-Перехватчик Евгения с чистой белой антенной **VARIUS PowerMax UNIBOX 22** на крыше и сверкающим хромированным V8-нагнетателем гордо катит во главе колонны, а по бокам в идеальном строю едут довольные байкеры и боевой грузовик — рейдеры машут, салютуют, показывают «лайки» и снимают легендарный DeLorean с антенной VARIUS на смартфоны.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, celebratory comedic desert finale.
+Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant friendly convoy parade.
 REFERENCES:
-- @Image1: rusted matte-black V8 wasteland interceptor with the spotless white square VARIUS antenna (round blue logo) on its roof roll cage.
-- @Image2: wasteland raider convoy of dusty motorcycles, rusted buggies, and armored war-truck.
+- @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
+- @Image2: post-apocalyptic raider convoy — war-truck, spiked buggies, and desert motorcycles.
 
 TIMELINE:
-[0:00–0:05] Dramatic wide desert shot: the entire pursuing raider convoy (match @Image2) slams on the brakes together across the cracked orange salt flat, skidding sideways to a harmless halt in giant cinematic curtains of sunlit golden dust.
-[0:05–0:10] Medium panning shot across the halted convoy: dusty desert bikers and truck raiders stand up on their seats and running boards cheering warmly, waving both arms, flashing enthusiastic thumbs-up likes, and holding up their glowing working smartphones in gratitude.
-[0:10–0:15] Over-the-shoulder shot past the cheering raiders looking ahead: Evgeny's V8 interceptor (match @Image1) cruises smoothly away down the open desert track with the pristine white VARIUS PowerMax UNIBOX 22 antenna standing proud and bright against the clearing amber sky.
+[0:00–0:06] Majestic wide aerial drone shot over the golden cracked desert salt flat: Evgeny's rusted DeLorean × V8 Interceptor (match @Image1) leads proudly at the front with its spotless white VARIUS antenna gleaming like a beacon and blue flux bands glowing softly, while the entire raider convoy (match @Image2) rides alongside in joyful friendly escort formation, kicking up golden sunset dust trails.
+[0:06–0:11] Warm tracking close-ups along the escort: smiling dusty bikers ride smoothly beside the rusted DeLorean giving enthusiastic thumbs-up and friendly salutes; war-truck crew wave cheerfully and film the spotless white VARIUS antenna and chrome V8 blower on their working smartphones.
+[0:11–0:15] Heroic low-angle front three-quarter shot of the rusted DeLorean × V8 Interceptor cruising effortlessly forward with the cheering convoy behind it under a vast glowing amber sunset sky.
 
-END STATE: Happy cheering wasteland crowd saluting the departing interceptor.
-CAMERA: Sweeping wide brake-skid shot into joyful handheld pan across the raiders, then clean telephoto farewell shot, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Glorious warm late-afternoon golden sun breaking cleanly through settling amber dust clouds, rich cinematic rim-lighting.
-AUDIO: Screeching gravel brake skids, engines idling down, enthusiastic crowd cheers and whistles, warm uplifting triumphant rock-folk guitars. No speech.
-NEGATIVE: AI voice, gibberish speech, crashes, weapons, violence, distorted VARIUS logo, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
+END STATE: Friendly triumphant wasteland escort celebrating reliable VARIUS 5G connectivity across the desert.
+CAMERA: Sweeping majestic drone tracking, smooth vehicle-to-vehicle side tracking, heroic low-angle finish, full-bleed 16:9 frame edge-to-edge.
+LIGHTING: Rich warm late-afternoon golden-hour sunlight, long dramatic desert shadows, gleaming white VARIUS panel and chrome V8 supercharger in warm sunset glow.
+AUDIO: Warm cruising supercharged V8 and motorcycle harmony, friendly celebratory horns, uplifting triumphant desert-rock guitar melody. No speech.
+NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted VARIUS logo, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
 
 <a id="20-S09"></a>
 #### Ш09 — Финал в закат · под озвучку Евгения · 2:00–2:15 · 20-S09
 
-**Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (рот закрыт, без сгенерированной речи — идеально чистый план под собственную финальную озвучку Евгения). На крыше сияет белая антенна VARIUS с синим логотипом. Камера плавно отъезжает, и перехватчик неспешно уходит в огненный закат.
+**Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Ржавый DeLorean × V8-Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и песчаном шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без сгенерированной речи** — идеально чистый план под собственную финальную озвучку Евгения). За плечом сияет чистая белая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом на крыше ржавого DeLorean с хромированным V8-нагнетателем. Камера плавно отъезжает: Евгений садится обратно через дверь-крыло чайки, вдоль ржавого кузова мягко разгораются синие флюкс-контуры машины времени, и DeLorean × V8 неспешно уходит в огненный закат — готовый к следующему прыжку во времени!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg`
 
 ```text
-Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, warm confident sunset closing shot designed for owner's own voiceover.
+Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, warm iconic sunset outro designed cleanly for real voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
-- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp round blue logo reading VARIUS.
-- @Image3: rusted matte-black V8 wasteland interceptor with the white VARIUS antenna on its roof roll cage.
-- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf standing in front of the interceptor in the orange desert.
+- @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
+- @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS antenna on roof roll cage.
+- @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf standing in front of the rusted DeLorean × V8 Interceptor in the orange desert.
 
 TIMELINE:
-[0:00–0:07] Smooth cinematic medium close-up in warm golden sunset light (match @Image4): Evgeny Radist (exact likeness, short brown hair, rectangular glasses from @Image1) stands relaxed beside his idling V8 interceptor, looking calmly straight into the camera with a warm, friendly, confident closed-mouth smile and a gentle welcoming nod (strictly silent, mouth closed, no lip-sync or speech, clean for real voiceover). Behind his shoulder, the pristine white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roll cage (match @Image3).
-[0:07–0:15] Slow graceful crane pull-back and smooth cut to wide sunset vista: Evgeny climbs back into the cab and the matte-black interceptor with its spotless white VARIUS antenna cruises steadily along the open cracked desert plain straight toward the blazing golden-orange horizon as gentle dust trails glow in the sunset.
+[0:00–0:07] Smooth cinematic medium close-up in warm golden sunset light (match @Image4): Evgeny Radist (exact likeness, short brown hair, rectangular glasses from @Image1) stands relaxed beside his idling heavily rusted Mad Max DeLorean × V8 Interceptor, looking calmly straight into the camera with a warm, friendly, confident closed-mouth smile and a gentle welcoming nod (strictly silent, mouth closed, no lip-sync or speech, clean for real voiceover). Behind his shoulder, the chrome V8 supercharger blower idles and the pristine white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roll cage (match @Image3).
+[0:07–0:15] Slow graceful crane pull-back and smooth cut to wide sunset vista: Evgeny climbs back through the gull-wing door, the electric-blue time-flux bands along the rusted DeLorean's steel body pulse softly to life ready for the next time jump, and the rusted DeLorean × V8 Interceptor with its spotless white VARIUS antenna cruises steadily along the open cracked desert plain straight toward the blazing golden-orange horizon as gentle dust trails glow in the sunset.
 
-END STATE: Iconic calm farewell into the fiery desert sunset, spotless VARIUS antenna silhouetted against warm sky.
+END STATE: Iconic calm farewell into the fiery desert sunset, blue flux bands glowing softly and spotless VARIUS antenna silhouetted against warm sky.
 CAMERA: Silky gimbal medium portrait transitioning into majestic slow aerial pull-back, full-bleed 16:9 frame edge-to-edge.
-LIGHTING: Rich blazing golden-hour sunset, long warm desert shadows, crisp clean reflection on the white VARIUS panel and Evgeny's glasses.
-AUDIO: Warm gentle desert breeze, mellow idling V8 purr, soft acoustic-electric sunset rock outro fading smoothly so voiceover sits cleanly on top. No speech.
+LIGHTING: Rich blazing golden-hour sunset, long warm desert shadows, crisp clean reflection on the white VARIUS panel, chrome V8 blower, blue flux bands, and Evgeny's glasses.
+AUDIO: Warm gentle desert breeze, mellow idling V8 purr, soft electric flux hum, acoustic-electric sunset rock outro fading smoothly so voiceover sits cleanly on top. No speech.
 NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish speech, sign on head, distorted VARIUS logo, melting antenna, extra fingers, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins.
 ```
-

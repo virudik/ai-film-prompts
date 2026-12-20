@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-19T22:51:30Z",
+  "synced_at": "2026-12-20T00:14:10Z",
   "revision_date": "20.12.2026",
   "master_declared_last_full_sync": "20.12.2026 · проект «Радист» выделен из «Разного»; перенесены 4 сцены (ролики v3/v4 и клипы VARIUS, новогодняя история с Дедом Морозом, «Назад в будущее: Дикий Запад → ч/б 30-е», «Безумный Макс — Дорога ярости»), референсы и очередь Topview.",
-  "canonical_master_sha256": "3469c9f681a127b47a8e86efe85a3b01603f2a40624328b250c46c0466f88fa9",
-  "canonical_revision_sha256": "89b5c85b493dcfea4d54125f239e7e8c8b4c93aa47ef1542fbf3aae21e644365",
-  "canonical_master_bytes": 198365,
+  "canonical_master_sha256": "3556f83c7bb519ccfedb29444337840205c2293f6f833286d42a172c64be0fee",
+  "canonical_revision_sha256": "6990a391dded121e2ec6e049a6a6492afcee5db9104c2c967226be6cfd19dc95",
+  "canonical_master_bytes": 210410,
   "scenes": 4,
-  "prompt_texts": 22,
+  "prompt_texts": 23,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -29,7 +29,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.001,
+    "age_hours_at_status_build": 1.378,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -107,7 +107,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.001,
+      "age_hours": 1.378,
       "blocking": false
     },
     "topview_task_map": {
@@ -164,7 +164,7 @@
     "3": {
       "target_engine": "Seedance 2.0 (Topview Unlimited)",
       "production_state": "DRAFT",
-      "duration_s": 165,
+      "duration_s": 180,
       "dialogue": {
         "enabled": false,
         "language": "ru"
@@ -177,9 +177,11 @@
         "varius",
         "back_to_the_future",
         "delorean",
+        "delorean_arc_part_1",
         "wild_west",
         "noir_1930s",
         "landscape_16_9",
+        "no_black_bars",
         "topview_seedance_2_0"
       ],
       "render_state": "IDLE"
@@ -200,6 +202,8 @@
         "varius",
         "mad_max",
         "fury_road",
+        "delorean",
+        "delorean_arc_part_2",
         "deferred_for_later",
         "landscape_16_9",
         "no_black_bars",
@@ -210,11 +214,11 @@
   },
   "audit_fingerprint": {
     "revision_date": "20.12.2026",
-    "synced_at": "2026-12-19T22:51:30Z",
-    "canonical_master_sha256": "3469c9f681a127b47a8e86efe85a3b01603f2a40624328b250c46c0466f88fa9",
-    "canonical_revision_sha256": "89b5c85b493dcfea4d54125f239e7e8c8b4c93aa47ef1542fbf3aae21e644365",
+    "synced_at": "2026-12-20T00:14:10Z",
+    "canonical_master_sha256": "3556f83c7bb519ccfedb29444337840205c2293f6f833286d42a172c64be0fee",
+    "canonical_revision_sha256": "6990a391dded121e2ec6e049a6a6492afcee5db9104c2c967226be6cfd19dc95",
     "scene_count": 4,
-    "prompt_count": 22,
+    "prompt_count": 23,
     "scene_ids": [
       1,
       2,

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-19T22:20:00Z",
+  "updated_at": "2026-12-20T00:08:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -895,6 +895,67 @@
       "project": "radist"
     },
     {
+      "id": "19-S12-SEED20",
+      "scene_id": 19,
+      "prompt_id": "19-S12",
+      "part": "Ш12",
+      "canonical_block_label": "19 · Ш12 «Мостик в Сцену 4: разгон DeLorean до 88 миль/ч и прыжок из ч/б 1930-х в пустошь» · Seedance 2.0",
+      "canonical_prompt_sha256": "c501468136c5e1b9011988e99238bcbdc0073d69eb229b6893202fb51e90899c",
+      "priority": -1.94,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "max_new_submissions": 1,
+      "depends_on_submitted": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+          "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+          "required": true,
+          "role": "1930s black-and-white noir cobblestone street with steaming DeLorean and selective blue VARIUS logo"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
+          "required": true,
+          "role": "Target fiery burnt-orange Mad Max wasteland palette for portal transition"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1554u + pt1568u): мостик из ч/б 1930-х в Сцену 4 («Безумный Макс»); запускать в Topview Unlimited после Сцены 2 по отдельному «да» Виталика.",
+      "authorization": "Owner pt1568u 20.12.2026 MSK: сквозная арка DeLorean (Назад в будущее → Дикий Запад → ч/б 1930-е → Безумный Макс). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only.",
+      "owner_source": "pt1568u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-20T00:08:00Z",
+      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "19-S12",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "project": "radist"
+    },
+    {
       "id": "20-S01-SEED20",
       "scene_id": 20,
       "prompt_id": "20-S01",
@@ -933,7 +994,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -969,8 +1031,8 @@
       "scene_id": 20,
       "prompt_id": "20-S02",
       "part": "Ш02",
-      "canonical_block_label": "20 · Ш02 «Появление Перехватчика с антенной VARIUS» · Seedance 2.0",
-      "canonical_prompt_sha256": "6f23aaa6d2ad447e5aac9c3a60b30354a4d7cfc7161f7c790ae782e674aa3712",
+      "canonical_block_label": "20 · Ш02 «Прыжок DeLorean × V8-Перехватчика из портала в пустошь с антенной VARIUS» · Seedance 2.0",
+      "canonical_prompt_sha256": "53dffcddaf5f3fc16f800ad65e32449bcc3b58fd441e3f1f88d96d3a2bfeab03",
       "priority": -1.88,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1003,7 +1065,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1025,17 +1088,17 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Rusted V8 wasteland interceptor with white VARIUS antenna on roof"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
           "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
-          "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
+          "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
-          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf"
+          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         }
       ],
       "task_id": null,
@@ -1061,7 +1124,7 @@
       "prompt_id": "20-S03",
       "part": "Ш03",
       "canonical_block_label": "20 · Ш03 «Безумная погоня — роутер на шесте» · Seedance 2.0",
-      "canonical_prompt_sha256": "8b6b1810422db90ebc183584b6e0c4dd0ba0cde770d11c13bc33b183d5d8801c",
+      "canonical_prompt_sha256": "758d88dbcb291cf9852ac0f35bb21652b9f85cf0eec39f0cbc02d226b4f6c5da",
       "priority": -1.87,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1094,7 +1157,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1102,10 +1166,10 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with white VARIUS antenna on roof"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
@@ -1138,7 +1202,7 @@
       "prompt_id": "20-S04",
       "part": "Ш04",
       "canonical_block_label": "20 · Ш04 «Песчаная буря накрывает трассу» · Seedance 2.0",
-      "canonical_prompt_sha256": "c1c8d92de14edafaaa87f7658ad66a333d40395442fe2d256ad21e960d6b697b",
+      "canonical_prompt_sha256": "a9677c58f796b6714cedcf10fe77c7bb30f77d840e82c1d30f2e2dee63e360d2",
       "priority": -1.86,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1171,7 +1235,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1186,17 +1251,17 @@
         },
         {
           "slot": "@Image2",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with VARIUS antenna"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
-          "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
+          "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
-          "role": "Evgeny in wasteland jacket and scarf"
+          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         },
         {
           "slot": "@Image4",
@@ -1229,7 +1294,7 @@
       "prompt_id": "20-S05",
       "part": "Ш05",
       "canonical_block_label": "20 · Ш05 «Настройка VARIUS на полном ходу» · Seedance 2.0",
-      "canonical_prompt_sha256": "12265fb4ec13c685993cb514a03a222b9a20935d413273c33cc1a13e1320b118",
+      "canonical_prompt_sha256": "2b98744192b2973f26f5a35e2f1ca1a1b64a0384a5e51b1df05a53facb770062",
       "priority": -1.85,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1262,7 +1327,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1284,17 +1350,17 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with VARIUS antenna on roof roll cage"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
           "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
-          "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
+          "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
-          "role": "Evgeny in wasteland leather jacket and sandy scarf"
+          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         }
       ],
       "task_id": null,
@@ -1320,7 +1386,7 @@
       "prompt_id": "20-S06",
       "part": "Ш06",
       "canonical_block_label": "20 · Ш06 «Пять делений 5G в эпицентре бури» · Seedance 2.0",
-      "canonical_prompt_sha256": "bf9d501f32b45be8a31d762e91627ab5dbefa960407f15afaa5a621382b8aa23",
+      "canonical_prompt_sha256": "d7b4e099b662d78c290b7e9b110455313ccf36f7008e61fcd494bc77f00dc4c9",
       "priority": -1.84,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1353,7 +1419,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1375,17 +1442,17 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with VARIUS antenna on roof"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
           "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
-          "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
+          "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
-          "role": "Evgeny in wasteland jacket and scarf"
+          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         }
       ],
       "task_id": null,
@@ -1411,7 +1478,7 @@
       "prompt_id": "20-S07",
       "part": "Ш07",
       "canonical_block_label": "20 · Ш07 «Импульс связи накрывает рейдеров» · Seedance 2.0",
-      "canonical_prompt_sha256": "91f7452dbf675adc04a6002462e763b76d888e859cc157acd5b10dc7e500248d",
+      "canonical_prompt_sha256": "f01afa35a45437fb7b17035eb72433694af15a749b0a748c3213c47ef4e0df5a",
       "priority": -1.83,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1444,7 +1511,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1481,7 +1549,7 @@
       "prompt_id": "20-S08",
       "part": "Ш08",
       "canonical_block_label": "20 · Ш08 «Торможение в пыли и лайки пустоши» · Seedance 2.0",
-      "canonical_prompt_sha256": "464906d869e13a499da43474f7e91eab211c98cdd69563e03186f71273fa1711",
+      "canonical_prompt_sha256": "f8c34585d95a30807be591a0e82dc5f178b19ecb0b4c0a3a3182ef764e767861",
       "priority": -1.82,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1514,7 +1582,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1522,10 +1591,10 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with white VARIUS antenna on roof"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
@@ -1558,7 +1627,7 @@
       "prompt_id": "20-S09",
       "part": "Ш09",
       "canonical_block_label": "20 · Ш09 «Финал в закат · под озвучку Евгения» · Seedance 2.0",
-      "canonical_prompt_sha256": "5d41129dc5f5c76d1d27b006223c650d9987231804e4a9535ed0fbcc591ab5d2",
+      "canonical_prompt_sha256": "3bd0e68ec71ff2e8b6da0a07fc2bae749086be0849c0602e4c06c5a414df9870",
       "priority": -1.81,
       "state": "waiting_for_slot",
       "launch_readiness": "deferred_for_later",
@@ -1591,7 +1660,8 @@
         "19-S02-SEED20",
         "19-S03-SEED20",
         "19-S09-SEED20",
-        "19-S10-SEED20"
+        "19-S10-SEED20",
+        "19-S12-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1613,17 +1683,17 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-INTERCEPTOR-VARIUS-REF.jpg",
-          "sha256": "ab5c31b418708ced31ff721db97d67c8630b1c3d4e1b737806888ad73e901109",
+          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
-          "role": "Wasteland interceptor with white VARIUS antenna on roof"
+          "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
           "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
-          "sha256": "f44840dd11d9fa84b8602b998781b1bd44b9c9e9243a73a7d282a2f4ddbad9e9",
+          "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
-          "role": "Evgeny Radist standing by interceptor in wasteland sunset"
+          "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         }
       ],
       "task_id": null,
