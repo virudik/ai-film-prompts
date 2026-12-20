@@ -1,10 +1,23 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T06:20:37Z",
+  "checked_at": "2026-12-20T06:30:34Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
   "active": [
+    {
+      "project": "radist",
+      "scene_id": 2,
+      "task_id": "9edc821d37db4d6aa4a1ec004a7e33a7",
+      "model": "Seedance 2.0",
+      "status": "init",
+      "started_at": "2026-12-20T06:26:29Z",
+      "queue_count": 4520,
+      "wait_seconds": 224002,
+      "label": "2",
+      "part": null,
+      "confidence": "prompt normalized match with project radist master block 2 (robot)"
+    },
     {
       "project": "raznoe",
       "scene_id": 18,
@@ -12,8 +25,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:30:58Z",
-      "queue_count": 3088,
-      "wait_seconds": 138202,
+      "queue_count": 3078,
+      "wait_seconds": 137603,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -25,8 +38,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:31:43Z",
-      "queue_count": 3809,
-      "wait_seconds": 181401,
+      "queue_count": 3799,
+      "wait_seconds": 180802,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -38,8 +51,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:29:59Z",
-      "queue_count": 2361,
-      "wait_seconds": 95002,
+      "queue_count": 2351,
+      "wait_seconds": 94403,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -51,8 +64,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-15T20:20:20Z",
-      "queue_count": 1181,
-      "wait_seconds": 34522,
+      "queue_count": 1164,
+      "wait_seconds": 33923,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
@@ -64,8 +77,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-16T20:18:25Z",
-      "queue_count": 1566,
-      "wait_seconds": 51801,
+      "queue_count": 1555,
+      "wait_seconds": 51203,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
