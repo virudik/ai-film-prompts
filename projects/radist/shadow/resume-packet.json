@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-20T08:23:12+00:00",
-  "source_head": "e8b30790b9a986e85fd47ff128d4472d7b36c849",
-  "source_fingerprint": "c9badf769e4b0714b13dca796a910c5f89c6a80c07dd45b5b02df83d652a5a51",
+  "checked_at": "2026-12-20T08:28:33+00:00",
+  "source_head": "122b6bb764c05171cf446a5ae6b54d31d24fc73e",
+  "source_fingerprint": "937a9dff65c850512e2b679919b0dcc6bd3c40b2bb0e8eea3be132453a8433cb",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -189,8 +189,8 @@
     },
     {
       "file": "projects/radist/HANDOFF.md",
-      "sha256": "71fe73af1a6d6b62f387cb76e9603af05b661494e0116a0f16d0068be4a36caf",
-      "bytes": 6253
+      "sha256": "1107d30b6fd59a0ca198937d87acee00006b5c9c258cd4f344d3c4a7db618427",
+      "bytes": 6310
     },
     {
       "file": "projects/radist/INSTRUCTIONS.md",
@@ -199,18 +199,18 @@
     },
     {
       "file": "projects/radist/ops/topview-launch-queue.json",
-      "sha256": "e02e4d57658ae758189d9d8ac47884146a27291fcfe719bac614bf8dce393997",
-      "bytes": 740
+      "sha256": "854b5165389682e7e3727555416861c1ad4482efff60a9c0ca0e81c1ed6fc03a",
+      "bytes": 793
     },
     {
       "file": "projects/radist/project-status.json",
-      "sha256": "dbbe95102d867456693b0bfcd7c49455e72ca74b12816c80b75864d99afb11cd",
-      "bytes": 14955
+      "sha256": "5b78483bb8b6a06db1371d3c59968a15c4e6ca4ea49b995e8374be53c87cc0e1",
+      "bytes": 18991
     },
     {
       "file": "projects/radist/video-prompts.md",
-      "sha256": "1ab834ec267dee01da6f29d89119963a099cc448512974aca8d3bce65ff758cf",
-      "bytes": 471863
+      "sha256": "2d6b2bafe97f51eafa6e539db94a06ecd891ee0e2b31592b9ea416d3772e3344",
+      "bytes": 653340
     },
     {
       "file": "projects/radist/work-resume-register.json",
