@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-20T09:02:47Z",
+  "updated_at": "2026-12-20T09:19:16Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612061049",
@@ -1352,6 +1352,18 @@
       "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/50591160295",
       "result_commit": null,
       "closed_at": "2026-12-20T08:19:15Z"
+    },
+    {
+      "id": "self-heal-run-failed-canon-health-202612200919",
+      "heal_key": "run-failed-canon-health",
+      "created_at": "2026-12-20T09:19:16Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/50601934694 Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
     }
   ]
 }
