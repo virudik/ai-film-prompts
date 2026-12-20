@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "queue_id": "FILM-20261015-ALL-READY",
-  "updated_at": "2026-12-20T00:08:00Z",
+  "updated_at": "2026-12-20T01:40:00Z",
   "state": "active",
   "authorization": {
     "source": "Direct owner instruction in this chat, 2026-10-15 22:03 Europe/Moscow: create forest planet for 37 and missing refs; launch all ready scenes as slots free; finish unready scenes",
@@ -846,7 +846,7 @@
       "prompt_id": "19-S10",
       "part": "Ш10",
       "canonical_block_label": "19 · Ш10 «Перелёт мимо 2026-го: мир становится чёрно-белым» · Seedance 2.0",
-      "canonical_prompt_sha256": "c44d678ccb0ca6fba59711a3892b7cc44d876eaf723e90607bdeb106195f8e16",
+      "canonical_prompt_sha256": "7ef7f5eebb2879b705ab7ce53be9719baf58a244234b280922df236f0bbe96bd",
       "priority": -1.95,
       "state": "blocked_owner_decision",
       "launch_readiness": "deferred_for_later",
@@ -895,12 +895,12 @@
       "project": "radist"
     },
     {
-      "id": "19-S12-SEED20",
-      "scene_id": 19,
-      "prompt_id": "19-S12",
-      "part": "Ш12",
-      "canonical_block_label": "19 · Ш12 «Мостик в Сцену 4: разгон DeLorean до 88 миль/ч и прыжок из ч/б 1930-х в пустошь» · Seedance 2.0",
-      "canonical_prompt_sha256": "c501468136c5e1b9011988e99238bcbdc0073d69eb229b6893202fb51e90899c",
+      "id": "21-S01-SEED20",
+      "scene_id": 21,
+      "prompt_id": "21-S01",
+      "part": "Ш01",
+      "canonical_block_label": "21 · Ш01 «Прибытие из портала в дождливый нуар 1930-х» · Seedance 2.0",
+      "canonical_prompt_sha256": "9276bfe1ca77644fb0207d1e5fe81d4dd5f8b5d4616463c0b6200d9683a3d3d3",
       "priority": -1.94,
       "state": "blocked_owner_decision",
       "launch_readiness": "deferred_for_later",
@@ -912,8 +912,32 @@
       "prompt_text_resolution": 720,
       "aspect_ratio": "16:9",
       "quantity": 1,
+      "native_audio": true,
       "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
       "depends_on_submitted": [],
+      "depends_on_completed": [
+        "18-S01-SEED20",
+        "18-S02-SEED20",
+        "18-S03-SEED20",
+        "18-S04-SEED20",
+        "18-S05-SEED20",
+        "18-S06-SEED20",
+        "18-S07-SEED20",
+        "18-S09-SEED20",
+        "19-S01-SEED20",
+        "19-S02-SEED20",
+        "19-S03-SEED20",
+        "19-S09-SEED20",
+        "19-S10-SEED20"
+      ],
+      "project": "radist",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
       "references": [
         {
           "slot": "@Image1",
@@ -931,7 +955,336 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg",
+          "sha256": "e498c7076518d9f40341dcae21b6871c3f25233b37963cfef8250893ca2ed3ff",
+          "required": true,
+          "role": "Evgeny in 1930s noir trench coat and fedora holding white VARIUS PowerMax UNIBOX 22 in rainy alley"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1575u): Сцена 4 («Чёрно-белые 1930-е · Нуар», Эпоха 2/3 арки DeLorean); запускать в Topview Unlimited третьей — после Сцены 2 и Сцены 3 — по отдельному «да» Виталика.",
+      "authorization": "Owner pt1575u 20.12.2026 MSK: расширить каждую эпоху арки DeLorean до самодостаточной серии с клиффхэнгером (Сцена 4: ч/б 1930-е Нуар). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
+      "owner_source": "pt1575u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-20T01:40:00Z",
+      "result_group": "Сцена 4 · Радист: Чёрно-белые 1930-е · Нуар · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "21-S01",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "21-S05-SEED20",
+      "scene_id": 21,
+      "prompt_id": "21-S05",
+      "part": "Ш05",
+      "canonical_block_label": "21 · Ш05 «Погоня гангстеров в туманном переулке» · Seedance 2.0",
+      "canonical_prompt_sha256": "c939b373da4288d7b3f21bb4ca0c9a7829ff60eccf898c5e6512bef5a17ebb00",
+      "priority": -1.93,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [
+        "18-S01-SEED20",
+        "18-S02-SEED20",
+        "18-S03-SEED20",
+        "18-S04-SEED20",
+        "18-S05-SEED20",
+        "18-S06-SEED20",
+        "18-S07-SEED20",
+        "18-S09-SEED20",
+        "19-S01-SEED20",
+        "19-S02-SEED20",
+        "19-S03-SEED20",
+        "19-S09-SEED20",
+        "19-S10-SEED20"
+      ],
+      "project": "radist",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg",
+          "sha256": "e498c7076518d9f40341dcae21b6871c3f25233b37963cfef8250893ca2ed3ff",
+          "required": true,
+          "role": "Rainy monochrome 1930s brick alley with Evgeny, VARIUS panel, and black 1930s gangster sedans"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 white square antenna with round royal-blue logo"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1575u): Сцена 4 («Чёрно-белые 1930-е · Нуар», Эпоха 2/3 арки DeLorean); запускать в Topview Unlimited третьей — после Сцены 2 и Сцены 3 — по отдельному «да» Виталика.",
+      "authorization": "Owner pt1575u 20.12.2026 MSK: расширить каждую эпоху арки DeLorean до самодостаточной серии с клиффхэнгером (Сцена 4: ч/б 1930-е Нуар). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
+      "owner_source": "pt1575u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-20T01:40:00Z",
+      "result_group": "Сцена 4 · Радист: Чёрно-белые 1930-е · Нуар · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "21-S05",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "21-S07-SEED20",
+      "scene_id": 21,
+      "prompt_id": "21-S07",
+      "part": "Ш07",
+      "canonical_block_label": "21 · Ш07 «Синий импульс VARIUS пробивает нуарный город» · Seedance 2.0",
+      "canonical_prompt_sha256": "99e63f749c7c54536886ee8af24eee1b4aca7ed971bd69ecb4672034efaf76d6",
+      "priority": -1.92,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [
+        "18-S01-SEED20",
+        "18-S02-SEED20",
+        "18-S03-SEED20",
+        "18-S04-SEED20",
+        "18-S05-SEED20",
+        "18-S06-SEED20",
+        "18-S07-SEED20",
+        "18-S09-SEED20",
+        "19-S01-SEED20",
+        "19-S02-SEED20",
+        "19-S03-SEED20",
+        "19-S09-SEED20",
+        "19-S10-SEED20"
+      ],
+      "project": "radist",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 white square antenna with round royal-blue logo"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg",
+          "sha256": "e498c7076518d9f40341dcae21b6871c3f25233b37963cfef8250893ca2ed3ff",
+          "required": true,
+          "role": "Rain-soaked monochrome 1930s noir city atmosphere and vintage black gangster sedans"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1575u): Сцена 4 («Чёрно-белые 1930-е · Нуар», Эпоха 2/3 арки DeLorean); запускать в Topview Unlimited третьей — после Сцены 2 и Сцены 3 — по отдельному «да» Виталика.",
+      "authorization": "Owner pt1575u 20.12.2026 MSK: расширить каждую эпоху арки DeLorean до самодостаточной серии с клиффхэнгером (Сцена 4: ч/б 1930-е Нуар). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
+      "owner_source": "pt1575u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-20T01:40:00Z",
+      "result_group": "Сцена 4 · Радист: Чёрно-белые 1930-е · Нуар · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "21-S07",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "21-S08-SEED20",
+      "scene_id": 21,
+      "prompt_id": "21-S08",
+      "part": "Ш08",
+      "canonical_block_label": "21 · Ш08 «Развязка в стиле старого кино и возвращение к DeLorean» · Seedance 2.0",
+      "canonical_prompt_sha256": "3328c484cf418260e40a1787b9374da7eea5b63f34b59b2f5ea0dcb02c9591b8",
+      "priority": -1.91,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [
+        "18-S01-SEED20",
+        "18-S02-SEED20",
+        "18-S03-SEED20",
+        "18-S04-SEED20",
+        "18-S05-SEED20",
+        "18-S06-SEED20",
+        "18-S07-SEED20",
+        "18-S09-SEED20",
+        "19-S01-SEED20",
+        "19-S02-SEED20",
+        "19-S03-SEED20",
+        "19-S09-SEED20",
+        "19-S10-SEED20"
+      ],
+      "project": "radist",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses (mouth closed for voiceover)"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+          "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+          "required": true,
+          "role": "1930s black-and-white noir cobblestone street with steaming DeLorean and selective blue VARIUS logo"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg",
+          "sha256": "e498c7076518d9f40341dcae21b6871c3f25233b37963cfef8250893ca2ed3ff",
+          "required": true,
+          "role": "Evgeny in 1930s noir trench coat and fedora"
+        }
+      ],
+      "task_id": null,
+      "claim": null,
+      "blocker": "Подготовлено на потом (pt1575u): Сцена 4 («Чёрно-белые 1930-е · Нуар», Эпоха 2/3 арки DeLorean); запускать в Topview Unlimited третьей — после Сцены 2 и Сцены 3 — по отдельному «да» Виталика.",
+      "authorization": "Owner pt1575u 20.12.2026 MSK: расширить каждую эпоху арки DeLorean до самодостаточной серии с клиффхэнгером (Сцена 4: ч/б 1930-е Нуар). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
+      "owner_source": "pt1575u",
+      "owner_launch_authorized_at": null,
+      "created_at": "2026-12-20T01:40:00Z",
+      "result_group": "Сцена 4 · Радист: Чёрно-белые 1930-е · Нуар · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "21-S08",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true
+    },
+    {
+      "id": "21-S09-SEED20",
+      "scene_id": 21,
+      "prompt_id": "21-S09",
+      "part": "Ш09",
+      "canonical_block_label": "21 · Ш09 «Клиффхэнгер-мостик в Сцену 5: прыжок из ч/б 1930-х в пустошь Безумного Макса» · Seedance 2.0",
+      "canonical_prompt_sha256": "8b901459aff904fc6965638ef8a89dc01d94a3e6f8f24fcd14950e53221d7978",
+      "priority": -1.9,
+      "state": "blocked_owner_decision",
+      "launch_readiness": "deferred_for_later",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [
+        "18-S01-SEED20",
+        "18-S02-SEED20",
+        "18-S03-SEED20",
+        "18-S04-SEED20",
+        "18-S05-SEED20",
+        "18-S06-SEED20",
+        "18-S07-SEED20",
+        "18-S09-SEED20",
+        "19-S01-SEED20",
+        "19-S02-SEED20",
+        "19-S03-SEED20",
+        "19-S09-SEED20",
+        "19-S10-SEED20"
+      ],
+      "project": "radist",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face and glasses"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+          "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+          "required": true,
+          "role": "1930s black-and-white noir cobblestone street with steaming DeLorean and selective blue VARIUS logo"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Target fiery burnt-orange Mad Max wasteland palette for portal transition"
@@ -939,21 +1292,20 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1554u + pt1568u): мостик из ч/б 1930-х в Сцену 4 («Безумный Макс»); запускать в Topview Unlimited после Сцены 2 по отдельному «да» Виталика.",
-      "authorization": "Owner pt1568u 20.12.2026 MSK: сквозная арка DeLorean (Назад в будущее → Дикий Запад → ч/б 1930-е → Безумный Макс). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only.",
-      "owner_source": "pt1568u",
+      "blocker": "Подготовлено на потом (pt1575u): Сцена 4 («Чёрно-белые 1930-е · Нуар», Эпоха 2/3 арки DeLorean); запускать в Topview Unlimited третьей — после Сцены 2 и Сцены 3 — по отдельному «да» Виталика.",
+      "authorization": "Owner pt1575u 20.12.2026 MSK: расширить каждую эпоху арки DeLorean до самодостаточной серии с клиффхэнгером (Сцена 4: ч/б 1930-е Нуар). Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
+      "owner_source": "pt1575u",
       "owner_launch_authorized_at": null,
-      "created_at": "2026-12-20T00:08:00Z",
-      "result_group": "Сцена 19 · Радист: Назад в будущее · Seedance 2.0",
+      "created_at": "2026-12-20T01:40:00Z",
+      "result_group": "Сцена 4 · Радист: Чёрно-белые 1930-е · Нуар · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
-        "anchor": "19-S12",
+        "anchor": "21-S09",
         "fence": "first ```text block after the anchor",
         "sha256_of": "fence body rstrip"
       },
-      "story_not_music": true,
-      "project": "radist"
+      "story_not_music": true
     },
     {
       "id": "20-S01-SEED20",
@@ -995,7 +1347,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1003,7 +1359,7 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy with Wi-Fi router pole in orange desert"
@@ -1011,12 +1367,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1066,7 +1422,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1088,14 +1448,14 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
@@ -1103,12 +1463,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1158,7 +1518,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1166,14 +1530,14 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
-          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Raider convoy with Wi-Fi router pole and bikers"
@@ -1181,12 +1545,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1236,7 +1600,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1251,21 +1619,21 @@
         },
         {
           "slot": "@Image2",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
         },
         {
           "slot": "@Image4",
-          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Raider convoy in desert"
@@ -1273,12 +1641,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1328,7 +1696,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1350,14 +1722,14 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
@@ -1365,12 +1737,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1420,7 +1792,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1442,14 +1818,14 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
@@ -1457,12 +1833,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1512,7 +1888,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1520,7 +1900,7 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy with Wi-Fi router pole and bikers"
@@ -1528,12 +1908,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1583,7 +1963,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1591,14 +1975,14 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image2",
-          "path": "projects/radist/references/scenes/scene-4/S20-RAIDERS-CONVOY-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg",
           "sha256": "1206332b7c41d3ad5882e3aec80390ec2f3b43545fdf0536791eb2a698a80915",
           "required": true,
           "role": "Wasteland raider convoy and bikers"
@@ -1606,12 +1990,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
@@ -1661,7 +2045,11 @@
         "19-S03-SEED20",
         "19-S09-SEED20",
         "19-S10-SEED20",
-        "19-S12-SEED20"
+        "21-S01-SEED20",
+        "21-S05-SEED20",
+        "21-S07-SEED20",
+        "21-S08-SEED20",
+        "21-S09-SEED20"
       ],
       "project": "radist",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -1683,14 +2071,14 @@
         },
         {
           "slot": "@Image3",
-          "path": "projects/radist/references/scenes/scene-4/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
           "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
           "required": true,
           "role": "Heavily rusted Mad Max DeLorean DMC-12 x V8 Interceptor hybrid with chrome V8 supercharger blower, blue flux wiring, and spotless white VARIUS antenna on roof"
         },
         {
           "slot": "@Image4",
-          "path": "projects/radist/references/scenes/scene-4/S20-EVGENY-WASTELAND-REF.jpg",
+          "path": "projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg",
           "sha256": "af6ba21105e09d57ba871c84b16fd35363878dab13ae2d3f5a46570b7dc5b1d7",
           "required": true,
           "role": "Evgeny Radist in wasteland leather jacket and sandy scarf beside rusted DeLorean x V8 Interceptor with VARIUS antenna"
@@ -1698,12 +2086,12 @@
       ],
       "task_id": null,
       "claim": null,
-      "blocker": "Подготовлено на потом (pt1556u): запускать в Topview Unlimited третьей в очереди — после Сцены 18 «Радист новогодний» и Сцены 19 «Радист: Назад в будущее».",
+      "blocker": "Подготовлено на потом (pt1556u + pt1575u): запускать в Topview Unlimited четвёртой в очереди — после Сцены 2 («Радист новогодний»), Сцены 3 («Дикий Запад») и Сцены 4 («ч/б 1930-е · Нуар»).",
       "authorization": "Owner pt1556u 20.12.2026 MSK: «И после сцену в стиле безумного Макса дорога ярости. Тоже всё подготовь для неё но на потом после НГ и запада». Подготовлено на потом; запуск только после Сцены 18 и Сцены 19. Seedance 2.0, 15 s, 720p, full-bleed 16:9 (no black bars, t1558u), website Unlimited 0 credits only. Paid fallback forbidden.",
       "owner_source": "pt1556u",
       "owner_launch_authorized_at": null,
       "created_at": "2026-12-19T22:38:00Z",
-      "result_group": "Сцена 20 · Радист: Безумный Макс · Seedance 2.0",
+      "result_group": "Сцена 5 · Радист: Безумный Макс · Seedance 2.0",
       "result_review_required": true,
       "prompt_source": {
         "path": "projects/radist/video-prompts.md",
