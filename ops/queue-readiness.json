@@ -1,45 +1,9 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "2ebdb2c193b4d913eb87a88845143966bbc57042025fd126e2009c60a2f555e2",
+  "source_queue_sha256": "6002c2c88181e444d95702b60df034a1bec61be8f4408232789ca516342795c3",
   "source_task_map_sha256": "29a4e259a6da1820d538014e52c8277e505f7fb4e76b489bc0ba28e6b703e1c4",
   "topview_checked_at": "2026-12-20T06:20:37Z",
   "items": [
-    {
-      "id": "18-S01-SEED20",
-      "scene_id": 18,
-      "part_label": "18 · Ш01 «Дача, 23:40 — одна палка» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S02-SEED20",
-      "scene_id": 18,
-      "part_label": "18 · Ш02 «Дед Мороз без навигатора» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S03-SEED20",
-      "scene_id": 18,
-      "part_label": "18 · Ш03 «Радист спешит на помощь» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S04-SEED20",
-      "scene_id": 18,
-      "part_label": "18 · Ш04 «Полный 4G на санях!» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
     {
       "id": "18-S05-SEED20",
       "scene_id": 18,
@@ -1032,5 +996,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-20T06:20:50.590376Z"
+  "checked_at": "2026-12-20T06:27:36.772222Z"
 }
