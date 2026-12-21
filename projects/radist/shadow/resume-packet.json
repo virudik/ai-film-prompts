@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-21T12:03:14+00:00",
-  "source_head": "74e3ada12ffcb3f9a5ead4c963281d00ecee898a",
-  "source_fingerprint": "5430f1877443ce1b275f77d8401dc1f60cbd0bb00c5696967d4edfb9b38177b3",
+  "checked_at": "2026-12-21T12:13:26+00:00",
+  "source_head": "c8a08b2d57259e081e4a95bfd440718dd386ec54",
+  "source_fingerprint": "3dcad476b953e0b93055b7abd87ccfbb97653444241d45921c9378077e596991",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -204,8 +204,8 @@
     },
     {
       "file": "projects/radist/project-status.json",
-      "sha256": "e01718aa54b9b93a2a168517102870cc1b69f80c1f88ad5b628fd6bbeeafd69b",
-      "bytes": 18992
+      "sha256": "dd77a50161221e75a1bdadec98f3aa0699ba5547a0858eb7e67b25d3acf90dec",
+      "bytes": 18990
     },
     {
       "file": "projects/radist/video-prompts.md",
