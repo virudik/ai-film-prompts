@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T23:30:37Z",
+  "checked_at": "2026-12-21T00:21:13Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-20T06:26:29Z",
-      "queue_count": 3815,
-      "wait_seconds": 180678,
+      "queue_count": 3755,
+      "wait_seconds": 177641,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -25,8 +25,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:30:58Z",
-      "queue_count": 2369,
-      "wait_seconds": 94278,
+      "queue_count": 2304,
+      "wait_seconds": 91242,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -38,8 +38,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:31:43Z",
-      "queue_count": 3094,
-      "wait_seconds": 137477,
+      "queue_count": 3034,
+      "wait_seconds": 134441,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -51,8 +51,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:29:59Z",
-      "queue_count": 1582,
-      "wait_seconds": 51077,
+      "queue_count": 1503,
+      "wait_seconds": 48040,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
@@ -64,8 +64,8 @@
       "model": "Wan 3.0",
       "status": "init",
       "started_at": "2026-12-16T20:18:25Z",
-      "queue_count": 350,
-      "wait_seconds": 7878,
+      "queue_count": 214,
+      "wait_seconds": 4841,
       "label": "1 · Wan 3.0",
       "part": "Wan 3.0",
       "confidence": "prompt normalized match with project stikhiy master block 1 · Wan 3.0 (robot)"
