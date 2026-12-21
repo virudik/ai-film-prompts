@@ -362,7 +362,8 @@ def run(root, store, git, *, now=None, sync=True, dry=False):
         if new_files:
             if QUEUE in new_files:
                 import queue_store
-                live, payload = queue_store.dehydrate_queue(json.loads(new_files[QUEUE]))
+                existing_payload = read_json(root, queue_store.PAYLOAD, None)
+                live, payload = queue_store.dehydrate_queue(json.loads(new_files[QUEUE]), existing_payload)
                 new_files[QUEUE] = dumps(live)
                 if payload.get("items"):
                     new_files[queue_store.PAYLOAD] = dumps(payload)

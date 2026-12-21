@@ -60,7 +60,9 @@ def materialize_snapshot(root, sha, destination):
         target.write_bytes(data)
     for path in (lc.CONFIG, lc.LOCK, lc.QUEUE):
         copy_blob(path, required=True)
-    copy_blob('ops/topview-launch-queue-payload.json')
+    queue_preview = json.loads((destination / lc.QUEUE).read_text(encoding='utf-8'))
+    import queue_store
+    copy_blob(queue_store.PAYLOAD, required=bool(queue_store.radist_stubs(queue_preview)))
     # The heavy-file index proves original SHAs of inputs that are only previews in the tree.
     for path in (ledger_tools.PATH, 'topview-task-map.json', 'topview-status.json', queue_readiness.HEAVY_INDEX):
         copy_blob(path)
@@ -113,6 +115,8 @@ def unchanged_claim_history(root, session, current_sha):
         if exists.returncode == 0:
             payload = json.loads(subprocess.check_output(['git','-C',str(root),'show',sha+':ops/topview-launch-queue-payload.json']))
         import queue_store
+        if queue_store.radist_stubs(queue) and exists.returncode != 0:
+            raise lc.Blocked('radist_launch_payload_missing')
         queue = queue_store.hydrate_queue(queue, payload)
         if digest(one_item(queue, session['item_id'])) != session['base_item_sha']:
             raise lc.Blocked('claim_item_changed_in_main_history')
@@ -190,7 +194,11 @@ def step(root, phase, request, session, now, main_sha):
     changed_queue = copy.deepcopy(queue)
     changed_queue['items'][queue['items'].index(item)] = updated
     import queue_store
-    live_queue, payload = queue_store.dehydrate_queue(changed_queue)
+    existing_payload = None
+    payload_path = root / queue_store.PAYLOAD
+    if payload_path.is_file():
+        existing_payload = json.loads(payload_path.read_text(encoding='utf-8'))
+    live_queue, payload = queue_store.dehydrate_queue(changed_queue, existing_payload)
     files = {lc.QUEUE: live_queue}
     if payload.get('items'):
         files[queue_store.PAYLOAD] = payload

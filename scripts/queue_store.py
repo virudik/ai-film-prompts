@@ -5,6 +5,7 @@ Radist items keep a short live stub in ops/topview-launch-queue.json so the
 service-file size check stays meaningful. Bulky launch fields (references,
 dependency chains, authorization, blockers) live losslessly in
 ops/topview-launch-queue-payload.json and are merged back on every launch read.
+A stub without its payload is never a launchable item.
 """
 from __future__ import annotations
 
@@ -21,6 +22,10 @@ LIVE_KEYS = (
 )
 
 
+class QueuePayloadError(ValueError):
+    """Raised when a Radist stub cannot be joined to its stored launch fields."""
+
+
 def _read(path: Path, default=None):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -28,12 +33,51 @@ def _read(path: Path, default=None):
         return default
 
 
+def _read_required(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        raise QueuePayloadError("radist launch payload unreadable:" + str(path)) from error
+
+
+def is_radist_stub(item):
+    """A live Radist row whose launch fields were split into the payload file."""
+    return isinstance(item, dict) and item.get("project") == "radist" and "references" not in item
+
+
+def radist_stubs(queue):
+    if not isinstance(queue, dict):
+        return []
+    return [item for item in queue.get("items") or [] if is_radist_stub(item)]
+
+
+def _payload_items(payload):
+    stored = (payload or {}).get("items") if isinstance(payload, dict) else None
+    return stored if isinstance(stored, dict) else None
+
+
+def require_payload(queue, payload):
+    """Fail closed when any live Radist stub has no stored launch fields."""
+    stubs = radist_stubs(queue)
+    if not stubs:
+        return
+    stored = _payload_items(payload)
+    if not stored:
+        raise QueuePayloadError("radist launch payload missing")
+    for item in stubs:
+        item_id = item.get("id")
+        extra = stored.get(item_id)
+        if not isinstance(extra, dict) or "references" not in extra:
+            raise QueuePayloadError("radist launch payload incomplete:" + str(item_id))
+
+
 def hydrate_queue(queue, payload):
     """Return a queue whose items again contain the stored launch fields."""
     if not isinstance(queue, dict):
         return queue
-    stored = (payload or {}).get("items") if isinstance(payload, dict) else None
-    if not isinstance(stored, dict) or not stored:
+    require_payload(queue, payload)
+    stored = _payload_items(payload)
+    if not stored:
         return queue
     items = []
     for item in queue.get("items") or []:
@@ -52,7 +96,13 @@ def hydrate_queue(queue, payload):
     return out
 
 
-def dehydrate_queue(queue):
+def _existing_payload_item(existing_payload, item_id):
+    stored = _payload_items(existing_payload)
+    extra = stored.get(item_id) if stored else None
+    return extra if isinstance(extra, dict) else None
+
+
+def dehydrate_queue(queue, existing_payload=None):
     """Split bulky Radist fields out of the live queue. Other projects stay inline."""
     if not isinstance(queue, dict):
         raise ValueError("invalid launch queue")
@@ -66,7 +116,12 @@ def dehydrate_queue(queue):
         if not item_id:
             live_items.append(item)
             continue
-        payload_items[item_id] = {k: v for k, v in item.items() if k not in LIVE_KEYS}
+        extra = {k: v for k, v in item.items() if k not in LIVE_KEYS}
+        if "references" not in extra:
+            extra = _existing_payload_item(existing_payload, item_id)
+            if not isinstance(extra, dict) or "references" not in extra:
+                raise QueuePayloadError("refusing to write unhydrated radist stub:" + str(item_id))
+        payload_items[item_id] = extra
         live_items.append({k: item[k] for k in LIVE_KEYS if k in item})
     live = dict(queue)
     live["items"] = live_items
@@ -86,16 +141,19 @@ def load_queue(root, default=None):
     queue = _read(root / QUEUE, default)
     if not isinstance(queue, dict):
         return queue
-    return hydrate_queue(queue, _read(root / PAYLOAD, {}))
+    if radist_stubs(queue):
+        payload = _read_required(root / PAYLOAD)
+    else:
+        payload = _read(root / PAYLOAD, {})
+    return hydrate_queue(queue, payload)
 
 
 def save_queue(root, queue):
     root = Path(root)
-    live, payload = dehydrate_queue(queue)
-    (root / QUEUE).write_text(json.dumps(live, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     payload_path = root / PAYLOAD
-    if payload["items"]:
-        payload_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    elif payload_path.exists() and not payload["items"]:
+    existing = _read(payload_path, None) if payload_path.is_file() else None
+    live, payload = dehydrate_queue(queue, existing)
+    (root / QUEUE).write_text(json.dumps(live, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if payload["items"] or payload_path.exists():
         payload_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return live, payload

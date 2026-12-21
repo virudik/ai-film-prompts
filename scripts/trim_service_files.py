@@ -521,7 +521,7 @@ def run(root, write=False, now=None, relay_only=False, root_only=False, skip_hel
             queue = load_json(qp)
             if not pid:
                 import queue_store
-                queue = queue_store.hydrate_queue(queue, load_json(root / queue_store.PAYLOAD) if (root / queue_store.PAYLOAD).is_file() else {})
+                queue = queue_store.load_queue(root, queue)
             stored = load_json(arch) if arch.is_file() else None
             res = trim_queue(queue, stored, now, prefix + QUEUE_ARCHIVE,
                              active_task_ids=active_ids, terminal_task_ids=terminal_ids)

@@ -661,9 +661,7 @@ def read(path):
     data = json.loads(path.read_text(encoding='utf-8'))
     if path.name == 'topview-launch-queue.json' and path.parent.name == 'ops':
         import queue_store
-        payload_path = path.parent / 'topview-launch-queue-payload.json'
-        if payload_path.is_file():
-            data = queue_store.hydrate_queue(data, json.loads(payload_path.read_text(encoding='utf-8')))
+        data = queue_store.hydrate_queue(data, queue_store._read(path.parent / 'topview-launch-queue-payload.json', {}))
     return data
 
 def main():
