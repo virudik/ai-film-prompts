@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-21T09:43:10+00:00",
-  "source_head": "d822c3efe39087bf826b444473f5f006acedb757",
-  "source_fingerprint": "85a52c88291663888ca4a33fe25888fb4eca9bd7223de4f4b22b456b41263504",
+  "checked_at": "2026-12-21T09:44:52+00:00",
+  "source_head": "da07ee1fa6afb20488b4ba781c82412b5be5b522",
+  "source_fingerprint": "a48ca5b4ddd49f030b5194c7ad663967c0a2b69dc83dd6040ea07ca985397399",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -36,17 +36,21 @@
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
     "status": "waiting_for_slot",
-    "last_completed": "08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.",
-    "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
-    "verified_at": "2026-12-08T15:04:32+00:00",
+    "last_completed": "21.12 сверка: слоты 0/6, сцена 90 больше не ждёт в живой очереди, неразобранные записи без task ID сохранены.",
+    "next_action": "Перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting без task ID. Уже отправленные пункты не повторять.",
+    "verified_at": "2026-12-21T09:41:14+00:00",
     "blockers": [
       "Topview website UI requires originating browser context; complete all-board scan and Unlimited0/price0 cannot be verified in this chat.",
       "Root launch queue has unresolved submitting/claimed entries without task IDs; reconcile before any new Create."
     ],
     "evidence": [
       {
-        "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
-        "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6"
+        "file": "topview-status.json",
+        "sha256": "4932cec66d97f80e7110d655acb02bcd58e6be4156d3073b1b56772c5d4ee79f"
+      },
+      {
+        "file": "ops/topview-launch-queue.json",
+        "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c"
       }
     ],
     "read_next": [
@@ -55,11 +59,11 @@
     ],
     "checkpoint": {
       "file": "reports/current-work-checkpoint.md",
-      "anchor": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main",
-      "sha256": "9de00de1f6f977c23d02b0cfe47d773027d9e6e21a80b909d46b9621b9156321"
+      "anchor": "# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main",
+      "sha256": "0b2b57240fe352eb5e1b1b8d1e797a3aa3f53fd0328808a04e788b549b6a7361"
     }
   },
-  "checkpoint_text": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Фокус регистра (`work-resume-register.json` → `resume_focus`) прежний: `SEREGIUS-SHIFT-20261113-T611U`. Отдельной записи работы для сцены 90 в регистре нет, новый ID не заводился. Пакет `shadow/resume-packet.json` с 02.12 был `needs_recovery` («selected checkpoint hash mismatch»): при записи 02.12 SHA-256 раздела контрольной точки посчитали вместе с закрывающим разделителем `---`, а проверка (`scripts/resume_state.py`) его отбрасывает. Текст раздела не менялся.\n- Фактическая работа Серёгиуса с 05.12 — сцена 90 «Реклама 2000-х со звёздными войнами» (S90A–S90S), поставлена в очередь 05.12.2026 по поручению владельца t1101u. В очереди `ops/topview-launch-queue.json` (обновлена 07.12.2026 22:05 UTC): 14 элементов сцены 90 `submitted` (S90A–S90L, S90A-WAN30-R2, S90E-WAN30-R2), 7 `waiting_for_slot` (S90M–S90S).\n- Телеметрия `topview-status.json` 08.12.2026 14:40 UTC (17:40 МСК): занято 4 из 6 слотов, все сцена 90, `init`: S90A-WAN30-R2, S90L, S90K, S90E-WAN30-R2. Последняя отправка — S90E-WAN30-R2 08.12.2026 10:47 МСК, один Create, Unlimited, 0 кредитов; квитанция `reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json`.\n- Неразобранные записи очереди без task ID сохраняются: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не сбрасывать и не повторять.\n- Следующий шаг: при освобождении слота сверить свежую очередь и антидубли, затем по разрешённой очереди следующий элемент сцены 90 из S90M–S90S (бесплатный маршрут — `ops/TOPVIEW-FREE-LAUNCH.md`). Уже отправленные части сцены 90 не повторять. Success ≠ approval, приёмка — владельцу.\n\nchecked_at: 2026-12-08T15:04:00+00:00\n",
+  "checkpoint_text": "# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Сверка 21.12.2026 по свежему main, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-21T09:10:35Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.\n- Сцена 90 в живом списке `items` больше не ждёт слот: её пункты уже в `archived_items`. Отправленное не повторять. Success ≠ approval.\n- Неразобранные записи без task ID сохранены и не сбрасывались: 18-S01-SEED20, 18-S02-SEED20, 18-S03-SEED20, 18-S04-SEED20, S28-A5-20261023, S89D-WAN30-R2, S89F-WAN30, S89F-WAN30-R2. Их нужно сверять, не повторять.\n- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.\n\nchecked_at: 2026-12-21T09:41:14+00:00\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -913,8 +917,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "c25c6b7caca48f1325ce43229994aecf41c5789bbe78cdae9bbf4bd764d649d9",
-      "bytes": 1018598
+      "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c",
+      "bytes": 392143
     },
     {
       "file": "project-status.json",
@@ -923,18 +927,13 @@
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "108755717c3e4ad7718a9061004307e7f9a3f33f9497a179e9836db4605f7d0b",
-      "bytes": 11592
+      "sha256": "e250d8921117896754d4bf409a41121cb8421a8b976a81d8bee079c9aaf99eca",
+      "bytes": 12914
     },
     {
       "file": "reports/handoff-receipts.json",
       "sha256": "58551c5b43d201a72f0e6a3d0357952cd029f9cc8fa175af6a35b828834c7f36",
       "bytes": 101271
-    },
-    {
-      "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
-      "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6",
-      "bytes": 2236
     },
     {
       "file": "shadow/current-checkpoint.md",
@@ -947,15 +946,20 @@
       "bytes": 32910
     },
     {
+      "file": "topview-status.json",
+      "sha256": "4932cec66d97f80e7110d655acb02bcd58e6be4156d3073b1b56772c5d4ee79f",
+      "bytes": 42001
+    },
+    {
       "file": "video-prompts.md",
       "sha256": "864c466d84356ec8b840b2d255b3e02ef61737d66be17fb3f05c2883a19881ca",
       "bytes": 2462832
     },
     {
       "file": "work-resume-register.json",
-      "sha256": "a7223e62d3c061759a6cf92265947fa138e7ae101968ff54bc30d63cef8b8897",
-      "bytes": 96575
+      "sha256": "49a13ec4450f9d9b54da4e963360d90c1ced6b22ea82449c637b664cb0868c0e",
+      "bytes": 96285
     }
   ],
-  "packet_bytes": 7571
+  "packet_bytes": 6125
 }

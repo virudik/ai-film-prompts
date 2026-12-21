@@ -78,7 +78,8 @@ class HeavyReferenceShaTests(unittest.TestCase):
 class RealQueueTests(unittest.TestCase):
     def test_real_queue_has_no_preview_only_missing_references(self):
         """Every waiting input that moved to Yandex resolves through the index (no false missing_reference)."""
-        queue = json.loads((ROOT / 'ops/topview-launch-queue.json').read_text(encoding='utf-8'))
+        import queue_store
+        queue = queue_store.load_queue(ROOT)
         index = json.loads((ROOT / qr.HEAVY_INDEX).read_text(encoding='utf-8'))['items']
         for item in queue.get('items', []):
             if item.get('state') in qr.FINAL:

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Live task checkpoint register for ChatGPT/Claude 'Продолжай' handoff. No task inferred from historical chats.",
-  "last_updated_at": "2026-12-08T15:04:32+00:00",
+  "last_updated_at": "2026-12-21T09:41:14+00:00",
   "active_work": [
     {
       "work_id": "SEREGIUS-SHIFT-20261113-T611U",
@@ -9,22 +9,26 @@
       "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
       "status": "waiting_for_slot",
       "created_at": "2026-11-13T14:05:00Z",
-      "updated_at": "2026-12-08T15:04:32+00:00",
-      "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
+      "updated_at": "2026-12-21T09:41:14+00:00",
+      "next_action": "Перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting без task ID. Уже отправленные пункты не повторять.",
       "recovery": {
         "schema_version": 1,
-        "verified_at": "2026-12-08T15:04:32+00:00",
-        "last_completed": "08.12 сверка: живая работа Серёгиуса — сцена 90; S90A–S90L и R2 отправлены, S90M–S90S ждут слота; слоты 4/6 (телеметрия 08.12 17:40 МСК). Пакет с 02.12 был needs_recovery из-за SHA раздела вместе с разделителем ---.",
-        "next_action": "При освобождении слота сверить свежую очередь и антидубли; затем следующий разрешённый элемент сцены 90 из S90M–S90S. Отправленные части сцены 90 не повторять; claimed/submitting без task ID сверять, не сбрасывать.",
+        "verified_at": "2026-12-21T09:41:14+00:00",
+        "last_completed": "21.12 сверка: слоты 0/6, сцена 90 больше не ждёт в живой очереди, неразобранные записи без task ID сохранены.",
+        "next_action": "Перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting без task ID. Уже отправленные пункты не повторять.",
         "checkpoint": {
           "file": "reports/current-work-checkpoint.md",
-          "anchor": "# 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main",
-          "sha256": "9de00de1f6f977c23d02b0cfe47d773027d9e6e21a80b909d46b9621b9156321"
+          "anchor": "# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main",
+          "sha256": "0b2b57240fe352eb5e1b1b8d1e797a3aa3f53fd0328808a04e788b549b6a7361"
         },
         "evidence": [
           {
-            "file": "reports/topview-queue-2026-12-08/S90E-WAN30-R2-2026-12-08T074750Z.json",
-            "sha256": "84443f7a1fad13adfbb46b3efa0d5ae4f6221f16c5632f956bc75f46cca14fd6"
+            "file": "topview-status.json",
+            "sha256": "4932cec66d97f80e7110d655acb02bcd58e6be4156d3073b1b56772c5d4ee79f"
+          },
+          {
+            "file": "ops/topview-launch-queue.json",
+            "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c"
           }
         ],
         "read_next": [

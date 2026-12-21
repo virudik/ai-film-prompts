@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T08:29:07Z",
+  "checked_at": "2026-12-21T09:41:15Z",
   "status": "warn",
-  "warnings": 8,
-  "info": 5,
+  "warnings": 3,
+  "info": 13,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -50,39 +50,57 @@
     },
     {
       "level": "info",
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-COORDINATION.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-COORDINATION.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-ENTRY.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-ENTRY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-RECEIPT-PROVENANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-RECEIPT-PROVENANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/PRIMARY-BACKUP-WAKE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/PRIMARY-BACKUP-WAKE.md"
+    },
+    {
+      "level": "info",
       "code": "ops-unchecked",
       "text": "ops/SHIFT-HANDOVER-PROJECTS.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
       "file": "ops/SHIFT-HANDOVER-PROJECTS.md"
     },
     {
-      "level": "warn",
-      "code": "queue-scene-gone",
-      "text": "В очереди запуска ждут сцены, которых уже нет в мастере (в фильме или закрыты): 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35. Их элементы очереди закрыть.",
-      "file": "ops/topview-launch-queue.json"
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SITE-ALERT-ACCEPTANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/SITE-ALERT-ACCEPTANCE.md"
     },
     {
-      "level": "warn",
-      "code": "service-file-size",
-      "text": "ops/topview-launch-queue.json: 1018 КБ (предел 400 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
-      "file": "ops/topview-launch-queue.json"
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SITE-ALERT-V2-RECEIVER.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/SITE-ALERT-V2-RECEIVER.md"
     },
     {
-      "level": "warn",
-      "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 231 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
-      "file": "reports/topview-event-wake.json"
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-RETRY.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-RETRY.md"
     },
     {
-      "level": "warn",
-      "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (11).",
-      "file": "shadow/resume-packet.json"
-    },
-    {
-      "level": "warn",
-      "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (11).",
-      "file": "projects/stikhiy/shadow/resume-packet.json"
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/dance-model-comparison.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/dance-model-comparison.md"
     }
   ]
 }

@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-21T09:43:10+00:00",
-  "source_head": "d822c3efe39087bf826b444473f5f006acedb757",
-  "source_fingerprint": "9c6ed2bd0526c67f6ac32633ef33e02a4444d42708239a0234c5e113b07c6552",
+  "checked_at": "2026-12-21T09:44:52+00:00",
+  "source_head": "da07ee1fa6afb20488b4ba781c82412b5be5b522",
+  "source_fingerprint": "73f9f6e2b1e178102652d1a4e33d94507b00583bb60e62cdc3b2eaafdf159cae",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -15,14 +15,18 @@
     "work_id": "STIKHIY-SCENE1-20261118",
     "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
     "status": "awaiting_editorial_review",
-    "last_completed": "08.12: сцена 1 v3 «как в сериале» готова — 41 шот 1-V01…1-V41; актуальный монтаж v3.1 04:36 (https://yadi.sk/i/kA3V72DPtKXzwA), прежний v3 сохранён.",
-    "next_action": "Приёмка монтажа v3.1 — за владельцем; без его решения новые генерации и версии не запускать.",
-    "verified_at": "2026-12-08T15:26:58+00:00",
+    "last_completed": "21.12 сверка: сцена 1 уже имеет более поздние версии на сайте, Wan 1-W401…1-W403 отправлены, 1-W404…1-W407 ждут слот; приёмка за владельцем.",
+    "next_action": "Ждать решение владельца по просмотру готовых версий сцены 1. Без его решения новые генерации не запускать; отправленные Wan-части не повторять.",
+    "verified_at": "2026-12-21T09:41:14+00:00",
     "blockers": [],
     "evidence": [
       {
-        "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
-        "sha256": "aa664a63074413369f2adec5c4e660c0be474460e88ae7d612459da9cc45878e"
+        "file": "projects/stikhiy/HANDOFF.md",
+        "sha256": "6a65ef5f865d6d3601c709478341b187542c6119405049a88ac4a9077d7ea837"
+      },
+      {
+        "file": "ops/topview-launch-queue.json",
+        "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c"
       }
     ],
     "read_next": [
@@ -30,11 +34,11 @@
     ],
     "checkpoint": {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "anchor": "# 08.12.2026 — Стахий: сцена 1 v3 «как в сериале» готова, актуальный монтаж v3.1",
-      "sha256": "4b660863b90bd2862aab264780fabc418c1a7c9c1b0714aff0374cc9ce4d1783"
+      "anchor": "# 21.12.2026 — Стахий: сверка сцены 1 по живому состоянию",
+      "sha256": "29a744d989043e145b2140dab1e4a630186673fb03cadb4eb3c8d857a653b3c5"
     }
   },
-  "checkpoint_text": "# 08.12.2026 — Стахий: сцена 1 v3 «как в сериале» готова, актуальный монтаж v3.1\n\nwork_id: STIKHIY-SCENE1-20261118\n\n- Сцена 1 v3 «как в сериале» готова (08.12.2026): 41 шот 1-V01…1-V41, монтаж 04:36. Больше диалогов, динамики и крупных планов; закадровый голос звучит дважды (S38, S41). Сценарий и покадровый план — `projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md`. Коммит 2cb173413.\n- Актуальный монтаж — v3.1: https://yadi.sk/i/kA3V72DPtKXzwA (04:36, 1080×1920). В v3.1 перегенерированы шоты S01, S35, S36, S38, S39, S41, их промты исправлены. Прежний монтаж v3 сохранён: https://yadi.sk/i/Cgb2x5TEYPsI3g. Коммит a499a5e1d.\n- Следующий шаг: приёмка v3.1 — за владельцем. Без его решения новые генерации и новые версии не запускать.\n\nchecked_at: 2026-12-08T15:27:00+00:00\n",
+  "checkpoint_text": "# 21.12.2026 — Стахий: сверка сцены 1 по живому состоянию\n\nwork_id: STIKHIY-SCENE1-20261118\n\n- Сверка 21.12.2026 по хендофу проекта, очереди и телеметрии. Новые генерации и новые версии монтажа в этой сверке не запускались. Приёмка роликов остаётся за владельцем.\n- В корневой очереди части Wan: отправлены 1-W401-WAN30, 1-W402-WAN30, 1-W403-WAN30; ждут слот 1-W404-WAN30, 1-W405-WAN30, 1-W406-WAN30, 1-W407-WAN30. Отправленное не повторять.\n- В хендофе проекта на сайте уже есть более поздние версии сцены 1, включая v5 и v6 от 16.12.2026; они ждут просмотра владельцем. Прежние монтажи не удалять.\n- Следующий шаг: ждать решение владельца по просмотру готовых версий. Без его решения новые генерации не запускать. Очередь Wan 1-W404-WAN30, 1-W405-WAN30, 1-W406-WAN30, 1-W407-WAN30 не стартовать вне обычного бесплатного протокола и только когда слот свободен и пункт разрешён.\n\nchecked_at: 2026-12-21T09:41:14+00:00\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -194,6 +198,11 @@
       "bytes": 43825
     },
     {
+      "file": "ops/topview-launch-queue.json",
+      "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c",
+      "bytes": 392143
+    },
+    {
       "file": "project-status.json",
       "sha256": "d815e69a53bf9bfec050b03ed2ee8028b8185ded5c11caa69ec8b971d5df9904",
       "bytes": 30047
@@ -229,14 +238,9 @@
       "bytes": 8337
     },
     {
-      "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
-      "sha256": "aa664a63074413369f2adec5c4e660c0be474460e88ae7d612459da9cc45878e",
-      "bytes": 11341
-    },
-    {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "sha256": "d8089a432c7708c0b6b09ea498cad21c37569c4e260b19f9ea069ae0ff0c69d5",
-      "bytes": 6907
+      "sha256": "ae0abe786b42dc280195392789fdc3a893ed4db5a67b6e939df96308f042a5f7",
+      "bytes": 8354
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
@@ -245,8 +249,8 @@
     },
     {
       "file": "projects/stikhiy/work-resume-register.json",
-      "sha256": "e5b6279f3a8bb3ff51a8c96d70800c6d0030a409308d218f17280db6b21506b8",
-      "bytes": 3457
+      "sha256": "bd8b9828f706626814591f97e86ef17e2d1b8afbbc48b8ad067aa569d99dd557",
+      "bytes": 3759
     },
     {
       "file": "shadow/current-checkpoint.md",
@@ -264,5 +268,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5489
+  "packet_bytes": 5907
 }
