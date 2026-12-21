@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-21T05:13:20+00:00",
-  "source_head": "6b71e9149280eee50ab631e7d7bd04c496b29129",
-  "source_fingerprint": "4e48524b0c11f9047cc6a03ae718e6fd1185b7efe3d8116e1a0850213206d950",
+  "checked_at": "2026-12-21T05:23:13+00:00",
+  "source_head": "e90aa72a0c0355a1df590812a5978dd77707ac7d",
+  "source_fingerprint": "6efd76091608ec4c189ca329742faaff2e7fb2f96f5d9025ca18ea770d29e5e6",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -225,8 +225,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "de772aac17a4856064fff1a48da2c457c769403c6ebdf6b18f897748582d4ec1",
-      "bytes": 8337
+      "sha256": "92ca868501ed2663296a7d0a13db46f04f0766cfb54c7b34c9fd8660023556b8",
+      "bytes": 8335
     },
     {
       "file": "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md",
