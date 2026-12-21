@@ -1,29 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T08:29:07Z",
+  "checked_at": "2026-12-21T06:59:35Z",
   "status": "warn",
-  "warnings": 8,
-  "info": 5,
+  "warnings": 5,
+  "info": 11,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
-    {
-      "level": "warn",
-      "code": "handoff-size",
-      "text": "Хендоф 56 КБ (цель до 35 КБ): старые блоки перенести в журнал archive/handoff-log.md.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "handoff-now-stale",
-      "text": "Верхний блок хендофа от 16.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
-    {
-      "level": "warn",
-      "code": "broken-ref",
-      "text": "NEW-CHAT-HANDOFF.md ссылается на файл `edit4.json`, которого нет в репозитории.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -44,15 +26,51 @@
     },
     {
       "level": "info",
-      "code": "ops-unchecked",
-      "text": "ops/CURRENT-WORK.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
-      "file": "ops/CURRENT-WORK.md"
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-COORDINATION.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-COORDINATION.md"
     },
     {
       "level": "info",
-      "code": "ops-unchecked",
-      "text": "ops/SHIFT-HANDOVER-PROJECTS.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
-      "file": "ops/SHIFT-HANDOVER-PROJECTS.md"
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-ENTRY.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-ENTRY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/LAUNCHER-RECEIPT-PROVENANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/LAUNCHER-RECEIPT-PROVENANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/PRIMARY-BACKUP-WAKE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/PRIMARY-BACKUP-WAKE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SITE-ALERT-ACCEPTANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/SITE-ALERT-ACCEPTANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/SITE-ALERT-V2-RECEIVER.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/SITE-ALERT-V2-RECEIVER.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TOPVIEW-RETRY.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/TOPVIEW-RETRY.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/dance-model-comparison.md: проверялся 07.12.2026, больше 14 дней назад.",
+      "file": "ops/dance-model-comparison.md"
     },
     {
       "level": "warn",
@@ -75,13 +93,13 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (11).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (12).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (11).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (12).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
