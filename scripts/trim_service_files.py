@@ -51,6 +51,8 @@ KEEP_DONE = 10
 SUBMITTED_DAYS = 7
 KEEP_RELAY_EVENTS = 100
 RELAY_DAYS = 30
+RELAY_SIZE_KEEP = 15
+RELAY_MAX_BYTES = 200_000
 RELAY_REPORT = "reports/topview-event-wake.json"
 RELAY_ARCHIVE = "archive/reports/topview-event-wake-archive.json"
 RELAY_TERMINAL = frozenset({"submitted", "launched", "completed", "success", "done",
@@ -290,15 +292,29 @@ def run_relay(root, write, now):
     if not path.is_file():
         return []
     data = load_json(path)
-    # Ordinary cycles don't load the growing archive at all.
-    if trim_relay_events(data, None, now) is None:
-        return []
     arch = Path(root) / RELAY_ARCHIVE
-    res = trim_relay_events(data, load_json(arch) if arch.is_file() else None, now)
-    if write:
-        dump_relay_json(arch, res[1])  # persist original details before removing them from the live file
-        dump_relay_json(path, res[0])
-    return ["seregius: Relay → архив {} событий; точные ID сохранены".format(res[2])]
+    report = []
+    # Ordinary cycles don't load the growing archive at all.
+    if trim_relay_events(data, None, now) is not None:
+        res = trim_relay_events(data, load_json(arch) if arch.is_file() else None, now)
+        data = res[0]
+        if write:
+            dump_relay_json(arch, res[1])  # persist original details before removing them from the live file
+            dump_relay_json(path, data)
+        report.append("seregius: Relay → архив {} событий; точные ID сохранены".format(res[2]))
+    # The 100/30-day window can leave the journal over the health limit when most
+    # receipts are recent but already terminal. Keep unresolved receipts and a short tail.
+    live_bytes = len(json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8")) + 1
+    if live_bytes > RELAY_MAX_BYTES:
+        res = trim_relay_events(data, load_json(arch) if arch.is_file() else None, now,
+                                keep=RELAY_SIZE_KEEP, days=3650)
+        if res:
+            data = res[0]
+            if write:
+                dump_relay_json(arch, res[1])
+                dump_relay_json(path, data)
+            report.append("seregius: Relay → архив {} завершённых событий из-за размера журнала".format(res[2]))
+    return report
 
 
 def dump_relay_json(path, data):
@@ -503,6 +519,9 @@ def run(root, write=False, now=None, relay_only=False, root_only=False, skip_hel
                         if isinstance(e, dict) and e.get("source", "topview") == "topview":
                             terminal_ids.add(e.get("task_id") or key)
             queue = load_json(qp)
+            if not pid:
+                import queue_store
+                queue = queue_store.hydrate_queue(queue, load_json(root / queue_store.PAYLOAD) if (root / queue_store.PAYLOAD).is_file() else {})
             stored = load_json(arch) if arch.is_file() else None
             res = trim_queue(queue, stored, now, prefix + QUEUE_ARCHIVE,
                              active_task_ids=active_ids, terminal_task_ids=terminal_ids)
@@ -518,7 +537,11 @@ def run(root, write=False, now=None, relay_only=False, root_only=False, skip_hel
                     name, ", ".join(owner["ambiguous"])))
             if write and (res or owner["moved"]):
                 dump_json(arch, stored if stored is not None else owner["archive"])
-                dump_json(qp, queue)
+                if not pid:
+                    import queue_store
+                    queue_store.save_queue(root, queue)
+                else:
+                    dump_json(qp, queue)
     return report
 
 

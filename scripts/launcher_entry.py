@@ -60,6 +60,7 @@ def materialize_snapshot(root, sha, destination):
         target.write_bytes(data)
     for path in (lc.CONFIG, lc.LOCK, lc.QUEUE):
         copy_blob(path, required=True)
+    copy_blob('ops/topview-launch-queue-payload.json')
     # The heavy-file index proves original SHAs of inputs that are only previews in the tree.
     for path in (ledger_tools.PATH, 'topview-task-map.json', 'topview-status.json', queue_readiness.HEAVY_INDEX):
         copy_blob(path)
@@ -106,6 +107,13 @@ def unchanged_claim_history(root, session, current_sha):
     baseline_ledger = None
     for sha in [base] + list(reversed(commits)):
         queue = json.loads(subprocess.check_output(['git','-C',str(root),'show',sha+':'+lc.QUEUE]))
+        payload = {}
+        exists = subprocess.run(['git','-C',str(root),'cat-file','-e',sha+':ops/topview-launch-queue-payload.json'],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if exists.returncode == 0:
+            payload = json.loads(subprocess.check_output(['git','-C',str(root),'show',sha+':ops/topview-launch-queue-payload.json']))
+        import queue_store
+        queue = queue_store.hydrate_queue(queue, payload)
         if digest(one_item(queue, session['item_id'])) != session['base_item_sha']:
             raise lc.Blocked('claim_item_changed_in_main_history')
         ledger = subprocess.check_output(['git','-C',str(root),'show',sha+':'+ledger_tools.PATH])
@@ -181,7 +189,11 @@ def step(root, phase, request, session, now, main_sha):
                        expected_payload_sha=updated['claim']['intent_payload_sha256'])
     changed_queue = copy.deepcopy(queue)
     changed_queue['items'][queue['items'].index(item)] = updated
-    files = {lc.QUEUE: changed_queue}
+    import queue_store
+    live_queue, payload = queue_store.dehydrate_queue(changed_queue)
+    files = {lc.QUEUE: live_queue}
+    if payload.get('items'):
+        files[queue_store.PAYLOAD] = payload
     if updated_ledger is not None:
         files[ledger_tools.PATH] = updated_ledger
     return {'phase': phase, 'expected_main_sha': main_sha, 'files': files,

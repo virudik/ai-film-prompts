@@ -657,7 +657,14 @@ def release_exact(lock, actor, now):
     return out
 
 def read(path):
-    return json.loads(Path(path).read_text(encoding='utf-8'))
+    path = Path(path)
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if path.name == 'topview-launch-queue.json' and path.parent.name == 'ops':
+        import queue_store
+        payload_path = path.parent / 'topview-launch-queue-payload.json'
+        if payload_path.is_file():
+            data = queue_store.hydrate_queue(data, json.loads(payload_path.read_text(encoding='utf-8')))
+    return data
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
@@ -716,7 +723,8 @@ def main():
                 if updated_ledger is not None:
                     # Consume locally first: a local crash must fail closed. Git publication MUST include both paths.
                     (args.root / run_ledger.PATH).write_text(json.dumps(updated_ledger, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
-                (args.root / QUEUE).write_text(json.dumps(queue, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+                import queue_store
+                queue_store.save_queue(args.root, queue)
         if args.write and path:
             path.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
         print(json.dumps(result, ensure_ascii=False, indent=2)); return 0

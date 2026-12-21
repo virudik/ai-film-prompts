@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-21T09:12:31Z",
-  "revision_date": "20.12.2026",
+  "synced_at": "2026-12-21T09:41:14Z",
+  "revision_date": "21.12.2026",
   "master_declared_last_full_sync": "20.12.2026 · расширен и полностью расписан весь 17-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–19, Эпохи 1/17–17/17): усилены образы Хана Соло (Сцена 8) и Индианы Джонса (Сцена 10), добавлены 6 новых серий (Сцены 14–19, 48 новых промтов); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1580u`).",
-  "canonical_master_sha256": "2d6b2bafe97f51eafa6e539db94a06ecd891ee0e2b31592b9ea416d3772e3344",
-  "canonical_revision_sha256": "610e9bcb54482684bfacce1b6fbeeff4b25b48240d5c89a6b0e723ee0ab5b94b",
-  "canonical_master_bytes": 653340,
+  "canonical_master_sha256": "6cda8328c59be659bde7c0b0d1e2221c170d0adf11e2357aefb6e94d034aa88c",
+  "canonical_revision_sha256": "1fedef23476ea009bf23472cefc3f6ff7827ed59294f47c3290acbd6630345ef",
+  "canonical_master_bytes": 665641,
   "scenes": 19,
   "prompt_texts": 139,
   "work_items": [],
@@ -44,7 +44,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 23.796,
+    "age_hours_at_status_build": 24.274,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -122,7 +122,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 23.796,
+      "age_hours": 24.274,
       "blocking": false
     },
     "topview_task_map": {
@@ -589,10 +589,10 @@
     }
   },
   "audit_fingerprint": {
-    "revision_date": "20.12.2026",
-    "synced_at": "2026-12-21T09:12:31Z",
-    "canonical_master_sha256": "2d6b2bafe97f51eafa6e539db94a06ecd891ee0e2b31592b9ea416d3772e3344",
-    "canonical_revision_sha256": "610e9bcb54482684bfacce1b6fbeeff4b25b48240d5c89a6b0e723ee0ab5b94b",
+    "revision_date": "21.12.2026",
+    "synced_at": "2026-12-21T09:41:14Z",
+    "canonical_master_sha256": "6cda8328c59be659bde7c0b0d1e2221c170d0adf11e2357aefb6e94d034aa88c",
+    "canonical_revision_sha256": "1fedef23476ea009bf23472cefc3f6ff7827ed59294f47c3290acbd6630345ef",
     "scene_count": 19,
     "prompt_count": 139,
     "scene_ids": [

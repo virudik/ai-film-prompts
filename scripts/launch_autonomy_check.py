@@ -122,7 +122,8 @@ def verdict(launch_list, free_seen, ready, launcher_health=None):
 
 
 def build(repo, hours, now, log_lines):
-    queue = json.loads((Path(repo) / "ops/topview-launch-queue.json").read_text(encoding="utf-8"))
+    import queue_store
+    queue = queue_store.load_queue(repo)
     since = now - timedelta(hours=hours)
     archive = read_json(Path(repo) / "archive/ops/topview-launch-queue-archive.json")
     # Current entries win deduplication; archived completed tasks remain historical evidence.

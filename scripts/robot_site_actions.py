@@ -336,7 +336,8 @@ class SupabaseStore:
 
 
 def load_files(root):
-    return {QUEUE: read_json(root, QUEUE, {}), INBOX: read_json(root, INBOX, EMPTY_INBOX),
+    import queue_store
+    return {QUEUE: queue_store.load_queue(root, {}), INBOX: read_json(root, INBOX, EMPTY_INBOX),
             INBOX_ARCHIVE: read_json(root, INBOX_ARCHIVE, {"schema_version": 1, "tasks": []}),
             REF_REVIEW: read_json(root, REF_REVIEW, EMPTY_REVIEW), LOCK: read_json(root, LOCK, {})}
 
@@ -359,6 +360,12 @@ def run(root, store, git, *, now=None, sync=True, dry=False):
                 print(f"  {row['action']} сцена {row.get('scene_id')}: → {st}")
             return 0
         if new_files:
+            if QUEUE in new_files:
+                import queue_store
+                live, payload = queue_store.dehydrate_queue(json.loads(new_files[QUEUE]))
+                new_files[QUEUE] = dumps(live)
+                if payload.get("items"):
+                    new_files[queue_store.PAYLOAD] = dumps(payload)
             for name, text in new_files.items():
                 atomic_json(root / name, json.loads(text))
             what = ", ".join(sorted({r["action"] for r, _, _ in acks})) or "inbox"
