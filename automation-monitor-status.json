@@ -218,7 +218,8 @@
       "result:b19b26d4ccac49598dd7aa1f99530bfa",
       "result:d6129446bc6e4fbea8d456aaec3e4959",
       "result:3fa1c6a0cf2444288c0cb07008e78e3f",
-      "result:59e634345ec743608594cc52f78abff7"
+      "result:59e634345ec743608594cc52f78abff7",
+      "result:f3a288fdd0a8428289190d56615694c7"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -334,31 +335,32 @@
       "result:b19b26d4ccac49598dd7aa1f99530bfa",
       "result:d6129446bc6e4fbea8d456aaec3e4959",
       "result:3fa1c6a0cf2444288c0cb07008e78e3f",
-      "result:59e634345ec743608594cc52f78abff7"
+      "result:59e634345ec743608594cc52f78abff7",
+      "result:f3a288fdd0a8428289190d56615694c7"
     ],
     "robot_rewake": {
-      "episode": "6ab6630d",
-      "count": 22,
-      "last_at": "2026-12-22T01:10:39Z",
+      "episode": "41ace699",
+      "count": 0,
+      "last_at": "2026-12-22T02:04:48Z",
       "sequence": 264,
-      "first_at": "2026-12-21T02:00:43Z",
-      "last_event_id": "slots:6ab6630d:264",
+      "first_at": "2026-12-22T02:04:48Z",
+      "last_event_id": "result:f3a288fdd0a8428289190d56615694c7",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
-      "episode": "6ab6630d",
-      "event_id": "slots:6ab6630d:264",
-      "target": "backup",
-      "actor": "dot",
+      "episode": "41ace699",
+      "event_id": "result:f3a288fdd0a8428289190d56615694c7",
+      "target": "primary",
+      "actor": "grok",
       "primary_actor": "grok",
       "backup_actor": "dot",
-      "reason": "backup_recovery_check",
-      "attempted_at": "2026-12-22T01:10:39Z"
+      "reason": "new_episode",
+      "attempted_at": "2026-12-22T02:04:48Z"
     }
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-22T02:00:36Z",
+      "checked_at": "2026-12-22T02:04:45Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -376,8 +378,8 @@
   },
   "health": "ok",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-22T02:00:39Z",
-    "completed_at": "2026-12-22T02:00:39Z",
+    "started_at": "2026-12-22T02:04:48Z",
+    "completed_at": "2026-12-22T02:04:48Z",
     "health": "ok",
     "phases_completed": [
       "role_check",
@@ -448,8 +450,8 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-22T02:00:39Z",
-  "last_successful_cycle_at": "2026-12-22T02:00:39Z",
+  "last_completed_cycle_at": "2026-12-22T02:04:48Z",
+  "last_successful_cycle_at": "2026-12-22T02:04:48Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
     "title": "AI Film — единый монитор",
@@ -464,13 +466,13 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-22T02:00:39Z"
+    "robot": "2026-12-22T02:04:48Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-22T02:00:39Z"
+    "robot": "2026-12-22T02:04:48Z"
   },
   "previous_primary_automation": {
     "id": "trig_014eEvBooAV2hxx1asRo9snm",
@@ -581,10 +583,10 @@
   "launcher_health": {
     "state": "reconciliation_required",
     "unresolved": true,
-    "episode": "6ab6630d",
-    "unresolved_since": "2026-12-21T02:00:43Z",
+    "episode": "41ace699",
+    "unresolved_since": "2026-12-22T02:04:48Z",
     "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 2,
+    "free_slots_global": 3,
     "actionable_items": [
       "18-S05-SEED20",
       "18-S06-SEED20",
@@ -623,6 +625,6 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "6ab6630d",
-    "checked_at": "2026-12-22T01:20:39Z"
+    "checked_at": "2026-12-22T02:04:48Z"
   }
 }
