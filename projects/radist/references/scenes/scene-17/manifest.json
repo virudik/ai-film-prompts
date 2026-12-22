@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 17,
+  "scene_title": "Почтальон Печкин / Советская 2D-анимация",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": null,
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "33-S01",
+        "33-S02",
+        "33-S03",
+        "33-S04",
+        "33-S05",
+        "33-S06",
+        "33-S07",
+        "33-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": null,
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "33-S01",
+        "33-S02",
+        "33-S03",
+        "33-S04",
+        "33-S05",
+        "33-S06",
+        "33-S07",
+        "33-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
+      "role": "DeLorean geometry/flux/roof mount only; not epoch or style",
+      "git_blob_sha": "036a7e8c801d1a8524d317701c6e7be785d7c8f2",
+      "sha256": null,
+      "used_as": [
+        "@Image3"
+      ],
+      "shot_ids": [
+        "33-S01",
+        "33-S02",
+        "33-S03",
+        "33-S04",
+        "33-S05",
+        "33-S06",
+        "33-S07",
+        "33-S08"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "33-S01",
+      "title": "Ш01 — Солнечная деревня: почтальон Евгений на велосипеде с антенной VARIUS · 0:00–0:15 · 33-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S02",
+      "title": "Ш02 — «Я вам антенну принёс, но не отдам — сам повешу в нужное место!» · 0:15–0:30 · 33-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S03",
+      "title": "Ш03 — Профессиональная диагностика сигнала вышек вокруг дома · 0:30–0:45 · 33-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S04",
+      "title": "Ш04 — Поиск идеальной точки прямой видимости на коньке крыши · 0:45–1:00 · 33-S04",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S05",
+      "title": "Ш05 — Ювелирный монтаж VARIUS по азимуту на крыше домика · 1:00–1:15 · 33-S05",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S06",
+      "title": "Ш06 — Полный 5G на всю деревню: восторг хозяев, кота и пса! · 1:15–1:30 · 33-S06",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S07",
+      "title": "Ш07 — Велосипедный форсаж рядом с DeLorean по деревенской дороге · 1:30–1:45 · 33-S07",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "33-S08",
+      "title": "Ш08 — Портрет под озвучку Евгения + прыжок в викторианский Лондон (клиффхэнгер) · 1:45–2:00 · 33-S08",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [
+    {
+      "id": "era-style-location-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved visual anchor for Почтальон Печкин / Советская 2D-анимация (environment, lighting, palette, production design and intended art medium)."
+    },
+    {
+      "id": "era-specific-delorean-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+    }
+  ],
+  "visual_qc": {
+    "state": "not_ready_missing_era_specific_assets",
+    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+  },
+  "launch_readiness": "blocked_missing_reference_pack",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}
