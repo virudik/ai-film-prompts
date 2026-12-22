@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 16,
+  "scene_title": "Механик Зелёный / Советская 2D-фантастика",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": null,
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "32-S01",
+        "32-S02",
+        "32-S03",
+        "32-S04",
+        "32-S05",
+        "32-S06",
+        "32-S07",
+        "32-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": null,
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "32-S01",
+        "32-S02",
+        "32-S03",
+        "32-S04",
+        "32-S05",
+        "32-S06",
+        "32-S07",
+        "32-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
+      "role": "DeLorean geometry/flux/roof mount only; not epoch or style",
+      "git_blob_sha": "036a7e8c801d1a8524d317701c6e7be785d7c8f2",
+      "sha256": null,
+      "used_as": [
+        "@Image3"
+      ],
+      "shot_ids": [
+        "32-S01",
+        "32-S02",
+        "32-S03",
+        "32-S04",
+        "32-S05",
+        "32-S06",
+        "32-S07",
+        "32-S08"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "32-S01",
+      "title": "Ш01 — Прибытие на третью планету: космолёт, диковинный сад и птица-говорун · 0:00–0:15 · 32-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S02",
+      "title": "Ш02 — «Ничего хорошего не выйдет!»: космолёт потерял связь с Землёй · 0:15–0:30 · 32-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S03",
+      "title": "Ш03 — Выход на обшивку космолёта сквозь облако светящейся пыльцы · 0:30–0:45 · 32-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S04",
+      "title": "Ш04 — Установка VARIUS на корпус космолёта · 0:45–1:00 · 32-S04",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S05",
+      "title": "Ш05 — Синий луч VARIUS пробивает всю галактику до самой Земли! · 1:00–1:15 · 32-S05",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S06",
+      "title": "Ш06 — Связь восстановлена! Радость команды и птицы-говоруна · 1:15–1:30 · 32-S06",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S07",
+      "title": "Ш07 — Прощание с космолётом и старт DeLorean среди звёздных цветов · 1:30–1:45 · 32-S07",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "32-S08",
+      "title": "Ш08 — Портрет под озвучку Евгения + прыжок в русскую деревню (клиффхэнгер) · 1:45–2:00 · 32-S08",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [
+    {
+      "id": "era-style-location-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved visual anchor for Механик Зелёный / Советская 2D-фантастика (environment, lighting, palette, production design and intended art medium)."
+    },
+    {
+      "id": "era-specific-delorean-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+    }
+  ],
+  "visual_qc": {
+    "state": "not_ready_missing_era_specific_assets",
+    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+  },
+  "launch_readiness": "blocked_missing_reference_pack",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}
