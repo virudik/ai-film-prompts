@@ -55,3 +55,8 @@ Topview task IDs:
 - Никаких новых Topview Create и расходов кредитов в рамках этого аудита.
 - Сцены 6–19 остаются заблокированы до reference pack.
 - Технический success не является художественным одобрением.
+
+## Проверка публикации Pages
+
+- Workflow 51007852298 собрал сайт и загрузил Pages artifact успешно, но шаг deploy-pages завершился failure: GitHub сообщает о другом незавершённом deployment для commit b4156172040256b496b015772e9bf6d6c222f16c. Его не отменял. Новая версия сайта пока не опубликована/не подтверждена.
+- Projects status workflow 51007852359 completed success; project-status.json имеет health=ok.
