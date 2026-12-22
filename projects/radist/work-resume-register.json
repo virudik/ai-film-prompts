@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "radist",
-  "last_updated_at": "2026-12-19T22:49:01Z",
+  "last_updated_at": "2026-12-22T08:11:23.586Z",
   "active_work": [
     {
       "work_id": "RADIST-NEWYEAR-20261220",
@@ -13,6 +13,34 @@
         "Создан отдельный проект radist, перенесены сцены 1–4, Ш01–Ш03 Сцены 2 запущены в Topview Seedance 2.0 Unlimited."
       ],
       "next_step": "Дозапустить Ш04–Ш07 и Ш09 Сцены 2 по мере освобождения слотов, затем Сцена 3 (Назад в будущее) и Сцена 4 (Безумный Макс)."
+    },
+    {
+      "work_id": "RADIST-PROMPT-QA-20261222",
+      "project": "radist",
+      "title": "Комплексная редактура качества промтов и референсов всех 19 сцен",
+      "status": "in_progress",
+      "updated_at": "2026-12-22T08:11:23.586Z",
+      "completed": [
+        "Отредактированы 139 автономных промтов сцен 2–19: reference ownership/priority, full-bleed 16:9, корректная роль DeLorean 2026 для сцен 6–19.",
+        "Созданы манифесты референсов для сцен 1–19; реестр персонажей/активов синхронизирован.",
+        "Сохранены verbatim фактические данные четырёх отправленных Topview-задач S01–S04; сами задачи не менялись.",
+        "Обновлены SHA 135 неотправленных элементов общей очереди; submitted S01–S04 сохранены со старыми хешами.",
+        "project-status.json пересобран projects-sync workflow; health=ok.",
+        "Создан отчёт reports/prompt-quality-audit-2026-12-22.md."
+      ],
+      "next_step": "Дождаться и проверить GitHub Pages workflow; выполнить read-back queue/master/manifests/archive; визуально проверить оставшиеся референсы сцен 2–5. Отдельно запросить решение владельца по пропущенному 18-S08. Сцены 6–19 не READY до создания и QC эпохальных референсов.",
+      "blockers": [
+        "Не хватает эпохальных visual anchors и DeLorean variants для сцен 6–19.",
+        "Не подтверждён смысловой статус пропущенного 18-S08.",
+        "Визуальный QC всех референсов сцен 2–5 не завершён."
+      ],
+      "sources": [
+        "projects/radist/reports/prompt-quality-audit-2026-12-22.md",
+        "projects/radist/video-prompts.md",
+        "projects/radist/references/scenes/scene-1/manifest.json",
+        "projects/radist/topview-video-archive.json"
+      ],
+      "last_verified": "2026-12-22T08:xxZ"
     }
   ]
 }
