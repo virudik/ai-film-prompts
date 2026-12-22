@@ -3,16 +3,15 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-22T07:37:10+00:00",
-  "source_head": "6989b7af4e33b1206e7a067018d335458fef1170",
-  "source_fingerprint": "b814c2c2e73b7c9208a6f760fb5d0aa07e102173f7a32cf533744f5ed2b33e91",
+  "checked_at": "2026-12-22T08:03:00+00:00",
+  "source_head": "b4156172040256b496b015772e9bf6d6c222f16c",
+  "source_fingerprint": "5578cce07026c0f81c85b9fcd6fa2376e058c3ad8209f6aed9cdc7ffb17f8f54",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
-    "Malformed recovery data: missing or unsafe source: projects/radist/reports/current-work-checkpoint.md",
-    "missing or unsafe source: projects/radist/reports/current-work-checkpoint.md"
+    "explicit resume focus is missing"
   ],
   "selected_work": null,
   "checkpoint_text": "",
@@ -174,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "4dfa14f9259ba4d54c71b7e0225a481c80a453f1579b56649257f39b55820e5c",
+      "sha256": "9726a923058c90dd180cdcb44fecf5c65840581ee366fa2a4b61811280015800",
       "bytes": 30047
     },
     {
@@ -208,6 +207,11 @@
       "bytes": 18992
     },
     {
+      "file": "projects/radist/reports/current-work-checkpoint.md",
+      "sha256": "ccefe393f12984bbe16a9660ffb0b3bb69baa29c989ca657bef8cb8716180646",
+      "bytes": 4856
+    },
+    {
       "file": "projects/radist/video-prompts.md",
       "sha256": "827656dfd60f47181d58da66dc2a06a9fa456b801961caf673b95ca1123ad42f",
       "bytes": 712578
@@ -233,5 +237,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 4018
+  "packet_bytes": 3870
 }
