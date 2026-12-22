@@ -409,6 +409,7 @@
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
+```text
 Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm Russian winter holiday mood.
 REFERENCES:
 - @Image1: elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy sweater, folk patterned wool shawl) and cozy wooden log cabin interior with decorated New Year tree, warm golden fairy lights, frosted window, table with teacups and tangerines.
@@ -434,6 +435,7 @@ NEGATIVE: American Santa, modern skyscraper, distorted fingers, extra hands, pla
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
+```text
 Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.
 REFERENCES:
 - @Image1: authentic traditional Russian Ded Moroz (tall kind grandfather, lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash, white mittens) and his painted Russian wooden sleigh with burlap gift sack, warm fairy lights, and two calm grey horses in a snowy pine forest at night.
@@ -458,6 +460,7 @@ NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distort
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
+```text
 Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm Russian winter holiday mood.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, warm confident smile), wearing a black winter parka, thick knitted red scarf, dark pants, nothing on top of his head.
@@ -484,6 +487,7 @@ NEGATIVE: sign or stick on head, floating objects, opening lid on antenna, disto
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
+```text
 Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian winter magic.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, glasses, black winter jacket, red knitted scarf, bare head).
@@ -510,6 +514,7 @@ NEGATIVE: sign or stick on head, distorted logo, melting antenna, American Santa
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
+```text
 Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm cozy Russian winter evening.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, friendly warm smile), wearing a black winter jacket, thick red knitted scarf, dark trousers, completely bare head with nothing behind or above his head.
@@ -535,6 +540,7 @@ NEGATIVE: sign on head, stick on head, floating logo, text above head, distorted
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
+```text
 Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, heartwarming family moment.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses), indoors wearing a plain black short-sleeve t-shirt with his thick knitted red scarf loosely draped around his neck (exact wardrobe match for the next scene).
@@ -561,6 +567,7 @@ NEGATIVE: opening laptop lid, detached plastic strip, floating white bar, morphi
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image4 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
+```text
 Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm cozy Russian winter holiday mood.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, glasses, black short-sleeve t-shirt, thick red knitted scarf).
@@ -593,6 +600,7 @@ NEGATIVE: sign on head, floating parts, warped VARIUS logo, distorted hands, ext
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image4 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
+```text
 Cinematic festive New Year finale live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, warm genuine smile, black t-shirt, thick knitted red scarf).
@@ -657,6 +665,7 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Cinematic sci-fi adventure comedy live-action film in the spirit of Back to the Future, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, crisp 35mm movie look.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, confident playful smile), wearing a plain black t-shirt, dark jeans, sneakers.
@@ -683,6 +692,7 @@ NEGATIVE: distorted logo, wrong antenna shape, modern SUV, extra fingers, plasti
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg) · [@Image3 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
+```text
 Cinematic sci-fi western comedy live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, 35mm movie cinematography.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, dark jeans).
@@ -709,6 +719,7 @@ NEGATIVE: modern buildings in desert, paved road in 1885, distorted face, extra 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
+```text
 Cinematic spaghetti western sci-fi comedy live-action film, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, warm golden hour cinematography.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, rectangular dark-rimmed glasses, determined amused expression).
@@ -765,6 +776,7 @@ NEGATIVE: modern cars in town, distorted hat or glasses, extra hands, plastic sk
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
+```text
 Cinematic sci-fi western climax live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, dynamic 35mm movie cinematography.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, triumphant grin, black t-shirt).
@@ -790,6 +802,7 @@ NEGATIVE: modern asphalt road, distorted face, extra hands, subtitles, watermark
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)
 
+```text
 Cinematic sci-fi comedy transitioning smoothly into classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, baffled comedic expression).
@@ -852,6 +865,7 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
+```text
 Classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast chiaroscuro 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -896,6 +910,7 @@ NEGATIVE: color on skin clothing or buildings, modern cars, bald head, AI voice,
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
+```text
 Classic 1930s black-and-white film noir action chase with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -928,6 +943,7 @@ NEGATIVE: modern cars, color on skin clothing or buildings, bald head, AI voice,
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
+```text
 Classic 1930s black-and-white film noir climax with dramatic selective royal-blue energy color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: exact white square VARIUS PowerMax UNIBOX 22 antenna panel with crisp round royal-blue VARIUS logo.
@@ -953,6 +969,7 @@ NEGATIVE: color on skin clothing or buildings except selective blue VARIUS logo 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
+```text
 Classic 1930s black-and-white film noir resolution with selective royal-blue color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, confident warm smirk, mouth closed).
@@ -979,6 +996,7 @@ NEGATIVE: talking, open mouth, lip movement, color on skin clothing or buildings
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg)
 
+```text
 Classic 1930s black-and-white film noir accelerating into an explosive sci-fi time-jump color transition, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, determined focused expression).
@@ -1033,6 +1051,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, fiery orange wasteland energy with warm playful comedy.
 REFERENCES:
 - @Image1: chaotic convoy of rusted spiked wasteland buggies, dusty desert motorcycles, armored war-truck, and wild raider standing braced on the hood waving a tall rusted metal pole with a crooked three-antenna Wi-Fi router duct-taped to the top across cracked orange-red desert flats.
@@ -1057,6 +1076,7 @@ NEGATIVE: AI voice, gibberish speech, gore, violence, weapons firing, distorted 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, heroic iconic time-portal arrival.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses, calm confident expression).
@@ -1084,6 +1104,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, exhilarating comedic desert chase.
 REFERENCES:
 - @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome triple-scoop V8 supercharger blower on the hood, glowing blue flux wiring, chunky off-road tires, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
@@ -1109,6 +1130,7 @@ NEGATIVE: gore, violence, weapons firing, explosions hurting people, AI voice, g
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image3 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg) · [@Image4 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, epic storm spectacle with calm hero contrast.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
@@ -1136,6 +1158,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted faces, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, heroic comedic centerpiece shot.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
@@ -1163,6 +1186,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant high-impact visual payoff.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
@@ -1190,6 +1214,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic twist.
 REFERENCES:
 - @Image1: post-apocalyptic raider convoy — rusted spiked buggies, dusty desert bikers, armored war-truck crew, and wild bearded raider on the lead hood with rusted Wi-Fi router pole.
@@ -1214,6 +1239,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted faces, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant friendly convoy parade.
 REFERENCES:
 - @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
@@ -1239,6 +1265,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted VARIUS 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
+```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, warm iconic sunset outro designed cleanly for real voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-framed glasses).
@@ -1286,6 +1313,7 @@ NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic live-action sci-fi cyberpunk cinema in Blade Runner 2049 meets Matrix style, full-bleed 16:9 frame edge-to-edge, 720p, rain-soaked neon metropolis at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1312,6 +1340,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic cyberpunk cinema in Blade Runner 2049 style, full-bleed 16:9 frame edge-to-edge, 720p, moody rainy neon street tension.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1338,6 +1367,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 High-octane photorealistic cyberpunk chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, wet neon reflections and kinetic speed.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1364,6 +1394,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic Blade Runner 2049 rooftop hero sequence, full-bleed 16:9 frame edge-to-edge, 720p, dramatic rain and neon horizon.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1390,6 +1421,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic cyberpunk suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, intense rain and electromagnetic energy.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1416,6 +1448,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic cyberpunk VFX blockbuster climax, full-bleed 16:9 frame edge-to-edge, 720p, breathtaking scale over neon metropolis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1442,6 +1475,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm uplifting photorealistic cyberpunk resolution, full-bleed 16:9 frame edge-to-edge, 720p, vibrant restored neon city life.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1468,6 +1502,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic cinematic cyberpunk outro transitioning seamlessly into lush prehistoric jungle cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1515,6 +1550,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic live-action adventure cinema in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, lush prehistoric Cretaceous rainforest in mist and rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1541,6 +1577,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic Jurassic Park blockbuster suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, heavy tropical thunderstorm.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1567,6 +1604,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 High-stakes photorealistic Jurassic Park chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, mud spray and torrential rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1593,6 +1631,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Heroic photorealistic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, windswept prehistoric cliff overlooking endless rainforest.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1619,6 +1658,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Tense photorealistic Jurassic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm tension and precision engineering.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1645,6 +1685,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Awe-inspiring photorealistic blockbuster VFX climax in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, monumental sky breakthrough.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1671,6 +1712,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Majestic warm photorealistic Jurassic Park wonder moment, full-bleed 16:9 frame edge-to-edge, 720p, golden sunbeams after rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1697,6 +1739,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic cinematic adventure outro transitioning into epic deep-space sci-fi cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1744,6 +1787,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic space-opera sci-fi cinema, full-bleed 16:9 frame edge-to-edge, 720p, alien ice-planet starport hangar beneath a colossal ringed gas giant.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1770,6 +1814,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic retro-futuristic space-opera thriller, full-bleed 16:9 frame edge-to-edge, 720p, weathered star-freighter cockpit under heavy orbital signal jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1796,6 +1841,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 High-octane photorealistic space-opera chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean dodging jamming-drone blasts through an alien ice canyon.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1822,6 +1868,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic heroic space-opera engineering shot, full-bleed 16:9 frame edge-to-edge, 720p, mounting VARIUS antenna atop an alien ice ridge under orbital jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1848,6 +1895,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic sci-fi precision engineering scene, full-bleed 16:9 frame edge-to-edge, 720p, aligning the VARIUS antenna to slice through orbital jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1874,6 +1922,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Breathtaking photorealistic space-opera rescue sequence, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS blue signal corridor guiding a starship home.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1900,6 +1949,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic joyful space-opera finale, full-bleed 16:9 frame edge-to-edge, 720p, starport hangar celebration and DeLorean hyperdrive charge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1926,6 +1976,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic space-opera hero outro and epic era cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, hyperspace jump straight into Medieval times.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1973,6 +2024,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic epic medieval fantasy cinema in Lord of the Rings meets Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty stone castle courtyard at dusk.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -1999,6 +2051,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic moody medieval drama in Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty mountain fortress.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2025,6 +2078,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Atmospheric photorealistic medieval adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit stone staircases and dramatic mountain height.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2051,6 +2105,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Iconic photorealistic fantasy-meets-tech cinema, full-bleed 16:9 frame edge-to-edge, 720p, dramatic medieval tower crest.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2077,6 +2132,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Atmospheric photorealistic medieval-sci-fi suspense, full-bleed 16:9 frame edge-to-edge, 720p, swirling fog and luminous blue signal.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2103,6 +2159,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Monumental photorealistic Lord of the Rings beacon-chain cinema, full-bleed 16:9 frame edge-to-edge, 720p, sweeping mountain range VFX.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2129,6 +2186,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm triumphant photorealistic medieval cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit celebration.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2155,6 +2213,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic medieval fantasy outro transitioning seamlessly into sun-baked Ancient Egypt cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2202,6 +2261,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic 1930s adventure-archaeologist cinema in Ancient Egypt, full-bleed 16:9 frame edge-to-edge, 720p, golden Sahara dunes before monumental pyramids.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2228,6 +2288,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic classic tomb-raider adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, torchlit ancient Egyptian sandstone tomb with mechanical stone traps.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2254,6 +2315,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic adventure-archaeologist engineering brilliance, full-bleed 16:9 frame edge-to-edge, 720p, deploying VARIUS antenna inside an ancient sandstone tomb.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2280,6 +2342,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic desert action breakthrough, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS radio wave piercing through sandstone and sandstorm to wake the DeLorean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2306,6 +2369,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Thrilling photorealistic desert adventure chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean racing ancient Egyptian chariots across golden dunes ahead of a sandstorm.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2332,6 +2396,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Majestic photorealistic desert triumph, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS antenna holding rock-solid signal above the Nile and Great Pyramids at sunset.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2358,6 +2423,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic golden-hour adventure departure, full-bleed 16:9 frame edge-to-edge, 720p, Evgeny preparing the DeLorean for temporal jump beside the Great Pyramids.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2384,6 +2450,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic classic adventure hero outro and neon 1980s cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, temporal jump from Ancient Egypt into neon 1980s Miami.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2431,6 +2498,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 1980s 35mm anamorphic action cinema in Miami Vice meets Terminator style, full-bleed 16:9 frame edge-to-edge, 720p, vibrant pink and turquoise neon night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2457,6 +2525,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 1980s Terminator-style neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p, moody night street tension.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2483,6 +2552,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 High-octane photorealistic 1980s action chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, neon night highway.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2509,6 +2579,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Stylish photorealistic 1980s sci-fi action cinema, full-bleed 16:9 frame edge-to-edge, 720p, Miami skyline rooftop at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2535,6 +2606,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Tense photorealistic 1980s neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2561,6 +2633,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Spectacular photorealistic 1980s blockbuster VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, Miami coastline at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2587,6 +2660,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Cool nostalgic photorealistic 1980s oceanfront resolution, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2613,6 +2687,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 1980s Miami outro transitioning seamlessly into breathtaking bioluminescent underwater ocean cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2660,6 +2735,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Breathtaking photorealistic underwater cinema in Avatar: The Way of Water style, full-bleed 16:9 frame edge-to-edge, 720p, luminous bioluminescent deep ocean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2686,6 +2762,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Dramatic photorealistic maritime storm cinema in Titanic meets Perfect Storm style, full-bleed 16:9 frame edge-to-edge, 720p, raging night ocean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2712,6 +2789,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Thrilling photorealistic maritime action cinema, full-bleed 16:9 frame edge-to-edge, 720p, crashing storm waves and sea spray.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2738,6 +2816,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Heroic photorealistic ocean rescue cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm-lashed sea.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2764,6 +2843,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Suspenseful photorealistic maritime engineering cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2790,6 +2870,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Majestic photorealistic ocean VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, glowing signal wave over vast sea.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2816,6 +2897,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Serene uplifting photorealistic ocean sunrise resolution, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2842,6 +2924,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic calm ocean sunrise outro transitioning sharply into dark crimson post-apocalyptic cyborg war cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2889,6 +2972,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic post-apocalyptic sci-fi war cinema in Terminator: Judgment Day future-war style, full-bleed 16:9 frame edge-to-edge, 720p, ruined futuristic metropolis at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2915,6 +2999,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Gritty photorealistic future-war resistance drama, full-bleed 16:9 frame edge-to-edge, 720p, underground bunker and ruins.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2941,6 +3026,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Blockbuster photorealistic Terminator future-war chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, plasma flashes and high-speed driving.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2967,6 +3053,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Iconic heroic photorealistic future-war cinema, full-bleed 16:9 frame edge-to-edge, 720p, monumental tower peak.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -2993,6 +3080,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 High-tension photorealistic sci-fi climax cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3019,6 +3107,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Monumental blockbuster VFX season-finale climax, full-bleed 16:9 frame edge-to-edge, 720p, planetary-scale signal breakthrough.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3045,6 +3134,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Emotional triumphant photorealistic sci-fi victory resolution, full-bleed 16:9 frame edge-to-edge, 720p, golden sunrise breaking through ash clouds.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3071,6 +3161,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic heroic sci-fi outro morphing violently into vibrant 2D yellow cartoon animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3118,6 +3209,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, sunny suburban cartoon street.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3144,6 +3236,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, quirky suburban cryogenics lab.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3170,6 +3263,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant 2D animated sci-fi comedy with bold outlines transitioning smoothly from suburban sitcom style to futuristic animation, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3196,6 +3290,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant retro-futuristic 2D animated sci-fi comedy in bold-outlined cel-shaded Year-3000 style, full-bleed 16:9 frame edge-to-edge, 720p, towering future metropolis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3222,6 +3317,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 holographic comms blackout.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3248,6 +3344,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, upgrading VARIUS antenna with futuristic holographic tech.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3274,6 +3371,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant retro-futuristic 2D animated sci-fi spectacle, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 megacity lit up by VARIUS blue signal.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3300,6 +3398,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant 2D Year-3000 cartoon hero outro snapping into gritty 1970s Soviet black-and-white photorealistic espionage cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3347,6 +3446,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema aesthetic, soft film grain, moody rain-slicked 1945 European cobblestone street, selective color ONLY on the crisp round blue VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3373,6 +3473,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, moody chiaroscuro attic lighting, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3399,6 +3500,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, rainy European tiled rooftops at night, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3425,6 +3527,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, selective blue ONLY on the VARIUS logo and radio wave, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3451,6 +3554,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, tense emotional relief inside the attic radio room, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3477,6 +3581,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, atmospheric foggy European courtyard at pre-dawn, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3503,6 +3608,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema building toward sci-fi portal bloom, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3529,6 +3635,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic 1970s Soviet black-and-white espionage hero outro blooming magically into warm hand-painted 1980s Soviet 2D watercolor sci-fi animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3576,6 +3683,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, talki
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with soft ink lines and luminous gouache watercolor backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, whimsical alien planet meadow.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3602,6 +3710,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with rich gouache interior backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, cozy retro-futuristic starship bridge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3628,6 +3737,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with whimsical floating alien light-motes, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3654,6 +3764,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with crisp expressive engineering detail, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3680,6 +3791,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Magical hand-painted 1980s Soviet 2D cosmic animation with swirling gouache nebulae and starry space vistas, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3706,6 +3818,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm joyful hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, celebratory starship bridge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3732,6 +3845,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, farewell departure on a whimsical alien planet.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3758,6 +3872,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation hero outro transitioning into classic 1970s Soviet 2D village animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3805,6 +3920,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with cozy watercolor countryside backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, sunny Russian village.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3831,6 +3947,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with expressive pantomime acting, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3857,6 +3974,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation blending cozy countryside charm with real RF engineering, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3883,6 +4001,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, sweeping sunlit countryside skyline from a cottage roof, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3909,6 +4028,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with crisp engineering precision, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3935,6 +4055,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, joyful cozy celebration, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3961,6 +4082,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D cartoon animation with playful high-speed comic action, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -3987,6 +4109,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Warm hand-drawn 1970s Soviet 2D village animation hero outro transforming into lavish photorealistic 19th-century Victorian steampunk cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4034,6 +4157,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Lavish photorealistic 19th-century Victorian steampunk adventure cinema in Jules Verne style, full-bleed 16:9 frame edge-to-edge, 720p, gaslit London and grand travelers' club.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4060,6 +4184,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 19th-century Victorian steampunk adventure drama, full-bleed 16:9 frame edge-to-edge, 720p, snapped telegraph wires and storm crisis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4086,6 +4211,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic 19th-century steampunk railway action, full-bleed 16:9 frame edge-to-edge, 720p, roaring steam locomotive racing across golden prairies.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4112,6 +4238,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 19th-century steampunk adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, racing the clock to catch the ocean paddle steamer.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4138,6 +4265,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Epic photorealistic 19th-century ocean storm steampunk adventure, full-bleed 16:9 frame edge-to-edge, 720p, giant paddlewheel steamer battling raging seas.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4164,6 +4292,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Triumphant photorealistic 19th-century Victorian adventure climax, full-bleed 16:9 frame edge-to-edge, 720p, winning the 80-day wager at the stroke of the clock.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4190,6 +4319,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic 19th-century Victorian steampunk fantasy departure, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean ascending into a skyward portal above London.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4216,6 +4346,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Photorealistic Victorian steampunk hero outro transforming playfully into vibrant eccentric 1970s Soviet cutout/collage 2D animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4263,6 +4394,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation in Captain Vrungel style, playful geometric character shapes, tactile paper textures, stylized clouds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4289,6 +4421,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dynamic comic storm chaos with swirling cut-paper clouds and expressive birds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4315,6 +4448,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, clever slapstick nautical skill inside the swaying gondola, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4341,6 +4475,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dazzling stylized electric-blue signal beam parting collage thunderclouds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4367,6 +4502,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, joyful sunlit expedition landing, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4393,6 +4529,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation with nostalgic glowing postcards of all 17 eras, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4419,6 +4556,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Exhilarating transition from eccentric 2D cutout animation through a kaleidoscopic rainbow temporal vortex into crisp photorealistic cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
@@ -4445,6 +4583,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
+```text
 Uplifting photorealistic cinema grand season finale, crystal-clear sunny 2026 daytime homecoming, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
