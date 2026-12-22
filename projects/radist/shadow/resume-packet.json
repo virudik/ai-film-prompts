@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-22T08:08:18+00:00",
-  "source_head": "9f81c55f303fd6191d37ba2454390d05ad1a748e",
-  "source_fingerprint": "c77e00ea2040811136b294cf5690e991c84d579d664cca523f0acc20c219567b",
+  "checked_at": "2026-12-22T08:11:35+00:00",
+  "source_head": "ffa1e0265e2d59ee7587d50d7d1ddfa4e4e75a34",
+  "source_fingerprint": "0f271a38f5e62be07fcbc600eb82e0e030e6a5e22c9396f7d4228ec07319eff3",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -208,8 +208,8 @@
     },
     {
       "file": "projects/radist/reports/current-work-checkpoint.md",
-      "sha256": "ccefe393f12984bbe16a9660ffb0b3bb69baa29c989ca657bef8cb8716180646",
-      "bytes": 4856
+      "sha256": "9533a630101550a4824983e9300e42c69e0ad0635d6897f7b3f04b312039d903",
+      "bytes": 7394
     },
     {
       "file": "projects/radist/video-prompts.md",
@@ -218,8 +218,8 @@
     },
     {
       "file": "projects/radist/work-resume-register.json",
-      "sha256": "c5d1773006e5021ad254e176b08bf803199a3dd7a2bfe85d77ce096282feaf86",
-      "bytes": 837
+      "sha256": "486ae7084d2b6bd0722deff73a8cbb7e64fe36f0868f367a7993d18afeef738b",
+      "bytes": 3200
     },
     {
       "file": "shadow/current-checkpoint.md",
