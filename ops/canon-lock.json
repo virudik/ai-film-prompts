@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "held",
-  "holder": "chatgpt:work:radist-identity-queuehash-20261222",
+  "state": "free",
+  "holder": null,
   "task": "Пересчитать SHA всех 135 неотправленных промтов Радиста после добавления identity lock и FRAME FILL",
   "acquired_at": "2026-12-22T08:18:31.349Z",
-  "expires_at": "2026-12-22T08:38:31.349Z",
-  "released_at": null,
+  "expires_at": null,
+  "released_at": "2026-12-22T08:19:27.682Z",
   "rules": "ops/CANON-LOCK.md"
 }
