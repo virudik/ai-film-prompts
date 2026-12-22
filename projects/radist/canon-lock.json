@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "state": "free",
-  "holder": null,
-  "task": "Сделать кликабельные ссылки на референсы в подсценах 18-S05, 18-S06, 18-S07 проекта Радист",
-  "acquired_at": "2026-12-22T07:33:52.882Z",
-  "expires_at": null,
-  "released_at": "2026-12-22T07:34:19.797Z",
+  "state": "held",
+  "holder": "chatgpt:work:radist-all-ref-links-20261222",
+  "task": "Добавить прямые кликабельные ссылки на все референсы во всех подсценах проекта Радист, кроме S05-S07 уже обработанных",
+  "acquired_at": "2026-12-22T07:36:07.162Z",
+  "expires_at": "2026-12-22T08:16:07.165Z",
+  "released_at": null,
   "rules": "ops/CANON-LOCK.md",
   "project": "radist"
 }
