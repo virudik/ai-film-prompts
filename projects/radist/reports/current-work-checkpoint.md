@@ -42,3 +42,24 @@ work_id: RADIST-PROMPT-QA-20261222
 
 ## Last confirmed step
 Fresh main read, project lock acquired, existing queue and Topview tasks read. No prompt, queue item, task, video or image has been modified.
+
+## Прогресс — 22.12.2026 (после редакторской правки)
+
+- Master commit с правкой ролей референсов и full-frame: 2fc1bbe600bcec22237f3045e7ac3fefd9f21c27; восстановлены все 139 code fences commit d8aa92fda2820e352f4e4d4086e2e8ace176ed35.
+- Добавлены 19 manifest.json в references/scenes/scene-1..19; сцены 6–19 помечены blocked_missing_reference_pack (нет утверждённых эпохальных visual anchors и вариантов DeLorean).
+- character-references.json синхронизирован, commit 7dd9c5ceed609a8688fa54d6f465f82837240a2c.
+- INSTRUCTIONS.md и HANDOFF.md дополнены проектным исключением 15s Seedance 2.0 и reference rules; commits 37d87a0fc2ab0ee46c68914971e4549347421755 и 9f81c55f303fd6191d37ba2454390d05ad1a748e.
+- Verbatim snapshots S01–S04 сохранены в topview-video-archive.json; task IDs/statuses сверены read-only. Текущие Topview задачи не изменялись.
+- Под общим замком обновлены SHA только 135 неотправленных Radist items; четыре submitted item hashes сохранены.
+- Создан отчёт reports/prompt-quality-audit-2026-12-22.md.
+- projects-sync workflow обновил project-status.json: synced_at 2026-12-22T08:05:20Z, health=ok. Pages workflow ещё проверяется.
+- Найден незакрытый сюжетный промежуток 18-S08 (1:45–2:00). Новый shot не создавался без решения владельца.
+
+## Следующий фактический шаг
+1. Read-back всех 139 prompt blocks, 19 manifests и SHA очереди (submitted неизменны).
+2. Проверить GitHub Actions Pages и живую страницу.
+3. Визуально проверить оставшиеся референсы сцен 2–5; после этого подготовить отдельные референсы эпох для сцен 6–19.
+4. Получить решение владельца по 18-S08; до решения не создавать/не запускать новый shot.
+
+## Ограничения
+Не было Topview Create, rerun, approve, delete или изменения отправленных task. Settlement у четырёх задач остаётся unknown. Визуальный QC полного набора картинок не завершён.
