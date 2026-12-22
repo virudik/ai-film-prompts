@@ -508,7 +508,7 @@ NEGATIVE: sign or stick on head, distorted logo, melting antenna, American Santa
 
 **Действие:** Чистая замена бракованного t4a.mp4. Ночная заснеженная дачная улица, мягко падает снег. Евгений в чёрной зимней куртке и красном вязаном шарфе идёт по сугробам к деревянному срубу с золотыми гирляндами, несёт большую подарочную коробку с красным бантом (чистый кадр, ничего лишнего над головой). Поднимается на крыльцо и стучит в украшенную венком дверь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
 ```text
 Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter evening.
@@ -533,7 +533,7 @@ NEGATIVE: sign on head, stick on head, floating logo, text above head, distorted
 
 **Действие:** Чистая замена t4b.mp4 (без артефакта отслоения кромки). В уютной комнате с ёлкой Евгений (в чёрной футболке и красном шарфе — точная стыковка с t4c.mp4) стоит рядом с бабушкой. Бабушка радостно разворачивает подарок и достаёт монолитную белую квадратную антенну VARIUS PowerMax UNIBOX 22 с чётким синим логотипом. Удивляется, смеётся и тепло обнимает Евгения.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
 ```text
 Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, heartwarming family moment.
@@ -559,7 +559,7 @@ NEGATIVE: opening laptop lid, detached plastic strip, floating white bar, morphi
 
 **Действие:** Крыльцо сруба. Евгений (в чёрной футболке и красном шарфе, как в t4c.mp4) быстро и аккуратно крепит белую квадратную антенну VARIUS PowerMax UNIBOX 22 на деревянный столб крыльца; бабушка в шали подаёт ему еловую гирлянду с золотыми огоньками. Евгений обвивает столб гирляндой вокруг антенны и проверяет смартфон — полный 5G-сигнал!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image4` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image4 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
 ```text
 Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter holiday mood.
