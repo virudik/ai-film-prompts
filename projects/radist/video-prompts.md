@@ -407,7 +407,7 @@
 
 **Действие:** Ночная заснеженная русская деревня, уютный деревянный сруб в золотых гирляндах. Внутри у наряженной ёлки добрая бабушка в очках и вязаной шали пытается дозвониться родным по видеосвязи на смартфоне: на экране «квадратики», крутится загрузка, одна мигающая палка сигнала и обрыв вызова. Бабушка грустно вздыхает и смотрит в заснеженное окно. На часах 23:40.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
 ```text
 Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
@@ -432,7 +432,7 @@ NEGATIVE: American Santa, modern skyscraper, distorted fingers, extra hands, pla
 
 **Действие:** Юморная врезка в заснеженном еловом лесу неподалёку от деревни. Традиционный русский Дед Мороз в длинной красной шубе с серебряной вышивкой стоит у расписных деревянных саней с мешком подарков; лошади спокойно фыркают на морозе. Дед Мороз комично поднимает вверх планшет-навигатор — сигнала нет, маршрут не грузится. Дед Мороз разводит руками.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
 Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.
@@ -456,7 +456,7 @@ NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distort
 
 **Действие:** По лесной дороге к саням подходит Евгений Радист в тёмной зимней куртке, очках и красном шарфе (несёт подарочную коробку и белую квадратную антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом). Увидев мучения Деда Мороза, Евгений с улыбкой кивает и ловко прикручивает антенну VARIUS на резную стойку саней, подключает кабель.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
 Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
@@ -482,7 +482,7 @@ NEGATIVE: sign or stick on head, floating objects, opening lid on antenna, disto
 
 **Действие:** На планшете Деда Мороза шкала сигнала мгновенно прыгает до полных пяти делений, карта доставки подарков ярко загорается зелёными точками. Дед Мороз радостно смеётся, жмёт Евгению руку и садится в сани. Евгений машет вслед: сани с белой антенной VARIUS (с синим логотипом) на задней стойке лихо мчатся по заснеженной лесной дороге в сторону деревни.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
 Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, joyful Russian winter magic.
@@ -591,7 +591,7 @@ NEGATIVE: sign on head, floating parts, warped VARIUS logo, distorted hands, ext
 
 **Действие:** Финал под собственную переозвучку Евгения. Над заснеженной деревней в ночном небе распускаются золотые новогодние салюты. На крыльце рядом с антенной VARIUS в гирляндах Евгений с дымящейся кружкой чая поворачивается прямо в камеру, тепло улыбается и спокойно произносит короткое поздравление (ровный средний план, естественная мимика под дубляж голосом Евгения, без сгенерированной речи). В глубине неба среди салюта вдалеке пролетает светящийся силуэт саней Деда Мороза.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image4` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image4 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
 Cinematic festive New Year finale live-action film, 16:9, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.
@@ -655,7 +655,7 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 **Действие:** Ночная загородная трасса 2026 года под грозовыми тучами и звёздами. Евгений Радист (чёрная футболка, джинсы, очки) решает испытать антенну VARIUS PowerMax UNIBOX 22 «на предельной скорости»: ловко крепит белую квадратную панель с синим логотипом на кронштейн на задней части серебристого DeLorean с поднятой дверью-крылом чайки, садится за руль, щёлкает тумблером временных контуров (на панели загорается «2026») и выжимает газ.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Cinematic sci-fi adventure comedy live-action film in the spirit of Back to the Future, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, crisp 35mm movie look.
@@ -681,7 +681,7 @@ NEGATIVE: distorted logo, wrong antenna shape, modern SUV, extra fingers, plasti
 
 **Действие:** DeLorean несётся по ночному шоссе: цифровой спидометр долетает до 88, в антенну VARIUS на крыше ударяет синий электрический разряд, за колёсами вспыхивают две огненные полосы, ослепительная вспышка — и машина в клубах рыжей пыли вылетает посреди пустыни Дикого Запада! Евгений в шоке выходит из дымящегося DeLorean, смотрит на приборку: дата сбилась на «1885», а экран навигатора мигает красным «NO SIGNAL» — без связи синхронизация времени невозможна.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg) · [@Image3 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi western comedy live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, 35mm movie cinematography.
@@ -707,7 +707,7 @@ NEGATIVE: modern buildings in desert, paved road in 1885, distorted face, extra 
 
 **Действие:** Евгений прячет DeLorean за огромной рыжей скалой в каньоне, чтобы не пугать местных. Для маскировки натягивает широкую коричневую ковбойскую шляпу поверх своей чёрной футболки, снимает с машины компактную антенну VARIUS NanoLink на пояс (оставляя большую PowerMax UNIBOX 22 готовой к вылазке) и уверенно шагает к виднеющемуся в долине деревянному городку Дикого Запада — найти лошадь и высокую точку для приёма сигнала.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
 ```text
 Cinematic spaghetti western sci-fi comedy live-action film, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, warm golden hour cinematography.
@@ -763,7 +763,7 @@ NEGATIVE: modern cars in town, distorted hat or glasses, extra hands, plastic sk
 
 **Действие:** В каньоне у DeLorean приборка мгновенно оживает: от антенны VARIUS на далёком холме приходит чистый сигнал, на экране загораются полные 5 зелёных палок и «SYNC OK · 2026». Евгений с радостной ухмылкой запрыгивает в машину, бросает ковбойскую шляпу на соседнее сиденье, захлопывает крыло чайки и разгоняет DeLorean по ровной пыльной равнине пустыни до 88 миль/ч: вспыхивают синие разряды, за колёсами горят две огненные колеи на песке — ослепительная вспышка прыжка во времени!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi western climax live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, dynamic 35mm movie cinematography.
@@ -788,7 +788,7 @@ NEGATIVE: modern asphalt road, distorted face, extra hands, subtitles, watermark
 
 **Действие:** Из белой вспышки и клубов пара DeLorean вылетает на мокрую ночную мостовую под дождём. Евгений вылезает из машины, уверенный, что вернулся в 2026-й — и прямо на наших глазах цвет буквально «вытекает» из кадра, превращая всё вокруг в контрастный чёрно-белый нуар 1930-х (единственным цветным пятном остаётся ярко-синий овал «VARIUS» на белой антенне!). Мимо по брусчатке проезжает чёрный ретро-седан 1930-х, Евгений заглядывает на приборку («1935»), комично снимает очки, протирает их и в недоумении качает головой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi comedy transitioning smoothly into classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -850,7 +850,7 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 **Действие:** Прямой стык с финалом Сцены 3 (`19-S10`) и одновременно яркое открытие отдельной серии! Из ослепительной электрически-синей вспышки портала прямо на мокрую чёрно-белую брусчатку ночного города 1930-х вылетает дымящийся DeLorean с белой антенной VARIUS PowerMax UNIBOX 22 (единственный цвет в кадре — синий логотип VARIUS и затухающие синие дуги). Евгений в очках накидывает длинный нуарный плащ и фетровую шляпу, прячет машину в туманном переулке и замечает у телефонной будки под дождём отчаявшегося сыщика 1930-х, который бьёт по мёртвой трубке — в городе полностью пропала связь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast chiaroscuro 35mm film grain.
@@ -894,7 +894,7 @@ NEGATIVE: color on skin clothing or buildings, modern cars, bald head, AI voice,
 
 **Действие:** Внезапно из тумана в мокрый переулок с рёвом врываются два чёрных гангстерских седана 1930-х с яркими круглыми фарами — мафия хочет удержать город без связи! Лучи фар выхватывают Евгения в плаще и шляпе с белой антенной VARIUS PowerMax UNIBOX 22 под мышкой (синий логотип ярко светится в ч/б кадре). Евгений ловко уходит в сторону от скользящего по брусчатке седана, взлетает по мокрой чугунной пожарной лестнице вдоль кирпичной стены и уходит на крыши мегаполиса!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
 ```text
 Classic 1930s black-and-white film noir action chase with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -926,7 +926,7 @@ NEGATIVE: modern cars, color on skin clothing or buildings, bald head, AI voice,
 
 **Действие:** Кульминация серии! От установленной на крыше белой антенны VARIUS PowerMax UNIBOX 22 расходится мощная видимая волна ярко-синего радиосигнала — единственное живое цветовое сияние над всем чёрно-белым дождливым мегаполисом 1930-х! Синие кольца связи пробивают туман и дождь, врываясь в окна детективного офиса и телефонные будки: стрелки винтажных радиоприёмников и телеграфов оживают, на манометре сигнала загораются полные деления, нуар-сыщик победно вскидывает кулак, передавая важное донесение, а гангстеры в чёрном седане в переулке растерянно хлопают по затихшей глушилке!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir climax with dramatic selective royal-blue energy color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -951,7 +951,7 @@ NEGATIVE: color on skin clothing or buildings except selective blue VARIUS logo 
 
 **Действие:** Дождь стихает в туманном ночном квартале у дымящегося DeLorean (`S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`). Нуар-сыщик пожимает Евгению руку и с уважением приподнимает шляпу — город снова на связи. Евгений в плаще, шляпе и очках смотрит в камеру со спокойной уверенной ухмылкой (**рот закрыт — чистое окно под возможную озвучку Евгения для отдельной серии!**), затем разворачивается, защёлкивает белую антенну VARIUS PowerMax UNIBOX 22 обратно на кронштейн DeLorean и щёлкает тумблером временных контуров, пытаясь вернуться домой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir resolution with selective royal-blue color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -977,7 +977,7 @@ NEGATIVE: talking, open mouth, lip movement, color on skin clothing or buildings
 
 **Действие:** Финал серии 2/3 и бесшовный стык со Сценой 5 (`20-S02`)! Евгений захлопывает дверь-крыло чайки DeLorean, вдавливает педаль в пол — машина с рёвом проносится по мокрой брусчатке мимо чёрных ретро-седанов 1930-х, вокруг белой антенны VARIUS вспыхивают ярко-синие электрические дуги потока времени, на 88 милях/ч из-под задних колёс вырываются две огненные полосы. Ослепительная сине-белая вспышка портала поглощает чёрно-белый город — и резким цветовым взрывом кадр за долю секунды превращается из ч/б нуара в раскалённый рыжий песок и огненно-оранжевую пыль постапокалиптической пустоши!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir accelerating into an explosive sci-fi time-jump color transition, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -1031,7 +1031,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Раскалённая рыжая пустошь в духе «Безумного Макса». По потрескавшемуся солончаку в столбах огненной пыли мчится колонна ржавых рейдерских багги, байков и боевого грузовика. Главный дефицит пустоши — не бензин и не вода, а стабильный интернет: рейдеры в очках и кожаных жилетах отчаянно смотрят в смартфоны, где крутится бесконечный кружок загрузки и горит «Нет сети». На капоте головной машины безумный рейдер размахивает высоким ржавым шестом с примотанным старым роутером, пытаясь поймать хоть одну палку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, fiery orange wasteland energy with warm playful comedy.
@@ -1055,7 +1055,7 @@ NEGATIVE: AI voice, gibberish speech, gore, violence, weapons firing, distorted 
 
 **Действие:** Прямой стык с финалом Сцены 4 (`21-S09`)! Прямо перед несущейся колонной рейдеров над раскалённым солончаком вспыхивает ослепительный сине-белый временной портал — и из него с грохотом вылетает ржавый постапокалиптический гибрид **DeLorean DMC-12 × V8-Перехватчик** Евгения, оставляя два огненных следа шин на потрескавшейся земле! Массивный хромированный V8-нагнетатель ревёт над капотом, синие флюкс-контуры искрятся по ржавой стали, а на каркасе крыши ослепительно белеет чистая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом. За рулём — невозмутимый Евгений Радист в очках, кожаной куртке и песчаном шарфе: он переводит взгляд с прибора времени на рыжую пустошь и уверенно вдавливает газ.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, heroic iconic time-portal arrival.
@@ -1082,7 +1082,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Рейдеры в бинокли замечают сияющую чистую белую антенну VARIUS на крыше ржавого DeLorean × V8-Перехватчика, вылетевшего из ниоткуда. Безумный рейдер с шестом роняет челюсть, указывает рукой на DeLorean — и вся колонна багги, байков и боевого грузовика с рёвом бросается в погоню за «священным сигналом 5G». Ржавый DeLorean Евгения уходит вперёд с ревущим хромированным V8-нагнетателем и мягким синим свечением флюкс-контуров, легко маневрируя среди скал.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, exhilarating comedic desert chase.
@@ -1107,7 +1107,7 @@ NEGATIVE: gore, violence, weapons firing, explosions hurting people, AI voice, g
 
 **Действие:** На горизонте вырастает гигантская стена огненно-рыжей песчаной бури, как в «Дороге ярости». Рейдеры в замешательстве притормаживают у кромки бури, их старый роутер на шесте трещит искрами и окончательно гаснет. А Евгений на ржавом DeLorean × V8-Перехватчике включает фары, синие флюкс-контуры ярко вспыхивают сквозь пыль, и он бесстрашно ныряет прямо в центр рыжей бури — в кабине спокойно проверяет прибор сигнала и поправляет очки.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image3 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg) · [@Image4 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, epic storm spectacle with calm hero contrast.
@@ -1134,7 +1134,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted faces, 
 
 **Действие:** Фирменный эффектный и ироничный момент: прямо на ходу сквозь рыжую пылевую бурю Евгений приподнимает дверь-крыло чайки / выдвигается из каркаса крыши ржавого DeLorean × V8-Перехватчика, держится за трубчатый каркас безопасности и своим уверенным спокойным движением радиоинженера точно разворачивает чистую белую антенну **VARIUS PowerMax UNIBOX 22** к горизонту. Песчаный шарф развевается на ветру, на фоне рычит хромированный V8-нагнетатель, на лице Евгения спокойная улыбка — ни капли паники.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, heroic comedic centerpiece shot.
@@ -1161,7 +1161,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Кульминация! На экране в кабине DeLorean шкала сигнала стремительно прыгает с нуля до полных **5 делений 5G**, стрелка спидтеста взлетает на максимум. От чистой белой антенны **VARIUS PowerMax UNIBOX 22** на крыше ржавого DeLorean × V8-Перехватчика в такт синим флюкс-контурам расходится яркий чистый голубой радиоимпульс — полупрозрачные световые волны прокатываются сквозь рыжую песчаную бурю, буквально «раздвигая» пыль, и ржавый DeLorean с рёвом V8 вырывается из бури на залитую солнцем равнину.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant high-impact visual payoff.
@@ -1188,7 +1188,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Голубая волна сигнала от антенны VARIUS накрывает преследующую колонну рейдеров — и происходит мгновенное комедийное чудо! У всех байкеров и экипажа боевого грузовика разом пиликают смартфоны, загораются полные деления 5G, начинают грузиться видео и мемы с котиками. Суровые рейдеры в очках и пыли расплываются в счастливых улыбках, один бросает руль чтобы показать палец вверх, а безумный рейдер на капоте с облегчением отбрасывает свой бесполезный ржавый шест с роутером и радостно смотрит видео на телефоне!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic twist.
@@ -1212,7 +1212,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted faces, 
 
 **Действие:** Погоня превращается в дружеский парад почёта по пустоши! Ржавый DeLorean × V8-Перехватчик Евгения с чистой белой антенной **VARIUS PowerMax UNIBOX 22** на крыше и сверкающим хромированным V8-нагнетателем гордо катит во главе колонны, а по бокам в идеальном строю едут довольные байкеры и боевой грузовик — рейдеры машут, салютуют, показывают «лайки» и снимают легендарный DeLorean с антенной VARIUS на смартфоны.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant friendly convoy parade.
@@ -1237,7 +1237,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted VARIUS 
 
 **Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Ржавый DeLorean × V8-Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и песчаном шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без сгенерированной речи** — идеально чистый план под собственную финальную озвучку Евгения). За плечом сияет чистая белая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом на крыше ржавого DeLorean с хромированным V8-нагнетателем. Камера плавно отъезжает: Евгений садится обратно через дверь-крыло чайки, вдоль ржавого кузова мягко разгораются синие флюкс-контуры машины времени, и DeLorean × V8 неспешно уходит в огненный закат — разгоняется до 88 миль/ч, и ослепительная электрически-синяя вспышка портала уносит машину из сухой оранжевой пустоши прямо под проливной неоновый дождь мегаполиса 2049 года (стык со Сценой 6, `22-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, warm iconic sunset outro designed cleanly for real voiceover.
@@ -1284,7 +1284,7 @@ NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 5 (`20-S09`): оранжевый закат пустоши мгновенно взрывается электрически-синим порталом, и DeLorean с белой антенной VARIUS вылетает прямо в проливной ночной дождь гигантского киберпанк-мегаполиса 2049 года. Пыль пустоши смывает ливнем с нержавеющей стали, вокруг сияют небоскрёбы с голограммами, Евгений выходит в тёмном дождевом плаще и оглядывает неоновый город.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic live-action sci-fi cyberpunk cinema in Blade Runner 2049 meets Matrix style, full-bleed 16:9 frame edge-to-edge, 720p, rain-soaked neon metropolis at night.
@@ -1310,7 +1310,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На неоновой площади мегаполиса гигантские голографические экраны и смартфоны прохожих синхронно покрываются красными помехами «NO SIGNAL» — корпоративная башня-глушилка в небе накрыла район глухим цифровым куполом. Евгений проверяет свой анализатор спектра на приборной панели DeLorean: весь эфир забит жёстким красным шумом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cyberpunk cinema in Blade Runner 2049 style, full-bleed 16:9 frame edge-to-edge, 720p, moody rainy neon street tension.
@@ -1336,7 +1336,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Заметив несанкционированный радиосигнал от машины времени, стая чёрных корпоративных дронов с красными сканерами бросается в погоню! DeLorean переводит колёса в парящий режим, срывается с места и на бешеной скорости уходит между неоновыми опорами и каскадами дождя.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic cyberpunk chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, wet neon reflections and kinetic speed.
@@ -1362,7 +1362,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean мягко приземляется на мокрую вертолётную площадку высотного небоскрёба над морем голограмм. Евгений выходит под проливной ливень, достаёт чистую белую антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом и надёжно закрепляет её на телескопической мачте на крыше DeLorean, направляя прямо на корпоративную глушилку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Blade Runner 2049 rooftop hero sequence, full-bleed 16:9 frame edge-to-edge, 720p, dramatic rain and neon horizon.
@@ -1388,7 +1388,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Корпоративные дроны подлетают к крыше и усиливают красную волну глушения — воздух вокруг искрит цифровым шумом. Евгений спокойно поворачивает антенну VARIUS на пару градусов, ловя идеальный резонанс: на экране прибора красные помехи стремительно уступают чистому синему пику 5G/6G.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cyberpunk suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, intense rain and electromagnetic energy.
@@ -1414,7 +1414,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Кульминация! От белой антенны VARIUS PowerMax UNIBOX 22 срывается мощнейшая концентрическая волна чистого королевско-синего радиосигнала — словно в «Матрице», она разрывает красную цифровую матрицу глушилки на миллионы светящихся осколков и прокатывается по всему ночному мегаполису!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic cyberpunk VFX blockbuster climax, full-bleed 16:9 frame edge-to-edge, 720p, breathtaking scale over neon metropolis.
@@ -1440,7 +1440,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внизу на дождливых улицах 2049 года тысячи людей радостно смотрят на ожившие голо-экраны с полными делениями связи и звонят близким; на гигантской голограмме над перекрёстком мелькает чистый синий индикатор полного сигнала. Евгений на крыше с улыбкой наблюдает за ожившим городом и снимает прибор.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm uplifting photorealistic cyberpunk resolution, full-bleed 16:9 frame edge-to-edge, 720p, vibrant restored neon city life.
@@ -1466,7 +1466,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста под неоновым дождём рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, DeLorean разгоняется до **88 миль/ч** по неоновой эстакаде — вспышка синего портала мгновенно сменяет синий мегаполис сочными зелёными джунглями мелового периода и грозным рёвом вдалеке (стык со Сценой 7)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cinematic cyberpunk outro transitioning seamlessly into lush prehistoric jungle cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
@@ -1513,7 +1513,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 6 (`22-S08`): из затухающей синей вспышки портала DeLorean вылетает на грязную тропу среди гигантских папоротников и первобытных секвой. Над долиной пролетают птерозавры, начинается тропический ливень, а Евгений выходит из машины с удивлённым взглядом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic live-action adventure cinema in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, lush prehistoric Cretaceous rainforest in mist and rain.
@@ -1539,7 +1539,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощная магнитная гроза мелового периода обрушивается на долину: навигатор портала в салоне DeLorean мигает красным — нет внешнего синхросигнала! В ту же секунду гигантские деревья трещат, и из тропического ливня на поляну выходит огромный реалистичный тираннозавр.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Jurassic Park blockbuster suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, heavy tropical thunderstorm.
@@ -1565,7 +1565,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений запускает двигатель — DeLorean с пробуксовкой вырывается из грязи и несётся по узкой тропе джунглей под проливным дождём! Тираннозавр мчится следом, сотрясая землю, ветки хлещут по стеклу, но машина времени ловко проскакивает под каменной аркой ущелья, где хищник не может пройти.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-stakes photorealistic Jurassic Park chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, mud spray and torrential rain.
@@ -1591,7 +1591,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На вершине скального плато над морем доисторического леса Евгений поднимает телескопическую мачту с белой антенной **VARIUS PowerMax UNIBOX 22** прямо на крыше DeLorean. Грозовые молнии бьют вдали, капли дождя стекают по чисто-белому корпусу и круглому синему логотипу VARIUS.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Heroic photorealistic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, windswept prehistoric cliff overlooking endless rainforest.
@@ -1617,7 +1617,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Снизу по склону к утёсу осторожно подкрадываются любопытные велоцирапторы, а гроза достигает пика. Евгений не теряет хладнокровия: под раскатами грома он точно наводит VARIUS PowerMax UNIBOX 22 по компасу и анализатору — шкала синхронизации портала стремительно заполняется синим!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Tense photorealistic Jurassic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm tension and precision engineering.
@@ -1643,7 +1643,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощный чистый королевско-синий радиоимпульс от антенны VARIUS пробивает плотные грозовые тучи мелового периода вертикально вверх — небо над джунглями раздвигается, тучи расступаются, а яркий электрический синий маяк освещает долину. Велоцирапторы и далёкий тираннозавр заворожённо отступают в тень леса!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Awe-inspiring photorealistic blockbuster VFX climax in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, monumental sky breakthrough.
@@ -1669,7 +1669,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Ливень стихает, сквозь тучи пробиваются золотые лучи солнца. В долине под утёсом мирно шагают гигантские брахиозавры в тумане, а на приборной панели DeLorean горит зелёный статус «PORTAL SYNC 100%». Евгений с улыбкой делает глоток из термоса и любуется доисторическим рассветом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic warm photorealistic Jurassic Park wonder moment, full-bleed 16:9 frame edge-to-edge, 720p, golden sunbeams after rain.
@@ -1695,7 +1695,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на скальном утёсе на фоне доисторической долины, DeLorean и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** по длинному каменному плато — синяя вспышка портала уносит из зелёных джунглей прямо в бескрайнюю звёздную пустоту и космический ангар/ледяную орбиту далёкой галактики (стык со Сценой 8)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cinematic adventure outro transitioning into epic deep-space sci-fi cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
@@ -1742,7 +1742,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 7 (`23-S08`): из синего портала DeLorean вылетает на заснеженную посадочную площадку орбитального ангара на ледяной планете под гигантской планетой с кольцами. Евгений выходит с дерзкой уверенной ухмылкой звёздного контрабандиста — в светлой рубашке с расстёгнутым воротом, чёрном тактическом жилете и тёмном ремне с подсумком для радиоинструментов.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic space-opera sci-fi cinema, full-bleed 16:9 frame edge-to-edge, 720p, alien ice-planet starport hangar beneath a colossal ringed gas giant.
@@ -1768,7 +1768,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На орбите вспыхивают красные лучи вражеских спутников-глушилок, усиливая ионную бурю: в кабине потёртого звёздного грузовика гаснут все голографические радары и сыплются искры. Евгений с фирменным хладнокровием контрабандиста бьёт ладонью по искрящейся панели приборов, усмехается и хватает белую антенну VARIUS — пора чинить связь на лету!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic retro-futuristic space-opera thriller, full-bleed 16:9 frame edge-to-edge, 720p, weathered star-freighter cockpit under heavy orbital signal jamming.
@@ -1794,7 +1794,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений бросает DeLorean в лихой слалом по ледяному каньону к ретрансляционной башне ангара, уклоняясь от красных импульсов патрульных дронов-глушилок. Машина скользит по льду в управляемом заносе, а Евгений за рулём невозмутимо ухмыляется и переключает тумблеры на потолочной консоли.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic space-opera chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean dodging jamming-drone blasts through an alien ice canyon.
@@ -1820,7 +1820,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На открытой площадке ретранслятора Евгений с ловкостью бывалого бортинженера-контрабандиста фиксирует белую панельную антенну **VARIUS PowerMax UNIBOX 22** на выдвижной мачте DeLorean, защёлкивает силовой кабель к передатчику космопорта — безупречный белый квадрат с синим логотипом сияет на фоне звёздного гиганта.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic heroic space-opera engineering shot, full-bleed 16:9 frame edge-to-edge, 720p, mounting VARIUS antenna atop an alien ice ridge under orbital jamming.
@@ -1846,7 +1846,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Пока над хребтом проносятся импульсы глушилок, Евгений достаёт из кобуры-подсумка на поясе портативный спектроанализатор, прищуривается и с фирменной усмешкой точно доворачивает угол VARIUS PowerMax UNIBOX 22 — чистый узконаправленный синий сигнал мгновенно прошивает красную пелену помех!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic sci-fi precision engineering scene, full-bleed 16:9 frame edge-to-edge, 720p, aligning the VARIUS antenna to slice through orbital jamming.
@@ -1872,7 +1872,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощный синий луч VARIUS разрывает красные помехи в небе и окутывает заблудившийся грузовой челнок чистым навигационным коридором. В кабине звёздного грузовика и в диспетчерской ангара мгновенно вспыхивают чёткие синие голограммы курса — корабль выравнивается и мягко заходит в освещённый ангар!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Breathtaking photorealistic space-opera rescue sequence, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS blue signal corridor guiding a starship home.
@@ -1898,7 +1898,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На посадочной палубе экипаж спасённого корабля и техники ангара приветствуют Евгения поднятыми большими пальцами. Евгений небрежно отдаёт фирменный салют контрабандиста, садится в кабину DeLorean, дёргает рычаг — на приборке вспыхивают звёздные координаты, и флюкс-контуры наливаются ослепительной синевой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic joyful space-opera finale, full-bleed 16:9 frame edge-to-edge, 720p, starport hangar celebration and DeLorean hyperdrive charge.
@@ -1924,7 +1924,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный портрет Евгения в чёрном жилете и светлой рубашке рядом с безупречной белой антенной VARIUS на фоне звёздного неба (спокойная уверенная улыбка, 0:00–0:05). Затем DeLorean срывается в гиперпространство на 88 миль/ч — и вылетает прямо в туманный двор каменного средневекового замка, освещённый факелами (прямой стык со Сценой 9, `25-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic space-opera hero outro and epic era cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, hyperspace jump straight into Medieval times.
@@ -1971,7 +1971,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 8 (`24-S08`): из угасающих синих молний портала DeLorean останавливается на мокрой каменной брусчатке средневекового замка в густом тумане. Стража с факелами и алебардами замирает в изумлении; дверь-крыло чайки поднимается, и Евгений спокойно выходит в очках, показывая мирный жест.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic epic medieval fantasy cinema in Lord of the Rings meets Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty stone castle courtyard at dusk.
@@ -1997,7 +1997,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На вершине крепостной стены капитан стражи тщетно пытается разжечь сигнальный костёр — густой ледяной туман и моросящий дождь гасят пламя, а соседние горные башни скрыты за белой стеной мглы. Посыльный голубь не летит в бурю; замок полностью отрезан от союзников.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic moody medieval drama in Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty mountain fortress.
@@ -2023,7 +2023,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений снимает чистую белую антенну **VARIUS PowerMax UNIBOX 22** с крыши DeLorean и вместе с двумя поражёнными рыцарями поднимается по винтовой каменной лестнице и мокрым переходам на самую высокую дозорную башню замка, неся антенну как легендарный «белый щит».
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Atmospheric photorealistic medieval adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit stone staircases and dramatic mountain height.
@@ -2049,7 +2049,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Прямо рядом с потухшей железной жаровней сигнального огня Евгений ловко закрепляет белую антенну **VARIUS PowerMax UNIBOX 22** на стальном кронштейне между древними каменными зубцами. Рыцари смотрят на гладкий белый корпус с синим логотипом как на чудо магии.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Iconic photorealistic fantasy-meets-tech cinema, full-bleed 16:9 frame edge-to-edge, 720p, dramatic medieval tower crest.
@@ -2075,7 +2075,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Туман сгущается до нулевой видимости. Евгений аккуратно поворачивает панель VARIUS по азимуту, сверяясь с экраном прибора — даже сквозь сплошную горную мглу антенна ловит чистый отклик ретранслятора и наливается уверенным королевско-синим свечением.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Atmospheric photorealistic medieval-sci-fi suspense, full-bleed 16:9 frame edge-to-edge, 720p, swirling fog and luminous blue signal.
@@ -2101,7 +2101,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Грандиозный «Властелин колец» момент! От белой антенны VARIUS на башне срывается ослепительно чистая королевско-синяя волна связи — она мгновенно пронзает туманную долину со скоростью света, долетая до далёких горных крепостей и зажигая на их башнях ответные огни и флаги быстрее любых сигнальных костров!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Monumental photorealistic Lord of the Rings beacon-chain cinema, full-bleed 16:9 frame edge-to-edge, 720p, sweeping mountain range VFX.
@@ -2127,7 +2127,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внизу во дворе замка рыцари и жители ликуют, поднимая факелы и знамёна в честь Евгения. Капитан стражи с глубоким почтением склоняет голову перед «мастером молний и связи», пока Евгений с доброй улыбкой возвращает антенну VARIUS на крышу DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm triumphant photorealistic medieval cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit celebration.
@@ -2153,7 +2153,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста у ворот средневекового замка рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, выезжает через подъёмный мост, разгоняется до **88 миль/ч** — синяя вспышка портала мгновенно переносит из туманного севера прямо в золотую песчаную бурю у строящихся пирамид Древнего Египта (стык со Сценой 10)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic medieval fantasy outro transitioning seamlessly into sun-baked Ancient Egypt cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
@@ -2200,7 +2200,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 9 (`25-S08`): из синего портала DeLorean вылетает на золотые барханы Древнего Египта на фоне гигантских строящихся пирамид. Евгений выходит, поправляя классическую коричневую фетровую шляпу, в потёртой кожаной куртке, рубашке хаки и с брезентовой сумкой через плечо — и разворачивает древнюю пергаментную карту гробницы.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 1930s adventure-archaeologist cinema in Ancient Egypt, full-bleed 16:9 frame edge-to-edge, 720p, golden Sahara dunes before monumental pyramids.
@@ -2226,7 +2226,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Над пустыней поднимается стена песчаной бури, а Евгений с факелом и белой антенной VARIUS за плечом спускается в таинственную гробницу, ища древний кристалл-резонатор. Внезапно нажимная плита под сапогом уходит вниз — в коридоре со скрежетом опускается массивная каменная плита, отрезая выход и наглухо глуша любую обычную связь!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic classic tomb-raider adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, torchlit ancient Egyptian sandstone tomb with mechanical stone traps.
@@ -2252,7 +2252,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений не теряет самообладания: в глубине зала он замечает узкую вентиляционную шахту, уходящую вверх сквозь толщу пирамиды. Достав из брезентовой сумки кабель и крепёж, он ловко поднимает белую антенну **VARIUS PowerMax UNIBOX 22** на каменный алтарь прямо под лучом света из шахты, чтобы удалённо активировать автопилот DeLorean снаружи!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic adventure-archaeologist engineering brilliance, full-bleed 16:9 frame edge-to-edge, 720p, deploying VARIUS antenna inside an ancient sandstone tomb.
@@ -2278,7 +2278,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощная синяя радиоволна VARIUS вырывается из каменной вершины гробницы сквозь ревущую песчаную бурю и бьёт точно в приёмник DeLorean снаружи! Фары машины времени вспыхивают, двигатель с рёвом заводится на автопилоте, а силовой импульс срывает тяжёлую каменную плиту у входа — путь на свободу открыт!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic desert action breakthrough, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS radio wave piercing through sandstone and sandstorm to wake the DeLorean.
@@ -2304,7 +2304,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений запрыгивает в DeLorean, крепит VARIUS на крышу и срывается с места! Позади несутся золочёные египетские колесницы стражей гробницы, а с неба надвигается гигантская стена песка — DeLorean несётся по барханам, поднимая фонтаны золотого песка, пока Евгений лихо рулит одной рукой, придерживая фетровую шляпу.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Thrilling photorealistic desert adventure chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean racing ancient Egyptian chariots across golden dunes ahead of a sandstorm.
@@ -2330,7 +2330,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На высоком песчаном гребне у берега Нила DeLorean вырывается из бури. Белая антенна **VARIUS PowerMax UNIBOX 22** на крыше посылает мощный чистый синий импульс сквозь остатки пыльного шторма — на портативном приборе Евгения загораются полные 5 зелёных палок 5G, а на горизонте перед ним открывается сияющий закатный Египет во всём величии!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic photorealistic desert triumph, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS antenna holding rock-solid signal above the Nile and Great Pyramids at sunset.
@@ -2356,7 +2356,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На фоне багрового заката и величественных пирамид Евгений отряхивает пыль с кожаной куртки, с улыбкой поправляет фетровую шляпу и забирается в DeLorean. Внутри вспыхивает табло времени — стрелки устремляются вперёд сквозь тысячелетия прямо в неоновый 1985 год!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic golden-hour adventure departure, full-bleed 16:9 frame edge-to-edge, 720p, Evgeny preparing the DeLorean for temporal jump beside the Great Pyramids.
@@ -2382,7 +2382,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный закатный портрет Евгения в фетровой шляпе и кожаной куртке рядом с безупречной белой антенной VARIUS на фоне пирамид (спокойная уверенная улыбка, 0:00–0:05). Затем DeLorean достигает 88 миль/ч в синей вспышке — и вылетает прямо на мокрое ночное шоссе неонового Майами 80-х в розово-бирюзовых огнях (прямой стык со Сценой 11, `27-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic classic adventure hero outro and neon 1980s cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, temporal jump from Ancient Egypt into neon 1980s Miami.
@@ -2429,7 +2429,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 10 (`26-S08`): из затухающей синей вспышки портала DeLorean вылетает на ночной прибрежный проспект Майами 1980-х под сиянием розовых и бирюзовых неоновых вывесок и пальм. Машина чувствует себя дома, а Евгений в стильной куртке 80-х с улыбкой ловит ритм эпохи.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s 35mm anamorphic action cinema in Miami Vice meets Terminator style, full-bleed 16:9 frame edge-to-edge, 720p, vibrant pink and turquoise neon night.
@@ -2455,7 +2455,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** У ночного полицейского поста на эстакаде огромные «кирпичные» мобильники и аналоговые рации 80-х захлёбываются хрипом помех — городские вышки перегружены, а в переулке за углом ревёт чёрный бронированный маслкар-преследователь в духе «Терминатора», выезжающий прямо на след DeLorean!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s Terminator-style neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p, moody night street tension.
@@ -2481,7 +2481,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Чистый адреналин 80-х! DeLorean уходит от чёрного преследователя по многоуровневым неоновым эстакадам и разводному мосту Майами, пролетая мимо пальм и неоновых мотелей с визгом шин и искрами. Антенна VARIUS держится на крыше как влитая!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic 1980s action chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, neon night highway.
@@ -2507,7 +2507,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На крыше прибрежной парковки под сияющим небом Майами Евгений мгновенно поднимает и фиксирует современную белую панельную антенну **VARIUS PowerMax UNIBOX 22** на крыше DeLorean. Для 1984 года этот гладкий белый корпус с синим логотипом выглядит как артефакт из далёкого будущего!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Stylish photorealistic 1980s sci-fi action cinema, full-bleed 16:9 frame edge-to-edge, 720p, Miami skyline rooftop at night.
@@ -2533,7 +2533,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Чёрный маслкар вырывается на крышу, но Евгений уже поймал чистую несущую на VARIUS PowerMax UNIBOX 22: устаревшие аналоговые помехи 80-х мгновенно подавлены, и синий индикатор связи взлетает до 100%!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Tense photorealistic 1980s neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -2559,7 +2559,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** От белой антенны VARIUS срывается чистая королевско-синяя волна связи, накрывая всё побережье Майами! Все полицейские рации, телефоны и перехваты мгновенно оживают кристально чистым сигналом — патрульные машины 80-х синхронно перехватывают ночного преследователя на выезде!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Spectacular photorealistic 1980s blockbuster VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, Miami coastline at night.
@@ -2585,7 +2585,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** У длинного освещённого неоном пирса Майами патрульные офицеры 80-х благодарно салютуют Евгению, с восхищением разглядывая белую антенну VARIUS на крыше DeLorean. Ночной океан переливается огнями, и Евгений с улыбкой готовится к новому прыжку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Cool nostalgic photorealistic 1980s oceanfront resolution, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -2611,7 +2611,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на неоновом пирсе Майами рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** прямо по деревянному пирсу — на самом краю вспыхивает синий портал, и герметичный DeLorean-амфибия ныряет прямо в светящиеся биолюминесцентные глубины океана (стык со Сценой 12)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s Miami outro transitioning seamlessly into breathtaking bioluminescent underwater ocean cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
@@ -2658,7 +2658,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 11 (`27-S08`): герметичный DeLorean-амфибия с синими гидро-турбинами и белой всепогодной антенной VARIUS парит сквозь сказочный подводный мир, полный светящихся медуз, кораллов и огромных мирных скатов. Внутри сухой кабины Евгений в очках восхищённо разглядывает океанскую бездну.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Breathtaking photorealistic underwater cinema in Avatar: The Way of Water style, full-bleed 16:9 frame edge-to-edge, 720p, luminous bioluminescent deep ocean.
@@ -2684,7 +2684,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean-амфибия пробивает поверхность воды и выныривает прямо посреди бушующей ночной Атлантики! Вдали сквозь ливень и туман качается на гигантских волнах большой океанский лайнер/исследовательское судно с мигающими красными огнями бедствия — шторм полностью вырубил его радар и связь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Dramatic photorealistic maritime storm cinema in Titanic meets Perfect Storm style, full-bleed 16:9 frame edge-to-edge, 720p, raging night ocean.
@@ -2710,7 +2710,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean-амфибия на полном ходу рассекает гребни десятиметровых волн, подлетая в солёных брызгах и уклоняясь от дрейфующих льдин. Всепогодная белая антенна VARIUS на крыше легко выдерживает шквальный ветер и потоки воды!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Thrilling photorealistic maritime action cinema, full-bleed 16:9 frame edge-to-edge, 720p, crashing storm waves and sea spray.
@@ -2736,7 +2736,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Встав на стабилизаторах прямо на вершине штормовой волны, Евгений выдвигает усиленную мачту с белой всепогодной антенной **VARIUS PowerMax UNIBOX 22** высоко над солёными брызгами и включает морской ретранслятор — герметичный корпус VARIUS сияет чистой белизной посреди бури!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Heroic photorealistic ocean rescue cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm-lashed sea.
@@ -2762,7 +2762,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Шторм ревёт на максимуме, волны раскачивают океан, но автоподстройка и точная юстировка Евгения держат VARIUS PowerMax UNIBOX 22 строго на горизонте — сквозь сотни километров открытой воды и ливня прибор ловит 100% стабильный королевско-синий сигнал берегового маяка!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Suspenseful photorealistic maritime engineering cinema, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -2788,7 +2788,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** От белой антенны VARIUS над штормовыми волнами расходится мощная чистая королевско-синяя волна связи — она одновременно соединяет корабль с береговой охраной и подсвечивает на радаре чистый безопасный проход мимо ледяного поля! Лайнер уверенно меняет курс и выходит на спокойную воду!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic photorealistic ocean VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, glowing signal wave over vast sea.
@@ -2814,7 +2814,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Шторм уходит за горизонт, океан успокаивается и окрашивается в нежные рассветные тона. С палубы спасённого лайнера пассажиры и моряки радостно машут Евгению, а в прозрачной воде под DeLorean-амфибией проплывают светящиеся дельфины.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Serene uplifting photorealistic ocean sunrise resolution, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -2840,7 +2840,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на фоне рассветного океана, DeLorean-амфибии и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в кабину, DeLorean-амфибия разгоняется на гидрокрыльях до **88 миль/ч** по глади океана — синяя вспышка портала резко обрывает безмятежный рассвет и выбрасывает машину в багрово-пепельные руины ночного мегаполиса будущего, где красные лучи сканеров дронов и силуэты киборгов-убийц патрулируют мёртвую планету (стык со Сценой 13)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic calm ocean sunrise outro transitioning sharply into dark crimson post-apocalyptic cyborg war cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
@@ -2887,7 +2887,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 12 (`28-S08`): из ослепительной синей вспышки портала DeLorean вылетает на заваленный пеплом и обломками проспект разрушенного мегаполиса будущего. В багровом дымном небе скользят охотники-дроны с красными прожекторами, а вдали шагают стальные киборги-убийцы с горящими красными глазами. Евгений мгновенно оценивает масштаб угрозы.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic post-apocalyptic sci-fi war cinema in Terminator: Judgment Day future-war style, full-bleed 16:9 frame edge-to-edge, 720p, ruined futuristic metropolis at night.
@@ -2913,7 +2913,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** В подземном бункере человеческого сопротивления бойцы окружены: их рации и экраны забиты глухим красным кодом ИИ-сети, и разрозненные очаги сопротивления по всей планете не могут координировать общий удар. На поверхности Евгений выходит на связь с разведчиками сопротивления и показывает на чистую белую антенну VARIUS на крыше DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Gritty photorealistic future-war resistance drama, full-bleed 16:9 frame edge-to-edge, 720p, underground bunker and ruins.
@@ -2939,7 +2939,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Захватывающий экшен-прорыв! DeLorean срывается из укрытия и на бешеной скорости проносится сквозь разрушенные улицы к центральной вышке связи! Киборги-убийцы и воздушные дроны открывают перекрёстный огонь плазменными вспышками, обломки летят во все стороны, но Евгений виртуозно уходит от всех лучей и врывается на пандус разрушенной телебашни!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Blockbuster photorealistic Terminator future-war chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, plasma flashes and high-speed driving.
@@ -2965,7 +2965,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На самой вершине полуразрушенной телебашни, возвышающейся над багровым океаном руин и марширующими машинами, Евгений выдвигает мачту и закрепляет белую панельную антенну **VARIUS PowerMax UNIBOX 22** прямо напротив гигантского монолита ИИ-глушилки. Белый квадрат с синим логотипом светится как последний маяк свободы!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Iconic heroic photorealistic future-war cinema, full-bleed 16:9 frame edge-to-edge, 720p, monumental tower peak.
@@ -2991,7 +2991,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Охотники-дроны и отряд киборгов-убийц стремительно приближаются к башне, а багровый монолит ИИ бросает в эфир максимальный шторм подавления! Евгений хладнокровно доводит наводку VARIUS PowerMax UNIBOX 22 до идеальной фазы — красные помехи трещат и рушатся под натиском чистого королевско-синего сигнала!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-tension photorealistic sci-fi climax cinema, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3017,7 +3017,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Грандиозная кульминация всего сезона! От белой антенны **VARIUS PowerMax UNIBOX 22** срывается колоссальная чистая королевско-синяя волна связи, которая накрывает всю планету! Багровый купол ИИ-глушилки разлетается в прах, красные сканеры дронов гаснут и рушатся, а в сотнях бункеров сопротивления по всему миру экраны и рации вспыхивают единым синим сигналом победы!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Monumental blockbuster VFX season-finale climax, full-bleed 16:9 frame edge-to-edge, 720p, planetary-scale signal breakthrough.
@@ -3043,7 +3043,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Тёмный смог расступается перед первым чистым рассветом над освобождённым городом. Бойцы человеческого сопротивления выходят из бункеров на поверхность, поднимают флаги, обнимаются и салютуют Евгению на вершине башни, где гордо сияет белая антенна VARIUS на крыше DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Emotional triumphant photorealistic sci-fi victory resolution, full-bleed 16:9 frame edge-to-edge, 720p, golden sunrise breaking through ash clouds.
@@ -3069,7 +3069,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный портрет Евгения рядом с безупречной белой антенной VARIUS на фоне рассвета над освобождённым городом (спокойная уверенная улыбка, 0:00–0:05). Затем Евгений садится в DeLorean и разгоняется до 88 миль/ч, чтобы вернуться домой — но шальной ЭМИ-импульс умирающего киборга сбивает портал! Мир вокруг вспыхивает и резко превращается в яркую жёлтую 2D-анимацию с жирными чёрными контурами (прямой стык со Сценой 14, `30-S01` «Симпсоны → Футурама»)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic heroic sci-fi outro morphing violently into vibrant 2D yellow cartoon animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3116,7 +3116,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 13 (`29-S08`): мультяшный DeLorean с жирными чёрными контурами вылетает на солнечную улицу яркого жёлтого пригорода. Евгений в 2D-стиле (в своих фирменных очках!) выходит, ошарашенно осматривает свои нарисованные руки, а вокруг жёлтые жители трясут телефонами с «нулевым» интернетом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, sunny suburban cartoon street.
@@ -3142,7 +3142,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений снимает белую антенну VARIUS с крыши DeLorean, чтобы найти высшую точку для запуска связи, и следует за мигающей неоновой стрелкой на крышу забавной лаборатории «Cryo-Lab». Двери со стеклянными капсулами мягко шипят, а Евгений любопытно осматривает ряды светящихся криокамер.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, quirky suburban cryogenics lab.
@@ -3168,7 +3168,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Классический гэг в духе Фрая: Евгений наступает на кабель (или пролитый кофе) у открытой капсулы, комично скользит ногами, крепко прижимает к груди белую антенну VARIUS, падает спиной внутрь — стеклянная дверь захлопывается, таймер перещёлкивается на **1000 ЛЕТ**, и за окном проносятся целые эпохи до 3000 года!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant 2D animated sci-fi comedy with bold outlines transitioning smoothly from suburban sitcom style to futuristic animation, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3194,7 +3194,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Таймер бьёт «3000» — криокапсула с шипением открывается, Евгений вываливается наружу с идеально целой белой антенной VARIUS в руках! Он выходит на балкон и замирает: перед ним раскинулся головокружительный 2D-мегаполис 3000 года со стеклянными пневмотрубами, летающими машинами и странными роботами.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy in bold-outlined cel-shaded Year-3000 style, full-bleed 16:9 frame edge-to-edge, 720p, towering future metropolis.
@@ -3220,7 +3220,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внезапно в мегаполисе 3000 года происходит сбой квантовой сети: гигантские голограммы мигают помехами, пневмотрубы останавливаются, а забавный одноглазый робот-диспетчер в панике разводит руками! Обычные древние земные частоты здесь не работают — но Евгений хитро улыбается и открывает инженерный отсек антенны VARIUS.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 holographic comms blackout.
@@ -3246,7 +3246,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На крыше небоскрёба 3000 года Евгений на ходу соединяет белую панельную антенну **VARIUS PowerMax UNIBOX 22** с прозрачным голографическим резонатором будущего! Круглый синий логотип VARIUS вспыхивает ярко-голубым квантовым свечением — антенна из 2026 года без труда «подхватывает» технологии 3000 года!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, upgrading VARIUS antenna with futuristic holographic tech.
@@ -3272,7 +3272,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из белой антенны VARIUS в небо бьёт гигантское синее кольцо чистого сигнала, накрывая весь мегаполис будущего! Пневмотрубы снова весело свистят, летающие машины взмывают вверх, голограммы сияют чётко, а роботы и жители будущего радостно аплодируют Евгению и его DeLorean!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi spectacle, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 megacity lit up by VARIUS blue signal.
@@ -3298,7 +3298,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный 2D-портрет Евгения рядом с безупречной белой антенной VARIUS на фоне сияющего мегаполиса 3000 года (тёплая уверенная улыбка, 0:00–0:05). Затем DeLorean ныряет прямо в гигантскую светящуюся временную пневмотрубу — яркие мультяшные краски мгновенно вымываются в суровый чёрно-белый туман ночной Европы 1945 года (прямой стык со Сценой 15, `31-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant 2D Year-3000 cartoon hero outro snapping into gritty 1970s Soviet black-and-white photorealistic espionage cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3345,7 +3345,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 14 (`30-S08`): на мокрой брусчатке туманной европейской улочки замирает DeLorean. Из машины с ледяным спокойствием выходит Евгений в классическом длинном тёмном шерстяном пальто, костюме с галстуком и шляпе, поправляет очки и бросает внимательный взгляд на тёмные окна чердака напротив.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema aesthetic, soft film grain, moody rain-slicked 1945 European cobblestone street, selective color ONLY on the crisp round blue VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3371,7 +3371,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** На тесном старинном чердаке при свете настольной лампы связист в наушниках отчаянно отстукивает ключом Морзе срочную шифровку, но ламповая радиостанция трещит белым шумом — стрелка сигнала падает в ноль! По улице проезжает чёрный ретро-фургон пеленгатора, время на исходе.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, moody chiaroscuro attic lighting, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3397,7 +3397,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Пока за окном снуют лучи прожекторов и дождь барабанит по черепице, Евгений хладнокровно открывает слуховое окно и выходит на скользкую ночную крышу с белой антенной VARIUS. Ни одного лишнего движения — только спокойный расчёт и точность профессионала.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, rainy European tiled rooftops at night, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3423,7 +3423,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Евгений протягивает тонкий кабель к ламповой рации и аккуратно поворачивает панель VARIUS точно на восток, формируя узкий направленный луч, который невозможно перехватить боковым пеленгатором. На его лице — невозмутимая, едва заметная улыбка человека, который всегда на два шага впереди.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, selective blue ONLY on the VARIUS logo and radio wave, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3449,7 +3449,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** На чердаке стрелка аналогового индикатора рации мгновенно взлетает на максимум! Помехи исчезают, лампа светится ровным чистым светом, и связист с облегчением отстукивает финальные точки-тире шифровки — передача подтверждена, миссия выполнена!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, tense emotional relief inside the attic radio room, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3475,7 +3475,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Сняв белую антенну VARIUS с крыши, Евгений спокойно спускается во двор, проходит в паре шагов от пустой брусчатки, не ускоряя шаг ни на долю секунды, и укладывает антенну на крышу DeLorean. Разведчик растворяется в тумане так же тихо, как появился.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, atmospheric foggy European courtyard at pre-dawn, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3501,7 +3501,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** DeLorean с Евгением бесшумно выезжает на старинный каменный мост, утопающий в утреннем тумане. Фары прорезают серую мглу, флюкс-контуры наливаются чистым синим светом — на ретро-табло проступают координаты сказочного космоса будущего!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema building toward sci-fi portal bloom, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3527,7 +3527,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный ч/б портрет Евгения в пальто и шляпе рядом с белой антенной VARIUS с единственным цветным синим логотипом на фоне туманного моста (сдержанная мудрая улыбка, 0:00–0:05). Затем DeLorean на 88 миль/ч уходит в туманный портал — и суровый ч/б мир расцветает тёплыми акварельными красками советской рисованной 2D-фантастики с инопланетными цветами (прямой стык со Сценой 16, `32-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white espionage hero outro blooming magically into warm hand-painted 1980s Soviet 2D watercolor sci-fi animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3574,7 +3574,7 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, talki
 
 **Действие:** Прямой стык с финалом Сцены 15 (`31-S08`): рисованный DeLorean выкатывается на поляну сказочной инопланетной планеты рядом с уютным округлым космолётом. Евгений выходит в комбезе бортмеханика с гаечным ключом в кармане, поправляет очки и скептически качает головой, пока ему на плечо прилетает забавная разноцветная птица-говорун.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with soft ink lines and luminous gouache watercolor backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, whimsical alien planet meadow.
@@ -3600,7 +3600,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внутри уютной рубки космолёта мигают цветные лампочки пульта, экран связи с Землёй затянут сиреневыми инопланетными помехами, а команда с тревогой смотрит на карту галактики. Евгений-механик качает головой с комично-ворчливой миной, но тут же решительно берёт инструмент и белую антенну VARIUS!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with rich gouache interior backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, cozy retro-futuristic starship bridge.
@@ -3626,7 +3626,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений поднимается по выдвижной лесенке прямо на округлый металлический корпус космолёта, бережно держа белую антенну VARIUS. Вокруг кружатся прозрачные инопланетные светлячки и поющие цветы-колокольчики, а любопытная птица-говорун летит рядом, словно проверяя работу мастера.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with whimsical floating alien light-motes, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3652,7 +3652,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На место старой сломанной тарелки Евгений мастерски монтирует безупречную белую панельную антенну **VARIUS PowerMax UNIBOX 22**, затягивает болты ключом и подключает бортовой кабель космолёта. Белая панель с синим логотипом смотрится на обшивке звездолёта как родная!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with crisp expressive engineering detail, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3678,7 +3678,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из круглого синего логотипа VARIUS на обшивке космолёта вырывается сияющий акварельно-синий луч связи! Камера летит вслед за ним сквозь разноцветные туманности, кольца Сатурна и звёздную пыль — сигнал без единой потери долетает до голубой Земли!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Magical hand-painted 1980s Soviet 2D cosmic animation with swirling gouache nebulae and starry space vistas, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3704,7 +3704,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На главном экране рубки космолёта пропадают все помехи — загорается кристально чёткая картинка цветущей Земли и пять сияющих палок сигнала! Экипаж обнимается, птица-говорун танцует на пульте, а Евгений-механик скромно прячет довольную улыбку, поправляя очки.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm joyful hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, celebratory starship bridge.
@@ -3730,7 +3730,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Космолёт мягко взмывает в сиреневое небо, мигая благодарными огнями, а Евгений возвращает белую антенну VARIUS на крышу DeLorean и машет на прощание птице-говоруну. Машина времени набирает ход по акварельной поляне, оставляя за собой синие звёздные искры!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, farewell departure on a whimsical alien planet.
@@ -3756,7 +3756,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** тёплый рисованный 2D-портрет Евгения в комбезе бортмеханика рядом с безупречной белой антенной VARIUS на фоне инопланетных цветов и звёзд (добрая улыбка, 0:00–0:05). Затем DeLorean на 88 миль/ч ныряет в звёздный портал — и выкатывается прямо на солнечную просёлочную дорогу уютной русской деревни с берёзами и деревянным домиком (прямой стык со Сценой 17, `33-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation hero outro transitioning into classic 1970s Soviet 2D village animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3803,7 +3803,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 16 (`32-S08`): DeLorean остаётся припаркованным у берёз, а Евгений в узнаваемом длинном плаще почтальона, шапке-ушанке и своих фирменных очках весело катит по деревенской улице на старинном велосипеде с привязанной на багажнике белой антенной VARIUS и посылкой к уютному деревянному домику!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with cozy watercolor countryside backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, sunny Russian village.
@@ -3829,7 +3829,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Ключевой визуальный гэг под озвучку Евгения (без речи и шевеления губ!): хозяин домика, кот и пёс радостно тянутся за белой антенной VARIUS, но Евгений хитро прижимает её к груди, комично качает головой и выразительно грозит пальцем — мол, просто так в руки не отдам, сначала сам сделаю замер и повешу правильно!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with expressive pantomime acting, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3855,7 +3855,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений разворачивает бумажную карту базовых станций и включает портативный анализатор спектра! Он деловито обходит огород и двор, сверяя уровень сигнала разных вышек сотовой связи — возле забора мешают деревья (слабый сигнал), а кот и пёс важно шагают следом с блокнотом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation blending cozy countryside charm with real RF engineering, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3881,7 +3881,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений ставит деревянную лестницу к резному фронтону, уверенно поднимается к самой высокой точке крыши домика и поднимает прибор выше крон берёз — на экране анализатора спектра мгновенно появляется чистейший пик далёкой вышки! Вот оно — то самое нужное место!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, sweeping sunlit countryside skyline from a cottage roof, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3907,7 +3907,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Почтальон-радист аккуратно закрепляет на кронштейне под коньком безупречную белую антенну **VARIUS PowerMax UNIBOX 22**, точно выставляет азимут по компасу и анализатору, затягивает гайки и аккуратно уводит кабель под карниз — работа настоящего мастера!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with crisp engineering precision, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3933,7 +3933,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внутри домика и во дворе на телефонах, планшете и роутере мгновенно вспыхивают полные 5 зелёных палок 5G! Видеозвонок и интернет летают, пёс радостно фотографирует на смартфон, кот мурлычет на ноутбуке, а благодарные жители угощают довольного Евгения горячим чаем с баранками!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, joyful cozy celebration, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3959,7 +3959,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Пора в следующую эпоху! Евгений прощается с деревней, садится на велосипед рядом с едущим на автопилоте DeLorean (на крыше сияет белая антенна VARIUS), лихо крутит педали — и велосипед разгоняется плечом к плечу с машиной времени, пока вокруг обоих не вспыхивают синие флюкс-искры!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D cartoon animation with playful high-speed comic action, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -3985,7 +3985,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** добрый рисованный 2D-портрет Евгения в плаще и ушанке почтальона рядом с безупречной белой антенной VARIUS на фоне солнечной деревни (тёплая хитрая улыбка, 0:00–0:05). Затем велосипед и DeLorean на 88 миль/ч врываются в синий портал — и вылетают прямо в туманный викторианский Лондон XIX века под бой Биг-Бена и шипение паровых кэбов (прямой стык со Сценой 18, `34-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-drawn 1970s Soviet 2D village animation hero outro transforming into lavish photorealistic 19th-century Victorian steampunk cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4032,7 +4032,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 17 (`33-S08`): на туманной мостовой Лондона XIX века у величественного клуба путешественников стоит DeLorean в латунном стимпанк-обвесе с белой антенной VARIUS. Евгений в элегантном твидовом сюртуке, жилете и цилиндре (в своих очках!) смотрит на гигантскую карту мира и щёлкает золотыми карманными часами — отсчёт 80 дней пошёл!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Lavish photorealistic 19th-century Victorian steampunk adventure cinema in Jules Verne style, full-bleed 16:9 frame edge-to-edge, 720p, gaslit London and grand travelers' club.
@@ -4058,7 +4058,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На огромной механической карте-табло вспыхивают красные пометки: ураган порвал трансатлантические телеграфные провода, расписание паровозов и пароходов сорвано, и путешественники рискуют проиграть пари! Но Евгений спокойно достаёт белую панельную антенну VARIUS — ему провода не нужны!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century Victorian steampunk adventure drama, full-bleed 16:9 frame edge-to-edge, 720p, snapped telegraph wires and storm crisis.
@@ -4084,7 +4084,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Гигантский латунно-чёрный паровоз XIX века на всех парах мчится по бескрайним прериям, а на открытой платформе закреплён стимпанк-DeLorean! Евгений удерживает цилиндр от встречного ветра и разворачивает на крыше вагона белую антенну VARIUS, связываясь прямо с портом на другом краю континента!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 19th-century steampunk railway action, full-bleed 16:9 frame edge-to-edge, 720p, roaring steam locomotive racing across golden prairies.
@@ -4110,7 +4110,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Благодаря стабильной связи VARIUS Евгений прямо на ходу получает обновлённые координаты шторма на латунно-цифровом навигаторе и подаёт знак машинисту перевести стрелку на экспресс-ветку к гавани — поезд успевает к причалу за считанные секунды до отплытия!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century steampunk adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, racing the clock to catch the ocean paddle steamer.
@@ -4136,7 +4136,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Огромный двухтрубный колёсный пароход режет гигантские штормовые волны Атлантики под ливнем и молниями! Компас крутится, капитан теряет ориентир, но Евгений на мостике направляет белую антенну **VARIUS PowerMax UNIBOX 22** сквозь грозовую мглу — чистый синий луч мгновенно ловит маяк и выводит корабль на кратчайший курс!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 19th-century ocean storm steampunk adventure, full-bleed 16:9 frame edge-to-edge, 720p, giant paddlewheel steamer battling raging seas.
@@ -4162,7 +4162,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Сквозь утренний туман пароход входит в Темзу, стимпанк-DeLorean срывается с трапа к дверям клуба путешественников! Внутри массивные напольные часы готовятся пробить роковой 80-й день — двери распахиваются на последнем ударе маятника, Евгений с улыбкой поднимает белую антенну VARIUS, и весь зал взрывается овациями!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Triumphant photorealistic 19th-century Victorian adventure climax, full-bleed 16:9 frame edge-to-edge, 720p, winning the 80-day wager at the stroke of the clock.
@@ -4188,7 +4188,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Выйдя на солнечную набережную Темзы, Евгений садится в свой латунный DeLorean с антенной VARIUS на крыше. Машина разгоняется по широкому каменному мосту, и вдруг прямо перед ней в небе раскрывается сияющий воздушный портал, поднимающий машину вверх к облакам!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century Victorian steampunk fantasy departure, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean ascending into a skyward portal above London.
@@ -4214,7 +4214,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** благородный портрет Евгения в костюме джентльмена-путешественника рядом с безупречной белой антенной VARIUS на фоне Биг-Бена и латунного глобуса (спокойная гордая улыбка, 0:00–0:05). Затем небесный портал на 88 миль/ч подхватывает Евгения и DeLorean прямо в облака — и мир вокруг превращается в озорную советскую перекладную 2D-анимацию в духе «Капитана Врунгеля» с огромным полосатым воздушным шаром (прямой стык со Сценой 19, `35-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Victorian steampunk hero outro transforming playfully into vibrant eccentric 1970s Soviet cutout/collage 2D animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4261,7 +4261,7 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 18 (`34-S08`): в озорном коллажном 2D-мире над стилизованной африканской саванной и жирафами плывёт огромный полосатый воздушный шар! В плетёной гондоле рядом с закреплённой на борту белой антенной VARIUS стоит Евгений в лихой капитанской фуражке исследователя и своих очках, с улыбкой глядя в подзорную трубу.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation in Captain Vrungel style, playful geometric character shapes, tactile paper textures, stylized clouds, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4287,7 +4287,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внезапно налетает гротескный бумажный шторм! Закрученные в спираль чёрные тучи дуют изо всех сил, стая озорных разноцветных африканских птиц путает верёвки гондолы, компас вертится волчком, а шар начинает комично крутиться над бушующей саванной!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dynamic comic storm chaos with swirling cut-paper clouds and expressive birds, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4313,7 +4313,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений не паникует: с весёлым азартом бывалого капитана он ловко перебрасывает балластный мешок, одним точным движением распутывает морской узел на канатах и разворачивает на поворотной штанге гондолы безупречную белую антенну **VARIUS PowerMax UNIBOX 22** навстречу грозовому фронту!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, clever slapstick nautical skill inside the swaying gondola, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4339,7 +4339,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из круглого синего логотипа VARIUS прямо сквозь чёрные бумажные грозовые тучи бьёт ослепительный геометрический синий луч связи! Он буквально «раздвигает» грозу, мгновенно успокаивает взбесившийся компас, и на навигационной карте загорается чёткий безопасный воздушный коридор!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dazzling stylized electric-blue signal beam parting collage thunderclouds, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4365,7 +4365,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Под весёлый марш полосатый воздушный шар плавно скользит над сияющей голубой рекой, радугой и приветливыми зверями саванны! Озорные птицы теперь сами весело летят строем рядом с гондолой, а воздушный шар и парашютный DeLorean триумфально приземляются на солнечной поляне экспедиции!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, joyful sunlit expedition landing, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4391,7 +4391,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Экспедиция завершена победой! Евгений с улыбкой переносит безупречную белую антенну VARIUS с гондолы воздушного шара обратно на крышу своего DeLorean. Вокруг него в воздухе на миг проплывают весёлые коллажные открытки-силуэты всех 17 пройденных эпох — от Дикого Запада и Хана Соло до Штирлица и Печкина!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation with nostalgic glowing postcards of all 17 eras, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4417,7 +4417,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean с Евгением и белой антенной VARIUS на крыше срывается в финальный разгон на 88 миль/ч! Впереди раскрывается грандиозный радужный временной портал, где перекладная анимация, 2D-акварель, ч/б нуар и неоновые искры сливаются в чистый электрически-синий свет пути домой!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Exhilarating transition from eccentric 2D cutout animation through a kaleidoscopic rainbow temporal vortex into crisp photorealistic cinema, full-bleed 16:9 frame edge-to-edge, 720p.
@@ -4443,7 +4443,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Грандиозный финал всего 17-серийного сезона под озвучку Евгения (рот закрыт!):** кристально чистый фотореалистичный портрет Евгения рядом с безупречной белой антенной **VARIUS PowerMax UNIBOX 22** на солнечной загородной дороге 2026 года (тёплая гордая улыбка, рот закрыт, 0:00–0:05). Затем сияющий DeLorean спокойно выезжает из рассеивающегося синего портала домой в мирный солнечный 2026 год — и в последние две секунды ретро-табло времени на приборке игриво подмигивает новой загадочной датой для 2-го сезона!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Uplifting photorealistic cinema grand season finale, crystal-clear sunny 2026 daytime homecoming, full-bleed 16:9 frame edge-to-edge, 720p.
