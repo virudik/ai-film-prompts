@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-22T07:34:38+00:00",
-  "source_head": "643b5bb00e27506b832098200318d3573252c7aa",
-  "source_fingerprint": "e28c706d007e4a9b27a63e80d17b8e427ad6d6539b3da98a1374c7114dc7c109",
+  "checked_at": "2026-12-22T07:36:46+00:00",
+  "source_head": "47f90c7227269a87fafde0c3f2ebde939ed6c2a1",
+  "source_fingerprint": "a8d7f2f30572421a9449a522edd84ad6340490168f81356e64b91c38f827145b",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -209,8 +209,8 @@
     },
     {
       "file": "projects/radist/video-prompts.md",
-      "sha256": "3d957e2d399dfa265e148b2d7bbe2e85a0cf34158f9c14b361d3a1ed607d14a8",
-      "bytes": 654532
+      "sha256": "827656dfd60f47181d58da66dc2a06a9fa456b801961caf673b95ca1123ad42f",
+      "bytes": 712578
     },
     {
       "file": "projects/radist/work-resume-register.json",
