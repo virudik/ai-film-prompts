@@ -3,14 +3,15 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-22T08:03:00+00:00",
-  "source_head": "b4156172040256b496b015772e9bf6d6c222f16c",
-  "source_fingerprint": "5578cce07026c0f81c85b9fcd6fa2376e058c3ad8209f6aed9cdc7ffb17f8f54",
+  "checked_at": "2026-12-22T08:05:12+00:00",
+  "source_head": "d8aa92fda2820e352f4e4d4086e2e8ace176ed35",
+  "source_fingerprint": "7b732ecd49424af28dac233e805f4eb80d1fab25c16a9bf68bf0bce85ec29e71",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "project master/status mismatch: radist",
     "explicit resume focus is missing"
   ],
   "selected_work": null,
@@ -213,8 +214,8 @@
     },
     {
       "file": "projects/radist/video-prompts.md",
-      "sha256": "827656dfd60f47181d58da66dc2a06a9fa456b801961caf673b95ca1123ad42f",
-      "bytes": 712578
+      "sha256": "190623350598f2bcd8bfb1953e87f16bedfb7d82b008b13882dd595728045134",
+      "bytes": 832757
     },
     {
       "file": "projects/radist/work-resume-register.json",
@@ -237,5 +238,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 3870
+  "packet_bytes": 3911
 }
