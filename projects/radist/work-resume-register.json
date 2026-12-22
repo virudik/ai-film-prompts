@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "radist",
-  "last_updated_at": "2026-12-22T08:11:23.586Z",
+  "last_updated_at": "2026-12-22T08:16:35.072Z",
   "active_work": [
     {
       "work_id": "RADIST-NEWYEAR-20261220",
@@ -28,11 +28,12 @@
         "project-status.json пересобран projects-sync workflow; health=ok.",
         "Создан отчёт reports/prompt-quality-audit-2026-12-22.md."
       ],
-      "next_step": "Дождаться и проверить GitHub Pages workflow; выполнить read-back queue/master/manifests/archive; визуально проверить оставшиеся референсы сцен 2–5. Отдельно запросить решение владельца по пропущенному 18-S08. Сцены 6–19 не READY до создания и QC эпохальных референсов.",
+      "next_step": "Дождаться разрешения старого GitHub Pages deployment b415617; проверить новую публикацию. Визуально проверить оставшиеся референсы сцен 2–5. Отдельно запросить решение владельца по пропущенному 18-S08. Сцены 6–19 не READY до создания и QC эпохальных референсов.",
       "blockers": [
         "Не хватает эпохальных visual anchors и DeLorean variants для сцен 6–19.",
         "Не подтверждён смысловой статус пропущенного 18-S08.",
-        "Визуальный QC всех референсов сцен 2–5 не завершён."
+        "Визуальный QC всех референсов сцен 2–5 не завершён.",
+        "GitHub Pages deploy blocked by existing in-progress deployment b415617; не отменять без разрешения владельца."
       ],
       "sources": [
         "projects/radist/reports/prompt-quality-audit-2026-12-22.md",
