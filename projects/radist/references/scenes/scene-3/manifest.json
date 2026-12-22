@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 3,
+  "scene_title": "Дикий Запад 1885",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "19-S01",
+        "19-S02",
+        "19-S03",
+        "19-S09",
+        "19-S10"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+      "used_as": [
+        "@Image2",
+        "@Image3"
+      ],
+      "shot_ids": [
+        "19-S01",
+        "19-S03"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
+      "role": "DeLorean geometry/flux/roof mount only; not epoch or style",
+      "git_blob_sha": "036a7e8c801d1a8524d317701c6e7be785d7c8f2",
+      "sha256": "16ea6a38e04ddab996b4b8fa52136ad860b69e55661f5805fb4c09d934e6b431",
+      "used_as": [
+        "@Image3",
+        "@Image2"
+      ],
+      "shot_ids": [
+        "19-S01",
+        "19-S02"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg",
+      "role": "Wild West canyon environment and vehicle placement",
+      "git_blob_sha": "ce8c7e094fd65686876d83e61d61326abc7674e0",
+      "sha256": "ea5327a21a0e3d3b9418ca995f5977167f81817206fc35ce4628662ba5baa859",
+      "used_as": [
+        "@Image3",
+        "@Image2"
+      ],
+      "shot_ids": [
+        "19-S02",
+        "19-S03",
+        "19-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+      "role": "1930s noir street, sedans and vehicle placement",
+      "git_blob_sha": "55dcf2ca448a781b5d94a97e3862ba9977c51aa3",
+      "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "19-S10"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "19-S01",
+      "title": "Ш01 — Тест антенны на DeLorean · 2026 · 0:00–0:15 · 19-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "19-S02",
+      "title": "Ш02 — 88 миль/ч и жёсткая посадка в 1885-м · 0:15–0:30 · 19-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "19-S03",
+      "title": "Ш03 — Маскировка в каньоне и поход за связью · 0:30–0:45 · 19-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "19-S09",
+      "title": "Ш09 — Сигнал пойман! Разгон DeLorean в прерии · 2:00–2:15 · 19-S09",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "19-S10",
+      "title": "Ш10 — Клиффхэнгер-мостик в Сцену 4: перелёт мимо 2026-го, мир становится чёрно-белым · 2:15–2:30 · 19-S10",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [],
+  "visual_qc": {
+    "state": "partial_review",
+    "note": "Files exist; visually review every used image against its assigned role before promoting scene to READY."
+  },
+  "launch_readiness": "reference_files_present_pending_visual_qc",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}
