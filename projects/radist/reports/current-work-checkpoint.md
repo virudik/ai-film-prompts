@@ -63,3 +63,8 @@ Fresh main read, project lock acquired, existing queue and Topview tasks read. N
 
 ## Ограничения
 Не было Topview Create, rerun, approve, delete или изменения отправленных task. Settlement у четырёх задач остаётся unknown. Визуальный QC полного набора картинок не завершён.
+
+## Pages deployment — 22.12.2026
+
+- Workflow 51007852298: `Assemble the site` success, `upload-pages-artifact` success, `deploy-pages` failure. Причина: GitHub сообщает о незавершённом deployment для commit b4156172040256b496b015772e9bf6d6c222f16c и требует дождаться или отменить его. Не отменял чужой/старый deployment. Новая версия сайта пока не подтверждена.
+- `projects-sync` workflow 51007852359 completed success; project-status.json health=ok, master revision соответствует опубликованному status fingerprint.
