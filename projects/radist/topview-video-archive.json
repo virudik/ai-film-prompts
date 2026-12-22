@@ -1,5 +1,179 @@
 {
-  "schema_version": 1,
-  "location": "Нейровидео/Радист",
-  "videos": {}
+  "schema_version": 2,
+  "project": "radist",
+  "updated_at": "2026-12-22T08:05:19.233Z",
+  "note": "Verbatim read-only snapshots of actual Topview submissions. Existing tasks are immutable; no rerun, edit, approval or deletion is implied.",
+  "videos": [
+    {
+      "queue_item_id": "18-S01-SEED20",
+      "scene_id": 2,
+      "shot_id": "18-S01",
+      "topview_task_id": "f3a288fdd0a8428289190d56615694c7",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "custom_name": "261219_0001_video_edit_5648",
+      "status": "success",
+      "created_at": "2026-12-19 22:29:59",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "duration_seconds": 15,
+      "resolution": 720,
+      "aspect_ratio": "16:9",
+      "unlimited_mode": true,
+      "actual_charge_status": "unknown",
+      "actual_prompt": "Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy sweater, folk patterned wool shawl) and cozy wooden log cabin interior with decorated New Year tree, warm golden fairy lights, frosted window, table with teacups and tangerines.\n- <<<Image2>>> : exterior wooden log cabin dacha wrapped in warm golden garlands under snowfall.\n\nTIMELINE:\n[0:00–0:05] Slow gliding aerial descent over a quiet snowy Russian dacha village on New Year's Eve night, soft falling snow, warm glowing windows of a wooden log cabin wrapped in golden fairy lights (match <<<Image2>>> ).\n[0:05–0:10] Cut inside the cozy wooden log cabin (match <<<Image1>>> ): the kind silver-haired grandmother in glasses and folk wool shawl sits near the glowing Christmas tree holding a smartphone, trying to make a New Year video call. Close-up over her shoulder: the phone screen shows frozen pixelated video, a spinning loading circle, one weak red signal bar, and a call-dropped red icon.\n[0:10–0:15] The grandmother sighs softly, lowers the phone onto the wooden table beside a bowl of tangerines, and looks wistfully toward the frosted window with falling snow outside. A classic wall clock in the background reads 23:40.\n\nEND STATE: Warm cozy room, gentle longing, waiting for a New Year miracle.\nCAMERA: Smooth cinematic dolly and gentle handheld close-up, shallow depth of field, warm bokeh from tree lights.\nLIGHTING: Cool moonlight blue snow outside, rich warm amber practical lamps and fairy lights inside.\nAUDIO: Soft winter wind, quiet ticking wall clock, muffled failed video-call disconnect beep, gentle nostalgic celesta melody. No speech.\nNEGATIVE: American Santa, modern skyscraper, distorted fingers, extra hands, plastic skin, readable gibberish text, subtitles, watermark, black bars, glitch artifacts.",
+      "canonical_prompt_matches_at_archive": false,
+      "canonical_prompt_sha256": "18e3bce763b7efc07f828616fe4ff9194ec77a88f15c2666f9552901f41ff77d",
+      "input_images": [
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/e235f06987c9e8b2993af387a447a9a9.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image1"
+        },
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/7b86111f5bde64ca2b2e930049f9613f.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image2"
+        }
+      ],
+      "output_refs": [],
+      "owner_approval": "not_recorded",
+      "rerun_authorized": false,
+      "mutable": false
+    },
+    {
+      "queue_item_id": "18-S02-SEED20",
+      "scene_id": 2,
+      "shot_id": "18-S02",
+      "topview_task_id": "40de00e69e6c4f8eb990f5aa25134822",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "custom_name": "261219_0002_video_edit_1924",
+      "status": "init",
+      "created_at": "2026-12-19 22:30:58",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "duration_seconds": 15,
+      "resolution": 720,
+      "aspect_ratio": "16:9",
+      "unlimited_mode": true,
+      "actual_charge_status": "unknown",
+      "actual_prompt": "Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.\nREFERENCES:\n- <<<Image1>>> : authentic traditional Russian Ded Moroz (tall kind grandfather, lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash, white mittens) and his painted Russian wooden sleigh with burlap gift sack, warm fairy lights, and two calm grey horses in a snowy pine forest at night.\n\nTIMELINE:\n[0:00–0:05] Wide establishing shot of a deep snowy Russian pine forest road under moonlight (match <<<Image1>>> ): the painted wooden sleigh with warm fairy lights and big sack of wrapped gifts is stopped in the snow, two calm grey horses exhaling white steam in the frosty air.\n[0:05–0:10] Medium shot of Ded Moroz (match <<<Image1>>> ) stepping out of the sleigh holding a glowing modern tablet navigator in his white mittens. Comedically, he raises the tablet high above his head, steps left, then right, tilting it toward the sky trying to catch a mobile signal.\n[0:10–0:15] Close-up of the tablet screen showing a winter route map with a spinning loading circle and zero signal bars with a crossed-out signal icon. Cut back to Ded Moroz lowering the tablet, scratching his beard and shrugging helplessly with a funny perplexed expression at the quiet snowy forest.\n\nEND STATE: Ded Moroz stuck in the snowy woods with no mobile signal on his gift navigator.\nCAMERA: Cinematic tracking shot, comedic timing on medium and close-up reactions, crisp snowfall particles.\nLIGHTING: Crisp moonlit blue forest contrasted with warm golden glow from the sleigh fairy lights and bright tablet screen on Ded Moroz's face.\nAUDIO: Soft sleigh bells jingling faintly, horses snorting softly, crunching snow, playful pizzicato strings comedy cue. No speech.\nNEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distorted hands, extra fingers, readable gibberish text, subtitles, watermark, cartoon style, plastic skin.",
+      "canonical_prompt_matches_at_archive": false,
+      "canonical_prompt_sha256": "15458092d5913a39ddb57738d5d4e04bca2d2f2e92410c0231d5ae2448714cc7",
+      "input_images": [
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/59ce67f232c73775ecdd39771d0606d2.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image1"
+        }
+      ],
+      "output_refs": [],
+      "owner_approval": "not_recorded",
+      "rerun_authorized": false,
+      "mutable": false
+    },
+    {
+      "queue_item_id": "18-S03-SEED20",
+      "scene_id": 2,
+      "shot_id": "18-S03",
+      "topview_task_id": "9d305b93c890469ab888cf7e45a43080",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "custom_name": "261219_0003_video_edit_9957",
+      "status": "init",
+      "created_at": "2026-12-19 22:31:43",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "duration_seconds": 15,
+      "resolution": 720,
+      "aspect_ratio": "16:9",
+      "unlimited_mode": true,
+      "actual_charge_status": "unknown",
+      "actual_prompt": "Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, warm confident smile), wearing a black winter parka, thick knitted red scarf, dark pants, nothing on top of his head.\n- <<<Image2>>> : VARIUS PowerMax UNIBOX 22 — solid flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge centered on the front face, compact rear U-bolt mount.\n- <<<Image3>>> : Russian Ded Moroz in crimson embroidered shuba and his painted wooden sleigh with gift sack and horses in the snowy pine forest at night.\n\nTIMELINE:\n[0:00–0:05] Snowy forest path at night: Evgeny Radist (<<<Image1>>> , black winter jacket, red knitted scarf, glasses, bare head) walks up toward the stopped sleigh (<<<Image3>>> ) carrying a wrapped gift box under one arm and the white square VARIUS PowerMax UNIBOX 22 antenna (<<<Image2>>> ) in the other hand. Ded Moroz turns in surprise.\n[0:05–0:10] Friendly humorous exchange: Ded Moroz holds up his no-signal tablet; Evgeny chuckles warmly, sets the gift box safely on the sleigh seat, gives a confident thumbs-up, and steps to the carved wooden rear rail of the sleigh.\n[0:10–0:15] Close-up of Evgeny's skilled hands clamping the solid white square VARIUS antenna (<<<Image2>>> , crisp round blue VARIUS logo facing outward) firmly onto the wooden sleigh post with the metal U-bracket and plugging in a neat coax cable, while Ded Moroz watches in delighted amazement.\n\nEND STATE: VARIUS antenna cleanly mounted on the wooden sleigh; Evgeny finishes tightening the clamp.\nCAMERA: Medium tracking shot, then crisp close-up on the VARIUS antenna installation, natural film grain.\nLIGHTING: Cool moonlight on snow, warm golden fairy lights from the sleigh illuminating Evgeny, Ded Moroz, and the white VARIUS panel.\nAUDIO: Crunching boots in snow, metallic ratchet click of mounting clamp, cheerful sleigh bells, upbeat warm holiday strings. No speech.\nNEGATIVE: sign or stick on head, floating objects, opening lid on antenna, distorted logo, wrong antenna shape, American Santa, extra fingers, subtitles, watermark, black bars.",
+      "canonical_prompt_matches_at_archive": false,
+      "canonical_prompt_sha256": "eb199ef3b0e9ca668276cdaa1e060cf1c1389768c58f4bde1c07651fa0992504",
+      "input_images": [
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/895d53ff34d4cab8f9e9de2ab1ec7ff3.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image1"
+        },
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/97f1c76990b669ea118cd70b33ac7844.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image2"
+        },
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/19/f539c08df9fbfdfcd28713753ba64924.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image3"
+        }
+      ],
+      "output_refs": [],
+      "owner_approval": "not_recorded",
+      "rerun_authorized": false,
+      "mutable": false
+    },
+    {
+      "queue_item_id": "18-S04-SEED20",
+      "scene_id": 2,
+      "shot_id": "18-S04",
+      "topview_task_id": "9edc821d37db4d6aa4a1ec004a7e33a7",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "custom_name": "261220_0001_video_edit_1495",
+      "status": "init",
+      "created_at": "2026-12-20 06:26:29",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "duration_seconds": 15,
+      "resolution": 720,
+      "aspect_ratio": "16:9",
+      "unlimited_mode": true,
+      "actual_charge_status": "unknown",
+      "actual_prompt": "Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, joyful Russian winter magic.\nREFERENCES:\n- <<<Image1>>> : Evgeny Radist (exact face, glasses, black winter jacket, red knitted scarf, bare head).\n- <<<Image2>>> : VARIUS PowerMax UNIBOX 22 solid white square panel antenna with crisp round blue VARIUS logo centered on front.\n- <<<Image3>>> : Russian Ded Moroz in crimson embroidered shuba and painted wooden sleigh with gift sack, warm fairy lights, and two grey horses.\n\nTIMELINE:\n[0:00–0:05] Close-up of Ded Moroz's tablet screen: the signal bars jump instantly from zero to full 5 green bars, and the snowy route map lights up brightly with glowing green gift-delivery pins across the village.\n[0:05–0:10] Ded Moroz (<<<Image3>>> ) bursts into a joyful laugh, shakes Evgeny's (<<<Image1>>> ) hand warmly, claps him on the shoulder, and climbs happily onto the sleigh seat, picking up the reins.\n[0:10–0:15] Wide cinematic shot: Evgeny stands by the snowy road holding his wrapped gift box and waving goodbye as Ded Moroz's painted sleigh takes off swiftly along the moonlit forest road toward the glowing village, kicking up sparkling snow dust; the white square VARIUS antenna (<<<Image2>>> , crisp round blue VARIUS logo) is clearly visible mounted on the back of the sleigh framed by warm fairy lights.\n\nEND STATE: Sleigh speeding joyfully toward the village with VARIUS antenna mounted; Evgeny smiles and turns toward the dacha.\nCAMERA: Crisp screen insert, warm medium two-shot, sweeping wide follow-pan as the sleigh glides away.\nLIGHTING: Moonlit snowy pines, golden glowing sleigh lights, shimmering snow spray.\nAUDIO: Bright positive chime on signal lock, hearty jovial laugh, crisp jingling sleigh bells, horses trotting briskly through snow, uplifting festive orchestral swell. No speech.\nNEGATIVE: sign or stick on head, distorted logo, melting antenna, American Santa, reindeer, extra fingers, readable gibberish text, subtitles, watermark, black bars.",
+      "canonical_prompt_matches_at_archive": false,
+      "canonical_prompt_sha256": "4323a7407131232dc72f1a909b3eb8433073524629613fa26dd627b9c829de07",
+      "input_images": [
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/20/85ba2168fc4b1766330b39129ac472a2.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image1"
+        },
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/20/d1821928a97b54f18021fcb21646b1c5.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image2"
+        },
+        {
+          "inputImageResourceId": null,
+          "inputImageS3Path": "analyzed_video/task/ai_video/2026/12/20/3c1034279346b1018a43f80863298f49.jpg",
+          "inputImageUrl": null,
+          "projectAssetId": null,
+          "name": "Image3"
+        }
+      ],
+      "output_refs": [],
+      "owner_approval": "not_recorded",
+      "rerun_authorized": false,
+      "mutable": false
+    }
+  ]
 }
