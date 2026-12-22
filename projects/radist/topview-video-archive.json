@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project": "radist",
   "updated_at": "2026-12-22T08:05:19.233Z",
-  "note": "Verbatim read-only snapshots of actual Topview submissions. Existing tasks are immutable; no rerun, edit, approval or deletion is implied.",
+  "note": "Verbatim read-only snapshots of actual Topview submissions. Existing tasks are immutable; no rerun, edit, approval or deletion is implied. Current canonical prompts have since been editorially revised; archived actual_prompt remains the exact prompt returned by Topview.",
   "videos": [
     {
       "queue_item_id": "18-S01-SEED20",
@@ -43,7 +43,10 @@
       "output_refs": [],
       "owner_approval": "not_recorded",
       "rerun_authorized": false,
-      "mutable": false
+      "mutable": false,
+      "canonical_prompt_matches_current_master": false,
+      "historical_prompt_saved_verbatim": true,
+      "master_revision_note": "Current master includes later reference-priority/full-frame clarifications. The submitted task was not changed; use this snapshot to assess its actual result. Future authorized launch uses the revised master."
     },
     {
       "queue_item_id": "18-S02-SEED20",
@@ -77,7 +80,10 @@
       "output_refs": [],
       "owner_approval": "not_recorded",
       "rerun_authorized": false,
-      "mutable": false
+      "mutable": false,
+      "canonical_prompt_matches_current_master": false,
+      "historical_prompt_saved_verbatim": true,
+      "master_revision_note": "Current master includes later reference-priority/full-frame clarifications. The submitted task was not changed; use this snapshot to assess its actual result. Future authorized launch uses the revised master."
     },
     {
       "queue_item_id": "18-S03-SEED20",
@@ -125,7 +131,10 @@
       "output_refs": [],
       "owner_approval": "not_recorded",
       "rerun_authorized": false,
-      "mutable": false
+      "mutable": false,
+      "canonical_prompt_matches_current_master": false,
+      "historical_prompt_saved_verbatim": true,
+      "master_revision_note": "Current master includes later reference-priority/full-frame clarifications. The submitted task was not changed; use this snapshot to assess its actual result. Future authorized launch uses the revised master."
     },
     {
       "queue_item_id": "18-S04-SEED20",
@@ -173,7 +182,10 @@
       "output_refs": [],
       "owner_approval": "not_recorded",
       "rerun_authorized": false,
-      "mutable": false
+      "mutable": false,
+      "canonical_prompt_matches_current_master": false,
+      "historical_prompt_saved_verbatim": true,
+      "master_revision_note": "Current master includes later reference-priority/full-frame clarifications. The submitted task was not changed; use this snapshot to assess its actual result. Future authorized launch uses the revised master."
     }
   ]
 }
