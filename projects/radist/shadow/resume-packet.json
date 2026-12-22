@@ -3,14 +3,15 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-22T08:16:50+00:00",
-  "source_head": "6eba4b7e741ebb2259c1f5302e9ec30e6a001250",
-  "source_fingerprint": "1cc593df88101cde90c6c32ada6a721b7fa359f132cff06e41f9be86e1fdb906",
+  "checked_at": "2026-12-22T08:18:22+00:00",
+  "source_head": "c7ff582ddaa386300948893cdff4e0b93cb0b15f",
+  "source_fingerprint": "061d38543dd72339840c2ca37a94273eb282f87aca9e79af99c85146ab47f513",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
   "reasons": [
+    "project master/status mismatch: radist",
     "explicit resume focus is missing"
   ],
   "selected_work": null,
@@ -188,13 +189,13 @@
     },
     {
       "file": "projects/radist/HANDOFF.md",
-      "sha256": "ea40e6fbe59dd37e9e1a269bc56e1b3e77daf9b36aa094e69b856d0c6f20f10c",
-      "bytes": 10812
+      "sha256": "62031088778fb93757cf68f589839690b783470f10843dbccf4b054c3657af0a",
+      "bytes": 11135
     },
     {
       "file": "projects/radist/INSTRUCTIONS.md",
-      "sha256": "c785f4250160839cb2f93527b27129771440640621970b205ee5eb0b267db866",
-      "bytes": 4978
+      "sha256": "ebc59e988e0423d4d6f7f5e1f801956bdeb177be2e0659e10f9371feab8f1e8a",
+      "bytes": 6016
     },
     {
       "file": "projects/radist/ops/topview-launch-queue.json",
@@ -213,8 +214,8 @@
     },
     {
       "file": "projects/radist/video-prompts.md",
-      "sha256": "190623350598f2bcd8bfb1953e87f16bedfb7d82b008b13882dd595728045134",
-      "bytes": 832757
+      "sha256": "df78b420857eca2ce9acd9202b634b351284436a72abf5f73c57902f5d4b7c19",
+      "bytes": 928916
     },
     {
       "file": "projects/radist/work-resume-register.json",
@@ -237,5 +238,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 3870
+  "packet_bytes": 3911
 }
