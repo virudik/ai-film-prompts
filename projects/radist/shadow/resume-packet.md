@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project radist`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-12-22T08:05:12+00:00
+Проверено: 2026-12-22T08:05:32+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -46,5 +46,4 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- project master/status mismatch: radist
 - explicit resume focus is missing
