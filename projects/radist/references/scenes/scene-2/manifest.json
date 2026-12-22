@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 2,
+  "scene_title": "Новогодняя история",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg",
+      "role": "grandmother appearance and exact cozy dacha interior",
+      "git_blob_sha": "c3c4873c9eafdaef53969cb233c6333f91ac5447",
+      "sha256": "95fcecee757cd68b0788831a97e227cfb2d5cc7fe8dee2fed543b842504d95a8",
+      "used_as": [
+        "@Image1",
+        "@Image3",
+        "@Image4"
+      ],
+      "shot_ids": [
+        "18-S01",
+        "18-S06",
+        "18-S07"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg",
+      "role": "exact porch, post, garlands and antenna mounting position",
+      "git_blob_sha": "41d0552819167490c920c46c445238881c034bd3",
+      "sha256": "3c76ecf16dfac5eab0038702bf6bb13c5e176dc2b62d4884d41ff9828e87d9ce",
+      "used_as": [
+        "@Image2",
+        "@Image3"
+      ],
+      "shot_ids": [
+        "18-S01",
+        "18-S05",
+        "18-S07",
+        "18-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
+      "role": "Ded Moroz costume, sleigh, sack and horses",
+      "git_blob_sha": "70495b202e27873c3f15349f9eb509c2c0df61bc",
+      "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
+      "used_as": [
+        "@Image1",
+        "@Image3",
+        "@Image4"
+      ],
+      "shot_ids": [
+        "18-S02",
+        "18-S03",
+        "18-S04",
+        "18-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "18-S03",
+        "18-S04",
+        "18-S05",
+        "18-S06",
+        "18-S07",
+        "18-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+      "used_as": [
+        "@Image2",
+        "@Image3"
+      ],
+      "shot_ids": [
+        "18-S03",
+        "18-S04",
+        "18-S06",
+        "18-S07",
+        "18-S09"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "18-S01",
+      "title": "Ш01 — Дача, 23:40 — одна палка · 0:00–0:15 · 18-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S02",
+      "title": "Ш02 — Дед Мороз без навигатора · 0:15–0:30 · 18-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S03",
+      "title": "Ш03 — Радист спешит на помощь · 0:30–0:45 · 18-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S04",
+      "title": "Ш04 — Полный 5G на санях! · 0:45–1:00 · 18-S04",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S05",
+      "title": "Ш05 — Подарок в сугробах · 1:00–1:15 · 18-S05",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S06",
+      "title": "Ш06 — Лучший подарок под ёлкой · 1:15–1:30 · 18-S06",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S07",
+      "title": "Ш07 — Монтаж с гирляндой · 1:30–1:45 · 18-S07",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "18-S09",
+      "title": "Ш09 — Финальное поздравление Евгения и салют · 2:00–2:15 · 18-S09",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [],
+  "visual_qc": {
+    "state": "partial_review",
+    "note": "Files exist; visually review every used image against its assigned role before promoting scene to READY."
+  },
+  "launch_readiness": "reference_files_present_pending_visual_qc",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}
