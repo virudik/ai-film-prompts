@@ -342,22 +342,22 @@
     ],
     "robot_rewake": {
       "episode": "8653a971",
-      "count": 16,
-      "last_at": "2026-12-23T18:40:58Z",
-      "sequence": 302,
+      "count": 17,
+      "last_at": "2026-12-23T19:50:42Z",
+      "sequence": 303,
       "first_at": "2026-12-23T02:12:59Z",
-      "last_event_id": "slots:8653a971:302",
+      "last_event_id": "slots:8653a971:303",
       "silence_reported": "slots:d23cf217:2"
     },
     "robot_dispatch": {
       "episode": "8653a971",
-      "event_id": "slots:8653a971:302",
+      "event_id": "slots:8653a971:303",
       "target": "backup",
       "actor": "dot",
       "primary_actor": "grok",
       "backup_actor": "dot",
       "reason": "backup_recovery_check",
-      "attempted_at": "2026-12-23T18:40:58Z"
+      "attempted_at": "2026-12-23T19:50:42Z"
     }
   },
   "phases": {
