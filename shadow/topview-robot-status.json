@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-23T02:12:54Z",
+  "checked_at": "2026-12-23T02:20:50Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -29,7 +29,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 5,
+    "api_requests": 4,
     "detail_failed": []
   },
   "cursor": {
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2277,
-      "wait_seconds": 86344,
+      "queue_count": 2271,
+      "wait_seconds": 85867,
       "process_seconds": null
     },
     {
@@ -84,26 +84,18 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3003,
-      "wait_seconds": 129543,
+      "queue_count": 2997,
+      "wait_seconds": 129067,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-23 02:12:00",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-23T02:10:35Z",
-    "monitor_age_minutes": 2,
+    "monitor_checked_at": "2026-12-23T02:12:54Z",
+    "monitor_age_minutes": 8,
     "monitor_occupied": 0,
     "robot_occupied": 2,
     "consistent": false,
