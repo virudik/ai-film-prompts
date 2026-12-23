@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T02:10:35Z",
+  "checked_at": "2026-12-23T02:12:54Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,24 +12,11 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-20T06:26:29Z",
-      "queue_count": 2280,
-      "wait_seconds": 86400,
+      "queue_count": 3003,
+      "wait_seconds": 129543,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
-    },
-    {
-      "project": "raznoe",
-      "scene_id": 18,
-      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
-      "model": "Seedance 2.0",
-      "status": "running",
-      "started_at": "2026-12-19T22:30:58Z",
-      "queue_count": null,
-      "wait_seconds": null,
-      "label": "18",
-      "part": null,
-      "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
     },
     {
       "project": "raznoe",
@@ -38,14 +25,26 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-19T22:31:43Z",
-      "queue_count": 1462,
-      "wait_seconds": 43200,
+      "queue_count": 2277,
+      "wait_seconds": 86344,
       "label": "18",
       "part": null,
       "confidence": "prompt normalized match with project raznoe master block 18 (robot)"
     }
   ],
   "recent": [
+    {
+      "project": "raznoe",
+      "scene_id": 18,
+      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
+      "model": "Seedance 2.0",
+      "final_status": "success",
+      "finished_at": "2026-12-23T02:12:00Z",
+      "started_at": "2026-12-19T22:30:58Z",
+      "label": "18",
+      "part": null,
+      "recorded_at": "2026-12-23T02:12:59Z"
+    },
     {
       "project": "raznoe",
       "scene_id": 18,
