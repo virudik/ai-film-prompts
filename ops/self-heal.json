@@ -1,29 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "escalated",
+  "status": "fixing",
   "problems": {
-    "run-failed-canon-health": {
-      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/51260742123",
-      "since": "2026-12-23T06:19:20Z",
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-12-23T08:32:18Z, а в main уже 2026-12-23T09:22:19Z (отставание 50 мин).",
+      "since": "2026-12-23T09:49:29Z",
       "fixes": 1,
-      "last_fix_at": "2026-12-23T06:19:20Z",
-      "escalated_at": "2026-12-23T06:49:19Z"
+      "last_fix_at": "2026-12-23T09:49:29Z",
+      "escalated_at": null
     }
   },
   "log": [
-    {
-      "at": "2026-12-22T23:19:17Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Нашёл: Сайт показывает статус от 2026-12-22T22:12:16Z, а в main уже 2026-12-22T23:02:23Z (отставание 50 мин). Сделал: пересобрал сайт на GitHub Pages."
-    },
-    {
-      "at": "2026-12-22T23:49:32Z",
-      "kind": "resolved",
-      "key": "pages-lag",
-      "text": "Прошло: Сайт показывает статус от 2026-12-22T22:12:16Z, а в main уже 2026-12-22T23:02:23Z (отставание 50 мин)."
-    },
     {
       "at": "2026-12-23T00:19:17Z",
       "kind": "fixed",
@@ -131,7 +119,19 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-23T07:32:19Z, а в main уже 2026-12-23T08:32:18Z (отставание 59 мин)."
+    },
+    {
+      "at": "2026-12-23T09:49:29Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-12-23T08:32:18Z, а в main уже 2026-12-23T09:22:19Z (отставание 50 мин). Сделал: пересобрал сайт на GitHub Pages."
+    },
+    {
+      "at": "2026-12-23T09:49:29Z",
+      "kind": "resolved",
+      "key": "run-failed-canon-health",
+      "text": "Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/51260742123"
     }
   ],
-  "changed_at": "2026-12-23T09:13:10Z"
+  "changed_at": "2026-12-23T09:49:29Z"
 }
