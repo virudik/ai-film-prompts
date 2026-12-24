@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-24T14:11:01Z",
+  "checked_at": "2026-12-24T14:20:44Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2267,
-      "wait_seconds": 86924,
+      "queue_count": 2253,
+      "wait_seconds": 86342,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 4438,
-      "wait_seconds": 216524,
+      "queue_count": 4424,
+      "wait_seconds": 215941,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2996,
-      "wait_seconds": 130123,
+      "queue_count": 2982,
+      "wait_seconds": 129541,
       "process_seconds": null
     },
     {
@@ -110,8 +110,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3717,
-      "wait_seconds": 173323,
+      "queue_count": 3703,
+      "wait_seconds": 172740,
       "process_seconds": null
     },
     {
@@ -123,8 +123,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1449,
-      "wait_seconds": 43722,
+      "queue_count": 1431,
+      "wait_seconds": 43140,
       "process_seconds": null
     }
   ],
@@ -133,12 +133,12 @@
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-24T13:20:35Z",
-    "monitor_age_minutes": 50,
+    "monitor_checked_at": "2026-12-24T14:11:01Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": true,
+    "monitor_may_lag": false,
     "differences": [
       {
         "type": "only_in_robot",
