@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-24T06:23:31+00:00",
-  "source_head": "8d74295cbfa13957f8d6cc8b96a0a084e839856d",
-  "source_fingerprint": "bc66aa1cac43483d8d802c1defe99d5cb157288e72405a254b16f5ebed9329ba",
+  "checked_at": "2026-12-24T06:53:25+00:00",
+  "source_head": "ed2e9d94bc926759fb4bf1e6c04a55e01d01e624",
+  "source_fingerprint": "b655b64cb283d79fd4508a476fcc2bc6ee58726acce01e7f80a028879b8a13a3",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -173,7 +173,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "003fe57d62f31e732ff860e34aa0178bc0306d0230c36a95d75812e24972049e",
+      "sha256": "f0b80c90c11cba8dfd87c96db258150cdb5b29fd241ad7aeba2a5969bdab97aa",
       "bytes": 30047
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "file": "projects/radist/project-status.json",
-      "sha256": "43954c60d17057fa38234bde55a06889e8df53716e50c94ac22e42e99302e32d",
+      "sha256": "e2c1768ed0ec7877b57f9d7d8f3d12c1197b8569cd0765e7953749c6b590e36b",
       "bytes": 18992
     },
     {
