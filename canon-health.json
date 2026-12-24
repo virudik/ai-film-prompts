@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T11:38:44Z",
+  "checked_at": "2026-12-24T11:40:54Z",
   "status": "warn",
   "warnings": 8,
-  "info": 15,
+  "info": 16,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -47,6 +47,12 @@
       "code": "ops-unchecked",
       "text": "ops/CURRENT-WORK.md: в шапке нет строки «Статус: … Проверено: дд.мм.гггг». Нужен — проверить и поставить дату, не нужен — в archive/ops/.",
       "file": "ops/CURRENT-WORK.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/HANDOFF-CLEANUP.md: проверялся 10.12.2026, больше 14 дней назад.",
+      "file": "ops/HANDOFF-CLEANUP.md"
     },
     {
       "level": "info",
@@ -135,13 +141,13 @@
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (14).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (15).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (14).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (15).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
