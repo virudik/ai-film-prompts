@@ -3,13 +3,11 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-24T00:50:33Z",
+  "checked_at": "2026-12-24T01:00:37Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "full",
-    "reasons": [
-      "board c934cec563ea45e1b37d12657821ebd5 count 101 -> 102"
-    ],
+    "mode": "light",
+    "reasons": [],
     "boards": 16,
     "board_task_counts": {
       "0764f7c68c6a4c2daf023b1b52e633f7": 0,
@@ -29,9 +27,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 19,
-    "tasks_seen": 783,
-    "api_requests": 27,
+    "pages_scanned": 1,
+    "tasks_seen": 20,
+    "api_requests": 8,
     "detail_failed": []
   },
   "cursor": {
@@ -60,7 +58,7 @@
     "occupied": 6,
     "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": true,
+    "complete": false,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -73,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2383,
-      "wait_seconds": 91281,
+      "queue_count": 2369,
+      "wait_seconds": 90682,
       "process_seconds": null
     },
     {
@@ -85,9 +83,9 @@
       "created_at": "2026-12-24 00:41:21",
       "model": "Seedance 2.0",
       "scene_id": null,
-      "mapping": "unknown_new",
-      "queue_count": 4550,
-      "wait_seconds": 220881,
+      "mapping": "project_map",
+      "queue_count": 4536,
+      "wait_seconds": 220281,
       "process_seconds": null
     },
     {
@@ -99,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3108,
-      "wait_seconds": 134481,
+      "queue_count": 3094,
+      "wait_seconds": 133881,
       "process_seconds": null
     },
     {
@@ -112,8 +110,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3829,
-      "wait_seconds": 177681,
+      "queue_count": 3815,
+      "wait_seconds": 177081,
       "process_seconds": null
     },
     {
@@ -125,8 +123,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 228,
-      "wait_seconds": 4881,
+      "queue_count": 201,
+      "wait_seconds": 4281,
       "process_seconds": null
     },
     {
@@ -138,35 +136,17 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1574,
-      "wait_seconds": 48081,
+      "queue_count": 1558,
+      "wait_seconds": 47481,
       "process_seconds": null
     }
   ],
-  "unknown_new": [
-    {
-      "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
-      "board_id": "c934cec563ea45e1b37d12657821ebd5",
-      "status": "init",
-      "created_at": "2026-12-24 00:41:21",
-      "model": "Seedance 2.0",
-      "unlimited": true,
-      "prompt_head": "Cinematic festive New Year finale live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.\r\nREFERENCES:\r"
-    }
-  ],
+  "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [
-    {
-      "task_id": "40de00e69e6c4f8eb990f5aa25134822",
-      "scene_id": null,
-      "mapping": "project_map",
-      "final_status": "success",
-      "completed_at": "2026-12-23 02:12:00"
-    }
-  ],
+  "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-24T00:41:02Z",
+    "monitor_checked_at": "2026-12-24T00:50:33Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 6,
@@ -183,7 +163,7 @@
         "type": "only_in_robot",
         "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
         "scene_id": null,
-        "mapping": "unknown_new"
+        "mapping": "project_map"
       },
       {
         "type": "only_in_robot",
