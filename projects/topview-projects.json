@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T18:50:35Z",
+  "checked_at": "2026-12-24T19:40:45Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:36:26Z",
-      "queue_count": 1937,
-      "wait_seconds": 70152,
+      "queue_count": 1892,
+      "wait_seconds": 67142,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -25,8 +25,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:41:21Z",
-      "queue_count": 4126,
-      "wait_seconds": 199751,
+      "queue_count": 4086,
+      "wait_seconds": 196742,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -38,8 +38,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:38:03Z",
-      "queue_count": 2684,
-      "wait_seconds": 113351,
+      "queue_count": 2644,
+      "wait_seconds": 110342,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -51,8 +51,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:39:37Z",
-      "queue_count": 3405,
-      "wait_seconds": 156552,
+      "queue_count": 3365,
+      "wait_seconds": 153542,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -64,8 +64,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-20T06:26:29Z",
-      "queue_count": 1011,
-      "wait_seconds": 26951,
+      "queue_count": 923,
+      "wait_seconds": 23942,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
