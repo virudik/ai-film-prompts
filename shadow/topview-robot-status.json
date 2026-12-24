@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-24T02:20:33Z",
+  "checked_at": "2026-12-24T02:30:30Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -29,7 +29,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 8,
+    "api_requests": 7,
     "detail_failed": []
   },
   "cursor": {
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3017,
-      "wait_seconds": 129554,
+      "queue_count": 3004,
+      "wait_seconds": 128957,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 5180,
-      "wait_seconds": 259154,
+      "queue_count": 5167,
+      "wait_seconds": 258556,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3738,
-      "wait_seconds": 172754,
+      "queue_count": 3725,
+      "wait_seconds": 172156,
       "process_seconds": null
     },
     {
@@ -110,8 +110,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 4459,
-      "wait_seconds": 215953,
+      "queue_count": 4446,
+      "wait_seconds": 215356,
       "process_seconds": null
     },
     {
@@ -123,26 +123,18 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2289,
-      "wait_seconds": 86353,
+      "queue_count": 2276,
+      "wait_seconds": 85756,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "9d305b93c890469ab888cf7e45a43080",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-24 02:19:49",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-24T01:40:35Z",
-    "monitor_age_minutes": 40,
+    "monitor_checked_at": "2026-12-24T02:20:33Z",
+    "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
