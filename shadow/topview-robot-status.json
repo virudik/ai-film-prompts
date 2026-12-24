@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-24T22:10:35Z",
+  "checked_at": "2026-12-24T22:20:36Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1722,
-      "wait_seconds": 58152,
+      "queue_count": 1712,
+      "wait_seconds": 57551,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3934,
-      "wait_seconds": 187751,
+      "queue_count": 3927,
+      "wait_seconds": 187150,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2490,
-      "wait_seconds": 101351,
+      "queue_count": 2483,
+      "wait_seconds": 100750,
       "process_seconds": null
     },
     {
@@ -110,8 +110,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3213,
-      "wait_seconds": 144551,
+      "queue_count": 3206,
+      "wait_seconds": 143950,
       "process_seconds": null
     },
     {
@@ -123,8 +123,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 609,
-      "wait_seconds": 14951,
+      "queue_count": 593,
+      "wait_seconds": 14350,
       "process_seconds": null
     }
   ],
@@ -134,11 +134,11 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-24T21:30:34Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": false,
+    "monitor_may_lag": true,
     "differences": [
       {
         "type": "only_in_robot",
