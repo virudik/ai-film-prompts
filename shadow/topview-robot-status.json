@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-25T01:30:56Z",
+  "checked_at": "2026-12-25T01:40:35Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1465,
-      "wait_seconds": 46130,
+      "queue_count": 1452,
+      "wait_seconds": 45552,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3722,
-      "wait_seconds": 175730,
+      "queue_count": 3710,
+      "wait_seconds": 175152,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2275,
-      "wait_seconds": 89329,
+      "queue_count": 2264,
+      "wait_seconds": 88752,
       "process_seconds": null
     },
     {
@@ -110,8 +110,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3001,
-      "wait_seconds": 132529,
+      "queue_count": 2989,
+      "wait_seconds": 131951,
       "process_seconds": null
     },
     {
@@ -123,8 +123,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 141,
-      "wait_seconds": 2928,
+      "queue_count": 119,
+      "wait_seconds": 2351,
       "process_seconds": null
     }
   ],
@@ -134,11 +134,11 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-25T00:50:33Z",
-    "monitor_age_minutes": 40,
+    "monitor_age_minutes": 50,
     "monitor_occupied": 0,
     "robot_occupied": 5,
     "consistent": false,
-    "monitor_may_lag": false,
+    "monitor_may_lag": true,
     "differences": [
       {
         "type": "only_in_robot",
