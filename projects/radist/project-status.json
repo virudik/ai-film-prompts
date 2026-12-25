@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-25T13:32:28Z",
+  "synced_at": "2026-12-25T16:32:29Z",
   "revision_date": "22.12.2026",
   "master_declared_last_full_sync": "20.12.2026 · расширен и полностью расписан весь 17-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–19, Эпохи 1/17–17/17): усилены образы Хана Соло (Сцена 8) и Индианы Джонса (Сцена 10), добавлены 6 новых серий (Сцены 14–19, 48 новых промтов); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1580u`).",
   "canonical_master_sha256": "df78b420857eca2ce9acd9202b634b351284436a72abf5f73c57902f5d4b7c19",
@@ -44,7 +44,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 2.943,
+    "age_hours_at_status_build": 5.943,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -122,7 +122,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 2.943,
+      "age_hours": 5.943,
       "blocking": false
     },
     "topview_task_map": {
@@ -590,7 +590,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "22.12.2026",
-    "synced_at": "2026-12-25T13:32:28Z",
+    "synced_at": "2026-12-25T16:32:29Z",
     "canonical_master_sha256": "df78b420857eca2ce9acd9202b634b351284436a72abf5f73c57902f5d4b7c19",
     "canonical_revision_sha256": "8623d14efeba6218351a569cc1c9bbc67359fef03cf21944c7ed69979e4b4b72",
     "scene_count": 19,
