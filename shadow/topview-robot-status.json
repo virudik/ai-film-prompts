@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-25T02:30:58Z",
+  "checked_at": "2026-12-25T02:40:41Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -29,7 +29,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 7,
+    "api_requests": 6,
     "detail_failed": []
   },
   "cursor": {
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2228,
-      "wait_seconds": 86252,
+      "queue_count": 2214,
+      "wait_seconds": 85670,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 4395,
-      "wait_seconds": 215852,
+      "queue_count": 4381,
+      "wait_seconds": 215270,
       "process_seconds": null
     },
     {
@@ -97,8 +97,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2953,
-      "wait_seconds": 129452,
+      "queue_count": 2939,
+      "wait_seconds": 128870,
       "process_seconds": null
     },
     {
@@ -110,25 +110,17 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 3674,
-      "wait_seconds": 172652,
+      "queue_count": 3660,
+      "wait_seconds": 172070,
       "process_seconds": null
     }
   ],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "9edc821d37db4d6aa4a1ec004a7e33a7",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-25 02:28:32",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-25T02:20:40Z",
+    "monitor_checked_at": "2026-12-25T02:30:58Z",
     "monitor_age_minutes": 10,
     "monitor_occupied": 0,
     "robot_occupied": 4,
