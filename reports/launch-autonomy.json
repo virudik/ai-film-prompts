@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-24T12:42:56Z",
+  "checked_at": "2026-12-25T12:29:35Z",
   "window_hours": 24,
   "verdict": "launch_stalled",
   "launches": [],
@@ -13,102 +13,102 @@
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-24T05:51:11Z",
+      "at": "2026-12-25T05:20:59Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T04:50:57Z",
+      "at": "2026-12-25T04:30:47Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T04:00:47Z",
+      "at": "2026-12-25T03:30:48Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T03:10:51Z",
+      "at": "2026-12-25T02:31:10Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T02:20:42Z",
+      "at": "2026-12-25T02:20:49Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T01:40:44Z",
+      "at": "2026-12-25T01:40:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T00:50:47Z",
+      "at": "2026-12-25T00:50:42Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-24T00:41:29Z",
+      "at": "2026-12-25T00:00:54Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T23:40:49Z",
+      "at": "2026-12-24T23:10:49Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T22:50:40Z",
+      "at": "2026-12-24T22:20:47Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T21:51:05Z",
+      "at": "2026-12-24T21:30:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T21:01:06Z",
+      "at": "2026-12-24T20:40:47Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T20:11:21Z",
+      "at": "2026-12-24T19:40:52Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T19:21:27Z",
+      "at": "2026-12-24T18:50:43Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T18:20:58Z",
+      "at": "2026-12-24T17:50:51Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T17:20:54Z",
+      "at": "2026-12-24T16:51:20Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T16:20:59Z",
+      "at": "2026-12-24T16:00:52Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T15:20:54Z",
+      "at": "2026-12-24T15:10:53Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T14:21:17Z",
+      "at": "2026-12-24T14:11:14Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-23T13:20:58Z",
+      "at": "2026-12-24T13:20:44Z",
       "occupied": 0,
       "capacity": 6
     }
@@ -117,10 +117,10 @@
   "launcher_health": {
     "state": "reconciliation_required",
     "unresolved": true,
-    "episode": "f2ea206e",
-    "unresolved_since": "2026-12-24T02:20:37Z",
+    "episode": "5ae6bed8",
+    "unresolved_since": "2026-12-25T02:31:03Z",
     "reason": "saved_claim_or_unknown_submission; no_repeat_Create",
-    "free_slots_global": 1,
+    "free_slots_global": 2,
     "actionable_items": [
       "18-S05-SEED20",
       "18-S06-SEED20",
@@ -147,7 +147,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:f2ea206e:317",
+    "last_event_id": "slots:5ae6bed8:339",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -158,8 +158,8 @@
     "last_confirmed_launch_task_ids": [
       "289129545eb14ff29a50078ac44e2eb8"
     ],
-    "escalation_attempted_episode": "f2ea206e",
-    "checked_at": "2026-12-24T12:40:48Z"
+    "escalation_attempted_episode": "5ae6bed8",
+    "checked_at": "2026-12-25T11:40:42Z"
   },
   "launcher_observation_stale": false,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
