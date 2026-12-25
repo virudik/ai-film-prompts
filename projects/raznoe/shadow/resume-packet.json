@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-25T05:03:07+00:00",
-  "source_head": "b8ece46493f4e70642a5ff1bda306145115eda94",
-  "source_fingerprint": "7a93acdd80849f8c576f0bbea2f2e4e0f5748d1432e17784c83a59f45905b3f4",
+  "checked_at": "2026-12-25T05:13:03+00:00",
+  "source_head": "f0a2d969347496f59fb5ae8c0c69c04eb041e78f",
+  "source_fingerprint": "5b2368c2d8b7be8fcbfe013443b6b36dc9eab236fe78b014c44c552e7330e423",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -224,8 +224,8 @@
     },
     {
       "file": "projects/raznoe/project-status.json",
-      "sha256": "5062c482fc4f7a9b99165904fb6f2b24ede188e6757e46dad53c6f14fd4ebd55",
-      "bytes": 15014
+      "sha256": "dc4e9f494d0d621a68e1b19187e57b6c05704d4010c398b04a42d9e34c2f4445",
+      "bytes": 15016
     },
     {
       "file": "projects/raznoe/reports/current-work-checkpoint.md",
