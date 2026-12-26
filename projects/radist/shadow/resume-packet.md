@@ -3,7 +3,7 @@
 Производный навигатор. Сначала свежий main и `python3 scripts/continue_preflight.py . --project radist`; разрешением на запуск не является.
 
 Состояние: needs_recovery
-Проверено: 2026-12-21T06:43:09+00:00
+Проверено: 2026-12-26T22:23:32+00:00
 Задача: не определена — 
 
 Последний подтверждённый этап: нет доказательств
@@ -46,5 +46,4 @@ Existing task ID: inspect, never resubmit. Claim/unknown without receipt: reconc
 
 ## Пробелы
 
-- Malformed recovery data: missing or unsafe source: projects/radist/reports/current-work-checkpoint.md
-- missing or unsafe source: projects/radist/reports/current-work-checkpoint.md
+- explicit resume focus is missing

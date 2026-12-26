@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 4,
+  "scene_title": "Чёрно-белые 1930-е / Нуар",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "21-S01",
+        "21-S05",
+        "21-S08",
+        "21-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg",
+      "role": "1930s noir street, sedans and vehicle placement",
+      "git_blob_sha": "55dcf2ca448a781b5d94a97e3862ba9977c51aa3",
+      "sha256": "d4ffc768e8da1784ee253f5f22bae10d4c7cffef7bd39c8888f76308b543db94",
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "21-S01",
+        "21-S08",
+        "21-S09"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg",
+      "role": "noir costume/pose and alley composition; identity comes from face reference",
+      "git_blob_sha": "5e0476e1cca936e869b6dc841b814008b4506828",
+      "sha256": "e498c7076518d9f40341dcae21b6871c3f25233b37963cfef8250893ca2ed3ff",
+      "used_as": [
+        "@Image3",
+        "@Image2"
+      ],
+      "shot_ids": [
+        "21-S01",
+        "21-S05",
+        "21-S07",
+        "21-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+      "used_as": [
+        "@Image3",
+        "@Image1"
+      ],
+      "shot_ids": [
+        "21-S05",
+        "21-S07"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg",
+      "role": "Mad Max DeLorean/V8 configuration and antenna placement",
+      "git_blob_sha": "3a6680503691d1943bd612e6d3fcf7bab2cc2554",
+      "sha256": "603ab2307b94143296dbed397f2c1653ba8ce82ecd3fa50a96f5921f3ac84cb5",
+      "used_as": [
+        "@Image3"
+      ],
+      "shot_ids": [
+        "21-S09"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "21-S01",
+      "title": "Ш01 — Прибытие из портала в дождливый нуар 1930-х · 0:00–0:15 · 21-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "21-S05",
+      "title": "Ш05 — Погоня гангстеров в туманном переулке · 1:00–1:15 · 21-S05",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "21-S07",
+      "title": "Ш07 — Синий импульс VARIUS пробивает нуарный город · 1:30–1:45 · 21-S07",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "21-S08",
+      "title": "Ш08 — Развязка в стиле старого кино и возвращение к DeLorean · 1:45–2:00 · 21-S08",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "21-S09",
+      "title": "Ш09 — Клиффхэнгер-мостик в Сцену 5: разгон до 88 миль/ч и прыжок из ч/б 1930-х в пустошь Безумного Макса · 2:00–2:15 · 21-S09",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [],
+  "visual_qc": {
+    "state": "partial_review",
+    "note": "Files exist; visually review every used image against its assigned role before promoting scene to READY."
+  },
+  "launch_readiness": "reference_files_present_pending_visual_qc",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}

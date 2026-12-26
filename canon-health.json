@@ -1,11 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:59:35Z",
+  "checked_at": "2026-12-26T22:34:23Z",
   "status": "warn",
-  "warnings": 5,
-  "info": 11,
+  "warnings": 6,
+  "info": 14,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
+    {
+      "level": "warn",
+      "code": "handoff-now-stale",
+      "text": "Верхний блок хендофа от 21.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
+      "file": "NEW-CHAT-HANDOFF.md"
+    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -27,6 +33,12 @@
     {
       "level": "info",
       "code": "ops-stale",
+      "text": "ops/HANDOFF-CLEANUP.md: проверялся 10.12.2026, больше 14 дней назад.",
+      "file": "ops/HANDOFF-CLEANUP.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
       "text": "ops/LAUNCHER-COORDINATION.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/LAUNCHER-COORDINATION.md"
     },
@@ -41,6 +53,12 @@
       "code": "ops-stale",
       "text": "ops/LAUNCHER-RECEIPT-PROVENANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/LAUNCHER-RECEIPT-PROVENANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/OWNER-BUTTONS.md: проверялся 08.12.2026, больше 14 дней назад.",
+      "file": "ops/OWNER-BUTTONS.md"
     },
     {
       "level": "info",
@@ -79,6 +97,12 @@
       "file": "ops/topview-launch-queue.json"
     },
     {
+      "level": "info",
+      "code": "lock-expired",
+      "text": "Радист: замок проекта (chatgpt:work:radist-visual-qc-20261223) истёк 23.12 06:25 UTC и не снят; он считается свободным, но запись стоит убрать.",
+      "file": "projects/radist/canon-lock.json"
+    },
+    {
       "level": "warn",
       "code": "service-file-size",
       "text": "ops/topview-launch-queue.json: 1018 КБ (предел 400 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
@@ -87,19 +111,19 @@
     {
       "level": "warn",
       "code": "service-file-size",
-      "text": "reports/topview-event-wake.json: 231 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
+      "text": "reports/topview-event-wake.json: 228 КБ (предел 200 КБ): старые записи перенести в архив — python3 scripts/trim_service_files.py . --write (`ops/HANDOFF-CLEANUP.md`, п. 8).",
       "file": "reports/topview-event-wake.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (12).",
+      "text": "shadow/resume-packet.json: выбранная работа «SEREGIUS-SHIFT-20261113-T611U» от 08.12.2026, старше 7 дней (18).",
       "file": "shadow/resume-packet.json"
     },
     {
       "level": "warn",
       "code": "resume-selected-stale",
-      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (12).",
+      "text": "projects/stikhiy/shadow/resume-packet.json: выбранная работа «STIKHIY-SCENE1-20261118» от 08.12.2026, старше 7 дней (18).",
       "file": "projects/stikhiy/shadow/resume-packet.json"
     }
   ]
