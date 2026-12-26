@@ -21,6 +21,10 @@ def read(p, default=None):
     except (OSError, ValueError):
         return default
 
+def read_queue(root):
+    import queue_store
+    return queue_store.load_queue(root, {})
+
 def digest(p):
     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
@@ -60,7 +64,7 @@ def label(item):
 
 def derive(root):
     root = Path(root)
-    q = read(root / 'ops/topview-launch-queue.json', {})
+    q = read_queue(root)
     tm = read(root / 'topview-task-map.json', {})
     tv = read(root / 'topview-status.json', {})
     items = q.get('items', [])
@@ -343,7 +347,7 @@ def launch_candidates(root, limit=None):
     A missing excerpt or an unmet dependency is never skipped past by a priority number.
     """
     root = Path(root)
-    queue = read(root / 'ops/topview-launch-queue.json', {})
+    queue = read_queue(root)
     derived = {row['id']: row for row in derive(root)['items']}
     items = [item for item in queue.get('items', []) if isinstance(item, dict)]
     held = set((t422_policy(queue) or {}).get('hold_scenes') or [])

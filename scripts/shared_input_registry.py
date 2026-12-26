@@ -14,7 +14,8 @@ def sha(path):
 def derive(root):
     root = Path(root)
     qp = root / 'ops/topview-launch-queue.json'
-    queue = json.loads(qp.read_text())
+    import queue_store
+    queue = queue_store.load_queue(root)
     assets, items = {}, []
     for item in queue['items']:
         state = item.get('state', '')

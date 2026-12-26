@@ -2,6 +2,22 @@
 
 Новые сверху. Дословные разделы, убранные из `reports/current-work-checkpoint.md` при недельной чистке.
 
+# Relay802 · 18.11.2026 · claim published, intent CAS blocked, Create=0
+
+2026-11-18T15:44:28.864971+00:00 · S89D-WAN30-R2. Full scan 15:40:54Z: 5/6. Claim 2512568 / 5f633ff1-7ecb-45d3-97ca-2a9d24c85bb2 retained. Intent CAS failed; readback remains claimed. Verify fail-closed; no Create. Recovery must not replay intent or reset claim. Evidence: reports/topview-queue-2026-10-16/relay802-publish-blocker.json.
+
+# 16.11.2026 — dot: S89C отправлена через cloud browser, 6/6
+
+work_id: SEREGIUS-SHIFT-20261113-T611U
+
+- S89C-WAN30 отправлена одним Create 15:58:20Z; task `5d1f4fc1b4e548a7828892c73b672990`, init, Wan 3.0 / 30s / 720p / 16:9 / 1, пять проверенных референсов, Unlimited=true, creditsCost=0.
+- Полный скан 14 досок после отправки: 678 задач, 6/6 занято. Следующий безопасный шаг: ждать свободного слота, сверить свежую разрешённую очередь и антидубли. S89C не повторять, художественная приёмка не заявлена.
+- Доказательство: `reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json`. Чужая lease соблюдена; TinyFish не запускался.
+
+checked_at: 2026-11-16T15:59:03.424Z
+
+---
+
 # 15.11.2026 — dot: приём смены, инструкции изучены, очередь сверена
 
 work_id: SEREGIUS-SHIFT-20261113-T611U

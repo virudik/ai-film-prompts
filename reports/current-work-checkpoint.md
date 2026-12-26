@@ -1,3 +1,30 @@
+# 26.12.2026 — Сверка выбранной работы Серёгиуса после обновления main
+
+work_id: SEREGIUS-SHIFT-20261113-T611U
+
+- Сверка 26.12.2026 по свежему `origin/main` после вливания в ветку PR, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-26T22:20:47Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.
+- Сцена 90 в живом списке `items` не ждёт слот. Отправленное не повторять. Success ≠ approval.
+- Пункты Радиста `18-S01-SEED20`…`18-S04-SEED20` стоят `submitted` без `task_id`. Их нужно сверять по квитанции и борду, не отправлять повторно.
+- Неразобранные записи без task ID сохранены и не сбрасывались: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не повторять.
+- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.
+
+checked_at: 2026-12-26T22:35:02Z
+
+---
+
+# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main
+
+work_id: SEREGIUS-SHIFT-20261113-T611U
+
+- Сверка 21.12.2026 по свежему main, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-21T09:10:35Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.
+- Сцена 90 в живом списке `items` больше не ждёт слот: её пункты уже в `archived_items`. Отправленное не повторять. Success ≠ approval.
+- Неразобранные записи без task ID сохранены и не сбрасывались: 18-S01-SEED20, 18-S02-SEED20, 18-S03-SEED20, 18-S04-SEED20, S28-A5-20261023, S89D-WAN30-R2, S89F-WAN30, S89F-WAN30-R2. Их нужно сверять, не повторять.
+- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.
+
+checked_at: 2026-12-21T09:41:14+00:00
+
+---
+
 # 08.12.2026 — Сверка фокуса Серёгиуса по фактическому состоянию main
 
 work_id: SEREGIUS-SHIFT-20261113-T611U
@@ -30,22 +57,6 @@ checked_at: 2026-12-02T14:48:03.628Z
 # Relay802 · 18.11.2026 · A1 submitted, 6/6
 
 2026-11-18T16:01:10.667923+00:00 · S28-A1-R2-20261025 task `02fd85ac5fde408285bc439f15ba8239`; one Create at15:56:42Z, Seedance2.0 15s720p16:9, three verified refs, Unlimited=true creditsCost=0. Full postscan16:00:09Z:14boards21pages1064tasks,6init. Wait capacity and review result when ready; never repeat this A1. D claim retained; F/G QC blockers remain pending reviewed repair. Receipt: reports/topview-queue-2026-10-16/relay802-S28-A1-R2.json.
-
-# Relay802 · 18.11.2026 · claim published, intent CAS blocked, Create=0
-
-2026-11-18T15:44:28.864971+00:00 · S89D-WAN30-R2. Full scan 15:40:54Z: 5/6. Claim 2512568 / 5f633ff1-7ecb-45d3-97ca-2a9d24c85bb2 retained. Intent CAS failed; readback remains claimed. Verify fail-closed; no Create. Recovery must not replay intent or reset claim. Evidence: reports/topview-queue-2026-10-16/relay802-publish-blocker.json.
-
-# 16.11.2026 — dot: S89C отправлена через cloud browser, 6/6
-
-work_id: SEREGIUS-SHIFT-20261113-T611U
-
-- S89C-WAN30 отправлена одним Create 15:58:20Z; task `5d1f4fc1b4e548a7828892c73b672990`, init, Wan 3.0 / 30s / 720p / 16:9 / 1, пять проверенных референсов, Unlimited=true, creditsCost=0.
-- Полный скан 14 досок после отправки: 678 задач, 6/6 занято. Следующий безопасный шаг: ждать свободного слота, сверить свежую разрешённую очередь и антидубли. S89C не повторять, художественная приёмка не заявлена.
-- Доказательство: `reports/topview-queue-2026-10-16/S89C-WAN30-20261116T155820Z.json`. Чужая lease соблюдена; TinyFish не запускался.
-
-checked_at: 2026-11-16T15:59:03.424Z
-
----
 
 # 10.11.2026 — Сцена 88: Саша. Даже слишком красиво
 
