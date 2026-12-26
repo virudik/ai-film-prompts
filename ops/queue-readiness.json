@@ -1,45 +1,9 @@
 {
   "schema_version": 1,
-  "source_queue_sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405",
+  "source_queue_sha256": "7c5e44319e7547a80ddd58567199be5e97aebeb96b9f4bbe0368d7c7b8ea9f1b",
   "source_task_map_sha256": "8e22447566a56ec8f5c20da703f9da88900aa1b47532b6d113464cd3d7addbfd",
   "topview_checked_at": "2026-12-26T22:40:36Z",
   "items": [
-    {
-      "id": "18-S05-SEED20",
-      "scene_id": 2,
-      "part_label": "18 · Ш05 «Подарок в сугробах» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S06-SEED20",
-      "scene_id": 2,
-      "part_label": "18 · Ш06 «Лучший подарок под ёлкой» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S07-SEED20",
-      "scene_id": 2,
-      "part_label": "18 · Ш07 «Монтаж с гирляндой» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
-    {
-      "id": "18-S09-SEED20",
-      "scene_id": 2,
-      "part_label": "18 · Ш09 «Финальное поздравление Евгения и салют» · Seedance 2.0",
-      "code": "ready",
-      "ready": true,
-      "text": "Готова по входам, ждёт свободный слот",
-      "queue_state": "waiting_for_slot"
-    },
     {
       "id": "19-S01-SEED20",
       "scene_id": 3,
@@ -1428,5 +1392,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-26T22:40:54.018734Z"
+  "checked_at": "2026-12-26T22:45:25.860985Z"
 }
