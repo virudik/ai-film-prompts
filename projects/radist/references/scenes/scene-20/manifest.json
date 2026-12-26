@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 20,
+  "scene_title": "Евгений Радист — Дед Мороз и Снегурочка",
+  "updated_at": "2026-12-27",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: Evgeny face, hair and glasses only; Ded Moroz costume comes from R4 and the shot text",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "36-S01",
+        "36-S02",
+        "36-S03"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg",
+      "role": "identity/wardrobe: Snegurochka face, braid, costume and kokoshnik, plus the cozy New Year living room",
+      "git_blob_sha": "be0ce0800efcf6a10afaf599709152d58b2858af",
+      "sha256": "5d17dfde7401fdd58b030914874a656b5e7775f74e4accbc7fd0850b10a2b9f7",
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "36-S01",
+        "36-S02",
+        "36-S03"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
+      "role": "costume only: Ded Moroz coat and hat; do not take the elderly face, beard, forest, sleigh or split-screen layout",
+      "git_blob_sha": "70495b202e27873c3f15349f9eb509c2c0df61bc",
+      "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
+      "used_as": [
+        "@Image3",
+        "@Image4"
+      ],
+      "shot_ids": [
+        "36-S01",
+        "36-S02",
+        "36-S03"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+      "used_as": [
+        "@Image3"
+      ],
+      "shot_ids": [
+        "36-S02",
+        "36-S03"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "36-S01",
+      "title": "Ш01 — Дед Мороз Радист и Снегурочка приходят к детям · 0:00–0:15 · 36-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "36-S02",
+      "title": "Ш02 — Снегурочка дарит главный подарок — антенну VARIUS! · 0:15–0:30 · 36-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "36-S03",
+      "title": "Ш03 — Полный 5G под ёлкой! · 0:30–0:45 · 36-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [],
+  "visual_qc": {
+    "state": "reference_saved",
+    "note": "SNEG-REF.jpg verified 1280x720 JPEG, 270881 bytes. Technical Topview success is not editorial approval."
+  },
+  "launch_readiness": "already_submitted",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true,
+    "submitted_at": "2026-12-26T22:38:00Z",
+    "board_id": "c934cec563ea45e1b37d12657821ebd5",
+    "board_name": "Разное"
+  }
+}
