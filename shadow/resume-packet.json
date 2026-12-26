@@ -3,11 +3,11 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-26T22:36:27+00:00",
-  "source_head": "b888aa7042647205440773da0dae735721405442",
-  "source_fingerprint": "491743255662f78adc3206d4c468ea054ee487197dc7972ebce985c8d30e7ba3",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-26T22:43:00+00:00",
+  "source_head": "d81671f4192190c0e1d66e761e72148f3d03f514",
+  "source_fingerprint": "b1894e9d52ed08a2b12b940f02dbe4fbaa48dfc30a277f119cd9e1f53ded1048",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": {
     "receipt_id": "ordinary-continue-20261202-c1b6d86f",
@@ -31,35 +31,10 @@
     },
     "source_head": "635721fb788161c82bb0030510317b7a0b7729c2"
   },
-  "reasons": [],
-  "selected_work": {
-    "work_id": "SEREGIUS-SHIFT-20261113-T611U",
-    "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
-    "status": "waiting_for_slot",
-    "last_completed": "26.12 сверка: слоты 0/6, сцена 90 не ждёт в живой очереди, 18-S01…18-S04 submitted без task_id, неразобранные claimed/submitting сохранены.",
-    "next_action": "Перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting без task ID. Уже отправленные пункты не повторять.",
-    "verified_at": "2026-12-26T22:35:11+00:00",
-    "blockers": [],
-    "evidence": [
-      {
-        "file": "topview-status.json",
-        "sha256": "29c38ccca70fc9855381a3fbb292de2a4ea95fbff5dfddcb49bde35c9db5de4c"
-      },
-      {
-        "file": "ops/topview-launch-queue.json",
-        "sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405"
-      }
-    ],
-    "read_next": [
-      "ops/LAUNCHER-ENTRY.md",
-      "ops/TOPVIEW-FREE-LAUNCH.md"
-    ],
-    "checkpoint": {
-      "file": "reports/current-work-checkpoint.md",
-      "anchor": "# 26.12.2026 — Сверка выбранной работы Серёгиуса после обновления main",
-      "sha256": "4a33610fd21183450f812b6d20fbe7803d1cc664f2616f2f5bdc59d5587584d9"
-    }
-  },
+  "reasons": [
+    "recovery evidence changed: topview-status.json"
+  ],
+  "selected_work": null,
   "checkpoint_text": "# 26.12.2026 — Сверка выбранной работы Серёгиуса после обновления main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Сверка 26.12.2026 по свежему `origin/main` после вливания в ветку PR, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-26T22:20:47Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.\n- Сцена 90 в живом списке `items` не ждёт слот. Отправленное не повторять. Success ≠ approval.\n- Пункты Радиста `18-S01-SEED20`…`18-S04-SEED20` стоят `submitted` без `task_id`. Их нужно сверять по квитанции и борду, не отправлять повторно.\n- Неразобранные записи без task ID сохранены и не сбрасывались: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не повторять.\n- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.\n\nchecked_at: 2026-12-26T22:35:02Z\n",
   "invariants": [
     {
@@ -153,10 +128,7 @@
       "anchor": "^## 14\\. Verification before final answer"
     }
   ],
-  "read_next": [
-    "ops/LAUNCHER-ENTRY.md",
-    "ops/TOPVIEW-FREE-LAUNCH.md"
-  ],
+  "read_next": [],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
     "Open owner_decisions and agent inbox; do not infer approval from this packet",
@@ -919,7 +891,7 @@
     },
     {
       "file": "project-status.json",
-      "sha256": "28cea0b6b48d1773f98503a71c362585e7426aca23301ea6a37db033dd057bdc",
+      "sha256": "7b5417bb87bfd456672b786e55b830b780605ea6c76fe42526c3f01483c6f7d6",
       "bytes": 30046
     },
     {
@@ -943,11 +915,6 @@
       "bytes": 32910
     },
     {
-      "file": "topview-status.json",
-      "sha256": "29c38ccca70fc9855381a3fbb292de2a4ea95fbff5dfddcb49bde35c9db5de4c",
-      "bytes": 42001
-    },
-    {
       "file": "video-prompts.md",
       "sha256": "864c466d84356ec8b840b2d255b3e02ef61737d66be17fb3f05c2883a19881ca",
       "bytes": 2462832
@@ -958,5 +925,5 @@
       "bytes": 96038
     }
   ],
-  "packet_bytes": 6319
+  "packet_bytes": 5765
 }
