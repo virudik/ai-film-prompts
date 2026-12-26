@@ -256,7 +256,11 @@
       "story_not_music": true,
       "legacy_scene_id": 18,
       "board_name": "Разное",
-      "created_at": "2026-12-19T22:20:00Z"
+      "created_at": "2026-12-19T22:20:00Z",
+      "submission_note": "Submitted 24.12.2026 00:36 UTC (ready 261224_0001_video_edit_6395) via browser Unlimited Mode (0 credits) on board Разное. Do not relaunch.",
+      "submitted_by": "owner_or_prior_launch",
+      "topview_observed_status": "ready",
+      "never_relaunch": true
     },
     "18-S06-SEED20": {
       "mode": "omni_reference",
@@ -311,7 +315,11 @@
       "story_not_music": true,
       "legacy_scene_id": 18,
       "board_name": "Разное",
-      "created_at": "2026-12-19T22:20:00Z"
+      "created_at": "2026-12-19T22:20:00Z",
+      "submission_note": "Submitted 24.12.2026 ~00:38 UTC (queued 261224_0002_video_edit_6639) via browser Unlimited Mode (0 credits) on board Разное. Do not relaunch.",
+      "submitted_by": "owner_or_prior_launch",
+      "topview_observed_status": "queued",
+      "never_relaunch": true
     },
     "18-S07-SEED20": {
       "mode": "omni_reference",
@@ -373,7 +381,11 @@
       "story_not_music": true,
       "legacy_scene_id": 18,
       "board_name": "Разное",
-      "created_at": "2026-12-19T22:20:00Z"
+      "created_at": "2026-12-19T22:20:00Z",
+      "submission_note": "Submitted 24.12.2026 ~00:39 UTC (queued 261224_0003_video_edit_1331) via browser Unlimited Mode (0 credits) on board Разное. Do not relaunch.",
+      "submitted_by": "owner_or_prior_launch",
+      "topview_observed_status": "queued",
+      "never_relaunch": true
     },
     "18-S09-SEED20": {
       "mode": "omni_reference",
@@ -435,7 +447,199 @@
       "story_not_music": true,
       "legacy_scene_id": 18,
       "board_name": "Разное",
-      "created_at": "2026-12-19T22:20:00Z"
+      "created_at": "2026-12-19T22:20:00Z",
+      "submission_note": "Submitted 24.12.2026 00:41 UTC (queued 261224_0004_video_edit_1020) via browser Unlimited Mode (0 credits) on board Разное. Do not relaunch.",
+      "submitted_by": "owner_or_prior_launch",
+      "topview_observed_status": "queued",
+      "never_relaunch": true
+    },
+    "36-S01-SEED20": {
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face identity"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg",
+          "sha256": "5d17dfde7401fdd58b030914874a656b5e7775f74e4accbc7fd0850b10a2b9f7",
+          "required": true,
+          "role": "Snegurochka identity, costume and New Year living room"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
+          "required": true,
+          "role": "Ded Moroz costume only; not elderly face or beard"
+        }
+      ],
+      "blocker": null,
+      "authorization": "Owner pt1654u: «Эту сцену сделай тоже и запускай, если прошлые готовы новогодние». Seedance 2.0 Unlimited, 0 credits, board Разное. Already submitted 2026-12-26T22:38Z; never relaunch.",
+      "owner_source": "pt1654u",
+      "owner_launch_authorized_at": "2026-12-26T22:38:00Z",
+      "result_group": "Сцена 20 · Евгений Радист — Дед Мороз и Снегурочка · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "36-S01",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "submission_note": "Submitted 2026-12-26T22:38Z (27.12.2026 ~01:38 MSK) via Seedance 2.0 Unlimited Mode (0 credits, balance 63.75 unchanged) on board Разное (c934cec563ea45e1b37d12657821ebd5). Do not relaunch.",
+      "board_name": "Разное",
+      "created_at": "2026-12-26T22:38:00Z",
+      "submitted_by": "grok",
+      "never_relaunch": true,
+      "credits_balance_unchanged": 63.75
+    },
+    "36-S02-SEED20": {
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face identity"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg",
+          "sha256": "5d17dfde7401fdd58b030914874a656b5e7775f74e4accbc7fd0850b10a2b9f7",
+          "required": true,
+          "role": "Snegurochka identity, costume and New Year living room"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 antenna"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
+          "required": true,
+          "role": "Ded Moroz costume only; not elderly face or beard"
+        }
+      ],
+      "blocker": null,
+      "authorization": "Owner pt1654u: «Эту сцену сделай тоже и запускай, если прошлые готовы новогодние». Seedance 2.0 Unlimited, 0 credits, board Разное. Already submitted 2026-12-26T22:38Z; never relaunch.",
+      "owner_source": "pt1654u",
+      "owner_launch_authorized_at": "2026-12-26T22:38:00Z",
+      "result_group": "Сцена 20 · Евгений Радист — Дед Мороз и Снегурочка · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "36-S02",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "submission_note": "Submitted 2026-12-26T22:38Z (27.12.2026 ~01:38 MSK) via Seedance 2.0 Unlimited Mode (0 credits, balance 63.75 unchanged) on board Разное (c934cec563ea45e1b37d12657821ebd5). Do not relaunch.",
+      "board_name": "Разное",
+      "created_at": "2026-12-26T22:38:00Z",
+      "submitted_by": "grok",
+      "never_relaunch": true,
+      "credits_balance_unchanged": 63.75
+    },
+    "36-S03-SEED20": {
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_completed": [],
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+          "sha256": "fd6f01be9cfaef96cb36f32ac6b28ee27900ba4646e4970f14e5e6400afca169",
+          "required": true,
+          "role": "Evgeny Radist face identity"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-20/SNEG-REF.jpg",
+          "sha256": "5d17dfde7401fdd58b030914874a656b5e7775f74e4accbc7fd0850b10a2b9f7",
+          "required": true,
+          "role": "Snegurochka identity, costume and New Year living room"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+          "sha256": "a5ffe9b7f67111c948121ca16fbed2859602e0261ec4a1f715bbf6762ae89502",
+          "required": true,
+          "role": "VARIUS PowerMax UNIBOX 22 antenna"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg",
+          "sha256": "8afeb2d985b595382151a591a110359c349db8c965d710780a26e37467d0492f",
+          "required": true,
+          "role": "Ded Moroz costume only; not elderly face or beard"
+        }
+      ],
+      "blocker": null,
+      "authorization": "Owner pt1654u: «Эту сцену сделай тоже и запускай, если прошлые готовы новогодние». Seedance 2.0 Unlimited, 0 credits, board Разное. Already submitted 2026-12-26T22:38Z; never relaunch.",
+      "owner_source": "pt1654u",
+      "owner_launch_authorized_at": "2026-12-26T22:38:00Z",
+      "result_group": "Сцена 20 · Евгений Радист — Дед Мороз и Снегурочка · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/radist/video-prompts.md",
+        "anchor": "36-S03",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "submission_note": "Submitted 2026-12-26T22:38Z (27.12.2026 ~01:38 MSK) via Seedance 2.0 Unlimited Mode (0 credits, balance 63.75 unchanged) on board Разное (c934cec563ea45e1b37d12657821ebd5). Do not relaunch.",
+      "board_name": "Разное",
+      "created_at": "2026-12-26T22:38:00Z",
+      "submitted_by": "grok",
+      "never_relaunch": true,
+      "credits_balance_unchanged": 63.75
     },
     "19-S01-SEED20": {
       "mode": "omni_reference",

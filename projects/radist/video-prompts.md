@@ -4,11 +4,11 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**20.12.2026 · 19 сцен к генерации/доработке · 139 полных текстов промта (сквозная арка DeLorean расширена до полного 17-серийного сезона с клиффхэнгерами: Дикий Запад → ч/б 1930-е Нуар → Безумный Макс → Киберпанк 2049 → Динозавры → Далёкая галактика: Хан Соло → Средневековье → Древний Египет: Индиана Джонс → 80-е Майами → Подводный мир → Постапокалипсис киборгов → Симпсоны/Футурама → Штирлиц → Механик Зелёный → Почтальон Печкин → Жюль Верн: 80 дней → Жюль Верн: Пять недель на воздушном шаре, легко склеиваются в «Полный фильм»); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
+**27.12.2026 · 20 сцен к генерации/доработке · 142 полных текстов промта (сквозная арка DeLorean расширена до полного 17-серийного сезона с клиффхэнгерами: Дикий Запад → ч/б 1930-е Нуар → Безумный Макс → Киберпанк 2049 → Динозавры → Далёкая галактика: Хан Соло → Средневековье → Древний Египет: Индиана Джонс → 80-е Майами → Подводный мир → Постапокалипсис киборгов → Симпсоны/Футурама → Штирлиц → Механик Зелёный → Почтальон Печкин → Жюль Верн: 80 дней → Жюль Верн: Пять недель на воздушном шаре, легко склеиваются в «Полный фильм»; добавлена праздничная Сцена 20 «Дед Мороз и Снегурочка»); все новые генерации Seedance 2.0 (15 с, 720p, full-bleed 16:9 без чёрных полей) ведутся строго в бесплатном безлимитном режиме Topview (0 кредитов).**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
-- **Последняя полная синхронизация:** **20.12.2026 · расширен и полностью расписан весь 17-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–19, Эпохи 1/17–17/17): усилены образы Хана Соло (Сцена 8) и Индианы Джонса (Сцена 10), добавлены 6 новых серий (Сцены 14–19, 48 новых промтов); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1580u`).**
+- **Последняя полная синхронизация:** **27.12.2026 · добавлена Сцена 20 «Евгений Радист — Дед Мороз и Снегурочка» (3 × 15 с, `36-S01`…`36-S03`); все 3 шота уже отправлены в Topview Unlimited; очередь синхронизирована, ранее отправленные новогодние шоты Сцены 2 не перезапускаются.**
 
 ## Оглавление сцен
 
@@ -33,6 +33,7 @@
 | 17 | [Радист — почтальон Печкин: Диагностика вышек (Эпоха 15/17)](#scene-17) | Евгений Радист (плащ и шапка-ушанка почтальона), велосипед, DeLorean, антенна VARIUS PowerMax UNIBOX 22 | **Эпоха 15/17 сквозной арки DeLorean** (8 × 15 с = 2:00, Seedance 2.0 Unlimited): уютная советская 2D-деревня; «я антенну принёс, но вам её не дам — сам замерю сигнал и повешу в нужное место!», диагностика вышек и полный 5G на всю деревню; клиффхэнгер — разгон с велосипедом в викторианский Лондон. |
 | 18 | [Жюль Верн: Вокруг света за 80 дней (Эпоха 16/17 · Стимпанк XIX века)](#scene-18) | Евгений Радист (джентльмен-путешественник), стимпанк-DeLorean, антенна VARIUS PowerMax UNIBOX 22 | **Эпоха 16/17 сквозной арки DeLorean** (8 × 15 с = 2:00, Seedance 2.0 Unlimited): викторианский Лондон, паровоз в прериях и колёсный пароход в штормовом океане; телеграф оборван, VARIUS держит связь по всему маршруту и выигрывает пари; клиффхэнгер — портал в небо перекладной анимации. |
 | 19 | [Жюль Верн: Пять недель на воздушном шаре (в стиле капитана Врунгеля · Эпоха 17/17 · Финал сезона)](#scene-19) | Евгений Радист (исследователь), воздушный шар, DeLorean, антенна VARIUS PowerMax UNIBOX 22 | **Эпоха 17/17 · Финал сезона DeLorean** (8 × 15 с = 2:00, Seedance 2.0 Unlimited): эксцентричная советская перекладная 2D-анимация — шторм, африканские ветра и буйные птицы; VARIUS на гондоле шара выводит экспедицию на курс; финал — портрет под озвучку Евгения и триумфальное возвращение домой в 2026! |
+| 20 | [Евгений Радист — Дед Мороз и Снегурочка](#scene-20) | Евгений Радист (в костюме Деда Мороза, лицо открыто, в очках), Снегурочка, дети, антенна VARIUS PowerMax UNIBOX 22 | **Праздничная комедия 0:45 (3 × 15 с, 16:9, Seedance 2.0 Unlimited):** Евгений в костюме Деда Мороза и Снегурочка приходят к детям; в подарочной коробке оказывается антенна VARIUS, дети недоумевают, затем планшет оживает полным 5G. Все 3 шота уже отправлены 27.12.2026. |
 
 ## Сцены в работе
 
@@ -5157,4 +5158,154 @@ CAMERA: Silky hero portrait cutting to peaceful sunny 2026 wide homecoming vista
 LIGHTING: Pure bright cheerful crystal-clear 2026 daytime sunshine with clean white gleam on the VARIUS panel and soft blue dashboard spark.
 AUDIO: Warm inspiring orchestral season-finale outro under silent portrait, peaceful 2026 birdsong and gentle summer breeze, ending on one playful sci-fi electronic time-circuit chime. No speech.
 NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish speech, distorted face, extra fingers, distorted VARIUS logo, melting antenna, subtitles, text overlays, watermark, black bars, letterbox, pillarbox, cinema bars, borders, frame margins
+```
+
+<a id="scene-20"></a>
+## Сцена 20 — Евгений Радист — Дед Мороз и Снегурочка
+
+<!-- scene-meta: {"target_engine":"Seedance 2.0 (Topview Unlimited)","production_state":"DRAFT","duration_s":45,"dialogue":{"enabled":true,"language":"ru"},"dependencies":[{"type":"related_to","scene":2}],"tags":["owner_requested","radist","varius","new_year","ded_moroz","snegurochka","landscape_16_9","no_black_bars","topview_seedance_2_0"]} -->
+
+**Сюжет:** Евгений Радист в костюме Деда Мороза и очень красивая Снегурочка приходят в гости к детям с большим красным мешком подарков. Снегурочка дарит ребятам нарядную коробку, а внутри — белая антенна VARIUS PowerMax UNIBOX 22; дети смешно замирают в недоумении. Евгений подмигивает и объясняет: «Чтобы мультики и игры не тормозили — полный 5G!», планшет оживает, и все весело встречают Новый год.
+
+<details class="scene-tech">
+<summary>Технические детали и статус для работы</summary>
+
+**Формат:** 3 кадра × 15 с = 0:45 (16:9, 720p, Seedance 2.0 Unlimited, 0 кредитов), полный кадр без чёрных полей.
+
+**Статус (27.12.2026):** все 3 шота отправлены **27.12.2026 ~01:38 МСК** на доску Topview «Разное» (`c934cec563ea45e1b37d12657821ebd5`) в **Seedance 2.0 Unlimited Mode** (0 кредитов, баланс 63.75 не изменился). Референс Снегурочки `SNEG-REF.jpg` сохранён в репозитории. Идентификаторы шотов — `36-S01`, `36-S02`, `36-S03`: префикс `20-S*` уже занят Сценой 5 («Безумный Макс»), следующий свободный номер после `35-S*` Сцены 19.
+
+**Идея:** Евгений Радист (27.12.2026). **Поручение:** Виталик, `pt1654u`: «Эту сцену сделай тоже и запускай, если прошлые готовы новогодние».
+
+**Замечание по движку:** в кадрах Ш01 и Ш03 есть короткие русские реплики. По `PROMPT-STYLE-GUIDE.md` §7 русские диалоговые сцены по умолчанию идут в Wan 3; здесь Seedance 2.0 указан в задании (бесплатный безлимит). Если русская речь в Seedance получится плохо, запасной вариант — те же кадры без сгенерированной речи, под озвучку. Повторный запуск уже отправленных шотов запрещён.
+
+</details>
+
+### Референсы Сцены 20 (все 16:9)
+
+| Код | Файл в репозитории | Скачать | Назначение |
+|---|---|---|---|
+| `R1` | `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg` | [скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) | Лицо Евгения Радиста (6 ракурсов, канон) |
+| `R2` | `projects/radist/references/scenes/scene-20/SNEG-REF.jpg` | [скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-20/SNEG-REF.jpg) | Снегурочка + уютная новогодняя гостиная с ёлкой (1280×720 JPEG) |
+| `R3` | `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg` | [скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) | Антенна VARIUS PowerMax UNIBOX 22 (4 ракурса) |
+| `R4` | `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg` | [скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg) | Только костюм Деда Мороза (красная шуба, шапка); лицо и борода старика НЕ берутся. Картинка — диптих, поэтому в промте запрещена раскладка split-screen |
+
+[![Снегурочка и новогодняя гостиная](projects/radist/references/scenes/scene-20/SNEG-REF.jpg)](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-20/SNEG-REF.jpg)
+
+### План кадров и промпты (3 × 15 с = 0:45 · Seedance 2.0 Unlimited · full-bleed 16:9 без чёрных полей)
+
+<a id="36-S01"></a>
+#### Ш01 — Дед Мороз Радист и Снегурочка приходят к детям · 0:00–0:15 · 36-S01
+
+**Действие:** В уютную новогоднюю гостиную с наряженной ёлкой входят Евгений Радист в красной шубе и шапке Деда Мороза (лицо открыто, в очках, без бороды — сразу узнаётся Евгений) и красавица Снегурочка с большим красным бархатным мешком подарков. Трое детей 7–10 лет радостно бегут навстречу в ожидании игрушек.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Снегурочка и гостиная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-20/SNEG-REF.jpg) · [@Image3 · костюм Деда Мороза — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm joyful Russian holiday mood, gentle family humor.
+REFERENCES:
+- @Image1: Evgeny Radist — PRIMARY exact face identity (middle-aged man about 50, short brown hair, clean-shaven, rectangular dark-rimmed glasses). Take only the face, hair and glasses; ignore the black t-shirt and grey studio background.
+- @Image2: Snegurochka — PRIMARY exact identity and costume (beautiful young blonde woman with a long braid, pale ice-blue brocade fur-trimmed shuba, silver pearl kokoshnik), standing in the cozy New Year living room with the glowing decorated ёлка. Take her appearance and the room's festive look.
+- @Image3: traditional Russian Ded Moroz costume — costume design only: floor-length crimson velvet shuba with silver frost embroidery and thick white fur trim, red fur-trimmed boyar hat, braided sash, white mittens. Take ONLY the costume; do NOT take his elderly face or long white beard, do NOT copy the snowy forest, sleigh or the split-screen layout.
+REFERENCE PRIORITY: @Image1 = Evgeny's face identity only (facial proportions, short brown hair, rectangular glasses); his Ded Moroz outfit is controlled by @Image3 and this shot; @Image2 = Snegurochka's face, hair and costume, plus the cozy living room with the ёлка; @Image3 = Ded Moroz coat and hat design only. Never average or blend faces between images; Evgeny must never get the old man's face or beard from @Image3. Each image controls only its assigned domain; the shot's action, camera, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST (AS DED MOROZ): @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. For this scene he wears the Russian Ded Moroz costume stated in this shot, but his face stays fully visible and instantly recognizable as Evgeny: NO long white Ded Moroz beard, NO fake beard, NO moustache covering the mouth — at most a short neat white fur trim along the front edge of the hat that never covers the forehead, glasses or face. Keep his glasses on in every frame.
+SNEGUROCHKA: @Image2 is the identity/wardrobe authority when attached: a very beautiful young Russian woman (about 22–25), fair skin, light-blonde hair in one long thick braid over her shoulder, warm sparkling smile, long pale ice-blue brocade shuba with silver frost embroidery and thick white fur collar, cuffs and hem, and a tall silver kokoshnik decorated with pearls and silver beads. Preserve her face, hair, braid, costume and kokoshnik exactly; do not redesign or age-shift her.
+CHILDREN: two or three ordinary cheerful Russian children about 7–10 years old in cozy festive home clothes (knitted sweaters), the same children in every shot of the scene; natural child proportions, clean hands.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
+
+ENVIRONMENT: cozy Russian New Year living room at evening: tall decorated New Year ёлка with glass baubles, silver tinsel and warm golden fairy lights, frosted window with snowy blue evening outside, wooden floor, wrapped gifts under the tree, warm lamps.
+
+TIMELINE:
+[0:00–0:05] The front door of the cozy living room opens with a gust of snowy air and a jingle of little bells. Evgeny Radist as Ded Moroz (@Image1 face, glasses; long crimson velvet shuba with white fur trim and red fur-trimmed hat from @Image3, white mittens, big red velvet gift sack over his shoulder) and the gorgeous Snegurochka (@Image2) step in side by side, smiling warmly. Evgeny's face is fully visible, clean-shaven, with his glasses — unmistakably Evgeny.
+[0:05–0:10] Evgeny raises a mitten and calls cheerfully in Russian: «Здравствуйте, ребята! С Новым годом!» Snegurochka waves and adds warmly in Russian: «А мы к вам с подарками!» Three delighted children (about 7–10) jump up from the rug by the glowing ёлка and run toward them, eyes shining with excitement, expecting toys.
+[0:10–0:15] The children crowd happily around the big red velvet gift sack; one child tugs curiously at its tied top. Snegurochka kneels down to their level with a playful, mysterious smile and rests her hand on the sack, while Evgeny stands behind her grinning knowingly. Warm fairy lights twinkle on the ёлка.
+
+DIALOGUE (Russian, natural native pronunciation, accurate lip sync, no subtitles):
+- Evgeny (Ded Moroz), cheerful and warm: «Здравствуйте, ребята! С Новым годом!»
+- Snegurochka, warm and playful: «А мы к вам с подарками!»
+
+END STATE: Evgeny as Ded Moroz and Snegurochka with the children gathered around the red gift sack by the glowing ёлка; the gift is not yet revealed.
+CAMERA: Wide establishing shot from inside the room toward the door, smooth dolly-in to a medium group shot by the ёлка, gentle natural movement, 35–50mm lens, warm bokeh.
+LIGHTING: Warm golden fairy lights and lamps on faces, soft cool blue snowy light from the frosted window; natural skin texture and fabric detail on velvet and fur.
+AUDIO: Native audio on. Door opening, soft gust of winter air, jingle of small bells, children's excited happy squeals and footsteps, rustle of the velvet sack, gentle festive orchestral holiday music underneath. Dialogue clear and in front of the music.
+NEGATIVE: long white beard on Evgeny, fake beard, Evgeny without glasses, old man's face on Evgeny, American Santa, pom-pom hat, split screen, duplicated children, distorted hands, extra fingers, lip desync, subtitles, text overlays, watermark, black bars.
+```
+
+<a id="36-S02"></a>
+#### Ш02 — Снегурочка дарит главный подарок — антенну VARIUS! · 0:15–0:30 · 36-S02
+
+**Действие:** Снегурочка опускается к детям у ёлки и достаёт из мешка красивую коробку с красным бантом. Дети открывают её — а внутри белая антенна VARIUS PowerMax UNIBOX 22 с синим логотипом. Комичный момент: дети держат антенну 5G вместо игрушки и смешно моргают в недоумении, Снегурочка гордо сияет, а Евгений за её спиной понимающе ухмыляется.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Снегурочка и гостиная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-20/SNEG-REF.jpg) · [@Image3 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image4 · костюм Деда Мороза — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm holiday mood with a clear comic punchline.
+REFERENCES:
+- @Image1: Evgeny Radist — PRIMARY exact face identity (middle-aged man about 50, short brown hair, clean-shaven, rectangular dark-rimmed glasses). Take only the face, hair and glasses; ignore the black t-shirt and grey studio background.
+- @Image2: Snegurochka — PRIMARY exact identity and costume (beautiful young blonde woman with a long braid, pale ice-blue brocade fur-trimmed shuba, silver pearl kokoshnik), and the cozy New Year living room with the glowing decorated ёлка.
+- @Image3: VARIUS PowerMax UNIBOX 22 — exact product design only: ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center. Ignore the sheet's studio background and the four-view layout; show only one antenna.
+- @Image4: traditional Russian Ded Moroz costume — costume design only: floor-length crimson velvet shuba with silver frost embroidery and thick white fur trim, red fur-trimmed boyar hat, white mittens. Take ONLY the costume; do NOT take his elderly face or long white beard, do NOT copy the forest, sleigh or split-screen layout.
+REFERENCE PRIORITY: @Image1 = Evgeny's face identity only; his Ded Moroz outfit is controlled by @Image4 and this shot; @Image2 = Snegurochka's face, hair and costume, plus the living room with the ёлка; @Image3 = exact VARIUS product geometry and centered blue logo only, keep it a single solid enclosure; @Image4 = Ded Moroz coat and hat design only. Never average or blend faces between images. Each image controls only its assigned domain; the shot's action, camera, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST (AS DED MOROZ): @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. For this scene he wears the Russian Ded Moroz costume stated in this shot, but his face stays fully visible and instantly recognizable as Evgeny: NO long white Ded Moroz beard, NO fake beard, NO moustache covering the mouth — at most a short neat white fur trim along the front edge of the hat that never covers the forehead, glasses or face. Keep his glasses on in every frame.
+SNEGUROCHKA: @Image2 is the identity/wardrobe authority when attached: a very beautiful young Russian woman (about 22–25), fair skin, light-blonde hair in one long thick braid over her shoulder, warm sparkling smile, long pale ice-blue brocade shuba with silver frost embroidery and thick white fur collar, cuffs and hem, and a tall silver kokoshnik decorated with pearls and silver beads. Preserve her face, hair, braid, costume and kokoshnik exactly; do not redesign or age-shift her.
+CHILDREN: two or three ordinary cheerful Russian children about 7–10 years old in cozy festive home clothes (knitted sweaters), the same children in every shot of the scene; natural child proportions, clean hands.
+VARIUS POWERMAX UNIBOX 22: ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center (rigid monolithic plastic enclosure, does NOT open like a laptop or box, no extra panels, no changed branding).
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
+
+CONTINUITY: Same living room, same costumes and the same children as the previous shot; the big red velvet gift sack stands by the ёлка.
+
+TIMELINE:
+[0:00–0:05] Snegurochka (@Image2) smiles warmly and kneels by the children next to the glowing ёлка. She reaches into the big red velvet gift sack and pulls out a beautifully wrapped gift box with a big red satin ribbon, handing it to the children.
+[0:05–0:09] The excited children untie the red ribbon and lift the lid. Inside, nestled in tissue paper, lies the sleek solid white VARIUS PowerMax UNIBOX 22 antenna (@Image3, crisp round blue VARIUS logo clearly visible on the flat white front).
+[0:09–0:12] Comic beat: the children lift the white antenna out together and freeze, blinking in stunned, funny disbelief — they expected a toy. One child slowly turns the antenna, another looks up at Snegurochka with a puzzled open-mouthed expression.
+[0:12–0:15] Snegurochka beams proudly with a sparkling smile and gestures to the antenna as if presenting the best gift in the world; behind her Evgeny as Ded Moroz (@Image1 face, glasses, crimson fur-trimmed shuba and hat from @Image4) grins knowingly and gives a playful wink.
+
+END STATE: The children holding the white VARIUS antenna with comic puzzled faces, Snegurochka beaming proudly, Evgeny grinning behind her.
+CAMERA: Medium shot on Snegurochka and the children by the ёлка, close insert on the opened box and the blue VARIUS logo, then a slightly wider shot including Evgeny behind; smooth, steady, comedic timing on the children's reactions.
+LIGHTING: Warm golden fairy lights from the ёлка, soft glow on faces, gentle sparkle on the silver kokoshnik and the white antenna.
+AUDIO: Native audio on. Rustle of the velvet sack, satin ribbon sliding, lid opening, a short comic pause with a playful pizzicato "boing" accent, children's puzzled "О-о?.." murmur, Snegurochka's soft happy laugh, light comedic holiday music. No other speech.
+NEGATIVE: opening laptop lid, detached plastic strip, morphing antenna, distorted VARIUS logo, second antenna, long white beard on Evgeny, Evgeny without glasses, sad or scared children, distorted hands, extra fingers, split screen, subtitles, text overlays, watermark, black bars.
+```
+
+<a id="36-S03"></a>
+#### Ш03 — Полный 5G под ёлкой! · 0:30–0:45 · 36-S03
+
+**Действие:** Евгений в костюме Деда Мороза подмигивает и весело объясняет: «Чтобы мультики и игры не тормозили — полный 5G!» Планшет ребёнка и телевизор тут же загораются пятью полными делениями 5G и чёткими праздничными мультиками. Дети радуются и обнимают антенну VARIUS, Снегурочка и Евгений смеются вместе под конфетти и блеск гирлянд.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Снегурочка и гостиная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-20/SNEG-REF.jpg) · [@Image3 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image4 · костюм Деда Мороза — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
+
+```text
+Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian holiday finale.
+REFERENCES:
+- @Image1: Evgeny Radist — PRIMARY exact face identity (middle-aged man about 50, short brown hair, clean-shaven, rectangular dark-rimmed glasses). Take only the face, hair and glasses; ignore the black t-shirt and grey studio background.
+- @Image2: Snegurochka — PRIMARY exact identity and costume (beautiful young blonde woman with a long braid, pale ice-blue brocade fur-trimmed shuba, silver pearl kokoshnik), and the cozy New Year living room with the glowing decorated ёлка.
+- @Image3: VARIUS PowerMax UNIBOX 22 — exact product design only: ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center. Ignore the sheet's studio background and the four-view layout; show only one antenna.
+- @Image4: traditional Russian Ded Moroz costume — costume design only: floor-length crimson velvet shuba with silver frost embroidery and thick white fur trim, red fur-trimmed boyar hat, white mittens. Take ONLY the costume; do NOT take his elderly face or long white beard, do NOT copy the forest, sleigh or split-screen layout.
+REFERENCE PRIORITY: @Image1 = Evgeny's face identity only; his Ded Moroz outfit is controlled by @Image4 and this shot; @Image2 = Snegurochka's face, hair and costume, plus the living room with the ёлка; @Image3 = exact VARIUS product geometry and centered blue logo only, keep it a single solid enclosure; @Image4 = Ded Moroz coat and hat design only. Never average or blend faces between images. Each image controls only its assigned domain; the shot's action, camera, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST (AS DED MOROZ): @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. For this scene he wears the Russian Ded Moroz costume stated in this shot, but his face stays fully visible and instantly recognizable as Evgeny: NO long white Ded Moroz beard, NO fake beard, NO moustache covering the mouth — at most a short neat white fur trim along the front edge of the hat that never covers the forehead, glasses or face. Keep his glasses on in every frame.
+SNEGUROCHKA: @Image2 is the identity/wardrobe authority when attached: a very beautiful young Russian woman (about 22–25), fair skin, light-blonde hair in one long thick braid over her shoulder, warm sparkling smile, long pale ice-blue brocade shuba with silver frost embroidery and thick white fur collar, cuffs and hem, and a tall silver kokoshnik decorated with pearls and silver beads. Preserve her face, hair, braid, costume and kokoshnik exactly; do not redesign or age-shift her.
+CHILDREN: two or three ordinary cheerful Russian children about 7–10 years old in cozy festive home clothes (knitted sweaters), the same children in every shot of the scene; natural child proportions, clean hands.
+VARIUS POWERMAX UNIBOX 22: ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center (rigid monolithic plastic enclosure, does NOT open like a laptop or box, no extra panels, no changed branding).
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
+
+CONTINUITY: Same living room, costumes and children as the previous shot; the children are holding the white VARIUS antenna from the opened gift.
+
+TIMELINE:
+[0:00–0:06] Evgeny as Ded Moroz (@Image1 face, glasses, crimson fur-trimmed shuba and hat from @Image4) steps forward beside Snegurochka, winks at the puzzled children and explains cheerfully in Russian, gesturing to the white antenna: «Чтобы мультики и игры не тормозили — полный 5G!»
+[0:06–0:10] A child's tablet lying on the rug by the ёлка (and the TV in the background) instantly lights up: the signal icon jumps to five full bright bars and a crisp, colorful holiday cartoon plays smoothly. The children's puzzled faces turn into huge delighted smiles.
+[0:10–0:15] The children cheer and hug the white VARIUS antenna (@Image3, blue logo visible) together; Snegurochka (@Image2) and Evgeny laugh together happily as golden and silver confetti drifts down and the fairy lights on the ёлка sparkle. Joyful New Year finale.
+
+DIALOGUE (Russian, natural native pronunciation, accurate lip sync, no subtitles):
+- Evgeny (Ded Moroz), cheerful, playful wink: «Чтобы мультики и игры не тормозили — полный 5G!»
+
+END STATE: Children cheering and hugging the VARIUS antenna, Snegurochka and Evgeny laughing, confetti and sparkling ёлка lights.
+CAMERA: Medium shot on Evgeny delivering the line, quick insert of the tablet screen with five full signal bars and the cartoon, then a warm wide group shot for the finale; smooth gentle pull-back at the end.
+LIGHTING: Warm golden fairy lights, soft sparkle of falling confetti, screen glow on the children's happy faces; stable exposure on faces.
+AUDIO: Native audio on. Evgeny's clear Russian line in front, a bright positive notification chime as the signal bars fill, cheerful cartoon music from the tablet, children's joyful cheers and laughter, Snegurochka's and Evgeny's warm laughter, festive orchestral holiday finale with sleigh bells.
+NEGATIVE: long white beard on Evgeny, Evgeny without glasses, lip desync, wrong speaker, garbled speech, readable gibberish text on screens, morphing antenna, distorted VARIUS logo, distorted hands, extra fingers, split screen, subtitles, text overlays, watermark, black bars.
 ```

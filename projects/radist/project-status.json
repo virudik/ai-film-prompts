@@ -3,14 +3,14 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-26T22:35:11Z",
+  "synced_at": "2026-12-26T22:43:16Z",
   "revision_date": "27.12.2026",
-  "master_declared_last_full_sync": "20.12.2026 · расширен и полностью расписан весь 17-эпоховый сезон путешествий Евгения на DeLorean (Сцены 3–19, Эпохи 1/17–17/17): усилены образы Хана Соло (Сцена 8) и Индианы Джонса (Сцена 10), добавлены 6 новых серий (Сцены 14–19, 48 новых промтов); очередь Topview, порядок фильма и хендоф синхронизированы (`pt1580u`).",
-  "canonical_master_sha256": "475b109684f238212611d6a05cec34e2922b415e697fce0dfa214fba21e199b4",
-  "canonical_revision_sha256": "383d5f41d0df8a9ce9f0333494938c39586ab252323253c2c4e71c82cab61d33",
-  "canonical_master_bytes": 941217,
-  "scenes": 19,
-  "prompt_texts": 139,
+  "master_declared_last_full_sync": "27.12.2026 · добавлена Сцена 20 «Евгений Радист — Дед Мороз и Снегурочка» (3 × 15 с, `36-S01`…`36-S03`); все 3 шота уже отправлены в Topview Unlimited; очередь синхронизирована, ранее отправленные новогодние шоты Сцены 2 не перезапускаются.",
+  "canonical_master_sha256": "bae5cef439e0fb456b3186655a5963bbd7ced506c51ac93d75892c0e11ae855a",
+  "canonical_revision_sha256": "6ab87137c2eaa90e47a06c82fb017cacb88dd606c6f0f75c5bf90631b036ff9b",
+  "canonical_master_bytes": 969592,
+  "scenes": 20,
+  "prompt_texts": 142,
   "work_items": [],
   "work_items_count": 0,
   "slow_scenes": [],
@@ -34,27 +34,28 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
-  "latest_scene": 19,
+  "latest_scene": 20,
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-26T10:00:51.505Z",
+    "snapshot_at": "2026-12-26T22:34:23.292Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 12.572,
+    "age_hours_at_status_build": 0.148,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
         "drive_copy_checked_at": "2026-12-26T10:00:51.505Z",
         "drive_copy_modified_at": "2026-12-20T09:24:40.397Z",
-        "github_blob": "9f32ced514a0718f6f1d3c6ddd79161f33084e37",
-        "mirror_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
+        "github_blob": "39eb1b7f74c35b510a96ba725b0eae7080b155f6",
+        "mirror_sha256": "e961d3fbbcba29875c8fb8ae10f9fe2d25d5e31fe865e84884d9d77cd79b6dcc",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "SYNC-RUNBOOK.md": {
         "drive_file_id": "1l7xXu9RDqffwJeLsc3UoPrVnx0HEdne4",
@@ -122,7 +123,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 12.572,
+      "age_hours": 0.148,
       "blocking": false
     },
     "topview_task_map": {
@@ -586,15 +587,42 @@
         "topview_seedance_2_0"
       ],
       "render_state": "IDLE"
+    },
+    "20": {
+      "target_engine": "Seedance 2.0 (Topview Unlimited)",
+      "production_state": "DRAFT",
+      "duration_s": 45,
+      "dialogue": {
+        "enabled": true,
+        "language": "ru"
+      },
+      "dependencies": [
+        {
+          "type": "related_to",
+          "scene": 2
+        }
+      ],
+      "tags": [
+        "owner_requested",
+        "radist",
+        "varius",
+        "new_year",
+        "ded_moroz",
+        "snegurochka",
+        "landscape_16_9",
+        "no_black_bars",
+        "topview_seedance_2_0"
+      ],
+      "render_state": "IDLE"
     }
   },
   "audit_fingerprint": {
     "revision_date": "27.12.2026",
-    "synced_at": "2026-12-26T22:35:11Z",
-    "canonical_master_sha256": "475b109684f238212611d6a05cec34e2922b415e697fce0dfa214fba21e199b4",
-    "canonical_revision_sha256": "383d5f41d0df8a9ce9f0333494938c39586ab252323253c2c4e71c82cab61d33",
-    "scene_count": 19,
-    "prompt_count": 139,
+    "synced_at": "2026-12-26T22:43:16Z",
+    "canonical_master_sha256": "bae5cef439e0fb456b3186655a5963bbd7ced506c51ac93d75892c0e11ae855a",
+    "canonical_revision_sha256": "6ab87137c2eaa90e47a06c82fb017cacb88dd606c6f0f75c5bf90631b036ff9b",
+    "scene_count": 20,
+    "prompt_count": 142,
     "scene_ids": [
       1,
       2,
@@ -614,7 +642,8 @@
       16,
       17,
       18,
-      19
+      19,
+      20
     ],
     "work_items": [],
     "slow_scenes": [],
