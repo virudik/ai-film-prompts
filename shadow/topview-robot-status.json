@@ -3,18 +3,20 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-26T22:30:42Z",
+  "checked_at": "2026-12-26T22:40:36Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "board c934cec563ea45e1b37d12657821ebd5 count 102 -> 105"
+    ],
     "boards": 16,
     "board_task_counts": {
       "0764f7c68c6a4c2daf023b1b52e633f7": 0,
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 102,
+      "c934cec563ea45e1b37d12657821ebd5": 105,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -27,9 +29,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 5,
+    "pages_scanned": 19,
+    "tasks_seen": 786,
+    "api_requests": 27,
     "detail_failed": []
   },
   "cursor": {
@@ -38,7 +40,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 102,
+      "c934cec563ea45e1b37d12657821ebd5": 105,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -51,17 +53,43 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-26T20:20:56Z"
+    "last_full_scan_at": "2026-12-26T22:40:36Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 3,
-    "free": 3,
+    "occupied": 6,
+    "free": 0,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
+    {
+      "task_id": "3bde46225cc84443a8061ce7f99eb90c",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-26 22:39:15",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 4617,
+      "wait_seconds": 230241,
+      "process_seconds": null
+    },
+    {
+      "task_id": "4ed49abe79c44556a650e1ac3fc3d473",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-26 22:38:56",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 3896,
+      "wait_seconds": 187041,
+      "process_seconds": null
+    },
     {
       "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -71,8 +99,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 2472,
-      "wait_seconds": 101239,
+      "queue_count": 2454,
+      "wait_seconds": 100641,
       "process_seconds": null
     },
     {
@@ -84,8 +112,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 597,
-      "wait_seconds": 14839,
+      "queue_count": 570,
+      "wait_seconds": 14241,
       "process_seconds": null
     },
     {
@@ -97,23 +125,84 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1700,
-      "wait_seconds": 58039,
+      "queue_count": 1683,
+      "wait_seconds": 57441,
+      "process_seconds": null
+    },
+    {
+      "task_id": "77ef578bd6d344c1840643e2805ee057",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-26 22:38:12",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 3175,
+      "wait_seconds": 143841,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "77ef578bd6d344c1840643e2805ee057",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-26 22:38:12",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
+    },
+    {
+      "task_id": "4ed49abe79c44556a650e1ac3fc3d473",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-26 22:38:56",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
+    },
+    {
+      "task_id": "3bde46225cc84443a8061ce7f99eb90c",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-26 22:39:15",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
+    }
+  ],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [],
+  "recent_completions": [
+    {
+      "task_id": "2ea0f6bade1d4386b536d32efc7924a9",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-26 02:38:02"
+    }
+  ],
   "comparison": {
     "monitor_checked_at": "2026-12-26T22:20:47Z",
-    "monitor_age_minutes": 10,
+    "monitor_age_minutes": 20,
     "monitor_occupied": 0,
-    "robot_occupied": 3,
+    "robot_occupied": 6,
     "consistent": false,
     "monitor_may_lag": false,
     "differences": [
+      {
+        "type": "only_in_robot",
+        "task_id": "3bde46225cc84443a8061ce7f99eb90c",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
+        "task_id": "4ed49abe79c44556a650e1ac3fc3d473",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
       {
         "type": "only_in_robot",
         "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
@@ -133,9 +222,15 @@
         "mapping": "project_map"
       },
       {
+        "type": "only_in_robot",
+        "task_id": "77ef578bd6d344c1840643e2805ee057",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
         "type": "occupied_differs",
         "monitor": 0,
-        "robot": 3
+        "robot": 6
       }
     ]
   }
