@@ -1,21 +1,24 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "run-failed-canon-health": {
+      "text": "Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/51938593940",
+      "since": "2026-12-26T11:19:21Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-26T11:19:21Z",
+      "escalated_at": null
+    },
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-12-26T10:02:36Z, а в main уже 2026-12-26T10:52:24Z (отставание 49 мин).",
+      "since": "2026-12-26T11:19:21Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-26T11:19:21Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-12-26T01:19:16Z",
-      "kind": "fixed",
-      "key": "scan-stale",
-      "text": "Нашёл: Робот Topview не сканировал 48 мин (норма — каждые 10 минут). Сделал: перезапустил робота Topview."
-    },
-    {
-      "at": "2026-12-26T01:19:16Z",
-      "kind": "fixed",
-      "key": "pages-lag",
-      "text": "Сайт всё ещё отстаёт: Сайт показывает статус от 2026-12-25T23:40:41Z, а в main уже 2026-12-26T01:02:17Z (отставание 81 мин). Снова пересобрал сайт на GitHub Pages (попытка 3, каждый час, пока сайт не догонит)."
-    },
     {
       "at": "2026-12-26T01:49:28Z",
       "kind": "escalated",
@@ -123,7 +126,19 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-26T09:02:19Z, а в main уже 2026-12-26T10:02:36Z (отставание 60 мин)."
+    },
+    {
+      "at": "2026-12-26T11:19:21Z",
+      "kind": "fixed",
+      "key": "run-failed-canon-health",
+      "text": "Нашёл: Последний запуск «здоровье канона» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/51938593940 Сделал: повторил упавший запуск «здоровье канона»."
+    },
+    {
+      "at": "2026-12-26T11:19:21Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-12-26T10:02:36Z, а в main уже 2026-12-26T10:52:24Z (отставание 49 мин). Сделал: пересобрал сайт на GitHub Pages."
     }
   ],
-  "changed_at": "2026-12-26T10:49:18Z"
+  "changed_at": "2026-12-26T11:19:21Z"
 }
