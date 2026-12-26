@@ -3,41 +3,17 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-26T22:43:00+00:00",
-  "source_head": "d81671f4192190c0e1d66e761e72148f3d03f514",
-  "source_fingerprint": "71eec28987bf43a76376ba3a0edce1f3762bc70fccf031807021acd37f1e6083",
-  "status": "ready",
-  "ready_for_resume": true,
+  "checked_at": "2026-12-26T22:45:19+00:00",
+  "source_head": "93bc7c931339953444a7e0b2fb7494716df551de",
+  "source_fingerprint": "3247b3e7148b161189e74787011fbe749dc1d79300d12c30a73c3b594dcb5676",
+  "status": "needs_recovery",
+  "ready_for_resume": false,
   "execution_authorized": false,
   "handoff_receipt": null,
-  "reasons": [],
-  "selected_work": {
-    "work_id": "STIKHIY-SCENE1-20261118",
-    "title": "Стахий: сцена 1 и разбивка 15/30 секунд",
-    "status": "awaiting_editorial_review",
-    "last_completed": "26.12 сверка: сцена 1 уже имеет более поздние версии на сайте, Wan 1-W401…1-W403 отправлены, 1-W404…1-W407 ждут слот; приёмка за владельцем.",
-    "next_action": "Ждать решение владельца по просмотру готовых версий сцены 1. Без его решения новые генерации не запускать; отправленные Wan-части не повторять.",
-    "verified_at": "2026-12-26T22:35:11+00:00",
-    "blockers": [],
-    "evidence": [
-      {
-        "file": "projects/stikhiy/HANDOFF.md",
-        "sha256": "6a65ef5f865d6d3601c709478341b187542c6119405049a88ac4a9077d7ea837"
-      },
-      {
-        "file": "ops/topview-launch-queue.json",
-        "sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405"
-      }
-    ],
-    "read_next": [
-      "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md"
-    ],
-    "checkpoint": {
-      "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "anchor": "# 26.12.2026 — Стахий: сверка сцены 1 после обновления main",
-      "sha256": "2a975c8953acf0206e7b89b9416116edf0e3efa71f0409a8ebceaec330c8ca3d"
-    }
-  },
+  "reasons": [
+    "recovery evidence changed: ops/topview-launch-queue.json"
+  ],
+  "selected_work": null,
   "checkpoint_text": "# 26.12.2026 — Стахий: сверка сцены 1 после обновления main\n\nwork_id: STIKHIY-SCENE1-20261118\n\n- Сверка 26.12.2026 по хендофу проекта, корневой очереди и телеметрии после вливания свежего `origin/main`. Новые генерации и новые версии монтажа в этой сверке не запускались. Приёмка роликов остаётся за владельцем.\n- В корневой очереди части Wan: отправлены `1-W401-WAN30`, `1-W402-WAN30`, `1-W403-WAN30`; ждут слот `1-W404-WAN30`, `1-W405-WAN30`, `1-W406-WAN30`, `1-W407-WAN30`. Отправленное не повторять.\n- В хендофе проекта на сайте уже есть более поздние версии сцены 1, включая v5 и v6 от 16.12.2026; они ждут просмотра владельцем. Прежние монтажи не удалять.\n- Следующий шаг: ждать решение владельца по просмотру готовых версий. Без его решения новые генерации не запускать. Очередь Wan `1-W404-WAN30`…`1-W407-WAN30` не стартовать вне обычного бесплатного протокола и только когда слот свободен и пункт разрешён.\n\nchecked_at: 2026-12-26T22:35:02Z\n",
   "invariants": [
     {
@@ -131,9 +107,7 @@
       "anchor": "^## 14\\. Verification before final answer"
     }
   ],
-  "read_next": [
-    "projects/stikhiy/references/scenes/scene-1/v3/scenario-v3.md"
-  ],
+  "read_next": [],
   "live_checks_required": [
     "Fresh main and canon lock before writing",
     "Open owner_decisions and agent inbox; do not infer approval from this packet",
@@ -196,11 +170,6 @@
       "file": "ops/CONTINUE-PROTOCOL.md",
       "sha256": "e69d28320739c3ca6be991d06359f84ac23a4ea589b062022216d5933dd65bde",
       "bytes": 43825
-    },
-    {
-      "file": "ops/topview-launch-queue.json",
-      "sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405",
-      "bytes": 392145
     },
     {
       "file": "project-status.json",
@@ -268,5 +237,5 @@
       "bytes": 2462832
     }
   ],
-  "packet_bytes": 5967
+  "packet_bytes": 5396
 }
