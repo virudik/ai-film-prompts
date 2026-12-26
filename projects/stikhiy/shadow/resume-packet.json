@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-26T22:36:27+00:00",
-  "source_head": "b888aa7042647205440773da0dae735721405442",
-  "source_fingerprint": "d4cdbd8221538fe5e9cd5f8eebb897300d677568561f448e50b0459672933145",
+  "checked_at": "2026-12-26T22:37:52+00:00",
+  "source_head": "8720d2694423dd32b51fcfefd4e85cf19b0c4c78",
+  "source_fingerprint": "b4e7eaed76c2d097f9c9aa25386468b5ce447b7606c6668484b0b017f7b44023",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -239,8 +239,8 @@
     },
     {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
-      "sha256": "980916c24bc7b3608cb5056137339b310efad0a39849c613b275d5a65980efc7",
-      "bytes": 9861
+      "sha256": "23a326cb43cd287072643bdee95d366dd53b07a26bb8f699439c6b0f1345750e",
+      "bytes": 6812
     },
     {
       "file": "projects/stikhiy/video-prompts.md",
