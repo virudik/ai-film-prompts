@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T00:30:40Z",
+  "checked_at": "2026-12-26T02:42:45Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -8,25 +8,12 @@
     {
       "project": "radist",
       "scene_id": 2,
-      "task_id": "2ea0f6bade1d4386b536d32efc7924a9",
-      "model": "Seedance 2.0",
-      "status": "init",
-      "started_at": "2026-12-24T00:36:26Z",
-      "queue_count": 318,
-      "wait_seconds": 7071,
-      "label": "2",
-      "part": null,
-      "confidence": "prompt normalized match with project radist master block 2 (robot)"
-    },
-    {
-      "project": "radist",
-      "scene_id": 2,
       "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:41:21Z",
-      "queue_count": 3041,
-      "wait_seconds": 136671,
+      "queue_count": 3641,
+      "wait_seconds": 172505,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -38,8 +25,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:38:03Z",
-      "queue_count": 1532,
-      "wait_seconds": 50271,
+      "queue_count": 2197,
+      "wait_seconds": 86105,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
@@ -51,14 +38,26 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:39:37Z",
-      "queue_count": 2319,
-      "wait_seconds": 93470,
+      "queue_count": 2920,
+      "wait_seconds": 129304,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
     }
   ],
   "recent": [
+    {
+      "project": "radist",
+      "scene_id": 2,
+      "task_id": "2ea0f6bade1d4386b536d32efc7924a9",
+      "model": "Seedance 2.0",
+      "final_status": "success",
+      "finished_at": "2026-12-26T02:38:02Z",
+      "started_at": "2026-12-24T00:36:26Z",
+      "label": "2",
+      "part": null,
+      "recorded_at": "2026-12-26T02:43:00Z"
+    },
     {
       "project": "radist",
       "scene_id": 2,
