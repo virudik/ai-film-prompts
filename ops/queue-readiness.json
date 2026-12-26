@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_queue_sha256": "d7b92458fa65d5cea31a2aa96f77b974ed1b3672fda4bc7c3e20262a5cd8a9d3",
-  "source_task_map_sha256": "014287269cc8982992a89d43c7c62bee0ca1a90e3e247029b12540382845371f",
-  "topview_checked_at": "2026-12-26T11:20:40Z",
+  "source_task_map_sha256": "13a5ec1c9ed0089399403f001615fdbfc0dd92dfaff399db91821e9aec6b2bfa",
+  "topview_checked_at": "2026-12-26T12:20:57Z",
   "items": [
     {
       "id": "18-S05-SEED20",
@@ -1428,5 +1428,5 @@
     }
   ],
   "rule": "Derived readiness only; actual free slot, latest owner decisions, exact input materialization/QC and Unlimited0 preflight still required.",
-  "checked_at": "2026-12-26T11:20:47.527746Z"
+  "checked_at": "2026-12-26T12:21:07.226060Z"
 }
