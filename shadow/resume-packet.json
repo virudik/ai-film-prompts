@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-21T09:44:52+00:00",
-  "source_head": "da07ee1fa6afb20488b4ba781c82412b5be5b522",
-  "source_fingerprint": "a48ca5b4ddd49f030b5194c7ad663967c0a2b69dc83dd6040ea07ca985397399",
+  "checked_at": "2026-12-26T22:35:11+00:00",
+  "source_head": "5c4c5c6de7758e3bad23a4bdf68c3f410af9afec",
+  "source_fingerprint": "7d8a3562733bcbc4e65be1884337b2864e1425c9d2cfc9197d79418650d3ee2c",
   "status": "ready",
   "ready_for_resume": true,
   "execution_authorized": false,
@@ -36,21 +36,18 @@
     "work_id": "SEREGIUS-SHIFT-20261113-T611U",
     "title": "Смена 13.11 t611u: очередь 48.4 и 89, отзыв по версиям Grok",
     "status": "waiting_for_slot",
-    "last_completed": "21.12 сверка: слоты 0/6, сцена 90 больше не ждёт в живой очереди, неразобранные записи без task ID сохранены.",
+    "last_completed": "26.12 сверка: слоты 0/6, сцена 90 не ждёт в живой очереди, 18-S01…18-S04 submitted без task_id, неразобранные claimed/submitting сохранены.",
     "next_action": "Перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting без task ID. Уже отправленные пункты не повторять.",
-    "verified_at": "2026-12-21T09:41:14+00:00",
-    "blockers": [
-      "Topview website UI requires originating browser context; complete all-board scan and Unlimited0/price0 cannot be verified in this chat.",
-      "Root launch queue has unresolved submitting/claimed entries without task IDs; reconcile before any new Create."
-    ],
+    "verified_at": "2026-12-26T22:35:11+00:00",
+    "blockers": [],
     "evidence": [
       {
         "file": "topview-status.json",
-        "sha256": "4932cec66d97f80e7110d655acb02bcd58e6be4156d3073b1b56772c5d4ee79f"
+        "sha256": "29c38ccca70fc9855381a3fbb292de2a4ea95fbff5dfddcb49bde35c9db5de4c"
       },
       {
         "file": "ops/topview-launch-queue.json",
-        "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c"
+        "sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405"
       }
     ],
     "read_next": [
@@ -59,11 +56,11 @@
     ],
     "checkpoint": {
       "file": "reports/current-work-checkpoint.md",
-      "anchor": "# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main",
-      "sha256": "0b2b57240fe352eb5e1b1b8d1e797a3aa3f53fd0328808a04e788b549b6a7361"
+      "anchor": "# 26.12.2026 — Сверка выбранной работы Серёгиуса после обновления main",
+      "sha256": "4a33610fd21183450f812b6d20fbe7803d1cc664f2616f2f5bdc59d5587584d9"
     }
   },
-  "checkpoint_text": "# 21.12.2026 — Сверка выбранной работы Серёгиуса по живому main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Сверка 21.12.2026 по свежему main, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-21T09:10:35Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.\n- Сцена 90 в живом списке `items` больше не ждёт слот: её пункты уже в `archived_items`. Отправленное не повторять. Success ≠ approval.\n- Неразобранные записи без task ID сохранены и не сбрасывались: 18-S01-SEED20, 18-S02-SEED20, 18-S03-SEED20, 18-S04-SEED20, S28-A5-20261023, S89D-WAN30-R2, S89F-WAN30, S89F-WAN30-R2. Их нужно сверять, не повторять.\n- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.\n\nchecked_at: 2026-12-21T09:41:14+00:00\n",
+  "checkpoint_text": "# 26.12.2026 — Сверка выбранной работы Серёгиуса после обновления main\n\nwork_id: SEREGIUS-SHIFT-20261113-T611U\n\n- Сверка 26.12.2026 по свежему `origin/main` после вливания в ветку PR, без запуска Topview и без новых генераций. Телеметрия `topview-status.json` на 2026-12-26T22:20:47Z: занято 0 из 6, свободно 6, `active_tasks` пуст. Это снимок телеметрии, не разрешение на Create.\n- Сцена 90 в живом списке `items` не ждёт слот. Отправленное не повторять. Success ≠ approval.\n- Пункты Радиста `18-S01-SEED20`…`18-S04-SEED20` стоят `submitted` без `task_id`. Их нужно сверять по квитанции и борду, не отправлять повторно.\n- Неразобранные записи без task ID сохранены и не сбрасывались: `claimed` S28-A5-20261023 и S89D-WAN30-R2, `submitting` S89F-WAN30 и S89F-WAN30-R2. Сверять, не повторять.\n- Следующий шаг: перед любым новым Create сверить свежую очередь, антидубли и неразобранные claimed/submitting. Уже отправленные пункты не повторять. Платный запуск запрещён.\n\nchecked_at: 2026-12-26T22:35:02Z\n",
   "invariants": [
     {
       "id": "INV-AUTH",
@@ -902,7 +899,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "332dddeebe32d8b7a507cd96287120d141b5530b630c742c4df1cb95e7683cd8",
+      "sha256": "227228f6ed3aca1db7a1469efb5b3baba9cf3bc531442da17955e9289d26aaf3",
       "bytes": 5134
     },
     {
@@ -917,18 +914,18 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "b2433c364ab5b0877579f8c2b883662a3f3cdebc1b02d89a91a6b2bba6a5c39c",
-      "bytes": 392143
+      "sha256": "940a1a55e2baf8d03eb314283d25be167c2802497656568c3b1c66768a50a405",
+      "bytes": 392145
     },
     {
       "file": "project-status.json",
-      "sha256": "d815e69a53bf9bfec050b03ed2ee8028b8185ded5c11caa69ec8b971d5df9904",
+      "sha256": "b347ef65087975d4a890c482b110c31f089f5182e8a52f313e706ec5b9025fbc",
       "bytes": 30047
     },
     {
       "file": "reports/current-work-checkpoint.md",
-      "sha256": "e250d8921117896754d4bf409a41121cb8421a8b976a81d8bee079c9aaf99eca",
-      "bytes": 12914
+      "sha256": "5d60007d0f188742bf6c5366fec9fe9eb66ef307a37a6ffa1fd5a8d2e896876d",
+      "bytes": 13052
     },
     {
       "file": "reports/handoff-receipts.json",
@@ -947,7 +944,7 @@
     },
     {
       "file": "topview-status.json",
-      "sha256": "4932cec66d97f80e7110d655acb02bcd58e6be4156d3073b1b56772c5d4ee79f",
+      "sha256": "29c38ccca70fc9855381a3fbb292de2a4ea95fbff5dfddcb49bde35c9db5de4c",
       "bytes": 42001
     },
     {
@@ -957,9 +954,9 @@
     },
     {
       "file": "work-resume-register.json",
-      "sha256": "49a13ec4450f9d9b54da4e963360d90c1ced6b22ea82449c637b664cb0868c0e",
-      "bytes": 96285
+      "sha256": "3e7b77819393e9948d97c8b660bb39584aeb7a7b5a7cba0697177a76395b1fa9",
+      "bytes": 96038
     }
   ],
-  "packet_bytes": 6125
+  "packet_bytes": 6319
 }

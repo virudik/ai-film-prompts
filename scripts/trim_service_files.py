@@ -515,9 +515,16 @@ def run(root, write=False, now=None, relay_only=False, root_only=False, skip_hel
             # reach the root task map.
             for ap in [root / "topview-video-archive.json", *sorted((root / "projects").glob("*/topview-video-archive.json"))]:
                 if ap.is_file():
-                    for key, e in ((load_json(ap) or {}).get("videos") or {}).items():
+                    videos = (load_json(ap) or {}).get("videos") or {}
+                    if isinstance(videos, dict):
+                        entries = videos.items()
+                    elif isinstance(videos, list):
+                        entries = ((None, e) for e in videos)
+                    else:
+                        entries = ()
+                    for key, e in entries:
                         if isinstance(e, dict) and e.get("source", "topview") == "topview":
-                            terminal_ids.add(e.get("task_id") or key)
+                            terminal_ids.add(e.get("task_id") or e.get("topview_task_id") or key)
             queue = load_json(qp)
             if not pid:
                 import queue_store

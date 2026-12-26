@@ -421,13 +421,17 @@
 
 **Действие:** Ночная заснеженная русская деревня, уютный деревянный сруб в золотых гирляндах. Внутри у наряженной ёлки добрая бабушка в очках и вязаной шали пытается дозвониться родным по видеосвязи на смартфоне: на экране «квадратики», крутится загрузка, одна мигающая палка сигнала и обрыв вызова. Бабушка грустно вздыхает и смотрит в заснеженное окно. На часах 23:40.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
 ```text
-Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
+Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm Russian winter holiday mood.
 REFERENCES:
 - @Image1: elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy sweater, folk patterned wool shawl) and cozy wooden log cabin interior with decorated New Year tree, warm golden fairy lights, frosted window, table with teacups and tangerines.
 - @Image2: exterior wooden log cabin dacha wrapped in warm golden garlands under snowfall.
+REFERENCE PRIORITY: @Image1 = grandmother appearance/wardrobe and the dacha interior shown; do not transfer unrelated framing; @Image2 = exact dacha porch architecture, garland-wrapped post and antenna mounting position. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+GRANDMOTHER: @Image1 is the identity/wardrobe authority when attached: elderly Russian woman, short wavy silver hair, thin glasses, kind mature face, burgundy knit sweater and patterned folk wool shawl. Preserve her age, face, hair and clothing; do not rejuvenate or redesign her.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Slow gliding aerial descent over a quiet snowy Russian dacha village on New Year's Eve night, soft falling snow, warm glowing windows of a wooden log cabin wrapped in golden fairy lights (match @Image2).
@@ -446,12 +450,16 @@ NEGATIVE: American Santa, modern skyscraper, distorted fingers, extra hands, pla
 
 **Действие:** Юморная врезка в заснеженном еловом лесу неподалёку от деревни. Традиционный русский Дед Мороз в длинной красной шубе с серебряной вышивкой стоит у расписных деревянных саней с мешком подарков; лошади спокойно фыркают на морозе. Дед Мороз комично поднимает вверх планшет-навигатор — сигнала нет, маршрут не грузится. Дед Мороз разводит руками.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
-Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm humor and Russian winter fairytale atmosphere.
 REFERENCES:
 - @Image1: authentic traditional Russian Ded Moroz (tall kind grandfather, lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash, white mittens) and his painted Russian wooden sleigh with burlap gift sack, warm fairy lights, and two calm grey horses in a snowy pine forest at night.
+REFERENCE PRIORITY: @Image1 = Ded Moroz costume/appearance, painted sleigh, gift sack and horses. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+DED MOROZ: @Image1 is the appearance authority when attached: tall kindly elderly Russian grandfather, full lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash and white mittens. Keep the traditional Russian design; no American Santa, pom-pom hat or reindeer.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Wide establishing shot of a deep snowy Russian pine forest road under moonlight (match @Image1): the painted wooden sleigh with warm fairy lights and big sack of wrapped gifts is stopped in the snow, two calm grey horses exhaling white steam in the frosty air.
@@ -462,7 +470,7 @@ END STATE: Ded Moroz stuck in the snowy woods with no mobile signal on his gift 
 CAMERA: Cinematic tracking shot, comedic timing on medium and close-up reactions, crisp snowfall particles.
 LIGHTING: Crisp moonlit blue forest contrasted with warm golden glow from the sleigh fairy lights and bright tablet screen on Ded Moroz's face.
 AUDIO: Soft sleigh bells jingling faintly, horses snorting softly, crunching snow, playful pizzicato strings comedy cue. No speech.
-NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distorted hands, extra fingers, readable gibberish text, subtitles, watermark, cartoon style, plastic skin.
+NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distorted hands, extra fingers, readable gibberish text, subtitles, watermark, cartoon style, plastic skin., black bars, letterbox, pillarbox, borders, frame margins
 ```
 
 <a id="18-S03"></a>
@@ -470,14 +478,19 @@ NEGATIVE: American Santa Claus, short red jacket, pom-pom hat, reindeer, distort
 
 **Действие:** По лесной дороге к саням подходит Евгений Радист в тёмной зимней куртке, очках и красном шарфе (несёт подарочную коробку и белую квадратную антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом). Увидев мучения Деда Мороза, Евгений с улыбкой кивает и ловко прикручивает антенну VARIUS на резную стойку саней, подключает кабель.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
-Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, warm Russian winter holiday mood.
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm Russian winter holiday mood.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, warm confident smile), wearing a black winter parka, thick knitted red scarf, dark pants, nothing on top of his head.
 - @Image2: VARIUS PowerMax UNIBOX 22 — solid flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge centered on the front face, compact rear U-bolt mount.
 - @Image3: Russian Ded Moroz in crimson embroidered shuba and his painted wooden sleigh with gift sack and horses in the snowy pine forest at night.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = Ded Moroz costume/appearance, painted sleigh, gift sack and horses. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+DED MOROZ: @Image3 is the appearance authority when attached: tall kindly elderly Russian grandfather, full lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash and white mittens. Keep the traditional Russian design; no American Santa, pom-pom hat or reindeer.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Snowy forest path at night: Evgeny Radist (@Image1, black winter jacket, red knitted scarf, glasses, bare head) walks up toward the stopped sleigh (@Image3) carrying a wrapped gift box under one arm and the white square VARIUS PowerMax UNIBOX 22 antenna (@Image2) in the other hand. Ded Moroz turns in surprise.
@@ -496,14 +509,19 @@ NEGATIVE: sign or stick on head, floating objects, opening lid on antenna, disto
 
 **Действие:** На планшете Деда Мороза шкала сигнала мгновенно прыгает до полных пяти делений, карта доставки подарков ярко загорается зелёными точками. Дед Мороз радостно смеётся, жмёт Евгению руку и садится в сани. Евгений машет вслед: сани с белой антенной VARIUS (с синим логотипом) на задней стойке лихо мчатся по заснеженной лесной дороге в сторону деревни.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
-Cinematic festive New Year comedy live-action film, 16:9, 720p, photorealistic, joyful Russian winter magic.
+Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian winter magic.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, glasses, black winter jacket, red knitted scarf, bare head).
 - @Image2: VARIUS PowerMax UNIBOX 22 solid white square panel antenna with crisp round blue VARIUS logo centered on front.
 - @Image3: Russian Ded Moroz in crimson embroidered shuba and painted wooden sleigh with gift sack, warm fairy lights, and two grey horses.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = Ded Moroz costume/appearance, painted sleigh, gift sack and horses. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+DED MOROZ: @Image3 is the appearance authority when attached: tall kindly elderly Russian grandfather, full lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash and white mittens. Keep the traditional Russian design; no American Santa, pom-pom hat or reindeer.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Close-up of Ded Moroz's tablet screen: the signal bars jump instantly from zero to full 5 green bars, and the snowy route map lights up brightly with glowing green gift-delivery pins across the village.
@@ -522,13 +540,17 @@ NEGATIVE: sign or stick on head, distorted logo, melting antenna, American Santa
 
 **Действие:** Чистая замена бракованного t4a.mp4. Ночная заснеженная дачная улица, мягко падает снег. Евгений в чёрной зимней куртке и красном вязаном шарфе идёт по сугробам к деревянному срубу с золотыми гирляндами, несёт большую подарочную коробку с красным бантом (чистый кадр, ничего лишнего над головой). Поднимается на крыльцо и стучит в украшенную венком дверь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg)
 
 ```text
-Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter evening.
+Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm cozy Russian winter evening.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, friendly warm smile), wearing a black winter jacket, thick red knitted scarf, dark trousers, completely bare head with nothing behind or above his head.
 - @Image2: traditional Russian wooden log cabin dacha with warm golden garlands, pine boughs, glowing windows, snow-covered wooden porch railings.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact dacha porch architecture, garland-wrapped post and antenna mounting position. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:06] Medium tracking shot following Evgeny Radist (@Image1, black winter jacket, red knitted scarf, glasses) walking cheerfully along a snowy dacha lane at night under gently falling snowflakes, carrying a large festive gift box wrapped in holiday craft paper with a big red ribbon bow. Behind him glows the wooden log cabin wrapped in golden fairy lights (match @Image2).
@@ -547,14 +569,19 @@ NEGATIVE: sign on head, stick on head, floating logo, text above head, distorted
 
 **Действие:** Чистая замена t4b.mp4 (без артефакта отслоения кромки). В уютной комнате с ёлкой Евгений (в чёрной футболке и красном шарфе — точная стыковка с t4c.mp4) стоит рядом с бабушкой. Бабушка радостно разворачивает подарок и достаёт монолитную белую квадратную антенну VARIUS PowerMax UNIBOX 22 с чётким синим логотипом. Удивляется, смеётся и тепло обнимает Евгения.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
 ```text
-Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, heartwarming family moment.
+Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, heartwarming family moment.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses), indoors wearing a plain black short-sleeve t-shirt with his thick knitted red scarf loosely draped around his neck (exact wardrobe match for the next scene).
 - @Image2: VARIUS PowerMax UNIBOX 22 — ONE solid single-piece flat white square panel antenna with rounded corners and a crisp round blue VARIUS badge in the center (rigid monolithic plastic enclosure, does NOT open like a laptop or box).
 - @Image3: elderly Russian grandmother (short wavy silver hair, thin glasses, burgundy knitted sweater, patterned folk wool shawl) inside the cozy wooden log cabin with glowing Christmas tree and snowy window.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = grandmother appearance/wardrobe and the dacha interior shown; do not transfer unrelated framing. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+GRANDMOTHER: @Image3 is the identity/wardrobe authority when attached: elderly Russian woman, short wavy silver hair, thin glasses, kind mature face, burgundy knit sweater and patterned folk wool shawl. Preserve her age, face, hair and clothing; do not rejuvenate or redesign her.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Warm medium two-shot inside the cozy log cabin by the glowing New Year tree (match @Image3): the grandmother unties the red ribbon and tears open the craft wrapping paper on the gift box while Evgeny (@Image1, black t-shirt, red knitted scarf) watches with an affectionate smile.
@@ -573,15 +600,20 @@ NEGATIVE: opening laptop lid, detached plastic strip, floating white bar, morphi
 
 **Действие:** Крыльцо сруба. Евгений (в чёрной футболке и красном шарфе, как в t4c.mp4) быстро и аккуратно крепит белую квадратную антенну VARIUS PowerMax UNIBOX 22 на деревянный столб крыльца; бабушка в шали подаёт ему еловую гирлянду с золотыми огоньками. Евгений обвивает столб гирляндой вокруг антенны и проверяет смартфон — полный 5G-сигнал!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image4` = `projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · крыльцо и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image4 · бабушка и интерьер дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-GRANDMA-DACHA-REF.jpg)
 
 ```text
-Cinematic festive New Year live-action film, 16:9, 720p, photorealistic, warm cozy Russian winter holiday mood.
+Cinematic festive New Year live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm cozy Russian winter holiday mood.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, glasses, black short-sleeve t-shirt, thick red knitted scarf).
 - @Image2: VARIUS PowerMax UNIBOX 22 solid white square panel antenna with crisp round blue VARIUS badge.
 - @Image3: exact wooden log cabin porch, thick wooden corner post wrapped in pine garlands with warm golden fairy lights, and exact mounting position of the white VARIUS antenna on that post.
 - @Image4: elderly Russian grandmother in glasses and patterned folk wool shawl.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = exact dacha porch architecture, garland-wrapped post and antenna mounting position; @Image4 = grandmother appearance/wardrobe and the dacha interior shown; do not transfer unrelated framing. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+GRANDMOTHER: @Image4 is the identity/wardrobe authority when attached: elderly Russian woman, short wavy silver hair, thin glasses, kind mature face, burgundy knit sweater and patterned folk wool shawl. Preserve her age, face, hair and clothing; do not rejuvenate or redesign her.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On the snow-dusted wooden porch (match @Image3): Evgeny (@Image1, black t-shirt, red scarf) firmly mounts the solid white square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo) onto the thick wooden porch post, tightening the mount with confident craftsman precision.
@@ -605,15 +637,21 @@ NEGATIVE: sign on head, floating parts, warped VARIUS logo, distorted hands, ext
 
 **Действие:** Финал под собственную переозвучку Евгения. Над заснеженной деревней в ночном небе распускаются золотые новогодние салюты. На крыльце рядом с антенной VARIUS в гирляндах Евгений с дымящейся кружкой чая поворачивается прямо в камеру, тепло улыбается и спокойно произносит короткое поздравление (ровный средний план, естественная мимика под дубляж голосом Евгения, без сгенерированной речи). В глубине неба среди салюта вдалеке пролетает светящийся силуэт саней Деда Мороза.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image4` = `projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · крыльцо дачи и гирлянды — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-PORCH-CONTINUITY-t4c.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image4 · Дед Мороз и сани — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-2/S18-DED-MOROZ-SLEIGH-REF.jpg)
 
 ```text
-Cinematic festive New Year finale live-action film, 16:9, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.
+Cinematic festive New Year finale live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, joyful Russian New Year celebration, framed cleanly for creator voiceover dubbing.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular glasses, warm genuine smile, black t-shirt, thick knitted red scarf).
 - @Image2: exact wooden dacha porch wrapped in glowing pine garlands, white VARIUS PowerMax UNIBOX 22 antenna mounted on the foreground left porch post, warm glowing cabin windows, steaming white ceramic tea mug.
 - @Image3: crisp round blue VARIUS logo on the white square panel antenna.
 - @Image4: Russian Ded Moroz's painted sleigh with warm fairy lights (only as a tiny magical glowing silhouette far in the distant night sky).
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact dacha porch architecture, garland-wrapped post and antenna mounting position; @Image3 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image4 = Ded Moroz costume/appearance, painted sleigh, gift sack and horses. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+GRANDMOTHER: @Image1 is the identity/wardrobe authority when attached: elderly Russian woman, short wavy silver hair, thin glasses, kind mature face, burgundy knit sweater and patterned folk wool shawl. Preserve her age, face, hair and clothing; do not rejuvenate or redesign her.
+DED MOROZ: @Image4 is the appearance authority when attached: tall kindly elderly Russian grandfather, full lush white beard, floor-length crimson velvet shuba with silver frost embroidery and white fur trim, red fur boyar hat without pom-pom, braided sash and white mittens. Keep the traditional Russian design; no American Santa, pom-pom hat or reindeer.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Continuation from @Image2 on the snowy wooden porch: golden and colorful New Year fireworks blossom across the dark winter sky over the snowy village. In the warm porch light, the white VARIUS antenna (@Image2, @Image3) stands crisply on the garland-wrapped post on the left; Evgeny (@Image1, red scarf, holding a steaming mug of tea) turns smoothly to face directly into the camera with a warm, proud, friendly smile.
@@ -676,7 +714,7 @@ NEGATIVE: loud AI voice, gibberish speech, sign on head, distorted VARIUS logo, 
 
 **Действие:** Ночная загородная трасса 2026 года под грозовыми тучами и звёздами. Евгений Радист (чёрная футболка, джинсы, очки) решает испытать антенну VARIUS PowerMax UNIBOX 22 «на предельной скорости»: ловко крепит белую квадратную панель с синим логотипом на кронштейн на задней части серебристого DeLorean с поднятой дверью-крылом чайки, садится за руль, щёлкает тумблером временных контуров (на панели загорается «2026») и выжимает газ.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Cinematic sci-fi adventure comedy live-action film in the spirit of Back to the Future, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, crisp 35mm movie look.
@@ -684,6 +722,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, confident playful smile), wearing a plain black t-shirt, dark jeans, sneakers.
 - @Image2: VARIUS PowerMax UNIBOX 22 — solid flat white square panel antenna with rounded corners and crisp round blue VARIUS badge centered on front.
 - @Image3: brushed stainless-steel 1981 DeLorean DMC-12 time machine parked on a wet night asphalt highway under dramatic stormy clouds, open gull-wing door, glowing blue flux cables, white VARIUS antenna mounted upright on the rear deck.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Wet night asphalt highway in 2026 under dark thunderclouds with distant lightning (match @Image3): Evgeny Radist (@Image1, black t-shirt, glasses) tightens the metal bracket holding the white square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue VARIUS logo facing outward) upright on the rear engine deck of the stainless-steel DeLorean, then gives it a satisfied pat.
@@ -702,7 +744,7 @@ NEGATIVE: distorted logo, wrong antenna shape, modern SUV, extra fingers, plasti
 
 **Действие:** DeLorean несётся по ночному шоссе: цифровой спидометр долетает до 88, в антенну VARIUS на крыше ударяет синий электрический разряд, за колёсами вспыхивают две огненные полосы, ослепительная вспышка — и машина в клубах рыжей пыли вылетает посреди пустыни Дикого Запада! Евгений в шоке выходит из дымящегося DeLorean, смотрит на приборку: дата сбилась на «1885», а экран навигатора мигает красным «NO SIGNAL» — без связи синхронизация времени невозможна.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg) · [@Image3 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi western comedy live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, 35mm movie cinematography.
@@ -710,6 +752,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, dark jeans).
 - @Image2: stainless-steel DeLorean DMC-12 time machine with white square VARIUS antenna mounted on rear deck, glowing blue flux cables.
 - @Image3: Monument Valley red-rock desert canyon in warm golden Wild West sunlight.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority; @Image3 = Wild West canyon geography and the DeLorean's placement; not character identity. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Night highway (match @Image2): the DeLorean rockets forward; quick insert of digital speedometer climbing 85, 86, 87, 88. Blue lightning arcs hit the white VARIUS antenna on the rear deck, twin fiery tire trails ignite on the wet asphalt, and a blinding blue-white temporal flash engulfs the car.
@@ -728,7 +774,7 @@ NEGATIVE: modern buildings in desert, paved road in 1885, distorted face, extra 
 
 **Действие:** Евгений прячет DeLorean за огромной рыжей скалой в каньоне, чтобы не пугать местных. Для маскировки натягивает широкую коричневую ковбойскую шляпу поверх своей чёрной футболки, снимает с машины компактную антенну VARIUS NanoLink на пояс (оставляя большую PowerMax UNIBOX 22 готовой к вылазке) и уверенно шагает к виднеющемуся в долине деревянному городку Дикого Запада — найти лошадь и высокую точку для приёма сигнала.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
 ```text
 Cinematic spaghetti western sci-fi comedy live-action film, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, warm golden hour cinematography.
@@ -736,6 +782,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, rectangular dark-rimmed glasses, determined amused expression).
 - @Image2: stainless-steel DeLorean DMC-12 with white square VARIUS antenna hidden beside a towering red sandstone boulder in Monument Valley canyon, Evgeny wearing a wide-brimmed brown cowboy hat, plain black t-shirt, dark jeans, and brown cowboy boots looking toward a distant wooden frontier town.
 - @Image3: VARIUS PowerMax UNIBOX 22 white square flat panel antenna with round blue VARIUS badge.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = Wild West canyon geography and the DeLorean's placement; not character identity; @Image3 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Golden hour in the red-rock canyon (match @Image2): Evgeny (@Image1, black t-shirt, dark jeans, boots) pulls a dusty canvas tarp partially over the stainless-steel DeLorean tucked behind the red sandstone boulder, leaving the white VARIUS PowerMax antenna (@Image3) visible on the rear deck.
@@ -784,13 +834,17 @@ NEGATIVE: modern cars in town, distorted hat or glasses, extra hands, plastic sk
 
 **Действие:** В каньоне у DeLorean приборка мгновенно оживает: от антенны VARIUS на далёком холме приходит чистый сигнал, на экране загораются полные 5 зелёных палок и «SYNC OK · 2026». Евгений с радостной ухмылкой запрыгивает в машину, бросает ковбойскую шляпу на соседнее сиденье, захлопывает крыло чайки и разгоняет DeLorean по ровной пыльной равнине пустыни до 88 миль/ч: вспыхивают синие разряды, за колёсами горят две огненные колеи на песке — ослепительная вспышка прыжка во времени!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · каньон Дикого Запада и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-WILD-WEST-CANYON-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi western climax live-action film in the spirit of Back to the Future Part III, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, dynamic 35mm movie cinematography.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, triumphant grin, black t-shirt).
 - @Image2: dusty brushed stainless-steel 1981 DeLorean DMC-12 time machine with white square VARIUS antenna mounted on rear deck in Monument Valley red-rock desert at sunset.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = Wild West canyon geography and the DeLorean's placement; not character identity. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Sunset in the red-rock canyon (match @Image2): inside the DeLorean cockpit, the navigation screen suddenly chimes and jumps from zero to five full glowing green signal bars, while the green destination time-circuit locks onto 2026. Evgeny (@Image1) grins triumphantly, tosses his brown cowboy hat onto the passenger seat, and pulls the gull-wing door shut.
@@ -809,13 +863,17 @@ NEGATIVE: modern asphalt road, distorted face, extra hands, subtitles, watermark
 
 **Действие:** Из белой вспышки и клубов пара DeLorean вылетает на мокрую ночную мостовую под дождём. Евгений вылезает из машины, уверенный, что вернулся в 2026-й — и прямо на наших глазах цвет буквально «вытекает» из кадра, превращая всё вокруг в контрастный чёрно-белый нуар 1930-х (единственным цветным пятном остаётся ярко-синий овал «VARIUS» на белой антенне!). Мимо по брусчатке проезжает чёрный ретро-седан 1930-х, Евгений заглядывает на приборку («1935»), комично снимает очки, протирает их и в недоумении качает головой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg)
 
 ```text
 Cinematic sci-fi comedy transitioning smoothly into classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, black t-shirt, baffled comedic expression).
 - @Image2: rain-soaked 1930s black-and-white cobblestone city street at night, vintage 1930s black sedans, brick buildings, glowing streetlamps, steaming stainless-steel DeLorean with white square VARIUS antenna whose bright royal-blue round VARIUS logo is the ONLY color in the monochrome frame.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = 1930s noir street, vintage sedans, steam and vehicle placement; color treatment is controlled by this shot. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] From a bright white flash and billowing clouds of steam, the DeLorean skids onto a wet night cobblestone street in pouring rain (match @Image2). For the first two seconds the scene is in dim night color, then a smooth wave of desaturation drains all color out of the world into crisp high-contrast 1930s black-and-white noir — EXCEPT the bright royal-blue round VARIUS badge on the white square antenna on the DeLorean stays vividly blue.
@@ -878,7 +936,7 @@ NEGATIVE: modern cars, color on clothing or skin after 0:03, distorted face, ext
 
 **Действие:** Прямой стык с финалом Сцены 3 (`19-S10`) и одновременно яркое открытие отдельной серии! Из ослепительной электрически-синей вспышки портала прямо на мокрую чёрно-белую брусчатку ночного города 1930-х вылетает дымящийся DeLorean с белой антенной VARIUS PowerMax UNIBOX 22 (единственный цвет в кадре — синий логотип VARIUS и затухающие синие дуги). Евгений в очках накидывает длинный нуарный плащ и фетровую шляпу, прячет машину в туманном переулке и замечает у телефонной будки под дождём отчаявшегося сыщика 1930-х, который бьёт по мёртвой трубке — в городе полностью пропала связь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast chiaroscuro 35mm film grain.
@@ -886,6 +944,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: rain-soaked monochrome 1930s cobblestone street at night, vintage black sedans, steaming stainless-steel DeLorean with white square VARIUS antenna whose bright royal-blue round VARIUS logo is the ONLY color in the black-and-white frame.
 - @Image3: Evgeny in dark 1930s wool trench coat and wet fedora hat holding the white square VARIUS PowerMax UNIBOX 22 antenna with vivid royal-blue VARIUS badge in the rainy monochrome alley.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = 1930s noir street, vintage sedans, steam and vehicle placement; color treatment is controlled by this shot; @Image3 = noir outfit/pose and alley composition; Evgeny's face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 3: a crackling electric-blue temporal portal flash bursts on a wet black-and-white 1930s cobblestone street at night, and the steaming DeLorean (@Image2) skids to a stop in the pouring rain as glowing blue flux arcs fade from the chrome fenders, leaving ONLY the vivid royal-blue round VARIUS logo in color.
@@ -922,7 +984,7 @@ NEGATIVE: color on skin clothing or buildings, modern cars, bald head, AI voice,
 
 **Действие:** Внезапно из тумана в мокрый переулок с рёвом врываются два чёрных гангстерских седана 1930-х с яркими круглыми фарами — мафия хочет удержать город без связи! Лучи фар выхватывают Евгения в плаще и шляпе с белой антенной VARIUS PowerMax UNIBOX 22 под мышкой (синий логотип ярко светится в ч/б кадре). Евгений ловко уходит в сторону от скользящего по брусчатке седана, взлетает по мокрой чугунной пожарной лестнице вдоль кирпичной стены и уходит на крыши мегаполиса!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg) · [@Image3 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg)
 
 ```text
 Classic 1930s black-and-white film noir action chase with selective color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -930,6 +992,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: rain-soaked monochrome 1930s brick alleyway at night, Evgeny in dark wool trench coat and wet fedora carrying the white square VARIUS PowerMax UNIBOX 22 panel with selective royal-blue VARIUS badge, twin gleaming black 1930s gangster sedans with blazing round headlights behind him, wet iron fire-escape stairs on the brick wall.
 - @Image3: exact white square VARIUS PowerMax UNIBOX 22 antenna panel with crisp round royal-blue VARIUS logo.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = noir outfit/pose and alley composition; Evgeny's face identity remains governed by the head reference; @Image3 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Dramatic chiaroscuro alley shot matching @Image2: two gleaming black 1930s gangster sedans roar around the foggy brick corner with blinding round headlights slicing through heavy rain, tires splashing through puddles on the wet cobblestones as silhouettes in fedoras lean out of the windows.
@@ -954,13 +1020,17 @@ NEGATIVE: modern cars, color on skin clothing or buildings, bald head, AI voice,
 
 **Действие:** Кульминация серии! От установленной на крыше белой антенны VARIUS PowerMax UNIBOX 22 расходится мощная видимая волна ярко-синего радиосигнала — единственное живое цветовое сияние над всем чёрно-белым дождливым мегаполисом 1930-х! Синие кольца связи пробивают туман и дождь, врываясь в окна детективного офиса и телефонные будки: стрелки винтажных радиоприёмников и телеграфов оживают, на манометре сигнала загораются полные деления, нуар-сыщик победно вскидывает кулак, передавая важное донесение, а гангстеры в чёрном седане в переулке растерянно хлопают по затихшей глушилке!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image2` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image2 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir climax with dramatic selective royal-blue energy color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
 REFERENCES:
 - @Image1: exact white square VARIUS PowerMax UNIBOX 22 antenna panel with crisp round royal-blue VARIUS logo.
 - @Image2: rain-soaked high-contrast monochrome 1930s noir city atmosphere, wet brick alleys, vintage black 1930s sedans in rain.
+REFERENCE PRIORITY: @Image1 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image2 = noir outfit/pose and alley composition; Evgeny's face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Dramatic rooftop hero shot in heavy monochrome rain: the white square VARIUS PowerMax UNIBOX 22 antenna (@Image1) mounted on the steel rooftop mast pulses brightly, launching sweeping translucent electric royal-blue radio-wave rings outward across the entire black-and-white 1930s Art Deco skyline — the vivid blue logo and glowing signal rings are the ONLY color in the monochrome city.
@@ -979,7 +1049,7 @@ NEGATIVE: color on skin clothing or buildings except selective blue VARIUS logo 
 
 **Действие:** Дождь стихает в туманном ночном квартале у дымящегося DeLorean (`S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`). Нуар-сыщик пожимает Евгению руку и с уважением приподнимает шляпу — город снова на связи. Евгений в плаще, шляпе и очках смотрит в камеру со спокойной уверенной ухмылкой (**рот закрыт — чистое окно под возможную озвучку Евгения для отдельной серии!**), затем разворачивается, защёлкивает белую антенну VARIUS PowerMax UNIBOX 22 обратно на кронштейн DeLorean и щёлкает тумблером временных контуров, пытаясь вернуться домой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · Евгений в погоне по нуарному переулку — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-4/S21-NOIR-1930S-ALLEY-CHASE-EVGENY-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir resolution with selective royal-blue color, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -987,6 +1057,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, confident warm smirk, mouth closed).
 - @Image2: rain-soaked monochrome 1930s cobblestone street at night with steaming stainless-steel DeLorean, vintage black sedans, white square VARIUS antenna with selective royal-blue logo.
 - @Image3: Evgeny in dark 1930s noir trench coat and fedora hat.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = 1930s noir street, vintage sedans, steam and vehicle placement; color treatment is controlled by this shot; @Image3 = noir outfit/pose and alley composition; Evgeny's face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Misty rain-glistening 1930s cobblestone street beside the steaming DeLorean (@Image2): the grateful noir detective in raincoat and fedora shakes Evgeny's hand firmly, tips his hat in classic 1930s cinema farewell, and walks off into the streetlamp mist.
@@ -1005,7 +1079,7 @@ NEGATIVE: talking, open mouth, lip movement, color on skin clothing or buildings
 
 **Действие:** Финал серии 2/3 и бесшовный стык со Сценой 5 (`20-S02`)! Евгений захлопывает дверь-крыло чайки DeLorean, вдавливает педаль в пол — машина с рёвом проносится по мокрой брусчатке мимо чёрных ретро-седанов 1930-х, вокруг белой антенны VARIUS вспыхивают ярко-синие электрические дуги потока времени, на 88 милях/ч из-под задних колёс вырываются две огненные полосы. Ослепительная сине-белая вспышка портала поглощает чёрно-белый город — и резким цветовым взрывом кадр за долю секунды превращается из ч/б нуара в раскалённый рыжий песок и огненно-оранжевую пыль постапокалиптической пустоши!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · улица нуарных 1930-х и DeLorean — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-NOIR-1930S-STREET-DELOREAN-REF.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg)
 
 ```text
 Classic 1930s black-and-white film noir accelerating into an explosive sci-fi time-jump color transition, full-bleed 16:9 frame edge-to-edge, 720p, photorealistic, high-contrast 35mm film grain.
@@ -1013,6 +1087,10 @@ REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses, determined focused expression).
 - @Image2: rain-soaked 1930s black-and-white cobblestone street at night with steaming stainless-steel DeLorean, vintage 1930s black sedans, white square VARIUS PowerMax UNIBOX 22 antenna with vivid royal-blue logo as the ONLY color in the monochrome frame.
 - @Image3: scorching burnt-orange post-apocalyptic Mad Max desert wasteland palette and swirling red-orange dust clouds for the final portal flash transition.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = 1930s noir street, vintage sedans, steam and vehicle placement; color treatment is controlled by this shot; @Image3 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On the wet monochrome 1930s cobblestone street (@Image2), Evgeny (@Image1, wearing noir trench coat and glasses) gets into the stainless-steel DeLorean, pulls the gull-wing door shut, flips the glowing blue time-circuit switch on the dashboard, and grips the steering wheel as rain streams down the windshield.
@@ -1066,12 +1144,16 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Раскалённая рыжая пустошь в духе «Безумного Макса». По потрескавшемуся солончаку в столбах огненной пыли мчится колонна ржавых рейдерских багги, байков и боевого грузовика. Главный дефицит пустоши — не бензин и не вода, а стабильный интернет: рейдеры в очках и кожаных жилетах отчаянно смотрят в смартфоны, где крутится бесконечный кружок загрузки и горит «Нет сети». На капоте головной машины безумный рейдер размахивает высоким ржавым шестом с примотанным старым роутером, пытаясь поймать хоть одну палку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, fiery orange wasteland energy with warm playful comedy.
 REFERENCES:
 - @Image1: chaotic convoy of rusted spiked wasteland buggies, dusty desert motorcycles, armored war-truck, and wild raider standing braced on the hood waving a tall rusted metal pole with a crooked three-antenna Wi-Fi router duct-taped to the top across cracked orange-red desert flats.
+REFERENCE PRIORITY: @Image1 = raider convoy vehicle designs and group arrangement only. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+FEATURED CHARACTERS: preserve the age, face, body proportions, hair/headwear, silhouette and costume explicitly specified for every named or foreground character in this shot; keep them stable across all frames. Background crowds remain background extras and must not replace the featured cast.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Low sweeping tracking shot racing alongside the roaring post-apocalyptic raider convoy (match @Image1) kicking up massive glowing plumes of orange dust across a vast cracked salt flat under a blazing amber sky.
@@ -1090,7 +1172,7 @@ NEGATIVE: AI voice, gibberish speech, gore, violence, weapons firing, distorted 
 
 **Действие:** Прямой стык с финалом Сцены 4 (`21-S09`)! Прямо перед несущейся колонной рейдеров над раскалённым солончаком вспыхивает ослепительный сине-белый временной портал — и из него с грохотом вылетает ржавый постапокалиптический гибрид **DeLorean DMC-12 × V8-Перехватчик** Евгения, оставляя два огненных следа шин на потрескавшейся земле! Массивный хромированный V8-нагнетатель ревёт над капотом, синие флюкс-контуры искрятся по ржавой стали, а на каркасе крыши ослепительно белеет чистая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом. За рулём — невозмутимый Евгений Радист в очках, кожаной куртке и песчаном шарфе: он переводит взгляд с прибора времени на рыжую пустошь и уверенно вдавливает газ.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, heroic iconic time-portal arrival.
@@ -1099,6 +1181,10 @@ REFERENCES:
 - @Image2: pristine spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round royal-blue logo reading VARIUS.
 - @Image3: heavily rusted, battle-scarred Mad Max DeLorean DMC-12 × V8 Interceptor hybrid (wedge-shaped rusted steel DeLorean body with exposed welds and desert grime, massive chrome V8 supercharger blower with triple-barrel intake scoop bursting out of the front hood, lifted off-road suspension, chunky knobby desert tires on turbine rims, tubular bull-bar, mesh side-window grilles, glowing electric-blue flux bands and braided time-machine wiring, twin rear vents, and spotless matte-white VARIUS antenna gleaming atop the roof roll cage).
 - @Image4: Evgeny Radist wearing weathered dark-brown leather jacket, charcoal t-shirt, and light sandy desert scarf.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image4 = wasteland clothing and outfit variant only; face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Epic wide shot across the cracked orange salt flat: a blinding electric-blue-and-white temporal portal flash rips open right across the desert horizon, and Evgeny's heavily rusted Mad Max DeLorean × V8 Interceptor (match @Image3) bursts explosively out of the flash onto the salt flat at full speed, leaving two blazing fiery tire tracks in the red dust as blue flux arcs dissipate along its rusted steel fenders.
@@ -1117,13 +1203,17 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Рейдеры в бинокли замечают сияющую чистую белую антенну VARIUS на крыше ржавого DeLorean × V8-Перехватчика, вылетевшего из ниоткуда. Безумный рейдер с шестом роняет челюсть, указывает рукой на DeLorean — и вся колонна багги, байков и боевого грузовика с рёвом бросается в погоню за «священным сигналом 5G». Ржавый DeLorean Евгения уходит вперёд с ревущим хромированным V8-нагнетателем и мягким синим свечением флюкс-контуров, легко маневрируя среди скал.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, exhilarating comedic desert chase.
 REFERENCES:
 - @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome triple-scoop V8 supercharger blower on the hood, glowing blue flux wiring, chunky off-road tires, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
 - @Image2: chaotic raider convoy of rusted spiked buggies, dirt bikes, armored war-truck, and wild raider on hood with rusted Wi-Fi router pole.
+REFERENCE PRIORITY: @Image1 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image2 = raider convoy vehicle designs and group arrangement only. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Comedic reaction shot on the lead raider buggy (match @Image2): a dusty goggled scout lowers rusted binoculars in wide-eyed awe, points forward, and the wild raider with the router pole looks stunned as he spots the gleaming white VARIUS antenna on the rusted DeLorean ahead.
@@ -1142,7 +1232,7 @@ NEGATIVE: gore, violence, weapons firing, explosions hurting people, AI voice, g
 
 **Действие:** На горизонте вырастает гигантская стена огненно-рыжей песчаной бури, как в «Дороге ярости». Рейдеры в замешательстве притормаживают у кромки бури, их старый роутер на шесте трещит искрами и окончательно гаснет. А Евгений на ржавом DeLorean × V8-Перехватчике включает фары, синие флюкс-контуры ярко вспыхивают сквозь пыль, и он бесстрашно ныряет прямо в центр рыжей бури — в кабине спокойно проверяет прибор сигнала и поправляет очки.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image3 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg) · [@Image4 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, epic storm spectacle with calm hero contrast.
@@ -1151,6 +1241,10 @@ REFERENCES:
 - @Image2: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS antenna on roof roll cage.
 - @Image3: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and sandy desert scarf.
 - @Image4: raider convoy vehicles and wild raider with rusted Wi-Fi router pole.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image3 = wasteland clothing and outfit variant only; face identity remains governed by the head reference; @Image4 = raider convoy vehicle designs and group arrangement only. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Massive panoramic wide shot: a towering wall of glowing burnt-orange sandstorm clouds rolls across the desert horizon; the raider convoy (match @Image4) skids hesitantly at the storm edge as sparks pop off their crooked router pole and its tiny LEDs die out.
@@ -1169,7 +1263,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted faces, 
 
 **Действие:** Фирменный эффектный и ироничный момент: прямо на ходу сквозь рыжую пылевую бурю Евгений приподнимает дверь-крыло чайки / выдвигается из каркаса крыши ржавого DeLorean × V8-Перехватчика, держится за трубчатый каркас безопасности и своим уверенным спокойным движением радиоинженера точно разворачивает чистую белую антенну **VARIUS PowerMax UNIBOX 22** к горизонту. Песчаный шарф развевается на ветру, на фоне рычит хромированный V8-нагнетатель, на лице Евгения спокойная улыбка — ни капли паники.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, heroic comedic centerpiece shot.
@@ -1178,6 +1272,10 @@ REFERENCES:
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with centered crisp round royal-blue logo reading VARIUS.
 - @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, roof roll cage, and spotless white VARIUS antenna mounted on its sturdy steel mast.
 - @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf around his neck.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image4 = wasteland clothing and outfit variant only; face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Heroic dynamic tracking shot beside the speeding rusted DeLorean × V8 Interceptor (match @Image3) cutting through glowing orange sandstorm mist: Evgeny Radist (match @Image1 and @Image4, short brown hair, glasses, sandy scarf fluttering wildly in the wind) leans smoothly up out of the open gull-wing roof frame / roll-cage opening with effortless balance while the chrome V8 supercharger rumbles ahead.
@@ -1196,7 +1294,7 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Кульминация! На экране в кабине DeLorean шкала сигнала стремительно прыгает с нуля до полных **5 делений 5G**, стрелка спидтеста взлетает на максимум. От чистой белой антенны **VARIUS PowerMax UNIBOX 22** на крыше ржавого DeLorean × V8-Перехватчика в такт синим флюкс-контурам расходится яркий чистый голубой радиоимпульс — полупрозрачные световые волны прокатываются сквозь рыжую песчаную бурю, буквально «раздвигая» пыль, и ржавый DeLorean с рёвом V8 вырывается из бури на залитую солнцем равнину.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant high-impact visual payoff.
@@ -1205,6 +1303,10 @@ REFERENCES:
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
 - @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with chrome V8 supercharger blower, glowing blue flux wiring, and white VARIUS antenna on roof roll cage.
 - @Image4: Evgeny in weathered leather jacket and sandy scarf.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image4 = wasteland clothing and outfit variant only; face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Crisp insert inside the DeLorean cockpit: on a rugged dashboard tablet beside the time-circuit readout, the signal meter snaps rapidly from zero to full 5 glowing cyan 5G bars and a speedometer-style speedtest gauge needles to maximum; quick reaction cut to Evgeny (@Image1, @Image4) smiling calmly behind his glasses.
@@ -1223,12 +1325,16 @@ NEGATIVE: bald head, AI voice, gibberish speech, sign on head, distorted VARIUS 
 
 **Действие:** Голубая волна сигнала от антенны VARIUS накрывает преследующую колонну рейдеров — и происходит мгновенное комедийное чудо! У всех байкеров и экипажа боевого грузовика разом пиликают смартфоны, загораются полные деления 5G, начинают грузиться видео и мемы с котиками. Суровые рейдеры в очках и пыли расплываются в счастливых улыбках, один бросает руль чтобы показать палец вверх, а безумный рейдер на капоте с облегчением отбрасывает свой бесполезный ржавый шест с роутером и радостно смотрит видео на телефоне!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, hilarious heartwarming comedic twist.
 REFERENCES:
 - @Image1: post-apocalyptic raider convoy — rusted spiked buggies, dusty desert bikers, armored war-truck crew, and wild bearded raider on the lead hood with rusted Wi-Fi router pole.
+REFERENCE PRIORITY: @Image1 = raider convoy vehicle designs and group arrangement only. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+FEATURED CHARACTERS: preserve the age, face, body proportions, hair/headwear, silhouette and costume explicitly specified for every named or foreground character in this shot; keep them stable across all frames. Background crowds remain background extras and must not replace the featured cast.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Sweeping tracking shot as a luminous translucent cyan-blue radio wave sweeps across the charging raider convoy (match @Image1): dozens of smartphones held by dusty bikers and war-truck crew instantly light up with full 5G bars and crisp colorful video playback.
@@ -1247,13 +1353,17 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted faces, 
 
 **Действие:** Погоня превращается в дружеский парад почёта по пустоши! Ржавый DeLorean × V8-Перехватчик Евгения с чистой белой антенной **VARIUS PowerMax UNIBOX 22** на крыше и сверкающим хромированным V8-нагнетателем гордо катит во главе колонны, а по бокам в идеальном строю едут довольные байкеры и боевой грузовик — рейдеры машут, салютуют, показывают «лайки» и снимают легендарный DeLorean с антенной VARIUS на смартфоны.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image2` = `projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image2 · колонна рейдеров — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-RAIDERS-CONVOY-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road style, full-bleed 16:9 frame edge-to-edge, 720p, triumphant friendly convoy parade.
 REFERENCES:
 - @Image1: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming on the roof roll cage.
 - @Image2: post-apocalyptic raider convoy — war-truck, spiked buggies, and desert motorcycles.
+REFERENCE PRIORITY: @Image1 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image2 = raider convoy vehicle designs and group arrangement only. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:06] Majestic wide aerial drone shot over the golden cracked desert salt flat: Evgeny's rusted DeLorean × V8 Interceptor (match @Image1) leads proudly at the front with its spotless white VARIUS antenna gleaming like a beacon and blue flux bands glowing softly, while the entire raider convoy (match @Image2) rides alongside in joyful friendly escort formation, kicking up golden sunset dust trails.
@@ -1272,7 +1382,7 @@ NEGATIVE: gore, violence, weapons, AI voice, gibberish speech, distorted VARIUS 
 
 **Действие:** Тёплый золотой закат над бескрайней рыжей пустошью. Ржавый DeLorean × V8-Перехватчик мягко притормаживает на гребне, рядом спокойно стоит Евгений Радист в кожаной куртке и песчаном шарфе, смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без сгенерированной речи** — идеально чистый план под собственную финальную озвучку Евгения). За плечом сияет чистая белая антенна **VARIUS PowerMax UNIBOX 22** с синим логотипом на крыше ржавого DeLorean с хромированным V8-нагнетателем. Камера плавно отъезжает: Евгений садится обратно через дверь-крыло чайки, вдоль ржавого кузова мягко разгораются синие флюкс-контуры машины времени, и DeLorean × V8 неспешно уходит в огненный закат — разгоняется до 88 миль/ч, и ослепительная электрически-синяя вспышка портала уносит машину из сухой оранжевой пустоши прямо под проливной неоновый дождь мегаполиса 2049 года (стык со Сценой 6, `22-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg`, `@Image4` = `projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean VARIUS в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-DELOREAN-WASTELAND-VARIUS-REF.jpg) · [@Image4 · Евгений в пустоши — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-5/S20-EVGENY-WASTELAND-REF.jpg)
 
 ```text
 Photorealistic live-action cinematic film in Mad Max: Fury Road meets Back to the Future style, full-bleed 16:9 frame edge-to-edge, 720p, warm iconic sunset outro designed cleanly for real voiceover.
@@ -1281,6 +1391,10 @@ REFERENCES:
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
 - @Image3: heavily rusted Mad Max DeLorean DMC-12 × V8 Interceptor hybrid with exposed chrome V8 supercharger blower, glowing blue flux wiring, and spotless white VARIUS antenna on roof roll cage.
 - @Image4: Evgeny in weathered dark-brown leather jacket, charcoal t-shirt, and light sandy scarf standing in front of the rusted DeLorean × V8 Interceptor in the orange desert.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = exact Mad Max DeLorean × V8-Interceptor modifications, rust, supercharger, flux wiring and antenna placement; @Image4 = wasteland clothing and outfit variant only; face identity remains governed by the head reference. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:07] Smooth cinematic medium close-up in warm golden sunset light (match @Image4): Evgeny Radist (exact likeness, short brown hair, rectangular glasses from @Image1) stands relaxed beside his idling heavily rusted Mad Max DeLorean × V8 Interceptor, looking calmly straight into the camera with a warm, friendly, confident closed-mouth smile and a gentle welcoming nod (strictly silent, mouth closed, no lip-sync or speech, clean for real voiceover). Behind his shoulder, the chrome V8 supercharger blower idles and the pristine white VARIUS PowerMax UNIBOX 22 antenna (match @Image2, crisp blue logo) gleams atop the roll cage (match @Image3).
@@ -1326,14 +1440,18 @@ NEGATIVE: bald head, AI voice, talking lips, open mouth speaking, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 5 (`20-S09`): оранжевый закат пустоши мгновенно взрывается электрически-синим порталом, и DeLorean с белой антенной VARIUS вылетает прямо в проливной ночной дождь гигантского киберпанк-мегаполиса 2049 года. Пыль пустоши смывает ливнем с нержавеющей стали, вокруг сияют небоскрёбы с голограммами, Евгений выходит в тёмном дождевом плаще и оглядывает неоновый город.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic live-action sci-fi cyberpunk cinema in Blade Runner 2049 meets Matrix style, full-bleed 16:9 frame edge-to-edge, 720p, rain-soaked neon metropolis at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct portal arrival from Scene 5: an electric-blue temporal rift tears open above a rain-slicked futuristic 2049 highway overpass, spitting out the steaming stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) as torrential night rain instantly washes desert dust off the brushed steel.
@@ -1352,14 +1470,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На неоновой площади мегаполиса гигантские голографические экраны и смартфоны прохожих синхронно покрываются красными помехами «NO SIGNAL» — корпоративная башня-глушилка в небе накрыла район глухим цифровым куполом. Евгений проверяет свой анализатор спектра на приборной панели DeLorean: весь эфир забит жёстким красным шумом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cyberpunk cinema in Blade Runner 2049 style, full-bleed 16:9 frame edge-to-edge, 720p, moody rainy neon street tension.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On a bustling rainy 2049 street market beneath glowing holographic billboards, crowds of cyberpunk pedestrians stop in frustration as their translucent holo-phones and street screens glitch with harsh red static and zero signal bars.
@@ -1378,14 +1500,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Заметив несанкционированный радиосигнал от машины времени, стая чёрных корпоративных дронов с красными сканерами бросается в погоню! DeLorean переводит колёса в парящий режим, срывается с места и на бешеной скорости уходит между неоновыми опорами и каскадами дождя.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic cyberpunk chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, wet neon reflections and kinetic speed.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Sleek black corporate security drones with sweeping red laser scanners lock onto the DeLorean (@Image3) on the wet 2049 street; Evgeny (@Image1) grips the wheel as the DeLorean's wheels fold horizontally with glowing cyan hover-thrusters.
@@ -1404,14 +1530,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean мягко приземляется на мокрую вертолётную площадку высотного небоскрёба над морем голограмм. Евгений выходит под проливной ливень, достаёт чистую белую антенну VARIUS PowerMax UNIBOX 22 с круглым синим логотипом и надёжно закрепляет её на телескопической мачте на крыше DeLorean, направляя прямо на корпоративную глушилку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Blade Runner 2049 rooftop hero sequence, full-bleed 16:9 frame edge-to-edge, 720p, dramatic rain and neon horizon.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The hover-DeLorean (@Image3) touches down smoothly on a rain-lashed skyscraper rooftop helipad high above the glowing 2049 metropolis, mist and neon light swirling below.
@@ -1430,14 +1560,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Корпоративные дроны подлетают к крыше и усиливают красную волну глушения — воздух вокруг искрит цифровым шумом. Евгений спокойно поворачивает антенну VARIUS на пару градусов, ловя идеальный резонанс: на экране прибора красные помехи стремительно уступают чистому синему пику 5G/6G.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cyberpunk suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, intense rain and electromagnetic energy.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Three dark corporate drones hover at the rooftop edge blasting a dense wall of red static interference across the helipad; rain drops shimmer as red glitch sparks crackle around the DeLorean.
@@ -1456,14 +1590,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Кульминация! От белой антенны VARIUS PowerMax UNIBOX 22 срывается мощнейшая концентрическая волна чистого королевско-синего радиосигнала — словно в «Матрице», она разрывает красную цифровую матрицу глушилки на миллионы светящихся осколков и прокатывается по всему ночному мегаполису!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic cyberpunk VFX blockbuster climax, full-bleed 16:9 frame edge-to-edge, 720p, breathtaking scale over neon metropolis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2) atop the DeLorean (@Image3), a massive, razor-clean royal-blue electromagnetic wave bursts outward across the rainy rooftop.
@@ -1482,14 +1620,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внизу на дождливых улицах 2049 года тысячи людей радостно смотрят на ожившие голо-экраны с полными делениями связи и звонят близким; на гигантской голограмме над перекрёстком мелькает чистый синий индикатор полного сигнала. Евгений на крыше с улыбкой наблюдает за ожившим городом и снимает прибор.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm uplifting photorealistic cyberpunk resolution, full-bleed 16:9 frame edge-to-edge, 720p, vibrant restored neon city life.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Down on the rain-washed cyberpunk street, relieved futuristic citizens smile and cheer as their translucent holo-phones snap to full blue signal bars and crisp holographic video calls with loved ones spring to life.
@@ -1508,14 +1650,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста под неоновым дождём рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, DeLorean разгоняется до **88 миль/ч** по неоновой эстакаде — вспышка синего портала мгновенно сменяет синий мегаполис сочными зелёными джунглями мелового периода и грозным рёвом вдалеке (стык со Сценой 7)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cinematic cyberpunk outro transitioning seamlessly into lush prehistoric jungle cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: rain-slicked stainless-steel DeLorean DMC-12 time machine with glowing cyan-blue flux bands and hover-converted wheels, spotless white VARIUS PowerMax UNIBOX 22 antenna mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Calm cinematic medium close-up on the neon-lit rooftop: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark rain trench coat) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm confident closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
@@ -1562,14 +1708,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 6 (`22-S08`): из затухающей синей вспышки портала DeLorean вылетает на грязную тропу среди гигантских папоротников и первобытных секвой. Над долиной пролетают птерозавры, начинается тропический ливень, а Евгений выходит из машины с удивлённым взглядом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic live-action adventure cinema in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, lush prehistoric Cretaceous rainforest in mist and rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 6: electric-blue portal sparks dissipate in a dense emerald Cretaceous jungle as the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) skids to a muddy stop among giant prehistoric ferns.
@@ -1588,14 +1738,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощная магнитная гроза мелового периода обрушивается на долину: навигатор портала в салоне DeLorean мигает красным — нет внешнего синхросигнала! В ту же секунду гигантские деревья трещат, и из тропического ливня на поляну выходит огромный реалистичный тираннозавр.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Jurassic Park blockbuster suspense cinema, full-bleed 16:9 frame edge-to-edge, 720p, heavy tropical thunderstorm.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside the rain-beaten DeLorean cockpit, Evgeny (@Image1) taps the flashing red time-beacon display showing zero sync signal through the fierce tropical electrical storm overhead.
@@ -1614,14 +1768,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений запускает двигатель — DeLorean с пробуксовкой вырывается из грязи и несётся по узкой тропе джунглей под проливным дождём! Тираннозавр мчится следом, сотрясая землю, ветки хлещут по стеклу, но машина времени ловко проскакивает под каменной аркой ущелья, где хищник не может пройти.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-stakes photorealistic Jurassic Park chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, mud spray and torrential rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The DeLorean (@Image3) engine roars to life, tires slinging thick jungle mud as Evgeny (@Image1) floors the accelerator and darts down a narrow rain-flooded ravine trail.
@@ -1640,14 +1798,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На вершине скального плато над морем доисторического леса Евгений поднимает телескопическую мачту с белой антенной **VARIUS PowerMax UNIBOX 22** прямо на крыше DeLorean. Грозовые молнии бьют вдали, капли дождя стекают по чисто-белому корпусу и круглому синему логотипу VARIUS.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Heroic photorealistic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, windswept prehistoric cliff overlooking endless rainforest.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The mud-splattered DeLorean (@Image3) halts atop a dramatic windswept cliff ledge towering above an endless misty Cretaceous jungle canopy under swirling storm clouds.
@@ -1666,14 +1828,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Снизу по склону к утёсу осторожно подкрадываются любопытные велоцирапторы, а гроза достигает пика. Евгений не теряет хладнокровия: под раскатами грома он точно наводит VARIUS PowerMax UNIBOX 22 по компасу и анализатору — шкала синхронизации портала стремительно заполняется синим!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Tense photorealistic Jurassic adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm tension and precision engineering.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Below the wet ferns at the cliff edge, two agile photorealistic velociraptors emerge from the mist, eyeing the humming DeLorean (@Image3) as lightning forks across the sky.
@@ -1692,14 +1858,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощный чистый королевско-синий радиоимпульс от антенны VARIUS пробивает плотные грозовые тучи мелового периода вертикально вверх — небо над джунглями раздвигается, тучи расступаются, а яркий электрический синий маяк освещает долину. Велоцирапторы и далёкий тираннозавр заворожённо отступают в тень леса!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Awe-inspiring photorealistic blockbuster VFX climax in Jurassic Park style, full-bleed 16:9 frame edge-to-edge, 720p, monumental sky breakthrough.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2) on the DeLorean (@Image3), a brilliant royal-blue electromagnetic pulse shoots cleanly upward through the pouring tropical storm.
@@ -1718,14 +1888,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Ливень стихает, сквозь тучи пробиваются золотые лучи солнца. В долине под утёсом мирно шагают гигантские брахиозавры в тумане, а на приборной панели DeLorean горит зелёный статус «PORTAL SYNC 100%». Евгений с улыбкой делает глоток из термоса и любуется доисторическим рассветом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic warm photorealistic Jurassic Park wonder moment, full-bleed 16:9 frame edge-to-edge, 720p, golden sunbeams after rain.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Golden sunbeams break through the clearing clouds over the lush Cretaceous valley; below the cliff, a peaceful herd of towering brachiosaurs wades slowly across a misty river surrounded by rainbow mist.
@@ -1744,14 +1918,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на скальном утёсе на фоне доисторической долины, DeLorean и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** по длинному каменному плато — синяя вспышка портала уносит из зелёных джунглей прямо в бескрайнюю звёздную пустоту и космический ангар/ледяную орбиту далёкой галактики (стык со Сценой 8)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic cinematic adventure outro transitioning into epic deep-space sci-fi cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mud-splattered stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Calm cinematic medium close-up on the sunlit jungle cliff: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, olive field jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
@@ -1798,14 +1976,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 7 (`23-S08`): из синего портала DeLorean вылетает на заснеженную посадочную площадку орбитального ангара на ледяной планете под гигантской планетой с кольцами. Евгений выходит с дерзкой уверенной ухмылкой звёздного контрабандиста — в светлой рубашке с расстёгнутым воротом, чёрном тактическом жилете и тёмном ремне с подсумком для радиоинструментов.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic space-opera sci-fi cinema, full-bleed 16:9 frame edge-to-edge, 720p, alien ice-planet starport hangar beneath a colossal ringed gas giant.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 7: electric-blue portal lightning flashes across the icy apron of a rugged sci-fi starport hangar as the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) slides gracefully to a stop in kicking snow spray beside a weathered disc-shaped star-freighter.
@@ -1824,14 +2006,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На орбите вспыхивают красные лучи вражеских спутников-глушилок, усиливая ионную бурю: в кабине потёртого звёздного грузовика гаснут все голографические радары и сыплются искры. Евгений с фирменным хладнокровием контрабандиста бьёт ладонью по искрящейся панели приборов, усмехается и хватает белую антенну VARIUS — пора чинить связь на лету!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic retro-futuristic space-opera thriller, full-bleed 16:9 frame edge-to-edge, 720p, weathered star-freighter cockpit under heavy orbital signal jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] High above the icy outpost, menacing dark geometric orbital jamming satellites fire crimson interference beams through violet magnetic storm clouds, severing all starport communications.
@@ -1850,14 +2036,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений бросает DeLorean в лихой слалом по ледяному каньону к ретрансляционной башне ангара, уклоняясь от красных импульсов патрульных дронов-глушилок. Машина скользит по льду в управляемом заносе, а Евгений за рулём невозмутимо ухмыляется и переключает тумблеры на потолочной консоли.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic space-opera chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean dodging jamming-drone blasts through an alien ice canyon.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The stainless-steel DeLorean (@Image3) with its spotless white VARIUS antenna (@Image2) blasts out of the starport hangar into a jagged blue ice canyon, drifting hard around crystalline walls while menacing dark spherical jamming drones swoop overhead.
@@ -1876,14 +2066,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На открытой площадке ретранслятора Евгений с ловкостью бывалого бортинженера-контрабандиста фиксирует белую панельную антенну **VARIUS PowerMax UNIBOX 22** на выдвижной мачте DeLorean, защёлкивает силовой кабель к передатчику космопорта — безупречный белый квадрат с синим логотипом сияет на фоне звёздного гиганта.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic heroic space-opera engineering shot, full-bleed 16:9 frame edge-to-edge, 720p, mounting VARIUS antenna atop an alien ice ridge under orbital jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On the windswept ice ridge overlooking the starport, Evgeny (@Image1, black tactical vest over off-white shirt, rectangular glasses, hair tousled by alien wind) vaults onto the side rail of the DeLorean (@Image3) and elevates the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2) toward the ringed gas giant.
@@ -1902,14 +2096,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Пока над хребтом проносятся импульсы глушилок, Евгений достаёт из кобуры-подсумка на поясе портативный спектроанализатор, прищуривается и с фирменной усмешкой точно доворачивает угол VARIUS PowerMax UNIBOX 22 — чистый узконаправленный синий сигнал мгновенно прошивает красную пелену помех!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic sci-fi precision engineering scene, full-bleed 16:9 frame edge-to-edge, 720p, aligning the VARIUS antenna to slice through orbital jamming.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, exact face and glasses, wearing his black vest and off-white pilot shirt) draws a glowing handheld RF spectrum analyzer from his utility belt holster; its display flickers red with dense orbital jamming noise.
@@ -1928,14 +2126,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощный синий луч VARIUS разрывает красные помехи в небе и окутывает заблудившийся грузовой челнок чистым навигационным коридором. В кабине звёздного грузовика и в диспетчерской ангара мгновенно вспыхивают чёткие синие голограммы курса — корабль выравнивается и мягко заходит в освещённый ангар!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Breathtaking photorealistic space-opera rescue sequence, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS blue signal corridor guiding a starship home.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The luminous blue radio wave from the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) fans out across the stormy alien sky, shattering the red jamming clouds into dissipating sparks.
@@ -1954,14 +2156,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На посадочной палубе экипаж спасённого корабля и техники ангара приветствуют Евгения поднятыми большими пальцами. Евгений небрежно отдаёт фирменный салют контрабандиста, садится в кабину DeLorean, дёргает рычаг — на приборке вспыхивают звёздные координаты, и флюкс-контуры наливаются ослепительной синевой.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic joyful space-opera finale, full-bleed 16:9 frame edge-to-edge, 720p, starport hangar celebration and DeLorean hyperdrive charge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside the bustling starport hangar deck beneath the landed shuttle, flight crew and maintenance droids flash enthusiastic thumbs-up toward Evgeny (@Image1, black vest, off-white shirt, rectangular glasses) standing proudly beside the DeLorean (@Image3) and spotless white VARIUS antenna (@Image2).
@@ -1980,14 +2186,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный портрет Евгения в чёрном жилете и светлой рубашке рядом с безупречной белой антенной VARIUS на фоне звёздного неба (спокойная уверенная улыбка, 0:00–0:05). Затем DeLorean срывается в гиперпространство на 88 миль/ч — и вылетает прямо в туманный двор каменного средневекового замка, освещённый факелами (прямой стык со Сценой 9, `25-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic space-opera hero outro and epic era cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, hyperspace jump straight into Medieval times.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: frost-rimmed stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Calm, dignified close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses, black smuggler vest over light shirt) with a warm confident closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) with the giant ringed planet glowing behind him.
@@ -2034,14 +2244,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 8 (`24-S08`): из угасающих синих молний портала DeLorean останавливается на мокрой каменной брусчатке средневекового замка в густом тумане. Стража с факелами и алебардами замирает в изумлении; дверь-крыло чайки поднимается, и Евгений спокойно выходит в очках, показывая мирный жест.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic epic medieval fantasy cinema in Lord of the Rings meets Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty stone castle courtyard at dusk.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 8: electric-blue portal arcs fade around the steaming stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) parked on wet cobblestones inside a towering medieval stone castle courtyard.
@@ -2060,14 +2274,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На вершине крепостной стены капитан стражи тщетно пытается разжечь сигнальный костёр — густой ледяной туман и моросящий дождь гасят пламя, а соседние горные башни скрыты за белой стеной мглы. Посыльный голубь не летит в бурю; замок полностью отрезан от союзников.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic moody medieval drama in Game of Thrones style, full-bleed 16:9 frame edge-to-edge, 720p, misty mountain fortress.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] High on the castle's stone battlements, medieval watchmen frantically hold torches to a rain-soaked wooden beacon pyre, but dense fog and freezing drizzle snuff out the flames into wet gray smoke.
@@ -2086,14 +2304,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений снимает чистую белую антенну **VARIUS PowerMax UNIBOX 22** с крыши DeLorean и вместе с двумя поражёнными рыцарями поднимается по винтовой каменной лестнице и мокрым переходам на самую высокую дозорную башню замка, неся антенну как легендарный «белый щит».
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Atmospheric photorealistic medieval adventure cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit stone staircases and dramatic mountain height.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] In the courtyard, Evgeny (@Image1) detaches the spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue logo) from the DeLorean (@Image3) while amazed squires marvel at its pristine smooth finish.
@@ -2112,14 +2334,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Прямо рядом с потухшей железной жаровней сигнального огня Евгений ловко закрепляет белую антенну **VARIUS PowerMax UNIBOX 22** на стальном кронштейне между древними каменными зубцами. Рыцари смотрят на гладкий белый корпус с синим логотипом как на чудо магии.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Iconic photorealistic fantasy-meets-tech cinema, full-bleed 16:9 frame edge-to-edge, 720p, dramatic medieval tower crest.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Atop the rain-darkened stone crenellations beside the cold iron beacon brazier, Evgeny (@Image1, rectangular glasses, dark wool cloak fluttering) clamps a sturdy mounting bracket directly onto the medieval stonework.
@@ -2138,14 +2364,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Туман сгущается до нулевой видимости. Евгений аккуратно поворачивает панель VARIUS по азимуту, сверяясь с экраном прибора — даже сквозь сплошную горную мглу антенна ловит чистый отклик ретранслятора и наливается уверенным королевско-синим свечением.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Atmospheric photorealistic medieval-sci-fi suspense, full-bleed 16:9 frame edge-to-edge, 720p, swirling fog and luminous blue signal.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Thick mountain fog rolls right across the tower battlements, completely swallowing the horizon as the knights clutch their cloaks against the chill.
@@ -2164,14 +2394,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Грандиозный «Властелин колец» момент! От белой антенны VARIUS на башне срывается ослепительно чистая королевско-синяя волна связи — она мгновенно пронзает туманную долину со скоростью света, долетая до далёких горных крепостей и зажигая на их башнях ответные огни и флаги быстрее любых сигнальных костров!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Monumental photorealistic Lord of the Rings beacon-chain cinema, full-bleed 16:9 frame edge-to-edge, 720p, sweeping mountain range VFX.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) perched on the medieval watchtower, a breathtaking royal-blue radio wave pulses outward, slicing effortlessly straight through the thick white mountain fog.
@@ -2190,14 +2424,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внизу во дворе замка рыцари и жители ликуют, поднимая факелы и знамёна в честь Евгения. Капитан стражи с глубоким почтением склоняет голову перед «мастером молний и связи», пока Евгений с доброй улыбкой возвращает антенну VARIUS на крышу DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm triumphant photorealistic medieval cinema, full-bleed 16:9 frame edge-to-edge, 720p, torch-lit celebration.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Back in the torch-lit castle courtyard, knights raise their swords and banners in jubilant salute while castle bells ring out across the clearing evening sky.
@@ -2216,14 +2454,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста у ворот средневекового замка рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится за руль, выезжает через подъёмный мост, разгоняется до **88 миль/ч** — синяя вспышка портала мгновенно переносит из туманного севера прямо в золотую песчаную бурю у строящихся пирамид Древнего Египта (стык со Сценой 10)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic medieval fantasy outro transitioning seamlessly into sun-baked Ancient Egypt cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: mist-beaded stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Calm cinematic medium close-up by the torch-lit castle gate: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark cloak over field jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
@@ -2270,14 +2512,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 9 (`25-S08`): из синего портала DeLorean вылетает на золотые барханы Древнего Египта на фоне гигантских строящихся пирамид. Евгений выходит, поправляя классическую коричневую фетровую шляпу, в потёртой кожаной куртке, рубашке хаки и с брезентовой сумкой через плечо — и разворачивает древнюю пергаментную карту гробницы.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 1930s adventure-archaeologist cinema in Ancient Egypt, full-bleed 16:9 frame edge-to-edge, 720p, golden Sahara dunes before monumental pyramids.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 9: electric-blue portal lightning erupts above sun-drenched Egyptian dunes as the steaming DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) skids dramatically down a golden sand ridge.
@@ -2296,14 +2542,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Над пустыней поднимается стена песчаной бури, а Евгений с факелом и белой антенной VARIUS за плечом спускается в таинственную гробницу, ища древний кристалл-резонатор. Внезапно нажимная плита под сапогом уходит вниз — в коридоре со скрежетом опускается массивная каменная плита, отрезая выход и наглухо глуша любую обычную связь!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic classic tomb-raider adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, torchlit ancient Egyptian sandstone tomb with mechanical stone traps.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Outside the temple entrance where the DeLorean (@Image3) waits, a colossal wall of swirling orange sandstorm engulfs the pyramids while Evgeny (@Image1, brown fedora, leather jacket, satchel, glasses catching firelight) strides cautiously down a hieroglyph-carved stone corridor carrying a blazing torch and the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2).
@@ -2322,14 +2572,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений не теряет самообладания: в глубине зала он замечает узкую вентиляционную шахту, уходящую вверх сквозь толщу пирамиды. Достав из брезентовой сумки кабель и крепёж, он ловко поднимает белую антенну **VARIUS PowerMax UNIBOX 22** на каменный алтарь прямо под лучом света из шахты, чтобы удалённо активировать автопилот DeLorean снаружи!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic adventure-archaeologist engineering brilliance, full-bleed 16:9 frame edge-to-edge, 720p, deploying VARIUS antenna inside an ancient sandstone tomb.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] In the torchlit tomb chamber, Evgeny (@Image1, fedora tilted back, leather jacket, glasses gleaming) spots a narrow sunlit air-shaft piercing upward through towering carved limestone blocks above an ancient altar.
@@ -2348,14 +2602,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Мощная синяя радиоволна VARIUS вырывается из каменной вершины гробницы сквозь ревущую песчаную бурю и бьёт точно в приёмник DeLorean снаружи! Фары машины времени вспыхивают, двигатель с рёвом заводится на автопилоте, а силовой импульс срывает тяжёлую каменную плиту у входа — путь на свободу открыт!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic desert action breakthrough, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS radio wave piercing through sandstone and sandstorm to wake the DeLorean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A vibrant luminous blue radio ring bursts straight up out of the buried sandstone temple roof, cutting effortlessly through the howling orange Sahara sandstorm.
@@ -2374,14 +2632,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений запрыгивает в DeLorean, крепит VARIUS на крышу и срывается с места! Позади несутся золочёные египетские колесницы стражей гробницы, а с неба надвигается гигантская стена песка — DeLorean несётся по барханам, поднимая фонтаны золотого песка, пока Евгений лихо рулит одной рукой, придерживая фетровую шляпу.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Thrilling photorealistic desert adventure chase, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean racing ancient Egyptian chariots across golden dunes ahead of a sandstorm.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The sand-dusted DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) bolted proudly on the roof tears across sunlit Egyptian dunes, spraying twin roostertails of golden sand past ancient obelisks.
@@ -2400,14 +2662,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На высоком песчаном гребне у берега Нила DeLorean вырывается из бури. Белая антенна **VARIUS PowerMax UNIBOX 22** на крыше посылает мощный чистый синий импульс сквозь остатки пыльного шторма — на портативном приборе Евгения загораются полные 5 зелёных палок 5G, а на горизонте перед ним открывается сияющий закатный Египет во всём величии!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic photorealistic desert triumph, full-bleed 16:9 frame edge-to-edge, 720p, VARIUS antenna holding rock-solid signal above the Nile and Great Pyramids at sunset.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Cresting a tall golden dune overlooking the shimmering Nile river and distant pyramids, the DeLorean (@Image3) halts dramatically as the sandstorm breaks behind it into glowing sunset clouds.
@@ -2426,14 +2692,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На фоне багрового заката и величественных пирамид Евгений отряхивает пыль с кожаной куртки, с улыбкой поправляет фетровую шляпу и забирается в DeLorean. Внутри вспыхивает табло времени — стрелки устремляются вперёд сквозь тысячелетия прямо в неоновый 1985 год!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic golden-hour adventure departure, full-bleed 16:9 frame edge-to-edge, 720p, Evgeny preparing the DeLorean for temporal jump beside the Great Pyramids.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Silhouetted against crimson Egyptian sunset and towering pyramids, Evgeny (@Image1, weathered brown fedora, leather jacket, satchel, rectangular glasses) brushes golden sand off his sleeve and pats the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) affectionately.
@@ -2452,14 +2722,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный закатный портрет Евгения в фетровой шляпе и кожаной куртке рядом с безупречной белой антенной VARIUS на фоне пирамид (спокойная уверенная улыбка, 0:00–0:05). Затем DeLorean достигает 88 миль/ч в синей вспышке — и вылетает прямо на мокрое ночное шоссе неонового Майами 80-х в розово-бирюзовых огнях (прямой стык со Сценой 11, `27-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic classic adventure hero outro and neon 1980s cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, temporal jump from Ancient Egypt into neon 1980s Miami.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: sand-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Calm, dignified close-up portrait of Evgeny Radist (@Image1, exact face, rectangular dark-rimmed glasses, weathered brown adventure fedora, distressed leather jacket) with a warm confident closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) with golden pyramids glowing behind him.
@@ -2506,14 +2780,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 10 (`26-S08`): из затухающей синей вспышки портала DeLorean вылетает на ночной прибрежный проспект Майами 1980-х под сиянием розовых и бирюзовых неоновых вывесок и пальм. Машина чувствует себя дома, а Евгений в стильной куртке 80-х с улыбкой ловит ритм эпохи.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s 35mm anamorphic action cinema in Miami Vice meets Terminator style, full-bleed 16:9 frame edge-to-edge, 720p, vibrant pink and turquoise neon night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 10: electric-blue portal lightning dissolves into gleaming reflections on wet 1980s Miami asphalt as the stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) rolls smoothly onto Ocean Drive.
@@ -2532,14 +2810,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** У ночного полицейского поста на эстакаде огромные «кирпичные» мобильники и аналоговые рации 80-х захлёбываются хрипом помех — городские вышки перегружены, а в переулке за углом ревёт чёрный бронированный маслкар-преследователь в духе «Терминатора», выезжающий прямо на след DeLorean!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s Terminator-style neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p, moody night street tension.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] At a neon-lit 1980s coastal checkpoint, a patrol officer in a pastel suit shakes a bulky brick-sized 1980s cellular phone and static-filled walkie-talkie with dead reception.
@@ -2558,14 +2840,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Чистый адреналин 80-х! DeLorean уходит от чёрного преследователя по многоуровневым неоновым эстакадам и разводному мосту Майами, пролетая мимо пальм и неоновых мотелей с визгом шин и искрами. Антенна VARIUS держится на крыше как влитая!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-octane photorealistic 1980s action chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, neon night highway.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The stainless-steel DeLorean (@Image3) tears across a neon-lit Miami bay causeway with the menacing black muscle car roaring inches from its rear bumper, tires screeching through wet palm-lined turns.
@@ -2584,14 +2870,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На крыше прибрежной парковки под сияющим небом Майами Евгений мгновенно поднимает и фиксирует современную белую панельную антенну **VARIUS PowerMax UNIBOX 22** на крыше DeLorean. Для 1984 года этот гладкий белый корпус с синим логотипом выглядит как артефакт из далёкого будущего!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Stylish photorealistic 1980s sci-fi action cinema, full-bleed 16:9 frame edge-to-edge, 720p, Miami skyline rooftop at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Atop the open coastal parking garage overlooking sparkling Miami Bay, the DeLorean (@Image3) slides to a sharp stop framed by glowing pink-and-cyan skyline towers.
@@ -2610,14 +2900,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Чёрный маслкар вырывается на крышу, но Евгений уже поймал чистую несущую на VARIUS PowerMax UNIBOX 22: устаревшие аналоговые помехи 80-х мгновенно подавлены, и синий индикатор связи взлетает до 100%!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Tense photorealistic 1980s neon thriller cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The black muscle car bursts onto the far end of the rooftop deck, its blinding headlights sweeping across the concrete toward the DeLorean (@Image3).
@@ -2636,14 +2930,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** От белой антенны VARIUS срывается чистая королевско-синяя волна связи, накрывая всё побережье Майами! Все полицейские рации, телефоны и перехваты мгновенно оживают кристально чистым сигналом — патрульные машины 80-х синхронно перехватывают ночного преследователя на выезде!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Spectacular photorealistic 1980s blockbuster VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, Miami coastline at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A dazzling royal-blue electromagnetic ring bursts outward from the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the DeLorean (@Image3), sweeping across the entire neon Miami skyline and bay.
@@ -2662,14 +2960,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** У длинного освещённого неоном пирса Майами патрульные офицеры 80-х благодарно салютуют Евгению, с восхищением разглядывая белую антенну VARIUS на крыше DeLorean. Ночной океан переливается огнями, и Евгений с улыбкой готовится к новому прыжку.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Cool nostalgic photorealistic 1980s oceanfront resolution, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Beside the palm-lined oceanfront pier, relieved 1980s patrol officers grin and give an enthusiastic thumbs-up over their now crystal-clear radios toward the gleaming DeLorean (@Image3).
@@ -2688,14 +2990,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на неоновом пирсе Майами рядом с DeLorean и белой антенной VARIUS: Евгений смотрит прямо в камеру с доброй уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в машину, разгоняет DeLorean до **88 миль/ч** прямо по деревянному пирсу — на самом краю вспыхивает синий портал, и герметичный DeLorean-амфибия ныряет прямо в светящиеся биолюминесцентные глубины океана (стык со Сценой 12)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 1980s Miami outro transitioning seamlessly into breathtaking bioluminescent underwater ocean cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: glossy iconic 1980s stainless-steel DeLorean DMC-12 reflecting pink and teal Miami neon with glowing blue flux bands and spotless futuristic white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Calm cinematic medium close-up on the neon-lit Miami pier: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, 1980s dark bomber jacket) stands beside the DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm friendly closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
@@ -2742,14 +3048,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 11 (`27-S08`): герметичный DeLorean-амфибия с синими гидро-турбинами и белой всепогодной антенной VARIUS парит сквозь сказочный подводный мир, полный светящихся медуз, кораллов и огромных мирных скатов. Внутри сухой кабины Евгений в очках восхищённо разглядывает океанскую бездну.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Breathtaking photorealistic underwater cinema in Avatar: The Way of Water style, full-bleed 16:9 frame edge-to-edge, 720p, luminous bioluminescent deep ocean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 11: shimmering electric-blue portal bubbles trail behind the hermetically sealed amphibious stainless-steel DeLorean (@Image3) with folded glowing hydro-thruster wheels and its waterproof white VARIUS PowerMax UNIBOX 22 antenna (@Image2) gliding gracefully through a deep bioluminescent ocean.
@@ -2768,14 +3078,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean-амфибия пробивает поверхность воды и выныривает прямо посреди бушующей ночной Атлантики! Вдали сквозь ливень и туман качается на гигантских волнах большой океанский лайнер/исследовательское судно с мигающими красными огнями бедствия — шторм полностью вырубил его радар и связь.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Dramatic photorealistic maritime storm cinema in Titanic meets Perfect Storm style, full-bleed 16:9 frame edge-to-edge, 720p, raging night ocean.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The amphibious DeLorean (@Image3) breaches dramatically out of the ocean depths into a raging stormy night sea, water cascading off its brushed steel hull and spotless white VARIUS antenna (@Image2).
@@ -2794,14 +3108,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean-амфибия на полном ходу рассекает гребни десятиметровых волн, подлетая в солёных брызгах и уклоняясь от дрейфующих льдин. Всепогодная белая антенна VARIUS на крыше легко выдерживает шквальный ветер и потоки воды!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Thrilling photorealistic maritime action cinema, full-bleed 16:9 frame edge-to-edge, 720p, crashing storm waves and sea spray.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Hydro-thrusters blazing bright cyan beneath the chassis, the amphibious DeLorean (@Image3) skims at thrilling speed across massive rolling dark-blue storm swells, slicing cleanly through towering walls of white foam.
@@ -2820,14 +3138,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Встав на стабилизаторах прямо на вершине штормовой волны, Евгений выдвигает усиленную мачту с белой всепогодной антенной **VARIUS PowerMax UNIBOX 22** высоко над солёными брызгами и включает морской ретранслятор — герметичный корпус VARIUS сияет чистой белизной посреди бури!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Heroic photorealistic ocean rescue cinema, full-bleed 16:9 frame edge-to-edge, 720p, storm-lashed sea.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Stabilized on glowing hydro-foils atop the rolling Atlantic swell, the stainless-steel DeLorean (@Image3) holds steady beside the towering storm-lit hull of the ocean vessel.
@@ -2846,14 +3168,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Шторм ревёт на максимуме, волны раскачивают океан, но автоподстройка и точная юстировка Евгения держат VARIUS PowerMax UNIBOX 22 строго на горизонте — сквозь сотни километров открытой воды и ливня прибор ловит 100% стабильный королевско-синий сигнал берегового маяка!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Suspenseful photorealistic maritime engineering cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Towering storm swells rock the horizon as dense fog and rain lash the DeLorean (@Image3) and the ocean liner's towering funnels.
@@ -2872,14 +3198,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** От белой антенны VARIUS над штормовыми волнами расходится мощная чистая королевско-синяя волна связи — она одновременно соединяет корабль с береговой охраной и подсвечивает на радаре чистый безопасный проход мимо ледяного поля! Лайнер уверенно меняет курс и выходит на спокойную воду!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Majestic photorealistic ocean VFX climax, full-bleed 16:9 frame edge-to-edge, 720p, glowing signal wave over vast sea.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A breathtaking concentric royal-blue electromagnetic wave radiates outward from the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the amphibious DeLorean (@Image3), skimming cleanly across the dark stormy ocean surface.
@@ -2898,14 +3228,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Шторм уходит за горизонт, океан успокаивается и окрашивается в нежные рассветные тона. С палубы спасённого лайнера пассажиры и моряки радостно машут Евгению, а в прозрачной воде под DeLorean-амфибией проплывают светящиеся дельфины.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Serene uplifting photorealistic ocean sunrise resolution, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Soft golden-pink sunrise breaks over a newly calm glass-like Atlantic Ocean as the grand ocean liner glides safely onward, passengers and officers cheering and waving warmly from the upper railings.
@@ -2924,14 +3258,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Спокойный средний портрет Евгения Радиста на фоне рассветного океана, DeLorean-амфибии и белой антенны VARIUS: Евгений смотрит прямо в камеру с тёплой уверенной улыбкой (**рот закрыт, без речи** — чистый план под его озвучку). Затем он садится в кабину, DeLorean-амфибия разгоняется на гидрокрыльях до **88 миль/ч** по глади океана — синяя вспышка портала резко обрывает безмятежный рассвет и выбрасывает машину в багрово-пепельные руины ночного мегаполиса будущего, где красные лучи сканеров дронов и силуэты киборгов-убийц патрулируют мёртвую планету (стык со Сценой 13)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic calm ocean sunrise outro transitioning sharply into dark crimson post-apocalyptic cyborg war cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p, clean silent portrait for voiceover.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: hermetically sealed amphibious stainless-steel DeLorean DMC-12 with folded hydro-thruster wheels, glowing blue flux bands, and waterproof spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Calm cinematic medium close-up on the tranquil sunrise sea: Evgeny Radist (@Image1, exact face, short brown hair, rectangular glasses, dark maritime storm jacket) stands beside the floating DeLorean (@Image3) and spotless white VARIUS PowerMax UNIBOX 22 (@Image2), looking straight into the camera with a warm confident closed-mouth smile and gentle nod (strictly silent, mouth closed, no speech or lip-sync, clean for real voiceover).
@@ -2978,14 +3316,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 12 (`28-S08`): из ослепительной синей вспышки портала DeLorean вылетает на заваленный пеплом и обломками проспект разрушенного мегаполиса будущего. В багровом дымном небе скользят охотники-дроны с красными прожекторами, а вдали шагают стальные киборги-убийцы с горящими красными глазами. Евгений мгновенно оценивает масштаб угрозы.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic post-apocalyptic sci-fi war cinema in Terminator: Judgment Day future-war style, full-bleed 16:9 frame edge-to-edge, 720p, ruined futuristic metropolis at night.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 12: crackling electric-blue temporal portal lightning fades amidst falling gray ash as the stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) skids behind a shattered concrete overpass in a ruined future city.
@@ -3004,14 +3346,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** В подземном бункере человеческого сопротивления бойцы окружены: их рации и экраны забиты глухим красным кодом ИИ-сети, и разрозненные очаги сопротивления по всей планете не могут координировать общий удар. На поверхности Евгений выходит на связь с разведчиками сопротивления и показывает на чистую белую антенну VARIUS на крыше DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Gritty photorealistic future-war resistance drama, full-bleed 16:9 frame edge-to-edge, 720p, underground bunker and ruins.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside a dimly lit concrete underground bunker, weary human resistance fighters huddle around sparking tactical radios and world maps flickering with harsh red AI-jamming static — every sector on Earth is cut off from the others.
@@ -3030,14 +3376,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Захватывающий экшен-прорыв! DeLorean срывается из укрытия и на бешеной скорости проносится сквозь разрушенные улицы к центральной вышке связи! Киборги-убийцы и воздушные дроны открывают перекрёстный огонь плазменными вспышками, обломки летят во все стороны, но Евгений виртуозно уходит от всех лучей и врывается на пандус разрушенной телебашни!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Blockbuster photorealistic Terminator future-war chase cinema, full-bleed 16:9 frame edge-to-edge, 720p, plasma flashes and high-speed driving.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The stainless-steel DeLorean (@Image3) blasts out of cover at full throttle down a rubble-strewn highway as metallic killer cyborgs and overhead hunter-killer drones lock crimson targeting lasers onto the speeding car.
@@ -3056,14 +3406,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На самой вершине полуразрушенной телебашни, возвышающейся над багровым океаном руин и марширующими машинами, Евгений выдвигает мачту и закрепляет белую панельную антенну **VARIUS PowerMax UNIBOX 22** прямо напротив гигантского монолита ИИ-глушилки. Белый квадрат с синим логотипом светится как последний маяк свободы!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Iconic heroic photorealistic future-war cinema, full-bleed 16:9 frame edge-to-edge, 720p, monumental tower peak.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Atop the wind-whipped shattered observation deck of the ruined city communications tower, the battle-dusted DeLorean (@Image3) halts overlooking the vast smoking battlefield and the pulsing red AI jamming monolith.
@@ -3082,14 +3436,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Охотники-дроны и отряд киборгов-убийц стремительно приближаются к башне, а багровый монолит ИИ бросает в эфир максимальный шторм подавления! Евгений хладнокровно доводит наводку VARIUS PowerMax UNIBOX 22 до идеальной фазы — красные помехи трещат и рушатся под натиском чистого королевско-синего сигнала!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 High-tension photorealistic sci-fi climax cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Swarms of crimson-eyed hunter-killer drones swoop toward the tower deck as the AI monolith unleashes a blinding storm of red electromagnetic jamming sparks across the sky.
@@ -3108,14 +3466,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Грандиозная кульминация всего сезона! От белой антенны **VARIUS PowerMax UNIBOX 22** срывается колоссальная чистая королевско-синяя волна связи, которая накрывает всю планету! Багровый купол ИИ-глушилки разлетается в прах, красные сканеры дронов гаснут и рушатся, а в сотнях бункеров сопротивления по всему миру экраны и рации вспыхивают единым синим сигналом победы!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Monumental blockbuster VFX season-finale climax, full-bleed 16:9 frame edge-to-edge, 720p, planetary-scale signal breakthrough.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] From the spotless white VARIUS PowerMax UNIBOX 22 (@Image2) atop the DeLorean (@Image3), a titanic, dazzling royal-blue electromagnetic wave erupts across the entire ruined metropolis.
@@ -3134,14 +3496,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Тёмный смог расступается перед первым чистым рассветом над освобождённым городом. Бойцы человеческого сопротивления выходят из бункеров на поверхность, поднимают флаги, обнимаются и салютуют Евгению на вершине башни, где гордо сияет белая антенна VARIUS на крыше DeLorean.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Emotional triumphant photorealistic sci-fi victory resolution, full-bleed 16:9 frame edge-to-edge, 720p, golden sunrise breaking through ash clouds.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: battle-dusted stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna gleaming like a beacon of hope on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Warm golden dawn sunbeams pierce the parting dark clouds over the city; jubilant human resistance fighters emerge from underground shelters onto the rubble-lined avenues, cheering and raising their radios glowing with full blue signal bars.
@@ -3160,14 +3526,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный портрет Евгения рядом с безупречной белой антенной VARIUS на фоне рассвета над освобождённым городом (спокойная уверенная улыбка, 0:00–0:05). Затем Евгений садится в DeLorean и разгоняется до 88 миль/ч, чтобы вернуться домой — но шальной ЭМИ-импульс умирающего киборга сбивает портал! Мир вокруг вспыхивает и резко превращается в яркую жёлтую 2D-анимацию с жирными чёрными контурами (прямой стык со Сценой 14, `30-S01` «Симпсоны → Футурама»)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic heroic sci-fi outro morphing violently into vibrant 2D yellow cartoon animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Calm, dignified close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses) with a warm proud closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) bathed in golden liberation dawn over the saved city.
@@ -3214,14 +3584,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 13 (`29-S08`): мультяшный DeLorean с жирными чёрными контурами вылетает на солнечную улицу яркого жёлтого пригорода. Евгений в 2D-стиле (в своих фирменных очках!) выходит, ошарашенно осматривает свои нарисованные руки, а вокруг жёлтые жители трясут телефонами с «нулевым» интернетом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, sunny suburban cartoon street.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D bold-outlined cartoon stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and crisp white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 13: a glitching blue cartoon portal pops open over a bright green-lawn suburban street lined with pink and pastel houses beneath fluffy white clouds; the 2D cartoon DeLorean (@Image3) with its crisp white VARIUS PowerMax UNIBOX 22 antenna (@Image2) bounces comically to a halt.
@@ -3240,14 +3614,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений снимает белую антенну VARIUS с крыши DeLorean, чтобы найти высшую точку для запуска связи, и следует за мигающей неоновой стрелкой на крышу забавной лаборатории «Cryo-Lab». Двери со стеклянными капсулами мягко шипят, а Евгений любопытно осматривает ряды светящихся криокамер.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant satirical prime-time 2D cartoon animation with bold black ink outlines and flat saturated colors, full-bleed 16:9 frame edge-to-edge, 720p, quirky suburban cryogenics lab.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D bold-outlined cartoon stainless-steel DeLorean DMC-12 time machine with glowing blue flux bands and crisp white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, 2D cartoon style with exact face and rectangular glasses) unclips the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2) from the roof of the parked DeLorean (@Image3) while a comical cartoon cell tower across town sparks and droops limp.
@@ -3266,14 +3644,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Классический гэг в духе Фрая: Евгений наступает на кабель (или пролитый кофе) у открытой капсулы, комично скользит ногами, крепко прижимает к груди белую антенну VARIUS, падает спиной внутрь — стеклянная дверь захлопывается, таймер перещёлкивается на **1000 ЛЕТ**, и за окном проносятся целые эпохи до 3000 года!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant 2D animated sci-fi comedy with bold outlines transitioning smoothly from suburban sitcom style to futuristic animation, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D bold-outlined cartoon stainless-steel DeLorean DMC-12 time machine parked outside as centuries rush past.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, 2D cartoon style, glasses wide with surprise) accidentally steps on a stray wheeled lab stool and spilled coffee puddle, arms windmilling wildly while tightly hugging the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) to his chest.
@@ -3292,14 +3674,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Таймер бьёт «3000» — криокапсула с шипением открывается, Евгений вываливается наружу с идеально целой белой антенной VARIUS в руках! Он выходит на балкон и замирает: перед ним раскинулся головокружительный 2D-мегаполис 3000 года со стеклянными пневмотрубами, летающими машинами и странными роботами.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy in bold-outlined cel-shaded Year-3000 style, full-bleed 16:9 frame edge-to-edge, 720p, towering future metropolis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D retro-futuristic cartoon DeLorean DMC-12 preserved in a gleaming Year-3000 museum hover-pad with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] With a cheerful retro chime, the cryo-pod timer hits 3000 and the frosted glass slides open; Evgeny (@Image1, bold-outlined 2D sci-fi cartoon style, exact face and rectangular glasses) steps out shaking off snowflakes while still clutching the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2).
@@ -3318,14 +3704,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внезапно в мегаполисе 3000 года происходит сбой квантовой сети: гигантские голограммы мигают помехами, пневмотрубы останавливаются, а забавный одноглазый робот-диспетчер в панике разводит руками! Обычные древние земные частоты здесь не работают — но Евгений хитро улыбается и открывает инженерный отсек антенны VARIUS.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 holographic comms blackout.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D retro-futuristic cartoon DeLorean DMC-12 hover-converted on a rooftop launchpad with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Across the colorful Year-3000 2D skyline, massive floating billboards flicker with chaotic static, glass pneumatic tubes halt mid-whoosh, and hovering traffic backs up in comical confusion.
@@ -3344,14 +3734,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На крыше небоскрёба 3000 года Евгений на ходу соединяет белую панельную антенну **VARIUS PowerMax UNIBOX 22** с прозрачным голографическим резонатором будущего! Круглый синий логотип VARIUS вспыхивает ярко-голубым квантовым свечением — антенна из 2026 года без труда «подхватывает» технологии 3000 года!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi comedy, full-bleed 16:9 frame edge-to-edge, 720p, upgrading VARIUS antenna with futuristic holographic tech.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D retro-futuristic cartoon DeLorean DMC-12 hovering beside a Year-3000 rooftop relay mast with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Close-up in crisp 2D cel animation: Evgeny (@Image1, exact face and glasses) clamps a glowing translucent Year-3000 quantum ring smoothly onto the mount of the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) without altering its clean white square body or round blue logo.
@@ -3370,14 +3764,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из белой антенны VARIUS в небо бьёт гигантское синее кольцо чистого сигнала, накрывая весь мегаполис будущего! Пневмотрубы снова весело свистят, летающие машины взмывают вверх, голограммы сияют чётко, а роботы и жители будущего радостно аплодируют Евгению и его DeLorean!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant retro-futuristic 2D animated sci-fi spectacle, full-bleed 16:9 frame edge-to-edge, 720p, Year-3000 megacity lit up by VARIUS blue signal.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D retro-futuristic cartoon DeLorean DMC-12 hovering heroically above the glowing Year-3000 skyline with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A colossal concentric wave of luminous electric-blue signal erupts from the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2), sweeping smoothly across the entire colorful Year-3000 2D skyline.
@@ -3396,14 +3794,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный 2D-портрет Евгения рядом с безупречной белой антенной VARIUS на фоне сияющего мегаполиса 3000 года (тёплая уверенная улыбка, 0:00–0:05). Затем DeLorean ныряет прямо в гигантскую светящуюся временную пневмотрубу — яркие мультяшные краски мгновенно вымываются в суровый чёрно-белый туман ночной Европы 1945 года (прямой стык со Сценой 15, `31-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant 2D Year-3000 cartoon hero outro snapping into gritty 1970s Soviet black-and-white photorealistic espionage cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: 2D cartoon DeLorean DMC-12 morphing mid-jump into photorealistic monochrome stainless-steel DeLorean with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Calm, dignified 2D animated close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses) with a warm confident closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) against the glowing Year-3000 skyline.
@@ -3450,14 +3852,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 14 (`30-S08`): на мокрой брусчатке туманной европейской улочки замирает DeLorean. Из машины с ледяным спокойствием выходит Евгений в классическом длинном тёмном шерстяном пальто, костюме с галстуком и шляпе, поправляет очки и бросает внимательный взгляд на тёмные окна чердака напротив.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema aesthetic, soft film grain, moody rain-slicked 1945 European cobblestone street, selective color ONLY on the crisp round blue VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome rain-gleaming stainless-steel DeLorean DMC-12 parked quietly in foggy 1945 European shadows with spotless white VARIUS PowerMax UNIBOX 22 antenna on roof (only the round blue logo shows subtle color).
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 14: mist curls around vintage cast-iron streetlamps on a quiet, rain-wet 1945 European cobblestone street as the monochrome DeLorean (@Image3) glides silently to a stop beside a shadowed archway.
@@ -3476,14 +3882,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** На тесном старинном чердаке при свете настольной лампы связист в наушниках отчаянно отстукивает ключом Морзе срочную шифровку, но ламповая радиостанция трещит белым шумом — стрелка сигнала падает в ноль! По улице проезжает чёрный ретро-фургон пеленгатора, время на исходе.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, moody chiaroscuro attic lighting, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome rain-gleaming stainless-steel DeLorean DMC-12 concealed discreetly in the foggy courtyard below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside a dimly lit wooden attic under drumming rain, a covert vintage vacuum-tube radio set glows softly beside a brass Morse telegraph key; a nervous civilian radio operator in headphones taps urgently, frowning as the analog signal needle drops to zero under heavy static.
@@ -3502,14 +3912,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Пока за окном снуют лучи прожекторов и дождь барабанит по черепице, Евгений хладнокровно открывает слуховое окно и выходит на скользкую ночную крышу с белой антенной VARIUS. Ни одного лишнего движения — только спокойный расчёт и точность профессионала.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, rainy European tiled rooftops at night, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome DeLorean DMC-12 parked quietly in the dark misty alley far below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, exact face, rectangular glasses glistening with raindrops, long dark overcoat unbuttoned for movement) steps effortlessly out through the attic dormer onto steep, rain-slicked slate roof tiles.
@@ -3528,14 +3942,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Евгений протягивает тонкий кабель к ламповой рации и аккуратно поворачивает панель VARIUS точно на восток, формируя узкий направленный луч, который невозможно перехватить боковым пеленгатором. На его лице — невозмутимая, едва заметная улыбка человека, который всегда на два шага впереди.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage thriller, selective blue ONLY on the VARIUS logo and radio wave, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome DeLorean DMC-12 waiting discreetly in the foggy courtyard below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Close-up of Evgeny's steady hands connecting the feed cable from the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) down into the attic dormer window while silver raindrops bead off the clean matte-white panel.
@@ -3554,14 +3972,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** На чердаке стрелка аналогового индикатора рации мгновенно взлетает на максимум! Помехи исчезают, лампа светится ровным чистым светом, и связист с облегчением отстукивает финальные точки-тире шифровки — передача подтверждена, миссия выполнена!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, tense emotional relief inside the attic radio room, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome DeLorean DMC-12 waiting discreetly in the foggy courtyard below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Back inside the shadowy attic, the analog signal needle on the vintage vacuum-tube radio snaps cleanly from zero all the way to 100% maximum — harsh static vanishes into crystal-clear pure Morse tone!
@@ -3580,14 +4002,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** Сняв белую антенну VARIUS с крыши, Евгений спокойно спускается во двор, проходит в паре шагов от пустой брусчатки, не ускоряя шаг ни на долю секунды, и укладывает антенну на крышу DeLorean. Разведчик растворяется в тумане так же тихо, как появился.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema, atmospheric foggy European courtyard at pre-dawn, selective blue ONLY on the VARIUS logo, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome stainless-steel DeLorean DMC-12 parked in the misty courtyard with spotless white VARIUS PowerMax UNIBOX 22 antenna re-mounted on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, long dark overcoat, fedora, rectangular glasses) strides unhurriedly out of the stone archway into thick pre-dawn European mist, carrying the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) with effortless elegance.
@@ -3606,14 +4032,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** DeLorean с Евгением бесшумно выезжает на старинный каменный мост, утопающий в утреннем тумане. Фары прорезают серую мглу, флюкс-контуры наливаются чистым синим светом — на ретро-табло проступают координаты сказочного космоса будущего!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white 35mm espionage cinema building toward sci-fi portal bloom, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome stainless-steel DeLorean DMC-12 accelerating across a foggy European stone bridge with glowing electric-blue flux coils and spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The stainless-steel DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) rolls out of the misty alley onto a grand, deserted 1945 European stone bridge veiled in thick morning fog.
@@ -3632,14 +4062,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, bald 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** крупный ч/б портрет Евгения в пальто и шляпе рядом с белой антенной VARIUS с единственным цветным синим логотипом на фоне туманного моста (сдержанная мудрая улыбка, 0:00–0:05). Затем DeLorean на 88 миль/ч уходит в туманный портал — и суровый ч/б мир расцветает тёплыми акварельными красками советской рисованной 2D-фантастики с инопланетными цветами (прямой стык со Сценой 16, `32-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic 1970s Soviet black-and-white espionage hero outro blooming magically into warm hand-painted 1980s Soviet 2D watercolor sci-fi animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Monochrome DeLorean DMC-12 transforming mid-portal into warm hand-painted 1980s Soviet 2D animated DeLorean with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Calm, dignified black-and-white close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses, dark wool spy overcoat and fedora) with a subtle wise closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2, crisp round blue logo as the sole color).
@@ -3686,14 +4120,18 @@ NEGATIVE: political symbols, military insignia, armbands, flags, uniforms, talki
 
 **Действие:** Прямой стык с финалом Сцены 15 (`31-S08`): рисованный DeLorean выкатывается на поляну сказочной инопланетной планеты рядом с уютным округлым космолётом. Евгений выходит в комбезе бортмеханика с гаечным ключом в кармане, поправляет очки и скептически качает головой, пока ему на плечо прилетает забавная разноцветная птица-говорун.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with soft ink lines and luminous gouache watercolor backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, whimsical alien planet meadow.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 1980s Soviet 2D animated stainless-steel DeLorean DMC-12 with soft watercolor highlights and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 15: the hand-painted 2D animated DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) coasts gently across a pastel alien meadow of glowing blue umbrella-flowers beside a cozy rounded retro-Soviet starship.
@@ -3712,14 +4150,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внутри уютной рубки космолёта мигают цветные лампочки пульта, экран связи с Землёй затянут сиреневыми инопланетными помехами, а команда с тревогой смотрит на карту галактики. Евгений-механик качает головой с комично-ворчливой миной, но тут же решительно берёт инструмент и белую антенну VARIUS!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with rich gouache interior backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, cozy retro-futuristic starship bridge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 visible through the starship's round porthole outside.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside the cozy curved bridge of the retro-Soviet starship, glowing pastel console buttons blink frantically while the large circular Earth-comms viewport crackles with swirling violet cosmic static.
@@ -3738,14 +4180,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений поднимается по выдвижной лесенке прямо на округлый металлический корпус космолёта, бережно держа белую антенну VARIUS. Вокруг кружатся прозрачные инопланетные светлячки и поющие цветы-колокольчики, а любопытная птица-говорун летит рядом, словно проверяя работу мастера.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with whimsical floating alien light-motes, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 parked on the glowing meadow beside the starship's landing struts.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, 2D Soviet animation style, olive-blue mechanic jumpsuit, rectangular glasses) climbs steadily up a retractable folding ladder onto the gleaming rounded upper hull of the starship carrying the spotless white VARIUS PowerMax UNIBOX 22 panel (@Image2).
@@ -3764,14 +4210,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На место старой сломанной тарелки Евгений мастерски монтирует безупречную белую панельную антенну **VARIUS PowerMax UNIBOX 22**, затягивает болты ключом и подключает бортовой кабель космолёта. Белая панель с синим логотипом смотрится на обшивке звездолёта как родная!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation with crisp expressive engineering detail, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 gleaming on the meadow below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Close-up in warm hand-drawn 2D animation: Evgeny (@Image1, exact face and rectangular glasses) seats the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2, crisp round blue logo) squarely onto the starship's dorsal mast.
@@ -3790,14 +4240,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из круглого синего логотипа VARIUS на обшивке космолёта вырывается сияющий акварельно-синий луч связи! Камера летит вслед за ним сквозь разноцветные туманности, кольца Сатурна и звёздную пыль — сигнал без единой потери долетает до голубой Земли!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Magical hand-painted 1980s Soviet 2D cosmic animation with swirling gouache nebulae and starry space vistas, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 shining softly beside the starship on the alien planet.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A radiant, pure electric-blue signal beam erupts gracefully from the round blue logo of the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) atop the starship hull, piercing straight into the starry painted cosmos.
@@ -3816,14 +4270,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На главном экране рубки космолёта пропадают все помехи — загорается кристально чёткая картинка цветущей Земли и пять сияющих палок сигнала! Экипаж обнимается, птица-говорун танцует на пульте, а Евгений-механик скромно прячет довольную улыбку, поправляя очки.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm joyful hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, celebratory starship bridge.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 waiting outside on the sunlit alien meadow.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside the cozy starship bridge, the big circular viewport flashes crystal clear — revealing a vibrant painted view of Earth and five glowing green-and-blue signal bars locked solid!
@@ -3842,14 +4300,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Космолёт мягко взмывает в сиреневое небо, мигая благодарными огнями, а Евгений возвращает белую антенну VARIUS на крышу DeLorean и машет на прощание птице-говоруну. Машина времени набирает ход по акварельной поляне, оставляя за собой синие звёздные искры!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation, full-bleed 16:9 frame edge-to-edge, 720p, farewell departure on a whimsical alien planet.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated stainless-steel DeLorean DMC-12 accelerating across the alien meadow with glowing blue flux bands and spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Outside on the pastel meadow, the rounded retro-Soviet starship lifts smoothly skyward on gentle glowing thrusters, blinking friendly farewell lights as its Earth link shines strong.
@@ -3868,14 +4330,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** тёплый рисованный 2D-портрет Евгения в комбезе бортмеханика рядом с безупречной белой антенной VARIUS на фоне инопланетных цветов и звёзд (добрая улыбка, 0:00–0:05). Затем DeLorean на 88 миль/ч ныряет в звёздный портал — и выкатывается прямо на солнечную просёлочную дорогу уютной русской деревни с берёзами и деревянным домиком (прямой стык со Сценой 17, `33-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-painted 1980s Soviet 2D sci-fi animation hero outro transitioning into classic 1970s Soviet 2D village animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-painted 2D animated DeLorean DMC-12 emerging onto a sunlit Russian village dirt road with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Warm, charming 1980s Soviet 2D hand-painted close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses, olive-blue mechanic jumpsuit) with a gentle proud closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) framed by alien stars.
@@ -3922,14 +4388,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 16 (`32-S08`): DeLorean остаётся припаркованным у берёз, а Евгений в узнаваемом длинном плаще почтальона, шапке-ушанке и своих фирменных очках весело катит по деревенской улице на старинном велосипеде с привязанной на багажнике белой антенной VARIUS и посылкой к уютному деревянному домику!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with cozy watercolor countryside backgrounds, full-bleed 16:9 frame edge-to-edge, 720p, sunny Russian village.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 1970s Soviet 2D animated DeLorean DMC-12 parked neatly under swaying white birch trees beside a wooden fence.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 16: the 2D animated DeLorean (@Image3) sits parked peacefully beneath golden-sunlit birch trees along a blooming Russian village dirt lane as butterflies flutter by.
@@ -3948,14 +4418,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Ключевой визуальный гэг под озвучку Евгения (без речи и шевеления губ!): хозяин домика, кот и пёс радостно тянутся за белой антенной VARIUS, но Евгений хитро прижимает её к груди, комично качает головой и выразительно грозит пальцем — мол, просто так в руки не отдам, сначала сам сделаю замер и повешу правильно!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with expressive pantomime acting, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated DeLorean DMC-12 visible down the sunny birch lane behind the wooden fence.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On the wooden cottage porch, a cheerful cartoon boy, striped village cat, and friendly dog reach eagerly toward the parcel box as Evgeny (@Image1, postman coat, ushanka hat, rectangular glasses, lips closed, zero speaking) pulls out the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2).
@@ -3974,14 +4448,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений разворачивает бумажную карту базовых станций и включает портативный анализатор спектра! Он деловито обходит огород и двор, сверяя уровень сигнала разных вышек сотовой связи — возле забора мешают деревья (слабый сигнал), а кот и пёс важно шагают следом с блокнотом.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation blending cozy countryside charm with real RF engineering, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated DeLorean DMC-12 parked nearby under the birch trees.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, postman coat, ushanka, rectangular glasses) spreads out a colorful paper cell-tower coverage map on the wooden porch bench, pointing out three distant radio towers marked beyond the hills.
@@ -4000,14 +4478,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений ставит деревянную лестницу к резному фронтону, уверенно поднимается к самой высокой точке крыши домика и поднимает прибор выше крон берёз — на экране анализатора спектра мгновенно появляется чистейший пик далёкой вышки! Вот оно — то самое нужное место!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, sweeping sunlit countryside skyline from a cottage roof, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated DeLorean DMC-12 gleaming down the birch lane below.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, postman coat, ushanka, rectangular glasses) climbs smoothly up a wooden ladder to the carved gable peak of the village cottage, holding his RF spectrum analyzer high above the birch treetops.
@@ -4026,14 +4508,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Почтальон-радист аккуратно закрепляет на кронштейне под коньком безупречную белую антенну **VARIUS PowerMax UNIBOX 22**, точно выставляет азимут по компасу и анализатору, затягивает гайки и аккуратно уводит кабель под карниз — работа настоящего мастера!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation with crisp engineering precision, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated DeLorean DMC-12 parked neatly along the village lane.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On the sunlit wooden gable of the cottage, Evgeny (@Image1, exact face and glasses under his ushanka) mounts the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2, crisp round blue logo) onto a sturdy bracket.
@@ -4052,14 +4538,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внутри домика и во дворе на телефонах, планшете и роутере мгновенно вспыхивают полные 5 зелёных палок 5G! Видеозвонок и интернет летают, пёс радостно фотографирует на смартфон, кот мурлычет на ноутбуке, а благодарные жители угощают довольного Евгения горячим чаем с баранками!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D village cartoon animation, joyful cozy celebration, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated DeLorean DMC-12 parked peacefully under the birch trees.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Inside the sunlit village cottage, the router LEDs flash bright green and the boy's tablet and smartphone snap instantly to five full glowing 5G signal bars with lightning-fast video streaming!
@@ -4078,14 +4568,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Пора в следующую эпоху! Евгений прощается с деревней, садится на велосипед рядом с едущим на автопилоте DeLorean (на крыше сияет белая антенна VARIUS), лихо крутит педали — и велосипед разгоняется плечом к плечу с машиной времени, пока вокруг обоих не вспыхивают синие флюкс-искры!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Classic warm hand-drawn 1970s–1980s Soviet 2D cartoon animation with playful high-speed comic action, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D animated stainless-steel DeLorean DMC-12 rolling alongside Evgeny's bicycle with glowing electric-blue flux coils and spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Waving goodbye to the cheering boy, cat, and dog at the wooden gate, Evgeny (@Image1, postman coat flapping heroically, ushanka hat, rectangular glasses) hops onto his vintage bicycle right beside the autopilot DeLorean (@Image3) with its spotless white VARIUS antenna (@Image2).
@@ -4104,14 +4598,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** добрый рисованный 2D-портрет Евгения в плаще и ушанке почтальона рядом с безупречной белой антенной VARIUS на фоне солнечной деревни (тёплая хитрая улыбка, 0:00–0:05). Затем велосипед и DeLorean на 88 миль/ч врываются в синий портал — и вылетают прямо в туманный викторианский Лондон XIX века под бой Биг-Бена и шипение паровых кэбов (прямой стык со Сценой 18, `34-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Warm hand-drawn 1970s Soviet 2D village animation hero outro transforming into lavish photorealistic 19th-century Victorian steampunk cinema cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Hand-drawn 2D DeLorean DMC-12 morphing mid-portal into brass-trimmed Victorian steampunk stainless-steel DeLorean with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Warm, endearing 1970s Soviet 2D animated close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair under postman ushanka hat, rectangular dark-rimmed glasses, postman coat) with a warm knowing closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) against sunny Russian birches.
@@ -4158,14 +4656,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 17 (`33-S08`): на туманной мостовой Лондона XIX века у величественного клуба путешественников стоит DeLorean в латунном стимпанк-обвесе с белой антенной VARIUS. Евгений в элегантном твидовом сюртуке, жилете и цилиндре (в своих очках!) смотрит на гигантскую карту мира и щёлкает золотыми карманными часами — отсчёт 80 дней пошёл!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Lavish photorealistic 19th-century Victorian steampunk adventure cinema in Jules Verne style, full-bleed 16:9 frame edge-to-edge, 720p, gaslit London and grand travelers' club.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Photorealistic stainless-steel DeLorean DMC-12 customized with gleaming brass steampunk trim, pressure gauges, and spotless white VARIUS PowerMax UNIBOX 22 antenna on roof.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 17: gaslamps glow warmly through Victorian London fog as the brass-trimmed steampunk DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) halts outside an ornate 19th-century gentleman's explorers' club.
@@ -4184,14 +4686,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** На огромной механической карте-табло вспыхивают красные пометки: ураган порвал трансатлантические телеграфные провода, расписание паровозов и пароходов сорвано, и путешественники рискуют проиграть пари! Но Евгений спокойно достаёт белую панельную антенну VARIUS — ему провода не нужны!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century Victorian steampunk adventure drama, full-bleed 16:9 frame edge-to-edge, 720p, snapped telegraph wires and storm crisis.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 loaded onto a gleaming 19th-century railway flatbed car with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Quick dramatic montage: snapping copper telegraph wires whipping violently in a gale, dead brass Morse sounders falling silent in Victorian dispatch offices, and worried stationmasters throwing up their hands.
@@ -4210,14 +4716,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Гигантский латунно-чёрный паровоз XIX века на всех парах мчится по бескрайним прериям, а на открытой платформе закреплён стимпанк-DeLorean! Евгений удерживает цилиндр от встречного ветра и разворачивает на крыше вагона белую антенну VARIUS, связываясь прямо с портом на другом краю континента!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 19th-century steampunk railway action, full-bleed 16:9 frame edge-to-edge, 720p, roaring steam locomotive racing across golden prairies.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 secured atop an open Victorian railway flatbed behind the steaming locomotive, spotless white VARIUS antenna mounted high.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A colossal polished-brass and black-iron 19th-century steam locomotive thunders across sunlit golden prairies, billowing dramatic white steam plumes as it races against time.
@@ -4236,14 +4746,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Благодаря стабильной связи VARIUS Евгений прямо на ходу получает обновлённые координаты шторма на латунно-цифровом навигаторе и подаёт знак машинисту перевести стрелку на экспресс-ветку к гавани — поезд успевает к причалу за считанные секунды до отплытия!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century steampunk adventure thriller, full-bleed 16:9 frame edge-to-edge, 720p, racing the clock to catch the ocean paddle steamer.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 rolling smoothly off the railway flatbed onto a bustling Victorian harbor pier.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] In the glowing brass-and-glass railcar cabin, Evgeny (@Image1, rectangular glasses, tweed waistcoat) reads a crisp five-bar green signal feed from the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) showing the exact harbor departure timing.
@@ -4262,14 +4776,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Огромный двухтрубный колёсный пароход режет гигантские штормовые волны Атлантики под ливнем и молниями! Компас крутится, капитан теряет ориентир, но Евгений на мостике направляет белую антенну **VARIUS PowerMax UNIBOX 22** сквозь грозовую мглу — чистый синий луч мгновенно ловит маяк и выводит корабль на кратчайший курс!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Epic photorealistic 19th-century ocean storm steampunk adventure, full-bleed 16:9 frame edge-to-edge, 720p, giant paddlewheel steamer battling raging seas.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 lashed securely on the storm-swept main deck of the Victorian paddle steamer.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Colossal dark-blue ocean swells crash dramatically against the churning red-and-brass paddlewheels of a grand 19th-century steamship plunging through a roaring lightning storm.
@@ -4288,14 +4806,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Сквозь утренний туман пароход входит в Темзу, стимпанк-DeLorean срывается с трапа к дверям клуба путешественников! Внутри массивные напольные часы готовятся пробить роковой 80-й день — двери распахиваются на последнем ударе маятника, Евгений с улыбкой поднимает белую антенну VARIUS, и весь зал взрывается овациями!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Triumphant photorealistic 19th-century Victorian adventure climax, full-bleed 16:9 frame edge-to-edge, 720p, winning the 80-day wager at the stroke of the clock.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 skidding triumphantly to a halt outside the sunlit Victorian club doors.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Morning sunlight breaks over the Thames as the brass-trimmed DeLorean (@Image3) rockets off the harbor pier and skids smartly up to the grand stone steps of the London explorers' club.
@@ -4314,14 +4836,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Выйдя на солнечную набережную Темзы, Евгений садится в свой латунный DeLorean с антенной VARIUS на крыше. Машина разгоняется по широкому каменному мосту, и вдруг прямо перед ней в небе раскрывается сияющий воздушный портал, поднимающий машину вверх к облакам!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic 19th-century Victorian steampunk fantasy departure, full-bleed 16:9 frame edge-to-edge, 720p, DeLorean ascending into a skyward portal above London.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Brass-trimmed steampunk DeLorean DMC-12 racing across a Victorian London stone bridge with glowing electric-blue flux coils and spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] On a grand sunlit Victorian stone bridge spanning the Thames, Evgeny (@Image1, tweed coat, top hat, rectangular glasses) tips his hat to cheering Londoners and slides smoothly into the brass-trimmed DeLorean (@Image3).
@@ -4340,14 +4866,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Финал серии под озвучку Евгения (рот закрыт!):** благородный портрет Евгения в костюме джентльмена-путешественника рядом с безупречной белой антенной VARIUS на фоне Биг-Бена и латунного глобуса (спокойная гордая улыбка, 0:00–0:05). Затем небесный портал на 88 миль/ч подхватывает Евгения и DeLorean прямо в облака — и мир вокруг превращается в озорную советскую перекладную 2D-анимацию в духе «Капитана Врунгеля» с огромным полосатым воздушным шаром (прямой стык со Сценой 19, `35-S01`)!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Photorealistic Victorian steampunk hero outro transforming playfully into vibrant eccentric 1970s Soviet cutout/collage 2D animation cliffhanger, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Steampunk DeLorean DMC-12 morphing mid-sky into playful paper-cutout 2D animated DeLorean floating beside a giant striped hot-air balloon.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER HERO PORTRAIT: Dignified, warm close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses, Victorian tweed coat and waistcoat) with a proud confident closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) with golden Victorian London gleaming behind him.
@@ -4394,14 +4924,18 @@ NEGATIVE: talking lips, open mouth speaking, bald head, AI voice, gibberish spee
 
 **Действие:** Прямой стык с финалом Сцены 18 (`34-S08`): в озорном коллажном 2D-мире над стилизованной африканской саванной и жирафами плывёт огромный полосатый воздушный шар! В плетёной гондоле рядом с закреплённой на борту белой антенной VARIUS стоит Евгений в лихой капитанской фуражке исследователя и своих очках, с улыбкой глядя в подзорную трубу.
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation in Captain Vrungel style, playful geometric character shapes, tactile paper textures, stylized clouds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Playful paper-cutout 2D animated DeLorean DMC-12 gliding cheekily on a striped parachute canopy beside the hot-air balloon with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Direct opening bridge from Scene 18: a colossal red, yellow, and turquoise striped hot-air balloon drifts jauntily across a vivid paper-cutout sky of swirling geometric clouds above stylized collage African savannahs, palm trees, and cheerful geometric giraffes.
@@ -4420,14 +4954,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Внезапно налетает гротескный бумажный шторм! Закрученные в спираль чёрные тучи дуют изо всех сил, стая озорных разноцветных африканских птиц путает верёвки гондолы, компас вертится волчком, а шар начинает комично крутиться над бушующей саванной!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dynamic comic storm chaos with swirling cut-paper clouds and expressive birds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Paper-cutout 2D animated DeLorean DMC-12 bobbing comically on its striped parachute in the swirling winds.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Grotesque dark-indigo cutout thunderclouds puff up with comical cheeks and blow fierce diagonal wind-lines across the sky, tossing the giant striped hot-air balloon into wild zigzag dips.
@@ -4446,14 +4984,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Евгений не паникует: с весёлым азартом бывалого капитана он ловко перебрасывает балластный мешок, одним точным движением распутывает морской узел на канатах и разворачивает на поворотной штанге гондолы безупречную белую антенну **VARIUS PowerMax UNIBOX 22** навстречу грозовому фронту!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, clever slapstick nautical skill inside the swaying gondola, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Paper-cutout 2D animated DeLorean DMC-12 steadying beside the balloon.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] With snappy comic agility, Evgeny (@Image1, explorer cap, rectangular glasses, determined grin) yanks one master rope — instantly untangling the entire knotty web of balloon rigging with a musical zip!
@@ -4472,14 +5014,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Из круглого синего логотипа VARIUS прямо сквозь чёрные бумажные грозовые тучи бьёт ослепительный геометрический синий луч связи! Он буквально «раздвигает» грозу, мгновенно успокаивает взбесившийся компас, и на навигационной карте загорается чёткий безопасный воздушный коридор!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, dazzling stylized electric-blue signal beam parting collage thunderclouds, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Paper-cutout 2D animated DeLorean DMC-12 glowing softly on its parachute line in the clearing sky.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] A bold, crisp electric-blue radio beam blasts straight out of the round blue logo on the spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2), slicing cleanly right through the dark cutout thunderclouds!
@@ -4498,14 +5044,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Под весёлый марш полосатый воздушный шар плавно скользит над сияющей голубой рекой, радугой и приветливыми зверями саванны! Озорные птицы теперь сами весело летят строем рядом с гондолой, а воздушный шар и парашютный DeLorean триумфально приземляются на солнечной поляне экспедиции!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation, joyful sunlit expedition landing, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Paper-cutout 2D animated DeLorean DMC-12 landing smoothly on its wheels beside the striped hot-air balloon.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Sailing effortlessly along the glowing blue VARIUS signal path, the giant striped hot-air balloon glides above a sparkling zigzag paper-cut river, a vivid collage rainbow, and cheering savannah animals.
@@ -4524,14 +5074,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** Экспедиция завершена победой! Евгений с улыбкой переносит безупречную белую антенну VARIUS с гондолы воздушного шара обратно на крышу своего DeLorean. Вокруг него в воздухе на миг проплывают весёлые коллажные открытки-силуэты всех 17 пройденных эпох — от Дикого Запада и Хана Соло до Штирлица и Печкина!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Vibrant eccentric 1970s Soviet paper-cutout collage 2D animation with nostalgic glowing postcards of all 17 eras, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Paper-cutout 2D animated DeLorean DMC-12 with spotless white VARIUS antenna mounted proudly on roof, ready for the grand return home.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] Evgeny (@Image1, exact face and glasses, explorer cap) unbolts the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2) from the balloon gondola and locks it proudly back onto the roof of the DeLorean (@Image3).
@@ -4550,14 +5104,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** DeLorean с Евгением и белой антенной VARIUS на крыше срывается в финальный разгон на 88 миль/ч! Впереди раскрывается грандиозный радужный временной портал, где перекладная анимация, 2D-акварель, ч/б нуар и неоновые искры сливаются в чистый электрически-синий свет пути домой!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Exhilarating transition from eccentric 2D cutout animation through a kaleidoscopic rainbow temporal vortex into crisp photorealistic cinema, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: DeLorean DMC-12 accelerating from 2D cutout style into gleaming photorealistic stainless steel inside a grand rainbow temporal vortex with spotless white VARIUS antenna.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] The cutout-style DeLorean (@Image3) with its spotless white VARIUS PowerMax UNIBOX 22 antenna (@Image2) blasts forward across the sunlit savannah clearing, leaving twin blazing fire-tracks behind its spinning wheels.
@@ -4576,14 +5134,18 @@ NEGATIVE: bald head, AI voice, gibberish speech, distorted face, extra fingers, 
 
 **Действие:** **Грандиозный финал всего 17-серийного сезона под озвучку Евгения (рот закрыт!):** кристально чистый фотореалистичный портрет Евгения рядом с безупречной белой антенной **VARIUS PowerMax UNIBOX 22** на солнечной загородной дороге 2026 года (тёплая гордая улыбка, рот закрыт, 0:00–0:05). Затем сияющий DeLorean спокойно выезжает из рассеивающегося синего портала домой в мирный солнечный 2026 год — и в последние две секунды ретро-табло времени на приборке игриво подмигивает новой загадочной датой для 2-го сезона!
 
-**Референсы:** `@Image1` = `projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg`, `@Image2` = `projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg`, `@Image3` = `projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg`
+**Референсы для прикрепления (порядок @Image):** [@Image1 · лицо и внешний вид Евгения — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg) · [@Image2 · антенна VARIUS PowerMax UNIBOX 22 — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg) · [@Image3 · DeLorean с антенной VARIUS — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg)
 
 ```text
 Uplifting photorealistic cinema grand season finale, crystal-clear sunny 2026 daytime homecoming, full-bleed 16:9 frame edge-to-edge, 720p.
 REFERENCES:
 - @Image1: Evgeny Radist (exact face, short brown hair, rectangular dark-rimmed glasses).
 - @Image2: spotless matte-white rounded-square VARIUS PowerMax UNIBOX 22 panel antenna with crisp centered round blue VARIUS logo.
-- @Image3: Gleaming photorealistic stainless-steel DeLorean DMC-12 time machine with spotless white VARIUS PowerMax UNIBOX 22 antenna on roof, safely home in sunny 2026.
+- @Image3: Canonical stainless-steel DeLorean DMC-12 base reference. Use only its recognizable body proportions, gull-wing-door silhouette, wheelbase, flux hardware and VARIUS roof-mount geometry; do NOT copy the 2026 stormy setting, lighting, photorealistic finish, camera angle or composition. The current shot's era-specific modifications and art medium are authoritative.
+REFERENCE PRIORITY: @Image1 = face identity only (facial proportions, short brown hair and rectangular glasses); outfit is controlled by this shot; @Image2 = exact VARIUS product geometry and centered blue logo only; keep it a single solid enclosure, ignore the sheet's studio background/layout; @Image3 = canonical DeLorean DMC-12 body proportions, gull-wing silhouette, flux hardware and VARIUS roof-mount geometry only; NOT an era, location, lighting, composition or art-style authority. Each image controls only its assigned domain; the shot's action, camera, era, lighting and art direction control everything else. Restyle every referenced subject into this shot's declared era and medium; no pasted photoreal elements in 2D scenes.
+CHARACTER APPEARANCE / IDENTITY LOCK:
+EVGENY RADIST: @Image1 is the absolute face-identity authority when attached. Preserve the same recognizable middle-aged male face (about 50), short brown hair, clean-shaven face and rectangular dark-rimmed glasses; keep natural adult body proportions stable. The outfit and headwear are the exact variant stated in this shot, never borrowed from another era. In 2D/illustrated shots translate these traits into the declared medium; never paste a photoreal face into the artwork.
+FRAME FILL: Fill the entire 16:9 canvas edge-to-edge. The image must reach all four edges with no black bars, letterbox, pillarbox, borders, margins or empty bands.
 
 TIMELINE:
 [0:00–0:05] VOICEOVER GRAND FINALE HERO PORTRAIT: Warm, dignified photorealistic close-up portrait of Evgeny Radist (@Image1, exact face, short brown hair, rectangular dark-rimmed glasses, dark field engineer jacket) with a proud, relaxed closed-mouth smile (lips strictly closed, zero speaking, zero mouth movement) beside the spotless white VARIUS PowerMax UNIBOX 22 panel antenna (@Image2) bathed in bright sunlit 2026 sky.

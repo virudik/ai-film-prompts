@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "project": "radist",
-  "updated_at": "2026-12-20T08:30:00Z",
+  "updated_at": "2026-12-22T00:00:00Z",
   "source": "Канонические персонажи и ключевые активы проекта «Радист» (Евгений Радист, антенны VARIUS PowerMax UNIBOX 22, сквозная машина времени DeLorean 2026 / 1885 / ч/б 1930-е / ржавый Mad Max DeLorean × V8-Перехватчик).",
   "characters": [
     {
@@ -26,7 +26,13 @@
         10,
         11,
         12,
-        13
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
       ],
       "model_sheet": {
         "source": "Канонические листы Евгения Радиста по реальным фото с канала (Сцена 1)",
@@ -59,6 +65,7 @@
         {
           "label": "Назад в будущее: 2026 → Дикий Запад (1885) → ч/б 1930-е",
           "scenes": [
+            3,
             4
           ],
           "notes": "Чёрная футболка (2026), ковбойская шляпа и жилет (1885), плащ и фетровая шляпа нуара (ч/б 1930-е)."
@@ -168,7 +175,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "images": [
         {
@@ -188,13 +196,27 @@
     {
       "id": "varius-powermax-unibox-22",
       "name": "Антенна VARIUS PowerMax UNIBOX 22",
-      "notes": "Главный сквозной продукт VARIUS во всех 4 сценах: чистая белая квадратная панель с круглым синим логотипом VARIUS.",
+      "notes": "Главный сквозной продукт VARIUS во всех 19 сценах проекта; форма, белый монолитный корпус и круглый синий логотип — неизменяемые продуктовые признаки. В каждом художественном стиле изображать в стилистике сцены, не менять конструкцию.",
       "scenes": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
       ],
       "images": [
         {
@@ -205,12 +227,26 @@
     },
     {
       "id": "delorean-time-machine-arc",
-      "name": "DeLorean DMC-12 — сквозная машина времени (Сцены 3–5)",
-      "notes": "Арка путешествий Евгения (3 самодостаточные серии): Сцена 3 (2026 → Дикий Запад 1885) → Сцена 4 (ч/б 1930-е Нуар) → Сцена 5 (ржавый Mad Max DeLorean × V8-Перехватчик).",
+      "name": "DeLorean DMC-12 — сквозная машина времени (Сцены 3–19)",
+      "notes": "Сквозной автомобиль в эпохах 1–17 (Сцены 3–19). Базовый референс 2026 задаёт только силуэт/геометрию, двери-крылья, колёсную базу, flux hardware и положение VARIUS; эпоха, окружение, отделка и художественная техника задаются конкретной сценой и её утверждёнными референсами.",
       "scenes": [
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
       ],
       "images": [
         {
@@ -249,5 +285,21 @@
         }
       ]
     }
-  ]
+  ],
+  "reference_policy": {
+    "authority_order": [
+      "identity reference for character face",
+      "approved exact product reference",
+      "approved exact environment/location reference",
+      "scene-specific costume/era/vehicle variant reference",
+      "composition helper"
+    ],
+    "rules": [
+      "Each image controls only its declared domain; a composite image never becomes global identity authority.",
+      "For 2D/collage/animation scenes 14–19, translate face, antenna and DeLorean into the scene's medium; do not paste photorealistic elements into the artwork.",
+      "The base 2026 DeLorean image is geometry-only for scenes 6–19; it does not define era styling, location, lighting, palette or composition.",
+      "VARIUS PowerMax UNIBOX 22 remains a single solid white panel with a centered round blue logo; no opening, melting, extra panels or changed branding."
+    ],
+    "scene_specific_assets_required": "Scenes 6–19 require an approved era/location/style anchor and era-specific DeLorean design reference before READY or launch; see references/scenes/scene-N/manifest.json."
+  }
 }

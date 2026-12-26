@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "project": "radist",
+  "scene_id": 11,
+  "scene_title": "80-е / VHS-боевик",
+  "updated_at": "2026-12-22",
+  "master_source": "projects/radist/video-prompts.md",
+  "reference_assets": [
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg",
+      "role": "identity: face, hair and glasses only; outfit is shot-specific",
+      "git_blob_sha": "2446be1bd224715bdfb01bc7581e8405bffdf72e",
+      "sha256": null,
+      "used_as": [
+        "@Image1"
+      ],
+      "shot_ids": [
+        "27-S01",
+        "27-S02",
+        "27-S03",
+        "27-S04",
+        "27-S05",
+        "27-S06",
+        "27-S07",
+        "27-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg",
+      "role": "product: exact white panel geometry and centered blue VARIUS logo",
+      "git_blob_sha": "39b9f6b2c56f77b5d1a4da2f66bc5a04eabb36ec",
+      "sha256": null,
+      "used_as": [
+        "@Image2"
+      ],
+      "shot_ids": [
+        "27-S01",
+        "27-S02",
+        "27-S03",
+        "27-S04",
+        "27-S05",
+        "27-S06",
+        "27-S07",
+        "27-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg",
+      "role": "DeLorean geometry/flux/roof mount only; not epoch or style",
+      "git_blob_sha": "036a7e8c801d1a8524d317701c6e7be785d7c8f2",
+      "sha256": null,
+      "used_as": [
+        "@Image3"
+      ],
+      "shot_ids": [
+        "27-S01",
+        "27-S02",
+        "27-S03",
+        "27-S04",
+        "27-S05",
+        "27-S06",
+        "27-S07",
+        "27-S08"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "27-S01",
+      "title": "Ш01 — Родная эпоха DeLorean: ночное шоссе Майами 1984 · 0:00–0:15 · 27-S01",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S02",
+      "title": "Ш02 — Мёртвые рации 80-х и появление ночного преследователя · 0:15–0:30 · 27-S02",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S03",
+      "title": "Ш03 — Ночная погоня по мостам и эстакадам Майами · 0:30–0:45 · 27-S03",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S04",
+      "title": "Ш04 — Технология будущего в 1984-м: развёртывание VARIUS · 0:45–1:00 · 27-S04",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S05",
+      "title": "Ш05 — Настройка сквозь аналоговый эфир 80-х · 1:00–1:15 · 27-S05",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S06",
+      "title": "Ш06 — Синий импульс VARIUS озаряет весь ночной Майами! · 1:15–1:30 · 27-S06",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S07",
+      "title": "Ш07 — Победа ретро-вейва у ночного океана · 1:30–1:45 · 27-S07",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    },
+    {
+      "shot_id": "27-S08",
+      "title": "Ш08 — Финал под озвучку Евгения + клиффхэнгер с пирса в глубины океана · 1:45–2:00 · 27-S08",
+      "refs": [
+        {
+          "slot": "@Image1",
+          "path": "projects/radist/references/scenes/scene-1/S17-EVGENY-HEAD-TURNAROUND.jpg"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/radist/references/scenes/scene-1/S17-ANTENNA-POWERMAX-UNIBOX-22-TURNAROUND-4VIEW.jpg"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        }
+      ]
+    }
+  ],
+  "required_additional_references": [
+    {
+      "id": "era-style-location-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved visual anchor for 80-е / VHS-боевик (environment, lighting, palette, production design and intended art medium)."
+    },
+    {
+      "id": "era-specific-delorean-anchor",
+      "required": true,
+      "status": "missing",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+    }
+  ],
+  "visual_qc": {
+    "state": "not_ready_missing_era_specific_assets",
+    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+  },
+  "launch_readiness": "blocked_missing_reference_pack",
+  "history": {
+    "do_not_overwrite_source_images": true,
+    "technical_success_is_not_approval": true
+  }
+}

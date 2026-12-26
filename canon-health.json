@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T09:41:15Z",
+  "checked_at": "2026-12-26T22:35:12Z",
   "status": "warn",
   "warnings": 3,
-  "info": 13,
+  "info": 16,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -51,6 +51,12 @@
     {
       "level": "info",
       "code": "ops-stale",
+      "text": "ops/HANDOFF-CLEANUP.md: проверялся 10.12.2026, больше 14 дней назад.",
+      "file": "ops/HANDOFF-CLEANUP.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
       "text": "ops/LAUNCHER-COORDINATION.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/LAUNCHER-COORDINATION.md"
     },
@@ -65,6 +71,12 @@
       "code": "ops-stale",
       "text": "ops/LAUNCHER-RECEIPT-PROVENANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/LAUNCHER-RECEIPT-PROVENANCE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/OWNER-BUTTONS.md: проверялся 08.12.2026, больше 14 дней назад.",
+      "file": "ops/OWNER-BUTTONS.md"
     },
     {
       "level": "info",
@@ -101,6 +113,12 @@
       "code": "ops-stale",
       "text": "ops/dance-model-comparison.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/dance-model-comparison.md"
+    },
+    {
+      "level": "info",
+      "code": "lock-expired",
+      "text": "Радист: замок проекта (chatgpt:work:radist-visual-qc-20261223) истёк 23.12 06:25 UTC и не снят; он считается свободным, но запись стоит убрать.",
+      "file": "projects/radist/canon-lock.json"
     }
   ]
 }
