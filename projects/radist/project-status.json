@@ -3,7 +3,7 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-27T01:45:21Z",
+  "synced_at": "2026-12-27T01:54:05Z",
   "revision_date": "27.12.2026",
   "master_declared_last_full_sync": "27.12.2026 · промты и блоки «Референсы для прикрепления» всех сцен Радиста кроме новогодних доведены до полного стандарта; Сцены 2 и 20 не менялись; уже отправленные шоты не перезапускаются.",
   "canonical_master_sha256": "10b1048efa77a9bf7dd88e3b6601fa6ad20c33a8ba0afe6cc2364f3ae85949f8",
@@ -40,12 +40,12 @@
   "latest_scene": 20,
   "reserved_scene_ids": [],
   "instruction_sync": {
-    "health": "stale",
+    "health": "ok",
     "snapshot_at": "2026-12-27T01:45:21.901Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": -0.0,
+    "age_hours_at_status_build": 0.145,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -122,8 +122,8 @@
   "warnings": [],
   "maintenance": {
     "instruction_verification": {
-      "state": "stale",
-      "age_hours": -0.0,
+      "state": "ok",
+      "age_hours": 0.145,
       "blocking": false
     },
     "topview_task_map": {
@@ -618,7 +618,7 @@
   },
   "audit_fingerprint": {
     "revision_date": "27.12.2026",
-    "synced_at": "2026-12-27T01:45:21Z",
+    "synced_at": "2026-12-27T01:54:05Z",
     "canonical_master_sha256": "10b1048efa77a9bf7dd88e3b6601fa6ad20c33a8ba0afe6cc2364f3ae85949f8",
     "canonical_revision_sha256": "12b66f1fee9bbf591881c14527a2447843b05cc0b02a7a12364db0e24f2760b9",
     "scene_count": 20,
@@ -648,7 +648,7 @@
     "work_items": [],
     "slow_scenes": [],
     "health": "ok",
-    "instruction_sync_health": "stale"
+    "instruction_sync_health": "ok"
   },
   "health": "ok",
   "checks": {
@@ -681,7 +681,8 @@
     "scene_meta_allowed_fields_valid": true,
     "scene_meta_dialogue_valid": true,
     "scene_meta_tags_valid": true,
-    "scene_meta_target_engine_valid": true
+    "scene_meta_target_engine_valid": true,
+    "instruction_mirrors_match_drive": true
   },
   "project": "radist",
   "project_name": "Радист"
