@@ -3,11 +3,13 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-27T19:40:33Z",
+  "checked_at": "2026-12-27T19:50:38Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "last full scan 180 min ago"
+    ],
     "boards": 16,
     "board_task_counts": {
       "0764f7c68c6a4c2daf023b1b52e633f7": 0,
@@ -27,9 +29,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 825
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 4,
+    "pages_scanned": 19,
+    "tasks_seen": 791,
+    "api_requests": 23,
     "detail_failed": []
   },
   "cursor": {
@@ -51,14 +53,14 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 825
     },
-    "last_full_scan_at": "2026-12-27T16:50:35Z"
+    "last_full_scan_at": "2026-12-27T19:50:38Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 2,
     "free": 4,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
@@ -71,8 +73,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 426,
-      "wait_seconds": 9611,
+      "queue_count": 403,
+      "wait_seconds": 8995,
       "process_seconds": null
     },
     {
@@ -84,8 +86,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 1006,
-      "wait_seconds": 26891,
+      "queue_count": 991,
+      "wait_seconds": 26274,
       "process_seconds": null
     }
   ],
@@ -97,7 +99,7 @@
       "created_at": "2026-12-27 00:51:07",
       "model": "Seedance 2.0",
       "unlimited": true,
-      "prompt_head": ""
+      "prompt_head": "Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
     },
     {
       "task_id": "a68fff1f16f04b37955ae84515db01cb",
@@ -106,15 +108,79 @@
       "created_at": "2026-12-27 01:01:31",
       "model": "Wan 3.0",
       "unlimited": true,
-      "prompt_head": ""
+      "prompt_head": "Mode: reference-to-video | Duration: 30s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
     }
   ],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [],
+  "recent_completions": [
+    {
+      "task_id": "77d7b14fcbca4916bd8444262933e5c4",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 10:20:46"
+    },
+    {
+      "task_id": "94305cfede384940a72128b1f16d2a98",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 01:31:02"
+    },
+    {
+      "task_id": "61ad92992b6b4298b76e0172364e2f96",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-27 01:22:45"
+    },
+    {
+      "task_id": "687d93a649d44ba494c58dbf2e5037c7",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "final_status": "success",
+      "completed_at": "2026-12-27 01:22:07"
+    },
+    {
+      "task_id": "759c8fe6fbf44280a5606a7ffe6f98bf",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 00:31:52"
+    },
+    {
+      "task_id": "509225c120ec4bcd8c6c4bb0a5360b2a",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 00:24:26"
+    },
+    {
+      "task_id": "3bde46225cc84443a8061ce7f99eb90c",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 00:23:44"
+    },
+    {
+      "task_id": "4ed49abe79c44556a650e1ac3fc3d473",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 00:23:34"
+    },
+    {
+      "task_id": "77ef578bd6d344c1840643e2805ee057",
+      "scene_id": null,
+      "mapping": "project_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 00:23:11"
+    }
+  ],
   "comparison": {
     "monitor_checked_at": "2026-12-27T19:20:35Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 2,
     "robot_occupied": 2,
     "consistent": true,
