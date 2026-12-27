@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "raznoe",
   "project_name": "Разное",
-  "checked_at": "2026-12-27T02:03:19+00:00",
-  "source_head": "58b33198714182138f73c34d2bb097cd407dd8a0",
-  "source_fingerprint": "317faf05b0ee43a532ac0fad7aa91636a1ee9f89953a50875b57577b583f296e",
+  "checked_at": "2026-12-27T02:23:46+00:00",
+  "source_head": "5b168c9670a7b53e3347c2333075ea52f6492fad",
+  "source_fingerprint": "40ec7c9a5e7f30b6e6504d3eb18627528c278bf2efd39c3da185aa6087066c86",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -154,8 +154,8 @@
     },
     {
       "file": "NEW-CHAT-HANDOFF.md",
-      "sha256": "e961d3fbbcba29875c8fb8ae10f9fe2d25d5e31fe865e84884d9d77cd79b6dcc",
-      "bytes": 29394
+      "sha256": "419319d0166096509853435849b65f6fbc12137ac9f666782c0d8f0a94293aed",
+      "bytes": 29798
     },
     {
       "file": "PROMPT-STYLE-GUIDE.md",
@@ -179,7 +179,7 @@
     },
     {
       "file": "instruction-sync-status.json",
-      "sha256": "874392507f7d45d0e1c04a692f5cee877b8c93bad3e5886c8f54764af2b80e68",
+      "sha256": "2970fe03d3271442722ff268fff94b6daa4feaf5344c060fa285fd2a431a20e3",
       "bytes": 5135
     },
     {
@@ -249,12 +249,12 @@
     },
     {
       "file": "shadow/current-checkpoint.md",
-      "sha256": "e961d3fbbcba29875c8fb8ae10f9fe2d25d5e31fe865e84884d9d77cd79b6dcc",
-      "bytes": 29394
+      "sha256": "419319d0166096509853435849b65f6fbc12137ac9f666782c0d8f0a94293aed",
+      "bytes": 29798
     },
     {
       "file": "shadow/takeover-brief.json",
-      "sha256": "0c2e56fb5a8f5e3cf6f2ccd4c1a0415593fffe6aa667c7f593bce9812803b515",
+      "sha256": "b1389c52f453cc8d42703adc8089767ab645b4242a790fa9c8405f65fff04670",
       "bytes": 32910
     },
     {

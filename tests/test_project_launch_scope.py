@@ -13,6 +13,23 @@ BOARD = 'e4156a8c422a4904b88b7bce6018b796'
 IDS = [f'1-W{n:02d}-WAN30' for n in range(1, 11)]
 
 
+def recorded_queue_items(queue, root=ROOT):
+    """Live items win; archived full records keep board/settings after the weekly trim."""
+    archive_rel = queue.get('archived_items_file') or 'archive/ops/topview-launch-queue-archive.json'
+    archive = json.loads((root / archive_rel).read_text())
+    by_id = {}
+    for item in archive.get('items') or []:
+        if isinstance(item, dict) and item.get('id'):
+            by_id[item['id']] = item
+    for item in queue.get('archived_items') or []:
+        if isinstance(item, dict) and item.get('id') and item['id'] not in by_id:
+            by_id[item['id']] = item
+    for item in queue.get('items') or []:
+        if isinstance(item, dict) and item.get('id'):
+            by_id[item['id']] = item
+    return by_id
+
+
 class ProjectLaunchScopeTests(unittest.TestCase):
     def setUp(self):
         self.config = json.loads((ROOT / 'ops/slot-backup.json').read_text())
@@ -36,13 +53,18 @@ class ProjectLaunchScopeTests(unittest.TestCase):
             lc.allowed_aspect_ratios(off, {'project': 'stikhiy'})
 
     def test_shared_queue_items_are_ready_free_and_on_own_board(self):
-        items = {i['id']: i for i in self.queue['items'] if i['id'] in IDS}
+        recorded = recorded_queue_items(self.queue)
+        items = {iid: recorded[iid] for iid in IDS if iid in recorded}
         self.assertEqual(sorted(items), IDS)
+        live_ids = [i['id'] for i in self.queue['items'] if i['id'] in IDS]
+        stub_ids = [i['id'] for i in self.queue.get('archived_items') or [] if i.get('id') in IDS]
+        self.assertEqual(live_ids, [])
+        self.assertEqual(sorted(stub_ids), IDS)
         for item in items.values():
             self.assertEqual((item['project'], item['board_id'], item['aspect_ratio']), ('stikhiy', BOARD, '9:16'))
             self.assertEqual((item['actual_resolution'], item['quantity'], item['max_credits'], item['max_new_submissions']), (720, 1, 0, 1))
             self.assertEqual((item['model'], item['mode']), ('Wan 3.0', 'omni_reference'))
-            # parts move to submitted/completed as they are launched
+            # parts move to submitted/completed as they are launched, then into archived_items
             self.assertIn(item['state'], ('waiting_for_slot', 'submitted', 'completed', 'done', 'success'))
             if item['state'] != 'waiting_for_slot':
                 self.assertTrue(item.get('task_id'), item['id'])

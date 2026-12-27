@@ -48,6 +48,19 @@
   "recent": [
     {
       "project": "radist",
+      "scene_id": 20,
+      "task_id": "94305cfede384940a72128b1f16d2a98",
+      "model": "Seedance 2.0",
+      "final_status": "success",
+      "finished_at": "2026-12-27T01:31:02Z",
+      "started_at": "2026-12-27T00:52:11Z",
+      "label": "20 · Ш03",
+      "part": "36-S03",
+      "recorded_at": "2026-12-27T02:10:00Z",
+      "confidence": "owner-identified as radist scene 20 shot 36-S03 v2; submitted prompt differs from current master, so the robot does not treat this as an exact prompt match"
+    },
+    {
+      "project": "radist",
       "scene_id": 2,
       "task_id": "2ea0f6bade1d4386b536d32efc7924a9",
       "model": "Seedance 2.0",
