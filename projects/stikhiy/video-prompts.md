@@ -3746,7 +3746,7 @@ REFERENCES:
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
 LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; no outhouses or booths in frame).
 Late autumn, overcast, wind, fallen yellow leaves. NO PEOPLE in frame at all — the veranda is empty.
-SHOT: medium shot of the empty wooden veranda: the grandfather's grey flat cloth cap (exactly the cap from @Image3, without the man) hangs alone on a nail by the door; an old empty wooden chair beside it; a gust of wind sways the cap slightly and rolls dry leaves across the floorboards; the cherry tree with bare branches is behind the railing.
+SHOT: medium shot of the empty wooden veranda: the grandfather's grey flat cloth cap hangs alone on a nail by the door. @Image3 shows Anatoly wearing that cap: take ONLY the cap, never his face, head or body; an old empty wooden chair beside it; a gust of wind sways the cap slightly and rolls dry leaves across the floorboards; the cherry tree with bare branches is behind the railing.
 CAMERA: slow dolly-in toward the cap, ending on a close-up of the cap.
 SOUND: wind, leaves scraping on boards, a creak of the chair; no music.
 
@@ -3856,7 +3856,7 @@ LOCATION: Soviet dacha yard, late August 1988: wooden house with a veranda, a ch
 
 PEOPLE IN FRAME — ONLY TWO: Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress (@Image5 @Image6); and Stakhiy — a toddler about one and a half years old, light-blond bare head, red-and-navy striped knit sweater, maroon shorts, red tights (@Image3). ABSOLUTELY NO other person anywhere: no grandfather, no man, no one walking in the background. The yard is empty and quiet.
 
-THE GRANDFATHER'S CAP — KEY MEMORY OBJECT, CLEARLY VISIBLE: on the top rim of the dark rain barrel, right next to Nina and the bench, in the foreground and in sharp focus, lies the grandfather's EMPTY grey tweed flat cap (the same grey tweed flat cap seen on the grandfather in @Image4). The cap is large and clearly readable in the frame, lit so its grey tweed texture stands out against the dark barrel; it is empty, nobody wears it, nobody touches it. A light breeze moves the leaves; drops fall from the cherry branches.
+THE GRANDFATHER'S CAP — KEY MEMORY OBJECT, CLEARLY VISIBLE: on the top rim of the dark rain barrel, right next to Nina and the bench, in the foreground and in sharp focus, lies the grandfather's EMPTY grey tweed flat cap. @Image4 is Anatoly's sheet wearing that cap: take ONLY the cap shape, grey tweed fabric and low fit. Do NOT copy his face, head, body or presence; he is dead and must not appear. The cap is large and clearly readable in the frame, lit so its grey tweed texture stands out against the dark barrel; it is empty, nobody wears it, nobody touches it. A light breeze moves the leaves; drops fall from the cherry branches.
 
 SHOT: static wide-to-medium shot of the overcast empty yard: Nina sits on the bench by the barrel with the toddler on her lap, sad and quiet, holding him close; the empty grey tweed cap on the barrel rim is clearly visible beside them throughout the clip.
 SPEECH: none — no dialogue, nobody speaks.
