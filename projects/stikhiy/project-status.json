@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-27T02:07:16Z",
+  "synced_at": "2026-12-27T02:09:42Z",
   "revision_date": "27.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
-  "canonical_master_sha256": "8d9365cc6ace60a3078c84c72923bda617d072203c8b92a7118d654bc46085db",
-  "canonical_revision_sha256": "02eb735da7abec942901087f5d957cd76a0a4eaeb53cac19b2cecc3d9f7106fd",
-  "canonical_master_bytes": 789732,
+  "canonical_master_sha256": "d17f30017015561a90b2053da6d690a1b0df068da673d2d0e6fa72d988be419f",
+  "canonical_revision_sha256": "bfcaab247a4970392fc9d88a346a9cf579e48d0a6f08485caa465ae332fcdbd3",
+  "canonical_master_bytes": 790521,
   "scenes": 1,
   "prompt_texts": 155,
   "work_items": [],
@@ -26,7 +26,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.195,
+    "age_hours_at_status_build": 0.235,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -104,7 +104,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.195,
+      "age_hours": 0.235,
       "blocking": false
     },
     "topview_task_map": {
@@ -138,9 +138,9 @@
   },
   "audit_fingerprint": {
     "revision_date": "27.12.2026",
-    "synced_at": "2026-12-27T02:07:16Z",
-    "canonical_master_sha256": "8d9365cc6ace60a3078c84c72923bda617d072203c8b92a7118d654bc46085db",
-    "canonical_revision_sha256": "02eb735da7abec942901087f5d957cd76a0a4eaeb53cac19b2cecc3d9f7106fd",
+    "synced_at": "2026-12-27T02:09:42Z",
+    "canonical_master_sha256": "d17f30017015561a90b2053da6d690a1b0df068da673d2d0e6fa72d988be419f",
+    "canonical_revision_sha256": "bfcaab247a4970392fc9d88a346a9cf579e48d0a6f08485caa465ae332fcdbd3",
     "scene_count": 1,
     "prompt_count": 155,
     "scene_ids": [
