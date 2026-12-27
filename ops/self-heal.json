@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "rules": "ops/SELF-HEAL.md",
-  "status": "ok",
-  "problems": {},
+  "status": "fixing",
+  "problems": {
+    "pages-lag": {
+      "text": "Сайт показывает статус от 2026-12-27T03:02:15Z, а в main уже 2026-12-27T04:02:15Z (отставание 60 мин).",
+      "since": "2026-12-27T04:19:13Z",
+      "fixes": 1,
+      "last_fix_at": "2026-12-27T04:19:13Z",
+      "escalated_at": null
+    }
+  },
   "log": [
-    {
-      "at": "2026-12-26T22:49:18Z",
-      "kind": "fixed",
-      "key": "run-failed-validate-site",
-      "text": "Нашёл: Последний запуск «проверка сайта» на GitHub упал (попытка 1): https://github.com/virudik/ai-film-prompts/actions/runs/52019239032 Сделал: повторил упавший запуск «проверка сайта»."
-    },
     {
       "at": "2026-12-26T22:49:18Z",
       "kind": "fixed",
@@ -123,7 +125,13 @@
       "kind": "resolved",
       "key": "pages-lag",
       "text": "Прошло: Сайт показывает статус от 2026-12-27T02:30:41Z, а в main уже 2026-12-27T03:02:15Z (отставание 31 мин)."
+    },
+    {
+      "at": "2026-12-27T04:19:13Z",
+      "kind": "fixed",
+      "key": "pages-lag",
+      "text": "Нашёл: Сайт показывает статус от 2026-12-27T03:02:15Z, а в main уже 2026-12-27T04:02:15Z (отставание 60 мин). Сделал: пересобрал сайт на GitHub Pages."
     }
   ],
-  "changed_at": "2026-12-27T03:49:16Z"
+  "changed_at": "2026-12-27T04:19:13Z"
 }
