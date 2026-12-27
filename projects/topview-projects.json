@@ -1,25 +1,23 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T10:10:34Z",
+  "checked_at": "2026-12-27T10:30:32Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
-  "active": [
+  "active": [],
+  "recent": [
     {
       "project": "radist",
       "scene_id": 2,
       "task_id": "77d7b14fcbca4916bd8444262933e5c4",
       "model": "Seedance 2.0",
-      "status": "running",
+      "final_status": "success",
+      "finished_at": "2026-12-27T10:20:46Z",
       "started_at": "2026-12-24T00:39:37Z",
-      "queue_count": null,
-      "wait_seconds": null,
       "label": "2",
       "part": null,
-      "confidence": "prompt normalized match with project radist master block 2 (robot)"
-    }
-  ],
-  "recent": [
+      "recorded_at": "2026-12-27T10:30:36Z"
+    },
     {
       "project": "radist",
       "scene_id": 20,
