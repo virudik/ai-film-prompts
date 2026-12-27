@@ -1,17 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T22:45:34Z",
-  "status": "warn",
-  "warnings": 2,
-  "info": 14,
+  "checked_at": "2026-12-27T02:00:26Z",
+  "status": "ok",
+  "warnings": 0,
+  "info": 13,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
-    {
-      "level": "warn",
-      "code": "handoff-now-stale",
-      "text": "Верхний блок хендофа от 21.12.2026: старше 3 дней, проверить, что «Сейчас» ещё правда.",
-      "file": "NEW-CHAT-HANDOFF.md"
-    },
     {
       "level": "info",
       "code": "instruction-size",
@@ -89,18 +83,6 @@
       "code": "ops-stale",
       "text": "ops/dance-model-comparison.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/dance-model-comparison.md"
-    },
-    {
-      "level": "warn",
-      "code": "project-handoff-size",
-      "text": "Радист: хендоф 12 КБ (цель до 12 КБ): контрольные точки — в projects/radist/reports/current-work-checkpoint.md, история — в projects/radist/archive/handoff-log.md.",
-      "file": "projects/radist/HANDOFF.md"
-    },
-    {
-      "level": "info",
-      "code": "lock-expired",
-      "text": "Радист: замок проекта (chatgpt:work:radist-visual-qc-20261223) истёк 23.12 06:25 UTC и не снят; он считается свободным, но запись стоит убрать.",
-      "file": "projects/radist/canon-lock.json"
     }
   ]
 }

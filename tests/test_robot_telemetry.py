@@ -163,6 +163,29 @@ class PlanTests(Base):
         self.assertEqual(stranger["decision"], "hold")
         self.assertIn("finished_without_scene:" + NEW_TASK[:8], stranger["reasons"])
 
+    def test_unmapped_slot_later_matched_to_another_project_does_not_hold(self):
+        ts = json.loads((self.work / "topview-status.json").read_text(encoding="utf-8"))
+        ts["active_tasks"].append({"task_id": UNKNOWN_TASK, "scene_id": None, "unmapped": True,
+                                   "topview_status": "init", "model": "Seedance 2.0"})
+        ts["occupied_slots"] = len(ts["active_tasks"])
+        ts["free_slots"] = 6 - ts["occupied_slots"]
+        (self.work / "topview-status.json").write_text(json.dumps(ts), encoding="utf-8")
+        tm = json.loads((self.work / "topview-task-map.json").read_text(encoding="utf-8"))
+        tm["unmapped_active"] = [UNKNOWN_TASK]
+        (self.work / "topview-task-map.json").write_text(json.dumps(tm), encoding="utf-8")
+        fin = [{"task_id": UNKNOWN_TASK, "scene_id": None, "final_status": "success",
+                "completed_at": "2026-10-11 11:00:00"}]
+        project_resolver = lambda tid: ({"project": "radist", "scene": 20, "label": "20",
+                                         "confidence": "prompt normalized match with project radist master block 20 (robot)"}
+                                        if tid == UNKNOWN_TASK else None)
+        p = rt.plan_cycle(scan(steady(), fin), self.work, T0_PLUS_2H, project_resolver=project_resolver)
+        self.assertEqual(p["decision"], "publish", p["reasons"])
+        self.assertFalse(any(r.startswith("published_task_gone") or r.startswith("finished_without_scene")
+                             for r in p["reasons"]))
+        self.assertNotIn(UNKNOWN_TASK, {a["task_id"] for a in p["cycle"]["active"]})
+        self.assertTrue(any(row["task_id"] == UNKNOWN_TASK and row.get("project") == "radist"
+                            for row in (p["projects"] or {}).get("recent", [])))
+
     def test_unmapped_active_task_is_published_without_a_scene(self):
         p = self.plan(scan(steady() + [active(UNKNOWN_TASK, None, "init")]))
         self.assertEqual(p["decision"], "publish")
