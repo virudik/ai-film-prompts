@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at": "2026-12-26T22:34:23.292Z",
+  "checked_at": "2026-12-27T01:55:35.012Z",
   "verification_mode": "github_canonical_blob_check",
   "verification_scope": "Exact local canonical bytes only; not a semantic audit or proof of scheduler execution.",
   "source_of_truth": "github",
@@ -13,8 +13,8 @@
       "drive_copy_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
       "drive_copy_checked_at": "2026-12-26T10:00:51.505Z",
       "drive_copy_modified_at": "2026-12-20T09:24:40.397Z",
-      "github_blob": "39eb1b7f74c35b510a96ba725b0eae7080b155f6",
-      "mirror_sha256": "e961d3fbbcba29875c8fb8ae10f9fe2d25d5e31fe865e84884d9d77cd79b6dcc",
+      "github_blob": "1e7339faccdd4ac6ca3f25cdc1a363b3aef19c75",
+      "mirror_sha256": "69273d392ef64fbe3fec9401ba480797effb0124cf62e67f1a966d00a99cf082",
       "match": true,
       "drive_copy_match": false
     },
@@ -43,10 +43,10 @@
       "drive_copy_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
       "drive_copy_checked_at": "2026-12-26T10:00:51.505Z",
       "drive_copy_modified_at": "2026-11-17T11:53:59.858Z",
-      "github_blob": "3c55bf952794e3cdcea0608d94a2a75bb4f69f08",
-      "mirror_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
+      "github_blob": "0c441e561e5fdd8ddb10c8dd29f2fc262ac38eb7",
+      "mirror_sha256": "5f2e14bbbf0b0970800e7d615b818dac0032cce69530099c61828123a9995492",
       "match": true,
-      "drive_copy_match": true
+      "drive_copy_match": false
     },
     "USER-GUIDE.md": {
       "drive_file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",

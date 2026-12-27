@@ -4,7 +4,7 @@
 
 ## 📌 РЕВИЗИЯ / ТЕКУЩИЙ СТАТУС
 
-**17.12.2026 · 1 сцен к генерации/доработке · 155 полных текстов промта**
+**27.12.2026 · 1 сцена к генерации/доработке · 155 полных текстов промта · у каждого промта блок «Референсы для прикрепления» и полный кадр без чёрных полей**
 
 - **🛠️ 0** рабочих направлений W.
 - **⏳ 0** сцен сейчас в медленной генерации: **нет**.
@@ -132,6 +132,10 @@ V1 — прежняя ростовая версия. V2 — тот же обра
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр](projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина](projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир](projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [Дача и сад · реконструкция по фото](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png). Стахию около года: левая колонка листа.
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png)
+
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
 Optimized for Wan 3.0
@@ -166,7 +170,7 @@ AUDIO:
 Живые реплики, черновик 26.11.2026, не из диалогов исходного документа. НАДЕЖДА: «На, ягодку. Сладкая.» АРКАДИЙ: «Кушай, сынок.» ПЁТР: «Хороший денёк.» НИНА: «Только аккуратнее.» ВЛАДИМИР: «Я воды наберу.» 12 слов; расчётный запас в монтажных 23 с есть. Русская естественная речь, говорящий один за раз; смех, птицы и листья ниже речи. Без закадрового объяснения.
 
 NEGATIVE / FRAME FILL:
-Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -176,6 +180,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Анатолий](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахий около года: предварительно левая колонка листа.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -211,7 +219,7 @@ AUDIO:
 Живые реплики, черновик 26.11.2026. АНАТОЛИЙ: «На, Стахий, тебе сладкую вату принёс.» НАДЕЖДА: «Скажи деду спасибо.» 9 слов; в сетке 15 с есть расчётный запас, но темп зависит от записи. Надежда вне резкого плана, её реплика звучит из-за плеча ребёнка. Малыш отвечает радостным звуком, без разборчивых слов. Шорох крафтовой бумаги ниже речи. Русская естественная речь, говорящий один за раз.
 
 NEGATIVE / FRAME FILL:
-Не заменять бумагу пластиком, не подменять Анатолия Петром, не превращать в рекламу сладостей. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не заменять бумагу пластиком, не подменять Анатолия Петром, не превращать в рекламу сладостей. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -221,6 +229,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Красная площадь зимой](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка. Для Шуры есть рабочий лист. У Валерия, Ольги Мазур (девичья фамилия Чечулина) и Виктории нет привязанного лицевого референса: не выдумывать, показать некрупно / спиной / вне фокуса либо убрать из кадра (это не блокер). Юлию не ставить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -257,7 +269,7 @@ AUDIO:
 АРКАДИЙ: «Надь, я хочу, чтобы у нас было своё жильё. Только наше. Чтобы у Стахия была отдельная комната». НАДЕЖДА: «Будет, Аркаш. Обязательно будет». Русская естественная речь, говорящий один за раз, точный липсинк; шаги и зимний фон ниже речи.
 
 NEGATIVE / FRAME FILL:
-Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -267,6 +279,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Анатолий](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Дедушка Анатолий; ранний возраст Стахия, точная дата не указана.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -302,7 +318,7 @@ AUDIO:
 Короткие испуганные возгласы, черновик 26.11.2026, без объяснения и диагноза. НАДЕЖДА: «Папа!» АРКАДИЙ: «Держи его.» Около 3 слов. Затем тихий воздух комнаты; без закадрового голоса и без новой объясняющей реплики.
 
 NEGATIVE / FRAME FILL:
-Нет крови, травмы крупно, тела умершего крупно, диагноза, театрального падения или хоррор-эффектов. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет крови, травмы крупно, тела умершего крупно, диагноза, театрального падения или хоррор-эффектов. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -312,6 +328,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Токарный цех](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp). Аркадий до болезни.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -347,7 +367,7 @@ AUDIO:
 Грохот оборудования, кашель и дыхание; никакого диагноза или утверждения о причине заболевания.
 
 NEGATIVE / FRAME FILL:
-Нет несчастного случая, крови, дыма как причины болезни и опасного касания вращающегося металла. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет несчастного случая, крови, дыма как причины болезни и опасного касания вращающегося металла. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -357,6 +377,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [Кухня вечером](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [Ванная](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [Спальня ночью](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · кухня вечером — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [@Image3 · ванная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [@Image4 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -395,7 +419,7 @@ AUDIO:
 Native audio off. Только изображение. Бытовые шумы, кашель и полный ночной разговор записываются и монтируются отдельно после согласования тайминга; не генерировать речь, музыку или случайный голос.
 
 NEGATIVE / FRAME FILL:
-Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -405,6 +429,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничный коридор](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию почти два года: средняя колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image2 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -441,7 +469,7 @@ AUDIO:
 Сначала живая реплика, черновик 26.11.2026. НАДЕЖДА: «Идём к папе.» Затем исходный закадровый текст без изменений. ГОЛОС ВЗРОСЛОГО СТАХИЯ, за кадром: «Папа почти год боролся за жизнь. Врачи делали всё возможное. Ему удалили одно лёгкое. На какое-то время стало лучше. Но болезнь не отступила». Голос естественный, спокойно, без липсинка персонажей; фон больницы ниже речи. 3 новых + 23 исходных слова, слот 20 с, запас есть.
 
 NEGATIVE / FRAME FILL:
-Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -451,6 +479,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Для «Зенита» правая колонка Стахия пока ориентир; точный возраст надо уточнить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -486,7 +518,7 @@ AUDIO:
 СТАХИЙ: «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать, и ты поправишься». НАДЕЖДА: «Смотри, что я тебе принесла. Новый „Зенит“. Ты ведь такой хотел. Выздоравливай, будем фотографировать». АРКАДИЙ: «Да… Ради такого фотоаппарата можно дальше жить». Разговор по-русски, по очереди, естественный липсинк; тишина палаты и щелчок.
 
 NEGATIVE / FRAME FILL:
-Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -496,6 +528,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Кладбище, дальний план](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию три года: правая колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png)
+
+**Листы для сверки, слоты промта не менять:** [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -531,7 +567,7 @@ AUDIO:
 ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Папе было тридцать. Мне — три». До и после фразы выдержанная тишина. Музыки нет.
 
 NEGATIVE / FRAME FILL:
-Без крупного тела, крови, плачущих лиц крупно, музыкальной кульминации или возврата живого отца. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Без крупного тела, крови, плачущих лиц крупно, музыкальной кульминации или возврата живого отца. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -541,6 +577,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию три года: правая колонка. Фото Аркадия на полке — отдельный источник; 3D-лист не заменяет архивный портрет.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 30s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: on
@@ -576,7 +616,7 @@ AUDIO:
 Сначала одно слово Надежды, черновик 26.11.2026. НАДЕЖДА: «Смотри.» Затем исходный закадровый текст без изменений. ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь». Спокойный воздух квартиры; титр «Продолжение следует…» добавляется отдельно в редакторе.
 
 NEGATIVE / FRAME FILL:
-Нет выдуманной фотографии иного человека, второго фотоаппарата, текста поверх изображения и взрослого Стахия в комнате. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет выдуманной фотографии иного человека, второго фотоаппарата, текста поверх изображения и взрослого Стахия в комнате. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -596,6 +636,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Летняя дача](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр](projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина](projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир](projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [Дача и сад · реконструкция по фото](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png). Стахию около года: левая колонка листа.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -631,7 +675,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Живые реплики этого клипа, черновик 26.11.2026 (5 слов, 15 с): НАДЕЖДА: «На, ягодку. Сладкая.» АРКАДИЙ: «Кушай, сынок.»
 
 NEGATIVE / FRAME FILL:
-Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -641,6 +685,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Летняя дача](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр](projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина](projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир](projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [Дача и сад · реконструкция по фото](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png). Стахию около года: левая колонка листа.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Пётр, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr.webp) · [Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [Владимир, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir.webp) · [двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -676,7 +724,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Живые реплики этого клипа, черновик 26.11.2026 (~7 слов в слоте 8 с, коротко, без спешки): ПЁТР: «Хороший денёк.» НИНА: «Только аккуратнее.» ВЛАДИМИР: «Я воды наберу.»
 
 NEGATIVE / FRAME FILL:
-Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не дублировать ребёнка, не менять хват отца, не навязывать печальную музыку. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -686,6 +734,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Анатолий](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахий около года: предварительно левая колонка листа.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -721,7 +773,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Живые реплики этого клипа, черновик 26.11.2026 (9 слов, 15 с): АНАТОЛИЙ: «На, Стахий, тебе сладкую вату принёс.» НАДЕЖДА: «Скажи деду спасибо.» Малыш без разборчивых слов.
 
 NEGATIVE / FRAME FILL:
-Не заменять бумагу пластиком, не подменять Анатолия Петром, не превращать в рекламу сладостей. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не заменять бумагу пластиком, не подменять Анатолия Петром, не превращать в рекламу сладостей. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -731,6 +783,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Красная площадь зимой](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка. Для Шуры есть рабочий лист. У Валерия, Ольги Мазур (девичья фамилия Чечулина) и Виктории нет привязанного лицевого референса: не выдумывать, показать некрупно / спиной / вне фокуса либо убрать из кадра (это не блокер). Юлию не ставить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -766,7 +822,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Исходная реплика целиком, без добавок. АРКАДИЙ: «Надь, я хочу, чтобы у нас было своё жильё. Только наше. Чтобы у Стахия была отдельная комната».
 
 NEGATIVE / FRAME FILL:
-Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -776,6 +832,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Красная площадь зимой](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка. Для Шуры есть рабочий лист. У Валерия, Ольги Мазур (девичья фамилия Чечулина) и Виктории нет привязанного лицевого референса: не выдумывать, показать некрупно / спиной / вне фокуса либо убрать из кадра (это не блокер). Юлию не ставить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -812,7 +872,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Исходная реплика целиком, без добавок. НАДЕЖДА: «Будет, Аркаш. Обязательно будет».
 
 NEGATIVE / FRAME FILL:
-Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет современного телефона/электросамоката, выдуманных родственников, речи одновременно и внезапной новой комнаты. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -822,6 +882,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Анатолий](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Дедушка Анатолий; ранний возраст Стахия, точная дата не указана.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -857,7 +921,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Короткие испуганные возгласы, черновик 26.11.2026, без объяснения и диагноза. НАДЕЖДА: «Папа!» АРКАДИЙ: «Держи его.»
 
 NEGATIVE / FRAME FILL:
-Нет крови, травмы крупно, тела умершего крупно, диагноза, театрального падения или хоррор-эффектов. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет крови, травмы крупно, тела умершего крупно, диагноза, театрального падения или хоррор-эффектов. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -867,6 +931,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Токарный цех](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp). Аркадий до болезни.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -902,7 +970,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Новых реплик нет: семьи в кадре нет, цеховой диалог не выдумывать. Только оборудование, кашель и дыхание.
 
 NEGATIVE / FRAME FILL:
-Нет несчастного случая, крови, дыма как причины болезни и опасного касания вращающегося металла. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет несчастного случая, крови, дыма как причины болезни и опасного касания вращающегося металла. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -912,6 +980,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [Кухня вечером](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [Ванная](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [Спальня ночью](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · кухня вечером — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [@Image3 · ванная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [@Image4 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -950,7 +1022,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Только исходный текст, без новых реплик. Первая длинная реплика целиком: АРКАДИЙ: «Знаешь, Надь… Мы всё время думаем, что впереди ещё много лет. Что успеем и квартиру купить, и Стахия вырастить…» Эта базовая карточка не подтверждает длительность речи; для полной дорожки использовать проверочную разбивку из аудиолиста только после согласования тайминга.
 
 NEGATIVE / FRAME FILL:
-Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -960,6 +1032,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Спальня ночью](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Ранний возраст Стахия: предварительно левая колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -995,7 +1071,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Только исходный текст, без новых реплик. НАДЕЖДА: «Ты чего вдруг?» АРКАДИЙ: «Да так… Просто иногда забываем, как быстро всё может измениться». АРКАДИЙ: «Я уже давно кашляю. И мне всё хуже. Кажется, опять температура». НАДЕЖДА: «Аркаш, завтра обязательно к врачу. Не откладывай». Тайминг не подтверждён.
 
 NEGATIVE / FRAME FILL:
-Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не создавать липсинк без утверждённой записи; нет крови, объяснения диагноза, чрезмерной агонии и счастливой развязки. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1005,6 +1081,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничный коридор](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию почти два года: средняя колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image2 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1041,7 +1121,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Сначала живая реплика, черновик 26.11.2026. НАДЕЖДА: «Идём к папе.» Затем исходный закадровый текст этого клипа без изменений. ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Папа почти год боролся за жизнь. Врачи делали всё возможное. Ему удалили одно лёгкое. На какое-то время стало лучше.»
 
 NEGATIVE / FRAME FILL:
-Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1051,6 +1131,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию почти два года: средняя колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1086,7 +1170,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Только исходная заключительная фраза, без добавок. ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Но болезнь не отступила».
 
 NEGATIVE / FRAME FILL:
-Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Без хирургических подробностей, выдуманного точного диагноза, современных экранов и скачущего возраста в одном плане. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1096,6 +1180,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Для «Зенита» правая колонка Стахия пока ориентир; точный возраст надо уточнить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1131,7 +1219,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Только исходная детская реплика целиком, без добавок. СТАХИЙ: «Папа, ты мало мяса ел, поэтому заболел. Тебе надо кушать, и ты поправишься».
 
 NEGATIVE / FRAME FILL:
-Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1141,6 +1229,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Больничная палата](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Для «Зенита» правая колонка Стахия пока ориентир; точный возраст надо уточнить.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1176,7 +1268,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Только исходные реплики целиком, без добавок. НАДЕЖДА: «Смотри, что я тебе принесла. Новый „Зенит“. Ты ведь такой хотел. Выздоравливай, будем фотографировать». АРКАДИЙ: «Да… Ради такого фотоаппарата можно дальше жить».
 
 NEGATIVE / FRAME FILL:
-Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Не представлять детскую реплику о мясе медицинским объяснением. Нет DSLR/смартфона, рекламной улыбки, удвоения камеры, лишней реплики. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1186,6 +1278,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Кладбище, дальний план](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию три года: правая колонка.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png)
+
+**Листы для сверки, слоты промта не менять:** [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp)
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1221,7 +1317,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Живых реплик нет. Только исходная короткая фраза и тишина вокруг неё. ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Папе было тридцать. Мне — три». Музыки нет.
 
 NEGATIVE / FRAME FILL:
-Без крупного тела, крови, плачущих лиц крупно, музыкальной кульминации или возврата живого отца. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Без крупного тела, крови, плачущих лиц крупно, музыкальной кульминации или возврата живого отца. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1231,6 +1327,10 @@ NEGATIVE / FRAME FILL:
 **Локации:** [Общая комната квартиры](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png). Только окружение, не лица.
 
 **Дополнительные референсы:** [Аркадий](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года](projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp). Стахию три года: правая колонка. Фото Аркадия на полке — отдельный источник; 3D-лист не заменяет архивный портрет.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
+**Листы для сверки, слоты промта не менять:** [Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [Стахий: 1, 2 и 3 года — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stas-ages.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Mode: reference-to-video (draft specification) | Duration: 15s | Resolution: 720p | Aspect ratio: 9:16 | FPS: 24 | Native audio: off
@@ -1266,7 +1366,7 @@ AUDIO:
 Native audio off. Только изображение: не генерировать речь, музыку или случайный голос. Реплики записываются отдельно; не изображать активную несинхронную артикуляцию. Для будущего звучащего диалога использовать согласованный монтаж по слушающему персонажу/рукам или отдельно подготовленный lip-sync, не обещать его здесь. Сначала одно слово, черновик 26.11.2026. НАДЕЖДА: «Смотри.» Затем исходный закадровый текст без изменений. ГОЛОС ВЗРОСЛОГО СТАХИЯ: «Тогда я ещё не знал, что однажды возьму в руки фотоаппарат. И он изменит всю мою жизнь».
 
 NEGATIVE / FRAME FILL:
-Нет выдуманной фотографии иного человека, второго фотоаппарата, текста поверх изображения и взрослого Стахия в комнате. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins.
+Нет выдуманной фотографии иного человека, второго фотоаппарата, текста поверх изображения и взрослого Стахия в комнате. No subtitles, watermarks or decorative graphics. Full-bleed vertical 9:16; fill frame edge-to-edge, no letterboxing, pillarboxing or empty margins. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders.
 
 ```
 
@@ -1307,12 +1407,14 @@ NEGATIVE / FRAME FILL:
 
 **Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · `<IMAGE_1>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image6 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image7 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Лето на даче: ягодка — Stakhiy, scene 1, film time 00:00–00:15. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Arkady (father, about 28): <IMAGE_2> <IMAGE_3>. Nadezhda (mother, mid-twenties): <IMAGE_4> <IMAGE_5>. Stakhiy (their son, about one year old): <IMAGE_6>. Location: the small weathered plank dacha house with corrugated metal roof, two lattice windows with lace curtains and wooden double doors <IMAGE_0>; the yard with the outdoor shower, barrel, cherry tree and greenhouse <IMAGE_1> in the background.
+REFERENCES: Arkady (father, about 28): @Image3 @Image4. Nadezhda (mother, mid-twenties): @Image5 @Image6. Stakhiy (their son, about one year old): @Image7. Location: the small weathered plank dacha house with corrugated metal roof, two lattice windows with lace curtains and wooden double doors @Image1; the yard with the outdoor shower, barrel, cherry tree and greenhouse @Image2 in the background.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1323,6 +1425,10 @@ SPEECH: At about 2 s Nadezhda, smiling, offering the berry: «На, ягодку
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End with the family still on the bench, same light, ready to continue.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G02"></a>
@@ -1332,12 +1438,14 @@ END / NOTES: End with the family still on the bench, same light, ready to contin
 
 **Рефы:** `<IMAGE_0>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · `<IMAGE_1>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · `<IMAGE_7>` [S6-Petr-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) · `<IMAGE_8>` [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · `<IMAGE_9>` [S6-Vladimir-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image6 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image7 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · [@Image8 · Пётр, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) · [@Image9 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image10 · Владимир, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp)
+
 ```text
 Лето на даче: родные в саду — Stakhiy, scene 1, film time 00:15–00:23. Mode: reference-to-video. Duration 15 s render, used 8 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Yard with outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree by the barrel and a greenhouse with tomatoes and cucumbers to the right: <IMAGE_0>; dacha house <IMAGE_1>. Arkady <IMAGE_2> <IMAGE_3>, Nadezhda <IMAGE_4> <IMAGE_5>, Stakhiy about one year old <IMAGE_6>. Petr (paternal grandfather, about sixty) <IMAGE_7>, Nina (paternal grandmother, about sixty) <IMAGE_8>, Vladimir (godfather, Arkady's brother-like uncle, about thirty) <IMAGE_9>.
+REFERENCES: Yard with outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree by the barrel and a greenhouse with tomatoes and cucumbers to the right: @Image1; dacha house @Image2. Arkady @Image3 @Image4, Nadezhda @Image5 @Image6, Stakhiy about one year old @Image7. Petr (paternal grandfather, about sixty) @Image8, Nina (paternal grandmother, about sixty) @Image9, Vladimir (godfather, Arkady's brother-like uncle, about thirty) @Image10.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1348,6 +1456,10 @@ SPEECH: Everything spoken within the first 7 seconds, short pauses between lines
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: After the lines a calm hold of the family in the yard; nothing dramatic happens.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G03"></a>
@@ -1357,12 +1469,14 @@ END / NOTES: After the lines a calm hold of the family in the yard; nothing dram
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Дедушка и сладкая вата — Stakhiy, scene 1, film time 00:23–00:38. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Interior of a modest late-1980s Lyubertsy apartment room <IMAGE_0>. Anatoly (maternal grandfather, around fifty, balding, zigzag knit sweater) <IMAGE_1> <IMAGE_2> — indoors, so no cigarette and no smoke; no cap needed indoors. Nadezhda <IMAGE_3> <IMAGE_4>. Stakhiy about one and a half <IMAGE_5>.
+REFERENCES: Interior of a modest late-1980s Lyubertsy apartment room @Image1. Anatoly (maternal grandfather, around fifty, balding, zigzag knit sweater) @Image2 @Image3 — indoors, so no cigarette and no smoke; no cap needed indoors. Nadezhda @Image4 @Image5. Stakhiy about one and a half @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1373,6 +1487,10 @@ SPEECH: At about 3 s Anatoly, kindly: «На, Стахий, тебе сладк�
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on the kraft paper in Anatoly's hand and the boy's happy face.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G04"></a>
@@ -1382,12 +1500,14 @@ END / NOTES: End on the kraft paper in Anatoly's hand and the boy's happy face.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Мечта: Красная площадь — Stakhiy, scene 1, film time 00:38–00:50. Mode: reference-to-video. Duration 15 s render, used 12 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Winter Red Square, Moscow, late 1980s, overcast diffuse light, light snow on the paving stones <IMAGE_0>. Arkady in a dark winter coat and fur hat <IMAGE_1> <IMAGE_2>, Nadezhda in a winter coat and knitted hat <IMAGE_3> <IMAGE_4>, little Stakhiy bundled in a Soviet pram <IMAGE_5>.
+REFERENCES: Winter Red Square, Moscow, late 1980s, overcast diffuse light, light snow on the paving stones @Image1. Arkady in a dark winter coat and fur hat @Image2 @Image3, Nadezhda in a winter coat and knitted hat @Image4 @Image5, little Stakhiy bundled in a Soviet pram @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1398,6 +1518,10 @@ SPEECH: Speech within the first 10 seconds. Arkady, calm and dreamy: «Надь,
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End as he finishes and waits for her answer.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G05"></a>
@@ -1407,12 +1531,14 @@ END / NOTES: End as he finishes and waits for her answer.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · `<IMAGE_1>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · `<IMAGE_7>` [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image6 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image7 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · [@Image8 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp)
+
 ```text
 Мечта: ответ и тесная квартира — Stakhiy, scene 1, film time 00:50–01:02. Mode: reference-to-video. Duration 15 s render, used 12 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Winter Red Square <IMAGE_0>, then the crowded apartment <IMAGE_1>. Arkady <IMAGE_2> <IMAGE_3>, Nadezhda <IMAGE_4> <IMAGE_5>, Stakhiy about one year <IMAGE_6>, Shura / Alexandra (maternal grandmother, about fifty) <IMAGE_7>.
+REFERENCES: Winter Red Square @Image1, then the crowded apartment @Image2. Arkady @Image3 @Image4, Nadezhda @Image5 @Image6, Stakhiy about one year @Image7, Shura / Alexandra (maternal grandmother, about fifty) @Image8.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1423,6 +1549,10 @@ SPEECH: In the first 4 seconds Nadezhda: «Будет, Аркаш. Обязат�
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End inside the cramped apartment: the dream of an own room is not yet real.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G06"></a>
@@ -1434,12 +1564,14 @@ END / NOTES: End inside the cramped apartment: the dream of an own room is not y
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_6>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_7>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image7 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image8 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Смерть дедушки Анатолия — Stakhiy, scene 1, film time 01:02–01:17. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Same apartment room, ordinary daylight, an armchair and a small table <IMAGE_0>. Anatoly <IMAGE_1> <IMAGE_2> (indoors: no cigarette, no cap). Nadezhda <IMAGE_3> <IMAGE_4>, Arkady <IMAGE_5> <IMAGE_6>, Stakhiy about two <IMAGE_7>.
+REFERENCES: Same apartment room, ordinary daylight, an armchair and a small table @Image1. Anatoly @Image2 @Image3 (indoors: no cigarette, no cap). Nadezhda @Image4 @Image5, Arkady @Image6 @Image7, Stakhiy about two @Image8.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1450,6 +1582,10 @@ SPEECH: At about 3 s Nadezhda, frightened: «Папа!» Right after her Arkady:
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on the empty armchair and the motionless kraft paper; absence is the meaning of the shot. No medical details, no music, no comedy, no fall to the floor.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G07"></a>
@@ -1459,12 +1595,14 @@ END / NOTES: End on the empty armchair and the motionless kraft paper; absence i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Цех АЗЛК: первый кашель — Stakhiy, scene 1, film time 01:17–01:32. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: AZLK car factory workshop, late 1980s, a lathe, metal shavings, practical workshop light <IMAGE_0>. Arkady in work overalls <IMAGE_1> <IMAGE_2>.
+REFERENCES: AZLK car factory workshop, late 1980s, a lathe, metal shavings, practical workshop light @Image1. Arkady in work overalls @Image2 @Image3.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1475,6 +1613,10 @@ SPEECH: No speech at all. Only machine noise, steps and his coughing.
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on Arkady back at the lathe; a faint residual cough can bridge to home.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G08"></a>
@@ -1484,12 +1626,14 @@ END / NOTES: End on Arkady back at the lathe; a faint residual cough can bridge 
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · `<IMAGE_1>` [S6-LOC03-kitchen](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · `<IMAGE_2>` [S6-LOC04-bathroom](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_5>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_6>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_7>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · кухня вечером — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [@Image3 · ванная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image6 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image7 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image8 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 06a · Вечер дома — Stakhiy, scene 1, film time 01:32–01:47. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Lyubertsy apartment, late 1980s: room <IMAGE_0>, kitchen <IMAGE_1>, bathroom <IMAGE_2>; keep each room as in its reference and do not mix them. Arkady <IMAGE_3> <IMAGE_4>, Nadezhda <IMAGE_5> <IMAGE_6>, Stakhiy about two <IMAGE_7>.
+REFERENCES: Lyubertsy apartment, late 1980s: room @Image1, kitchen @Image2, bathroom @Image3; keep each room as in its reference and do not mix them. Arkady @Image4 @Image5, Nadezhda @Image6 @Image7, Stakhiy about two @Image8.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1500,6 +1644,10 @@ SPEECH: No words. Only domestic sounds, the razor hum stopping and a cough. No b
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on the silent razor by the mirror.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G09"></a>
@@ -1509,12 +1657,14 @@ END / NOTES: End on the silent razor by the mirror.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 06b · Ночной разговор 1 — Stakhiy, scene 1, film time 01:47–02:02. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Bedroom of the same apartment at night, warm low lamp light <IMAGE_0>. Arkady <IMAGE_1> <IMAGE_2> and Nadezhda <IMAGE_3> <IMAGE_4> lying in bed; Stakhiy about two <IMAGE_5> asleep in his cot nearby.
+REFERENCES: Bedroom of the same apartment at night, warm low lamp light @Image1. Arkady @Image2 @Image3 and Nadezhda @Image4 @Image5 lying in bed; Stakhiy about two @Image6 asleep in his cot nearby.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1525,6 +1675,10 @@ SPEECH: Arkady, calm and unhurried, at about 1 s: «Знаешь, Надь… М
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on her attentive look. No blood, no subtitles, no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G10"></a>
@@ -1534,12 +1688,14 @@ END / NOTES: End on her attentive look. No blood, no subtitles, no music.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 06c · Ночной разговор 2 — Stakhiy, scene 1, film time 02:02–02:17. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Same night bedroom <IMAGE_0>, same clothes and positions. Arkady <IMAGE_1> <IMAGE_2>, Nadezhda <IMAGE_3> <IMAGE_4>, Stakhiy asleep <IMAGE_5>.
+REFERENCES: Same night bedroom @Image1, same clothes and positions. Arkady @Image2 @Image3, Nadezhda @Image4 @Image5, Stakhiy asleep @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1550,6 +1706,10 @@ SPEECH: Arkady at about 1 s: «Да так… Просто иногда забы
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End just before her answer. No new people, no symptoms in close-up, no diagnosis, no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G11"></a>
@@ -1559,12 +1719,14 @@ END / NOTES: End just before her answer. No new people, no symptoms in close-up,
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 06d · «Не откладывай» — Stakhiy, scene 1, film time 02:17–02:32. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Same night bedroom <IMAGE_0>. Arkady <IMAGE_1> <IMAGE_2>, Nadezhda <IMAGE_3> <IMAGE_4>, Stakhiy about two asleep in the cot <IMAGE_5>.
+REFERENCES: Same night bedroom @Image1. Arkady @Image2 @Image3, Nadezhda @Image4 @Image5, Stakhiy about two asleep in the cot @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1575,6 +1737,10 @@ SPEECH: At about 1 s Nadezhda: «Аркаш, завтра обязательно
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: End on the sleeping boy.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G12"></a>
@@ -1584,12 +1750,14 @@ END / NOTES: End on the sleeping boy.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC08-hospital-corridor](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · `<IMAGE_1>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · `<IMAGE_2>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_3>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_4>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_5>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_6>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image2 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image3 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image5 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image6 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image7 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Больница: «Идём к папе» — Stakhiy, scene 1, film time 02:32–02:42. Mode: reference-to-video. Duration 15 s render, used 10 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Hospital corridor <IMAGE_0> and ward <IMAGE_1>, late 1980s, cool daylight, restrained medical everyday life. Nadezhda <IMAGE_2> <IMAGE_3>, Arkady in hospital pyjamas <IMAGE_4> <IMAGE_5>, Stakhiy almost two <IMAGE_6>.
+REFERENCES: Hospital corridor @Image1 and ward @Image2, late 1980s, cool daylight, restrained medical everyday life. Nadezhda @Image3 @Image4, Arkady in hospital pyjamas @Image5 @Image6, Stakhiy almost two @Image7.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1600,6 +1768,10 @@ SPEECH: At about 1 s Nadezhda to the boy: «Идём к папе.» From about 3
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice in his late thirties, Russian, unhurried; nobody on screen moves their lips to it. End with the family meeting in the ward.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G13"></a>
@@ -1609,12 +1781,14 @@ END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice 
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · `<IMAGE_1>` [S6-LOC08-hospital-corridor](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_6>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image6 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image7 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Больница: лечение — Stakhiy, scene 1, film time 02:42–02:52. Mode: reference-to-video. Duration 15 s render, used 10 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Hospital ward <IMAGE_0> and corridor <IMAGE_1>. Arkady <IMAGE_2> <IMAGE_3>, Nadezhda <IMAGE_4> <IMAGE_5>, Stakhiy about two <IMAGE_6>.
+REFERENCES: Hospital ward @Image1 and corridor @Image2. Arkady @Image3 @Image4, Nadezhda @Image5 @Image6, Stakhiy about two @Image7.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1625,6 +1799,10 @@ SPEECH: Only the off-screen adult narrator, from about 0.5 s: «Ему удал�
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice in his late thirties, Russian, unhurried; nobody on screen moves their lips to it.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G14"></a>
@@ -1634,12 +1812,14 @@ END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice 
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 08a · «Ты мало мяса ел» — Stakhiy, scene 1, film time 02:52–03:06. Mode: reference-to-video. Duration 15 s render, used 14 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Cold hospital ward <IMAGE_0>, late 1980s. Arkady, weakened, in bed <IMAGE_1> <IMAGE_2>. Nadezhda at the bed holding a closed cardboard box <IMAGE_3> <IMAGE_4>. Stakhiy about three <IMAGE_5>.
+REFERENCES: Cold hospital ward @Image1, late 1980s. Arkady, weakened, in bed @Image2 @Image3. Nadezhda at the bed holding a closed cardboard box @Image4 @Image5. Stakhiy about three @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1650,6 +1830,10 @@ SPEECH: At about 1 s Stakhiy, a three-year-old child's voice, sincere: «Пап�
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: These are a child's words, not a diagnosis. The box stays closed. No music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G15"></a>
@@ -1659,12 +1843,14 @@ END / NOTES: These are a child's words, not a diagnosis. The box stays closed. N
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image6 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 08b · Подарок — Stakhiy, scene 1, film time 03:06–03:18. Mode: reference-to-video. Duration 15 s render, used 12 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Same ward, same bed and window side <IMAGE_0>. Nadezhda <IMAGE_1> <IMAGE_2>, Arkady <IMAGE_3> <IMAGE_4>, Stakhiy about three by the bed <IMAGE_5>.
+REFERENCES: Same ward, same bed and window side @Image1. Nadezhda @Image2 @Image3, Arkady @Image4 @Image5, Stakhiy about three by the bed @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1675,6 +1861,10 @@ SPEECH: At about 1 s Nadezhda, slowly and warmly: «Смотри, что я те
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: The camera is not yet handed over.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G16"></a>
@@ -1684,12 +1874,14 @@ END / NOTES: The camera is not yet handed over.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_5>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 08c · «Ради такого фотоаппарата» — Stakhiy, scene 1, film time 03:18–03:28. Mode: reference-to-video. Duration 15 s render, used 10 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Same ward <IMAGE_0>, same people and the same single camera. Arkady <IMAGE_1> <IMAGE_2>, Nadezhda <IMAGE_3> <IMAGE_4>, Stakhiy about three <IMAGE_5>.
+REFERENCES: Same ward @Image1, same people and the same single camera. Arkady @Image2 @Image3, Nadezhda @Image4 @Image5, Stakhiy about three @Image6.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1700,6 +1892,10 @@ SPEECH: At about 1 s Arkady, quietly: «Да… Ради такого фотоа
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: No second click, no other camera, no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G17"></a>
@@ -1709,12 +1905,14 @@ END / NOTES: No second click, no other camera, no music.
 
 **Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
+
 ```text
 Тишина: похороны — Stakhiy, scene 1, film time 03:28–03:37. Mode: reference-to-video. Duration 15 s render, used 9 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Cemetery in late autumn, overcast neutral light <IMAGE_0>. Nadezhda in dark clothes and a dark headscarf <IMAGE_1> <IMAGE_2>, Stakhiy about three in a dark coat <IMAGE_3>.
+REFERENCES: Cemetery in late autumn, overcast neutral light @Image1. Nadezhda in dark clothes and a dark headscarf @Image2 @Image3, Stakhiy about three in a dark coat @Image4.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1725,6 +1923,10 @@ SPEECH: Silence, then from about 2 s the off-screen adult narrator: «Папе �
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice in his late thirties, Russian, unhurried; nobody on screen moves their lips to it.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-G18"></a>
@@ -1734,12 +1936,14 @@ END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice 
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 Полка: тот же «Зенит» — Stakhiy, scene 1, film time 03:37–03:52. Mode: reference-to-video. Duration 15 s render, used 15 s from the start. 720p, 9:16, 24 fps. Native audio ON.
 
 STYLE: Photorealistic, restrained family drama; staged period reconstruction of the late 1980s in the USSR (Moscow and Lyubertsy), not documentary footage. 35mm film look, soft natural grain, muted warm palette, natural skin and fabric texture, practical light, calm handheld-steady physical camera, motivated cuts only. Vertical 9:16 frame filled edge to edge, no letterbox, no on-screen text, no subtitles, no captions, no logos, no watermarks.
 
-REFERENCES: Quiet apartment room, late 1980s <IMAGE_0>. Nadezhda <IMAGE_1> <IMAGE_2>, Stakhiy about three <IMAGE_3>.
+REFERENCES: Quiet apartment room, late 1980s @Image1. Nadezhda @Image2 @Image3, Stakhiy about three @Image4.
 
 RULES: Faces come only from the reference sheets listed below; keep every face, age and costume consistent, no beautification, no identity swaps. Anyone without a reference sheet stays in the background, seen from behind, far away or out of focus, never a clear invented face. No toy guns, pistols or weapons of any kind. Anatoly (maternal grandfather): outdoors always his soft mid-grey tweed flat cap and a hand-rolled cigarette in his mouth; indoors no cigarette and no smoke. Late-1980s Soviet clothes and objects, no modern items.
 
@@ -1750,6 +1954,10 @@ SPEECH: At about 1 s Nadezhda, softly: «Смотри.» From about 3 s the off-
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
 
 END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice in his late thirties, Russian, unhurried; nobody on screen moves their lips to it. Leave the last 3 seconds calm on the shelf; the title is added later in the editor, not in the video. No adult Stakhiy on screen, no music, no second camera.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-wan30"></a>
@@ -1775,6 +1983,8 @@ END / NOTES: The adult Stakhiy voice-over is an off-screen calm warm male voice 
 
 **Входы:** @Image1 [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · @Image2 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image5 [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · @Image6 [S6-Petr-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) · @Image7 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image8 [S6-Vladimir-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image5 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · [@Image6 · Пётр, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) · [@Image7 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image8 · Владимир, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp)
+
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W01 (1-G01, 1-G02). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 23 s; join segments by one clear straight cut; after the last segment a calm hold.
 
@@ -1793,12 +2003,18 @@ SPEECH: Everything spoken within the first 7 seconds, short pauses between lines
 NOTES: After the lines a calm hold of the family in the yard; nothing dramatic happens.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W02"></a>
 #### 1-W02 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · @Image2 [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · @Image3 [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W02 (1-G03). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 15 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1813,12 +2029,18 @@ SPEECH: At about 3 s Anatoly, kindly: «На, Стахий, тебе сладк�
 NOTES: End on the kraft paper in Anatoly's hand and the boy's happy face.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W03"></a>
 #### 1-W03 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · @Image2 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · @Image7 [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · @Image8 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) · [@Image7 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image8 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W03 (1-G04, 1-G05). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 24 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1838,12 +2060,18 @@ SPEECH: In the first 4 seconds Nadezhda: «Будет, Аркаш. Обязат�
 NOTES: End inside the cramped apartment: the dream of an own room is not yet real.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W04"></a>
 #### 1-W04 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · @Image2 [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · @Image3 [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image7 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image8 [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) · @Image9 [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image7 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image8 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) · [@Image9 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W04 (1-G06, 1-G07). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 30 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1863,12 +2091,18 @@ SPEECH: No speech at all. Only machine noise, steps and his coughing.
 NOTES: End on Arkady back at the lathe; a faint residual cough can bridge to home.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W05"></a>
 #### 1-W05 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · @Image2 [S6-LOC03-kitchen](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · @Image3 [S6-LOC04-bathroom](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · @Image4 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image5 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image6 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image7 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image8 [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) · @Image9 [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · кухня вечером — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [@Image3 · ванная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image6 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image7 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image8 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) · [@Image9 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W05 (1-G08, 1-G09). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 30 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1888,12 +2122,18 @@ SPEECH: Arkady, calm and unhurried, at about 1 s: «Знаешь, Надь… М
 NOTES: End on her attentive look. No blood, no subtitles, no music.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W06"></a>
 #### 1-W06 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · @Image2 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W06 (1-G10, 1-G11). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 30 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1913,12 +2153,18 @@ SPEECH: At about 1 s Nadezhda: «Аркаш, завтра обязательно
 NOTES: End on the sleeping boy.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W07"></a>
 #### 1-W07 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC08-hospital-corridor](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · @Image2 [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · @Image3 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image4 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image5 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image6 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image7 [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image2 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image3 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image5 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image6 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image7 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W07 (1-G12, 1-G13). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 20 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1938,12 +2184,18 @@ SPEECH: Only the off-screen adult male narrator (adult Stakhiy), from about 0.5 
 NOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W08"></a>
 #### 1-W08 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · @Image2 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W08 (1-G14, 1-G15). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 26 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1963,12 +2215,18 @@ SPEECH: At about 1 s Nadezhda, slowly and warmly: «Смотри, что я те
 NOTES: The camera is not yet handed over.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W09"></a>
 #### 1-W09 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · @Image2 [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · @Image7 [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [@Image7 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W09 (1-G16, 1-G17). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 19 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -1988,12 +2246,18 @@ SPEECH: Silence, then from about 2 s the off-screen adult male narrator (adult S
 NOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W10"></a>
 #### 1-W10 · 30 с · READY · Wan 3.0
 
 **Входы:** @Image1 [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · @Image2 [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · @Image3 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image4 [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
 
 ```text
 Stakhiy, scene 1, Wan 3.0 part 1-W10 (1-G18). Mode: omni reference. 30 s, 720p, 9:16. Native audio ON. Story content lasts 15 s; join segments by one clear straight cut; after the last segment a calm hold.
@@ -2008,6 +2272,10 @@ SPEECH: At about 1 s Nadezhda, softly: «Смотри.» From about 3 s the off-
 NOTES: VOICE-OVER: the off-screen narrator is the ADULT MAN Stakhiy, about 35 years old — a low, warm, calm, unhurried Russian male voice (baritone). Never a woman's voice, never a child's voice, never Nadezhda's voice. The narration is a separate off-screen voice, clearly distinct from the characters' lines; nobody on screen moves their lips to it; no adult Stakhiy on screen. Leave the last 3 seconds calm on the shelf; the title is added later in the editor, not in the video. No adult Stakhiy on screen, no music, no second camera.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement — except the off-screen narrator lines, which are voiced only by the adult male narrator (Stakhiy, about 35, low warm calm male voice) with no lip movement on screen; one voice at a time, the next speaker starts only after the previous line ends, natural pauses, no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-v3"></a>
@@ -2072,6 +2340,8 @@ AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken
 
 **Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Дача: утро лета — Stakhiy, scene 1 v3 (TV-series cut), shot S01, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2079,7 +2349,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: slow descending crane move from cherry leaves down to the yard, ending as a medium-wide shot of the bench; the background is only the dacha house wall with its lace-curtained windows, a cherry tree and a plain garden fence.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Bright warm summer day at the dacha. Arkady sits on the wooden bench in front of the plank house with little Stakhiy securely on his knees; Nadezhda crouches beside them holding a small enamel bowl of garden strawberries. Leaves sway, sun flares through the cherry tree. BACKGROUND: only the weathered plank house wall, lace-curtained windows, cherry branches, grass and a low wooden fence; NO sheds, NO outhouses, NO booths, NO barrels, NO small wooden cabins anywhere in the frame.
 
@@ -2088,6 +2358,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V02"></a>
@@ -2099,6 +2373,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 «Кто у нас ягодку хочет?» — Stakhiy, scene 1 v3 (TV-series cut), shot S02, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2106,7 +2382,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Nadezhda, slight low angle, shallow focus, the baby's bonnet soft in the foreground.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Nadezhda, crouching, holds one strawberry towards the baby just off-frame, playful, eyes sparkling, teasing him with the berry.
 
@@ -2115,6 +2391,10 @@ SPEECH: At about 1 s Nadezhda, playful, warm, on screen with matching lip moveme
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V03"></a>
@@ -2126,6 +2406,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 «Смотри, морщится!» — Stakhiy, scene 1 v3 (TV-series cut), shot S03, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2133,7 +2415,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close two-shot: baby Stakhiy's face in the lower frame, Arkady's face just above him, gentle handheld.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Nadezhda's hand (only the hand and forearm) brings the strawberry to the baby's lips; he tastes it, scrunches his whole face, then breaks into a smile and reaches for more. Arkady bursts out laughing, looks towards his wife off-screen.
 
@@ -2142,6 +2424,10 @@ SPEECH: At about 3 s Arkady, laughing, delighted, on screen with matching lip mo
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V04"></a>
@@ -2153,6 +2439,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_1>` [S6-Petr-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) (Пётр) · `<IMAGE_2>` [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) (Нина)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · Пётр, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Petr-Head-V2.webp) · [@Image3 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Пётр и Нина в саду — Stakhiy, scene 1 v3 (TV-series cut), shot S04, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2160,7 +2448,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot by the greenhouse, slow push-in.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_0>. Petr — the paternal grandfather, about sixty, light flat cap, checked shirt: face, age, hair and costume ONLY from <IMAGE_1>. Nina — the paternal grandmother, about sixty, light headscarf: face, age, hair and costume ONLY from <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes @Image1. Petr — the paternal grandfather, about sixty, light flat cap, checked shirt: face, age, hair and costume ONLY from @Image2. Nina — the paternal grandmother, about sixty, light headscarf: face, age, hair and costume ONLY from @Image3.
 
 ACTION: Petr straightens up from the greenhouse holding a big ripe tomato, proudly shows it towards the bench off-screen. Nina, under the cherry tree with a bowl, shakes her head with a smile.
 
@@ -2169,6 +2457,10 @@ SPEECH: At about 1 s Petr, proud, loud, cheerful, on screen with matching lip mo
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V05"></a>
@@ -2182,6 +2474,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) (локация) · `<IMAGE_1>` [S6-Vladimir-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp) (Владимир)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · Владимир, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Vladimir-Head-V2.webp)
+
 ```text
 Крёстный с ведром — Stakhiy, scene 1 v3 (TV-series cut), shot S05, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2189,7 +2483,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot, slight low angle.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes <IMAGE_0>. Vladimir — the godfather, about thirty, beige cap, blue tank top: face, age, hair and costume ONLY from <IMAGE_1>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the dacha yard: outdoor wooden shower with a dark barrel on its roof, a second barrel in the grass, a cherry tree and a greenhouse with tomatoes @Image1. Vladimir — the godfather, about thirty, beige cap, blue tank top: face, age, hair and costume ONLY from @Image2.
 
 ACTION: Vladimir lifts a metal bucket of water from the barrel, grins and calls towards the bench off-screen, winking.
 
@@ -2198,6 +2492,10 @@ SPEECH: At about 1 s Vladimir, cheerful, joking, on screen with matching lip mov
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V06"></a>
@@ -2209,6 +2507,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 «Как будто всегда так будет» — Stakhiy, scene 1 v3 (TV-series cut), shot S06, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2216,7 +2516,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: tight two-shot of Arkady and Nadezhda over the baby's head, warm backlight, slow push-in.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small weathered plank dacha house with a corrugated metal roof, lattice windows with lace curtains and a wooden bench in front @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Nadezhda sits down on the bench next to Arkady and leans her head on his shoulder; the baby dozes against his chest. They look at each other, quiet happiness.
 
@@ -2225,6 +2525,10 @@ SPEECH: At about 1 s Nadezhda, softly, content, on screen with matching lip move
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V07"></a>
@@ -2236,6 +2540,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp)
+
 ```text
 Дед на пороге — Stakhiy, scene 1 v3 (TV-series cut), shot S07, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2243,7 +2549,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot from inside the room towards the open door.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Anatoly appears in the doorway of the apartment room holding one parcel wrapped in brown kraft paper with a visible fold, hides it behind his back, puts a finger to his lips with a conspiratorial grin.
 
@@ -2252,6 +2558,10 @@ SPEECH: At about 1 s Anatoly, conspiratorial whisper, playful, on screen with ma
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V08"></a>
@@ -2263,6 +2573,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Сладкая вата — Stakhiy, scene 1 v3 (TV-series cut), shot S08, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2270,7 +2582,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: low camera at the child's eye level, close shot, shallow focus.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Anatoly squats on the rug in front of little Stakhiy and slowly unfolds the brown kraft paper: a big fluffy pink cotton candy. The boy's eyes go wide, he reaches with both hands, laughs. Anatoly beams.
 
@@ -2279,6 +2591,10 @@ SPEECH: At about 2 s Anatoly, kindly, tender, on screen with matching lip moveme
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V09"></a>
@@ -2290,6 +2606,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_4>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image5 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 «Опять балуешь» — Stakhiy, scene 1 v3 (TV-series cut), shot S09, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2297,7 +2615,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: over-the-shoulder shot from behind Anatoly towards Nadezhda, then she is in close-up.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one and a half, light-blue romper: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Nadezhda kneels behind the boy with mock-reproach, smiling despite herself; Anatoly, seen from behind and in profile, shrugs happily, still holding the kraft paper.
 
@@ -2306,6 +2624,10 @@ SPEECH: At about 1 s Nadezhda, mock-scolding, smiling, on screen with matching l
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V10"></a>
@@ -2315,6 +2637,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Красная площадь, снег — Stakhiy, scene 1 v3 (TV-series cut), shot S10, 5 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2322,7 +2646,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: wide establishing shot, snowfall, slow lateral move.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Winter. A young couple, Arkady in a dark coat and fur hat and Nadezhda in a winter coat and knitted hat, push a Soviet pram across snowy Red Square, small in the frame; snow falls.
 
@@ -2331,6 +2655,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V11"></a>
@@ -2344,6 +2672,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 «Своё жильё» — Stakhiy, scene 1 v3 (TV-series cut), shot S11, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2351,7 +2681,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium two-shot tracking alongside the couple, then slow push in on Arkady.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Deep winter, snow falling. Arkady wears a heavy dark winter coat and a fur hat; Nadezhda wears a warm winter coat and a knitted hat; the baby is bundled up in the pram. Arkady and Nadezhda walk pushing the pram, breath visible in the cold. Arkady looks at his wife, then into the pram, hopeful. Nadezhda smiles sideways, amused.
 
@@ -2360,6 +2690,10 @@ SPEECH: At about 1 s Arkady, dreamy, earnest, on screen with matching lip moveme
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V12"></a>
@@ -2371,6 +2705,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Своя комната» — Stakhiy, scene 1 v3 (TV-series cut), shot S12, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2378,7 +2714,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Arkady, snowflakes on his fur hat, shallow focus, grey winter light.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Deep winter: Arkady in a heavy dark winter coat and fur hat. Arkady stops walking and looks straight at his wife off-screen, serious and tender.
 
@@ -2387,6 +2723,10 @@ SPEECH: At about 1 s Arkady, serious, tender, with conviction, on screen with ma
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V13"></a>
@@ -2398,6 +2738,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC06-red-square](projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Красная площадь зимой — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC06-red-square.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Будет, Аркаш» — Stakhiy, scene 1 v3 (TV-series cut), shot S13, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2405,7 +2747,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Nadezhda, Arkady's shoulder soft in the foreground.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: Red Square in Moscow in winter, late 1980s, light snow on the paving stones @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image4 @Image5.
 
 ACTION: Deep winter: Nadezhda in a warm winter coat and knitted hat. Nadezhda's eyes shine, a snowflake melts on her cheek; she takes his gloved hand in hers.
 
@@ -2414,6 +2756,10 @@ SPEECH: At about 1 s Nadezhda, warm, certain, on screen with matching lip moveme
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V14"></a>
@@ -2425,6 +2771,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) (Шура) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_4>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_5>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_6>` [S6-Stakhiy-age-1-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp) (Стахий ~1 год)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image6 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image7 · Стахий около 1 года, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-1-Head-V2.webp)
+
 ```text
 Тесная квартира — Stakhiy, scene 1 v3 (TV-series cut), shot S14, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2432,7 +2780,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: handheld medium shot in a narrow crowded corridor.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Shura — the maternal grandmother, about fifty, dark wavy hair, floral blouse: face, age, hair and costume ONLY from <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from <IMAGE_6>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Shura — the maternal grandmother, about fifty, dark wavy hair, floral blouse: face, age, hair and costume ONLY from @Image2. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image3 @Image4. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image5 @Image6. Stakhiy — their son, about one year old, light-blue romper, cream knitted bonnet: face, age, hair and costume ONLY from @Image7.
 
 ACTION: Hard cut to the cramped shared apartment in Lyubertsy: a narrow corridor full of coats, boxes and a folding bed. Shura pushes past with a steaming pot. Arkady, holding little Stakhiy, flattens himself against the wall, then exchanges an ironic look with Nadezhda; she bites back a laugh. Other relatives only as blurred backs.
 
@@ -2441,6 +2789,10 @@ SPEECH: At about 1 s Shura, brisk, bossy, on screen with matching lip movement: 
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V15"></a>
@@ -2452,6 +2804,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Дед и рыбалка — Stakhiy, scene 1 v3 (TV-series cut), shot S15, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2459,7 +2813,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close shot of Anatoly at eye level of a seated child, soft daylight.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Daylight in the apartment. Anatoly stands next to his deep armchair, smiling down at little Stakhiy on the rug. Mid-sentence his smile fades: he blinks, his hand slowly goes to his chest, he falls silent. Serious, restrained, no comedy.
 
@@ -2468,6 +2822,10 @@ SPEECH: At about 1 s Anatoly, warm, then trailing off, on screen with matching l
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V16"></a>
@@ -2479,6 +2837,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Anatoly](projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) (Анатолий, рост) · `<IMAGE_2>` [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) (Анатолий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_6>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image7 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Папа!» — Stakhiy, scene 1 v3 (TV-series cut), shot S16, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2486,7 +2846,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: handheld medium shot, restrained, slightly out of focus at first.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Anatoly — the maternal grandfather, about 55, balding with grey sides, lined face, grey zigzag knit sweater; indoors: no cap, no cigarette: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image6 @Image7.
 
 ACTION: Anatoly sways and sinks heavily but safely back into the deep soft armchair, head resting against the soft backrest, eyes closing, one arm loose on the armrest; he never touches the floor or any hard edge, nothing graphic. Nadezhda rushes in and kneels, taking his face in her hands; Arkady holds him by the shoulders. Frightened, tender, sad, not comic in any way.
 
@@ -2495,6 +2855,10 @@ SPEECH: At about 2 s Nadezhda, frightened, pleading, on screen with matching lip
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V17"></a>
@@ -2504,6 +2868,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Глаза Стахия — Stakhiy, scene 1 v3 (TV-series cut), shot S17, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2511,7 +2877,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: low close-up of the child's face, adults blurred behind.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_1>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image2.
 
 ACTION: Little Stakhiy sits on the rug, looks up, not understanding, very still; behind him blurred adults move fast. Muffled voices, a ticking clock.
 
@@ -2520,6 +2886,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V18"></a>
@@ -2529,6 +2899,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png)
+
 ```text
 Пустое кресло — Stakhiy, scene 1 v3 (TV-series cut), shot S18, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2536,7 +2908,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: slow push-in, static light, no people.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1.
 
 ACTION: Time cut: the same armchair now empty; on the small table next to it the same brown kraft paper from the cotton candy lies flat and motionless. Silence, a ticking clock.
 
@@ -2545,6 +2917,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V19"></a>
@@ -2554,6 +2930,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Цех АЗЛК — Stakhiy, scene 1 v3 (TV-series cut), shot S19, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2561,7 +2939,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: tracking shot past machines ending on a close-up of Arkady at the lathe.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Arkady in work overalls works concentrated at the lathe, hands well away from rotating parts; metal shavings curl, sparks of light. Workshop noise.
 
@@ -2570,6 +2948,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V20"></a>
@@ -2581,6 +2963,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC07-azlk](projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · токарный цех АЗЛК — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC07-azlk.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Пыль просто» — Stakhiy, scene 1 v3 (TV-series cut), shot S20, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2588,7 +2972,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Arkady, a co-worker only as a blurred back in the foreground.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the AZLK car factory workshop, late 1980s: lathes, metal shavings, practical workshop light @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: A coughing fit: Arkady steps back from the machine, coughs hard into his fist, catches his breath; the co-worker (seen only from behind, out of focus) turns to him. Arkady waves it off, forces a smile. No blood.
 
@@ -2597,6 +2981,10 @@ SPEECH: At about 3 s a co-worker, off-screen, concerned, male: «Аркаш, т�
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V21"></a>
@@ -2608,6 +2996,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 «Папа!» — Stakhiy, scene 1 v3 (TV-series cut), shot S21, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2615,7 +3005,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot from the hallway, the camera follows Arkady down to the child.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Evening. Arkady comes home tired, coat on; little Stakhiy runs to him across the room; Arkady scoops him up, smiles through fatigue and holds him close.
 
@@ -2624,6 +3014,10 @@ SPEECH: At about 1 s Stakhiy, joyful toddler shout, on screen with matching lip 
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V22"></a>
@@ -2635,6 +3029,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC03-kitchen](projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кухня вечером — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC03-kitchen.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Ужин: «Ты совсем не ешь» — Stakhiy, scene 1 v3 (TV-series cut), shot S22, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2642,7 +3038,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium two-shot across the kitchen table, then close on Nadezhda.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small late-1980s Soviet apartment kitchen <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small late-1980s Soviet apartment kitchen @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image4 @Image5.
 
 ACTION: Supper in the small kitchen. Nadezhda pours soup and watches him with worry; Arkady pushes the spoon around his plate, suppresses a cough, smiles at her to reassure.
 
@@ -2651,6 +3047,10 @@ SPEECH: At about 1 s Nadezhda, worried, gentle, on screen with matching lip move
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V23"></a>
@@ -2660,6 +3060,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC04-bathroom](projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · ванная — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC04-bathroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Бритва — Stakhiy, scene 1 v3 (TV-series cut), shot S23, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2667,7 +3069,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Arkady in the bathroom mirror.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small tiled Soviet bathroom with a mirror over the sink <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the small tiled Soviet bathroom with a mirror over the sink @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Arkady shaves with an electric razor, switches it off, the hum stops; he coughs hard, grips the edge of the sink, looks at his own reflection for a long moment. No blood.
 
@@ -2676,6 +3078,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V24"></a>
@@ -2687,6 +3093,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_4>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_5>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 «Впереди ещё много лет» — Stakhiy, scene 1 v3 (TV-series cut), shot S24, 12 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2694,7 +3102,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium two-shot of the couple in bed from above-side, low warm lamp light.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_5>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image4 @Image5. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image6.
 
 ACTION: Night. Arkady and Nadezhda lie in bed; Stakhiy sleeps in his cot nearby, soft in the background. Arkady looks at the ceiling and speaks slowly.
 
@@ -2703,6 +3111,10 @@ SPEECH: At about 1 s Arkady, slow, thoughtful, on screen with matching lip movem
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V25"></a>
@@ -2714,6 +3126,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 «Ты чего вдруг?» — Stakhiy, scene 1 v3 (TV-series cut), shot S25, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2721,7 +3135,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Nadezhda on the pillow, warm side light.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Nadezhda turns her head on the pillow towards him, alarmed, searching his face.
 
@@ -2730,6 +3144,10 @@ SPEECH: At about 1 s Nadezhda, alarmed, quiet, on screen with matching lip movem
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V26"></a>
@@ -2741,6 +3159,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Мне всё хуже» — Stakhiy, scene 1 v3 (TV-series cut), shot S26, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2748,7 +3168,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Arkady on the pillow, half his face in shadow.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Arkady holds her look for a moment, then admits it, his voice breaking slightly; he tries to smile.
 
@@ -2757,6 +3177,10 @@ SPEECH: At about 1 s Arkady, quiet, honest, tired, on screen with matching lip m
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V27"></a>
@@ -2768,6 +3192,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Завтра же к врачу» — Stakhiy, scene 1 v3 (TV-series cut), shot S27, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2775,7 +3201,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: tight two-shot on the pillows.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image4 @Image5.
 
 ACTION: Nadezhda props herself up on an elbow, lays her palm on his forehead, her face tightens; Arkady nods.
 
@@ -2784,6 +3210,10 @@ SPEECH: At about 1 s Nadezhda, firm but gentle, worried, on screen with matching
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V28"></a>
@@ -2793,6 +3223,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC05-bedroom](projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · спальня ночью — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png) · [@Image2 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Спящий сын — Stakhiy, scene 1 v3 (TV-series cut), shot S28, 5 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2800,7 +3232,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: rack focus from the parents (soft) to the child asleep in the cot.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot <IMAGE_0>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_1>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: the apartment bedroom at night with a low warm lamp and a child cot @Image1. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image2.
 
 ACTION: Little Stakhiy sleeps peacefully in his cot in the warm lamp light. Silence, a distant train.
 
@@ -2809,6 +3241,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V29"></a>
@@ -2820,6 +3256,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC08-hospital-corridor](projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничный коридор — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC08-hospital-corridor.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 Коридор: «Идём к папе» — Stakhiy, scene 1 v3 (TV-series cut), shot S29, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2827,7 +3265,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: tracking shot backwards in front of them, then down to the child's level.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital corridor, cool daylight <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital corridor, cool daylight @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Nadezhda leads little Stakhiy by the hand along the hospital corridor; she kneels to straighten his collar and smiles bravely. Staff only as blurred figures.
 
@@ -2836,6 +3274,10 @@ SPEECH: At about 1 s Nadezhda, gentle, bracing herself, on screen with matching 
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V30"></a>
@@ -2847,6 +3289,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова) · `<IMAGE_3>` [S6-Stakhiy-age-2-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp) (Стахий ~2 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Стахий около 2 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-2-Head-V2.webp)
+
 ```text
 «Кто это ко мне пришёл?» — Stakhiy, scene 1 v3 (TV-series cut), shot S30, 8 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2854,7 +3298,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot from the door, push in.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about two, fair hair, striped sweater: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Arkady in hospital pyjamas sits on the iron bed, brightens, opens his arms; Stakhiy runs to him and climbs into the hug.
 
@@ -2863,6 +3307,10 @@ SPEECH: At about 1 s Arkady, joyful, warm, on screen with matching lip movement:
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V31"></a>
@@ -2874,6 +3322,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Дышать и одним можно» — Stakhiy, scene 1 v3 (TV-series cut), shot S31, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2881,7 +3331,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close two-shot at the bedside, cool window light.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image4 @Image5.
 
 ACTION: Nadezhda sits on the edge of the bed, holding his hand, speaks quietly; Arkady answers with a forced brave smile, she smiles through tears.
 
@@ -2890,6 +3340,10 @@ SPEECH: At about 1 s Nadezhda, quiet, careful, on screen with matching lip movem
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V32"></a>
@@ -2901,6 +3355,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Год надежды — Stakhiy, scene 1 v3 (TV-series cut), shot S32, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2908,7 +3364,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: sequence of close details joined by straight cuts.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: A tear-off wall calendar on the ward wall, kept soft and out of focus so no letters or numbers are readable; a hand-less time passage: the window behind it goes from spring green to falling snow. Then Arkady, thinner and pale, asleep in the iron bed, fully dressed in buttoned striped hospital pyjamas up to the collar, blanket to his chest. Cold, quiet, no readable text anywhere.
 
@@ -2917,6 +3373,10 @@ SPEECH: No speech at all, only natural ambience.
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V33"></a>
@@ -2928,6 +3388,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года) · `<IMAGE_2>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_3>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 «Ты мало мяса ел» — Stakhiy, scene 1 v3 (TV-series cut), shot S33, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2935,7 +3397,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of the child hugging his father in bed.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image2. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image3 @Image4.
 
 ACTION: Little Stakhiy, about three, hugs his weakened father in bed and talks to him earnestly, as children do; Arkady strokes his hair.
 
@@ -2944,6 +3406,10 @@ SPEECH: At about 1 s Stakhiy, three-year-old child voice, sincere, on screen wit
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V34"></a>
@@ -2955,6 +3421,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 «Буду, сынок» — Stakhiy, scene 1 v3 (TV-series cut), shot S34, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2962,7 +3430,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: close-up of Arkady, eyes wet.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Arkady smiles at his son with wet eyes, keeps stroking the boy's head (only the hair visible at the frame edge).
 
@@ -2971,6 +3439,10 @@ SPEECH: At about 1 s Arkady, moved, smiling, on screen with matching lip movemen
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V35"></a>
@@ -2984,6 +3456,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_4>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 Подарок — Stakhiy, scene 1 v3 (TV-series cut), shot S35, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -2991,7 +3465,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: over-the-shoulder shot from behind Nadezhda: her back and curly hair in the foreground edge, Arkady lying in the bed beyond her, his face fully visible; the camera is held by her with its LENS POINTING AT ARKADY, so the viewer sees only its back (viewfinder side) and her fingers, never its front.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image4 @Image5.
 
 ACTION: Arkady lies propped on a pillow in the iron hospital bed, in buttoned striped hospital pyjamas, weak and pale, blanket to his chest; he stays in bed the whole shot. Nadezhda sits on the edge of the bed with a closed cardboard box on her knees, opens it and lifts out the camera in both hands, holding it up towards Arkady with the lens turned to him and the back of the camera towards the viewer; Arkady looks at it with growing wonder. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text; no readable lettering anywhere in the frame.
 
@@ -3000,6 +3474,10 @@ SPEECH: At about 1 s Nadezhda, warm, a little shy, on screen with matching lip m
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V36"></a>
@@ -3013,6 +3491,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Arkady](projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) (Аркадий, рост) · `<IMAGE_2>` [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) (Аркадий, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 «Ради такого можно жить» — Stakhiy, scene 1 v3 (TV-series cut), shot S36, 9 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3020,7 +3500,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: tight close-up of Arkady's face on the pillow, the frame ends at his collarbone: no hands, no camera and no strap in the frame; slow push-in on his eyes.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Arkady — the father, about 28, slim, short dark-brown hair, clean-shaven narrow face: face, age, hair and costume ONLY from @Image2 @Image3.
 
 ACTION: Arkady lies propped on pillows in the iron hospital bed in buttoned striped pyjamas; he stays in bed the whole shot. The grey hospital blanket is pulled up to his collarbone and both of his hands are under the blanket; NOTHING lies on his chest, nothing is in his hands, no camera and no strap are visible anywhere (he has just seen the camera and is moved by it). He looks down for a moment, then slowly raises his eyes to his wife and son off-screen; his eyes fill with light and a weak smile appears. Only his head, neck and pillow are visible. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text; no readable lettering anywhere in the frame.
 
@@ -3029,6 +3509,10 @@ SPEECH: At about 1 s Arkady, quiet, moved, on screen with matching lip movement:
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V37"></a>
@@ -3040,6 +3524,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC09-hospital-room](projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · больничная палата — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC09-hospital-room.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 Щелчок — Stakhiy, scene 1 v3 (TV-series cut), shot S37, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3047,7 +3533,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: point of view through the camera viewfinder, slightly soft edges, gentle focus pull.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a late-1980s Soviet hospital ward: iron bed, window, bedside table @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Through the viewfinder: Nadezhda and little Stakhiy by the bed smile into the lens; Nadezhda hugs the boy. One shutter click, then abrupt silence.
 
@@ -3056,6 +3542,10 @@ SPEECH: At about 1 s Nadezhda, smiling, tender, on screen with matching lip move
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V38"></a>
@@ -3069,6 +3559,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp)
+
 ```text
 Похороны — Stakhiy, scene 1 v3 (TV-series cut), shot S38, 7 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3076,7 +3568,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: static locked-off medium shot at eye level, no push-in and no zoom, shallow depth of field; the whole shot keeps the same framing: Nadezhda from the knees up with the boy beside her.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Late autumn cemetery, overcast. Nadezhda in a dark coat and a dark headscarf stands still facing the camera, holding little Stakhiy in a dark coat by the hand, her face calm, grieving, with the same face from the first to the last frame. Behind them stand mourners ONLY as dark silhouettes seen from behind, blurred and very far away, all facing away from us, with NO visible faces in the background; bare birch trees, wind in the branches, no readable inscriptions. Nobody speaks on screen.
 
@@ -3085,6 +3577,10 @@ SPEECH: At about 2 s, off-screen adult male narrator (grown-up Stakhiy), calm, l
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V39"></a>
@@ -3098,6 +3594,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC10-cemetery](projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года) · `<IMAGE_2>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_3>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · кладбище, дальний план — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC10-cemetery.png) · [@Image2 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [@Image3 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 «Мам, а папа где?» — Stakhiy, scene 1 v3 (TV-series cut), shot S39, 6 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3105,7 +3603,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: upright vertical portrait frame, sky at the top and ground at the bottom, never rotated; eye-level medium-wide two-shot, both standing side by side on a cemetery path facing the camera three-quarters: Nadezhda from the knees up, the boy beside her reaching only to her hip, both faces fully visible.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a cemetery in late autumn, overcast, bare trees @Image1. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image2. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image3 @Image4.
 
 ACTION: Late autumn cemetery, overcast, bare birches. Nadezhda wears a DARK WOOL COAT and a DARK HEADSCARF (no light summer T-shirt, no bare arms); little Stakhiy, about three, wears a small dark autumn coat. The boy tilts his head up, looks at his mother and asks; Nadezhda squeezes his hand, presses her lips together, cannot answer and looks away.
 
@@ -3114,6 +3612,10 @@ SPEECH: At about 1 s Stakhiy, small child voice, quiet, on screen with matching 
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V40"></a>
@@ -3125,6 +3627,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Nadezhda](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) (Надежда, рост) · `<IMAGE_2>` [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) (Надежда, голова) · `<IMAGE_3>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 Полка: «Это папин» — Stakhiy, scene 1 v3 (TV-series cut), shot S40, 11 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3132,7 +3636,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: medium shot by the bookshelf, late afternoon light.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_3>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Nadezhda — the mother, mid-twenties, shoulder-length light-brown curly hair: face, age, hair and costume ONLY from @Image2 @Image3. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image4.
 
 ACTION: Nadezhda shows the camera to little Stakhiy, holding it low at her waist, then places it on an open wooden bookshelf at shoulder height in front of the bright window, next to a small photo frame turned with its back to us. The camera stays small in the frame, a dark silhouette against the window. THE CAMERA: one Soviet 35mm film SLR in the style of a Zenit: black leatherette body, satin-chrome top plate, silver lens, thin black strap; completely unbranded — no letters, logos, numbers or engraving anywhere; the same single camera every time.
 
@@ -3141,6 +3645,10 @@ SPEECH: At about 1 s Nadezhda, soft, steady, on screen with matching lip movemen
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-V41"></a>
@@ -3154,6 +3662,8 @@ RULES: Faces come only from the reference sheets; anyone without a sheet stays i
 
 **Рефы:** `<IMAGE_0>` [S6-LOC02-apartment](projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.webp) (локация) · `<IMAGE_1>` [S6-Stakhiy-age-3-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) (Стахий ~3 года)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · общая комната квартиры — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC02-apartment.png) · [@Image2 · Стахий около 3 лет, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Stakhiy-age-3-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: корпус Зенит-12сд без читаемой маркировки]
+
 ```text
 Взгляд на «Зенит» — Stakhiy, scene 1 v3 (TV-series cut), shot S41, 10 s. Reference-to-video, 720p, 9:16, 24 fps, native audio ON.
 
@@ -3161,7 +3671,7 @@ STYLE: Photorealistic Russian TV drama series, staged period reconstruction of t
 
 CAMERA: low angle from behind and slightly beside the boy: his head and shoulder in the soft foreground, the bookshelf standing directly in front of the bright window so that the camera on the shelf is only a SMALL BACKLIT DARK SILHOUETTE against the glare, with the camera's lens pointing towards the window; no surface detail is lit; never closer than a medium shot, no push-in on the camera.
 
-REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture <IMAGE_0>. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from <IMAGE_1>.
+REFERENCES (each face bound only to its own sheet, no identity swaps): Location: a modest late-1980s Lyubertsy apartment room: rug, armchair, lace tulle on the windows, wooden furniture @Image1. Stakhiy — their son, about three, fair hair: face, age, hair and costume ONLY from @Image2.
 
 ACTION: Late afternoon in the apartment. A tall open wooden bookshelf stands beside a bright window; on the shelf, directly in front of the bright window glare, stands one old Soviet 35mm film SLR turned with its lens towards the window and its back to the room (black leatherette body, chrome top, silver lens, thin black strap) as a small dark graphic silhouette with a thin rim of light on its chrome edges, so its shape is clear while NO surface detail, lettering, numbers or engraving is visible. Little Stakhiy, about three, seen from behind and three-quarters, looks up at it for a long time, sunlight on his hair; a very slow push-in on the boy only. He does not take the camera. No other people, no photos facing us, no mirrors. CAMERA MARKINGS: the camera body is completely unbranded; the front of the pentaprism is a plain smooth blank metal plate with absolutely no letters, no logo, no model name; the lens rings are plain with no numbers or text.
 
@@ -3170,6 +3680,10 @@ SPEECH: At about 1 s, off-screen adult male narrator (grown-up Stakhiy), calm, l
 AUDIO: Russian speech only, word for word as written, one voice at a time with natural pauses and reactions; no English, no extra words, no music; natural room or outdoor ambience.
 
 RULES: Faces come only from the reference sheets; anyone without a sheet stays in the background, from behind or out of focus. No weapons of any kind. Late-1980s Soviet clothes and objects only, no modern items. Physically plausible motion within the shot length.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-v5-v6"></a>
@@ -3199,62 +3713,115 @@ MD5 сверены на Яндексе: v5 `bfe2c8387d0a246f2003e958e6141296`, v
 <a id="1-v5-N1"></a>
 #### S1_v5_N1 · v5 · пролог и финал · макро: две сросшиеся вишни на подоконнике, осенний дождь
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор: бочка и вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png)
+
 ```text
+REFERENCES:
+- @Image1: дача, фасад. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image2: двор: бочка и вишня. Use only the assigned role of this image; do not invent faces from a location plate.
+
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; no outhouses or booths in frame).
 Late autumn, cold grey overcast light, rain. NO PEOPLE in frame at all.
 SHOT: extreme close-up macro. On the weathered white-painted wooden windowsill inside the dacha house lies one small twig with exactly two joined dark-red cherries, slightly wrinkled and dried; raindrops run down the window glass behind it, the bare cherry tree and the rain barrel blurred outside. A single drop falls from the window frame next to the cherries.
 CAMERA: very slow push-in, macro, static otherwise.
 SOUND: rain on glass and roof, a distant pendulum clock ticking; no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-v5-N2"></a>
 #### S1_v5_N2 · v5 · пролог и финал · пустая веранда, кепка деда на гвозде, ветер и листья
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · дача, фасад и веранда — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · лист Анатолия в кепке: брать только кепку, лицо не переносить — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустая серая твидовая кепка без лица]
+
 ```text
+REFERENCES:
+- @Image1: дача, фасад и веранда. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image2: двор дачи. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image3: лист Анатолия в кепке. Take ONLY the grey tweed cap; do not show his face, head or body. The veranda stays empty.
+
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; no outhouses or booths in frame).
 Late autumn, overcast, wind, fallen yellow leaves. NO PEOPLE in frame at all — the veranda is empty.
-SHOT: medium shot of the empty wooden veranda: the grandfather's grey flat cloth cap (exactly the cap from <IMAGE_2>, without the man) hangs alone on a nail by the door; an old empty wooden chair beside it; a gust of wind sways the cap slightly and rolls dry leaves across the floorboards; the cherry tree with bare branches is behind the railing.
+SHOT: medium shot of the empty wooden veranda: the grandfather's grey flat cloth cap hangs alone on a nail by the door. @Image3 shows Anatoly wearing that cap: take ONLY the cap, never his face, head or body; an old empty wooden chair beside it; a gust of wind sways the cap slightly and rolls dry leaves across the floorboards; the cherry tree with bare branches is behind the railing.
 CAMERA: slow dolly-in toward the cap, ending on a close-up of the cap.
 SOUND: wind, leaves scraping on boards, a creak of the chair; no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-v5-N3"></a>
 #### S1_v5_N3 · v5 · после похорон · Стахий ночью в кроватке с двумя вишнями смотрит на пустую дверь
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · ночная комната — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC05-bedroom.png)
+
 ```text
+REFERENCES:
+- @Image1: Стахий около 1,5 лет. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image2: ночная комната. Use only the assigned role of this image; do not invent faces from a location plate.
+
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
-LOCATION: dark room of the dacha house at night, 1988: wooden child's cot with rails, lace curtain, cold moonlight from the window, a wool rug on the wall (look from <IMAGE_1>).
-CHARACTER IN FRAME (nobody else): Stakhiy — a Soviet toddler about one and a half years old, light-blond hair, grey-blue eyes, red-and-navy striped knit sweater (face, hair and costume ONLY from <IMAGE_0>; bare head).
+LOCATION: dark room of the dacha house at night, 1988: wooden child's cot with rails, lace curtain, cold moonlight from the window, a wool rug on the wall (look from @Image2).
+CHARACTER IN FRAME (nobody else): Stakhiy — a Soviet toddler about one and a half years old, light-blond hair, grey-blue eyes, red-and-navy striped knit sweater (face, hair and costume ONLY from @Image1; bare head).
 SHOT: close-up from the side through the cot rails: the toddler lies awake in the cot in moonlight, holding up a twig with two joined dark-red cherries in his small fist, looking at them, then turning his head toward the empty doorway as if waiting for someone, his lower lip trembling slightly; he stays quiet.
 CAMERA: static, eyes in sharp focus.
 SOUND: pendulum clock ticking, quiet night crickets; no speech, no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-v5-N4"></a>
 #### S1_v5_N4 · v6 · открытие тизера · дачный посёлок на закате, кран-подъём над вишней
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор: бочка, вишня, теплица — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png)
+
 ```text
+REFERENCES:
+- @Image1: дача, фасад. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image2: двор: бочка, вишня, теплица. Use only the assigned role of this image; do not invent faces from a location plate.
+
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; no outhouses or booths in frame).
 Late August 1988, warm golden evening sun, ripe dark-red cherries on the tree, long shadows, haze.
 SHOT: high wide establishing shot of the Soviet dacha settlement: small wooden dacha houses with garden plots and fences; the camera rises slowly over the wooden fence and the cherry tree, revealing our dacha with the veranda, the rain barrel, the film greenhouse and white laundry on the line moving in the breeze; tiny figures are not visible, the plot is calm.
 CAMERA: slow crane-up and forward drift, smooth.
 SOUND: evening birds, distant dog bark, distant suburban train horn; no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-v5-N5"></a>
 #### S1_v5_N5 · v6 · финал тизера · Аркадий ночью на крыльце держится за бок и прячет боль
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · дача, крыльцо — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
+REFERENCES:
+- @Image1: дача, крыльцо. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image2: двор дачи. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image3: Аркадий, рост и костюм. Use only the assigned role of this image; do not invent faces from a location plate.
+- @Image4: Аркадий, ракурсы головы. Use only the assigned role of this image; do not invent faces from a location plate.
+
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, slight film grain, muted colours, shallow depth of field. No narration, no voice-over, no music, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; no outhouses or booths in frame).
+LOCATION: Soviet dacha plot, 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree, a plastic-film greenhouse just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; no outhouses or booths in frame).
 Night, late August 1988; the only light is a single bare warm bulb above the veranda door, moths around it, dark garden behind.
-CHARACTER IN FRAME (nobody else): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+CHARACTER IN FRAME (nobody else): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: medium close-up: Arkady sits alone on the veranda steps under the bulb; he suddenly presses his hand hard to his right side below the ribs, bends forward and grimaces in silent pain, breathing heavily; then he hears the door behind him, quickly straightens up, takes his hand away and puts on a forced calm face, staring into the dark.
 CAMERA: slow push-in to a close-up of his face; emotion must read clearly, eyes in sharp focus.
 SOUND: night crickets, the buzz of the bulb, a door creak at the end; no speech, no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-v4-notext"></a>
@@ -3280,18 +3847,24 @@ SOUND: night crickets, the buzz of the bulb, a door creak at the end; no speech,
 <a id="1-K36-v41"></a>
 #### 1-K36 · шот 6.1 · Общий · v4.1 (дубль r3)
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) · [@Image2 · двор: бочка и вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · лист Анатолия в кепке: брать только кепку, лицо не переносить — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустая серая твидовая кепка без лица] · [@Image5 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image6 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, overcast soft grey daylight, slight film grain, muted colours. No narration, no voice-over, no text, no logos.
 
-LOCATION: Soviet dacha yard, late August 1988: wooden house with a veranda, a cherry tree with ripe dark-red cherries, a big dark rain barrel standing under the cherry tree, a wooden bench beside the barrel, the plastic-film greenhouse just to the right (<IMAGE_0> <IMAGE_1>).
+LOCATION: Soviet dacha yard, late August 1988: wooden house with a veranda, a cherry tree with ripe dark-red cherries, a big dark rain barrel standing under the cherry tree, a wooden bench beside the barrel, the plastic-film greenhouse just to the right (@Image1 @Image2).
 
-PEOPLE IN FRAME — ONLY TWO: Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress (<IMAGE_4> <IMAGE_5>); and Stakhiy — a toddler about one and a half years old, light-blond bare head, red-and-navy striped knit sweater, maroon shorts, red tights (<IMAGE_2>). ABSOLUTELY NO other person anywhere: no grandfather, no man, no one walking in the background. The yard is empty and quiet.
+PEOPLE IN FRAME — ONLY TWO: Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress (@Image5 @Image6); and Stakhiy — a toddler about one and a half years old, light-blond bare head, red-and-navy striped knit sweater, maroon shorts, red tights (@Image3). ABSOLUTELY NO other person anywhere: no grandfather, no man, no one walking in the background. The yard is empty and quiet.
 
-THE GRANDFATHER'S CAP — KEY MEMORY OBJECT, CLEARLY VISIBLE: on the top rim of the dark rain barrel, right next to Nina and the bench, in the foreground and in sharp focus, lies the grandfather's EMPTY grey tweed flat cap (the same grey tweed flat cap seen on the grandfather in <IMAGE_3>). The cap is large and clearly readable in the frame, lit so its grey tweed texture stands out against the dark barrel; it is empty, nobody wears it, nobody touches it. A light breeze moves the leaves; drops fall from the cherry branches.
+THE GRANDFATHER'S CAP — KEY MEMORY OBJECT, CLEARLY VISIBLE: on the top rim of the dark rain barrel, right next to Nina and the bench, in the foreground and in sharp focus, lies the grandfather's EMPTY grey tweed flat cap. @Image4 is Anatoly's sheet wearing that cap: take ONLY the cap shape, grey tweed fabric and low fit. Do NOT copy his face, head, body or presence; he is dead and must not appear. The cap is large and clearly readable in the frame, lit so its grey tweed texture stands out against the dark barrel; it is empty, nobody wears it, nobody touches it. A light breeze moves the leaves; drops fall from the cherry branches.
 
 SHOT: static wide-to-medium shot of the overcast empty yard: Nina sits on the bench by the barrel with the toddler on her lap, sad and quiet, holding him close; the empty grey tweed cap on the barrel rim is clearly visible beside them throughout the clip.
 SPEECH: none — no dialogue, nobody speaks.
 SOUND: wind, drops falling from the cherry tree, a distant crow; no music.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-v4"></a>
@@ -3359,15 +3932,21 @@ SOUND: wind, drops falling from the cherry tree, a distant crow; no music.
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Nadezhda.jpg · <IMAGE_6> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image6 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image7 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image4 @Image5); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image6 @Image7).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Nadezhda reaching out with both hands, her eyes fixed anxiously on her father's hands holding the toddler (Anatoly and Stakhiy at the frame edge, soft focus).
 CAMERA: static, she leans into frame. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, anxious, sharp: «Пап, отдай его мне. У тебя опять руки трясутся.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: birdsong, a distant suburban train horn; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K02"></a>
@@ -3377,15 +3956,21 @@ SOUND: birdsong, a distant suburban train horn; no music (score is added in edit
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image4 @Image5).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Anatoly in his grey tweed flat cap, an unlit hand-rolled cigarette in the corner of his mouth, holding toddler Stakhiy against his shoulder and turning slightly away from his daughter; his hands tremble a little.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, stubborn, hurt, hoarse: «Не трясутся. Своё ношу — не уроню.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K03"></a>
@@ -3395,15 +3980,21 @@ SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image4 @Image5).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: medium shot. Medium shot under the cherry tree by the rain barrel: Anatoly, with the toddler on his arm, plucks a pair of cherries joined on one stem and dangles them in front of the boy.
 CAMERA: slow lateral dolly. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, tender: «Гляди, Стахий. Две вишни — одна ветка. Это мы с тобой.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: rustling leaves, water lapping in the barrel; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K04"></a>
@@ -3413,15 +4004,21 @@ SOUND: rustling leaves, water lapping in the barrel; no music (score is added in
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image4 @Image5).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: extreme close-up detail. Extreme close-up: chubby toddler fingers grab the pair of cherries from Anatoly's weathered fingers; the toddler babbles happily.
 CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (toddler babble, not a word), happy babble: «Де-да!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: toddler laughter, birdsong; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K05"></a>
@@ -3431,15 +4028,21 @@ SOUND: toddler laughter, birdsong; no music (score is added in editing). EDIT: u
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Anatoly-cap.jpg · <IMAGE_3> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image4 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image3 @Image4).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Anatoly, moved almost to tears, laughing, the unlit cigarette bobbing in his lips.
 CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, overjoyed: Слыхала?! «Деда» сказал! Первым — меня!. No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K06"></a>
@@ -3449,14 +4052,20 @@ SOUND: birdsong; no music (score is added in editing). EDIT: use the best 4 s of
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nadezhda.jpg · <IMAGE_3> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Nadezhda softening, smiling despite her worry, shaking her head.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, teasing, warm: Он «дай» сказал, пап.. No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: child laughter; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K07"></a>
@@ -3466,15 +4075,21 @@ SOUND: child laughter; no music (score is added in editing). EDIT: use the best 
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Shura.jpg · <IMAGE_6> S6-Shura-Head-V2.jpg · <IMAGE_7> S6-Nadezhda.jpg · <IMAGE_8> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image6 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image7 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image8 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image9 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_7> <IMAGE_8>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image4 @Image5); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image6 @Image7); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image8 @Image9).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: wide to medium. Shura on the veranda steps in her apron with a kitchen towel shouts across the yard; pan to Anatoly by the barrel holding the toddler, spreading his free hand innocently, the unlit cigarette still in his mouth; Nadezhda laughs.
 CAMERA: pan from veranda to barrel. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, then Anatoly, Shura sharp and worried; Anatoly playful: Шура: «Толя! С ребёнком — и с самокруткой?!» Анатолий: «Да не горит она, Шур! Для вида!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: child giggling, birdsong; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K08"></a>
@@ -3484,15 +4099,21 @@ SOUND: child giggling, birdsong; no music (score is added in editing). EDIT: use
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image3 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image2 @Image3).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: wide shot. Wide shot inside the fogged greenhouse: Anatoly (cap, unlit cigarette) carries the toddler in among tomato bushes tied with cloth strips.
 CAMERA: slow push-in through the doorway. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, cheerful: «Ну, агроном, пошли урожай смотреть.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: a bumblebee buzzing, dripping water; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K09"></a>
@@ -3502,14 +4123,20 @@ SOUND: a bumblebee buzzing, dripping water; no music (score is added in editing)
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap).
 SHOT: extreme close-up detail. Extreme close-up: a toddler's little palm pats a ripe red tomato covered in droplets; he giggles.
 CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: toddler giggling, a bumblebee; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K10"></a>
@@ -3519,15 +4146,21 @@ SOUND: toddler giggling, a bumblebee; no music (score is added in editing). EDIT
 
 **Рефы:** <IMAGE_0> S6-Anatoly-cap.jpg · <IMAGE_1> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image2 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image1 @Image2).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Anatoly gazing at his grandson, sweat on his temples under the cap.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, dreamy, warm: «Вот подрастёшь — на пруд пойдём. Удочку тебе сделаю, настоящую.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: a bumblebee; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K11"></a>
@@ -3537,15 +4170,21 @@ SOUND: a bumblebee; no music (score is added in editing). EDIT: use the best 4 s
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image3 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image2 @Image3).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Anatoly: his smile fades, his face goes pale, he grabs a wooden greenhouse post with one hand and holds the toddler tighter with the other, breathing shallowly. Restrained, no collapse.
 CAMERA: static, focus breathing slightly. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: ambience fades out to a muffled ringing silence; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K12"></a>
@@ -3555,14 +4194,20 @@ SOUND: ambience fades out to a muffled ringing silence; no music (score is added
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap).
 SHOT: close-up. Close-up of toddler Stakhiy who stops laughing, stares at his grandfather's face, lower lip trembling, starting to whimper.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: silence, a toddler starting to whimper; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K13"></a>
@@ -3572,15 +4217,21 @@ SOUND: silence, a toddler starting to whimper; no music (score is added in editi
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image3 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: inside the plastic-film greenhouse on the dacha plot: fogged film walls, wooden frame posts, tall tomato bushes tied up with strips of old cloth, cucumber vines, warm humid air.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image2 @Image3).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: medium shot. Medium shot: Anatoly straightens up, forces a smile and rocks the whimpering toddler until he calms down.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, soothing, forcing lightness: «Тихо, тихо… Духота просто.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: ambience returns, a bumblebee; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K14"></a>
@@ -3590,14 +4241,20 @@ SOUND: ambience returns, a bumblebee; no music (score is added in editing). EDIT
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image6 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image7 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image2 @Image3); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image4 @Image5); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image6 @Image7).
 SHOT: wide shot. Wide shot at the dacha gate: Arkady carries two string bags (a loaf, glass kefir bottles with foil caps), Nina in a headscarf behind him; Nadezhda hurries towards them carrying the toddler Stakhiy.
 CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, joyful: «Аркаш! А мы вас к вечеру ждали!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: a creaking gate, a distant suburban train; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K15"></a>
@@ -3607,14 +4264,20 @@ SOUND: a creaking gate, a distant suburban train; no music (score is added in ed
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image2 @Image3); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image4 @Image5).
 SHOT: medium shot. Medium shot: Arkady takes the toddler from Nadezhda and tosses him up gently once — his face twitches with pain; he catches the boy, presses a hand to his left side and laughs it off; the toddler giggles.
 CAMERA: handheld, gentle. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, laughing through a wince: «Ох… тяжёлый стал, мужик!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: child laughter; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K16"></a>
@@ -3624,14 +4287,20 @@ SOUND: child laughter; no music (score is added in editing). EDIT: use the best 
 
 **Рефы:** <IMAGE_0> S6-Nina.jpg · <IMAGE_1> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image2 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Nina, her sharp eyes fixed on her son's hand at his side.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, quietly alarmed: «Аркаша, ты чего за бок держишься?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K17"></a>
@@ -3641,14 +4310,20 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Arkady.jpg · <IMAGE_1> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image2 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Arkady waving it away with an easy smile that doesn't quite reach his eyes.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, dismissive, light: «Пустяки, мам. Сумки тянул.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K18"></a>
@@ -3658,15 +4333,21 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image3 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image2 @Image3).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: medium shot. Medium shot of the family table under the cherry tree: Anatoly in his cap, unlit cigarette in the corner of his mouth, the toddler on his knee, raises a faceted glass of cherry compote; everyone raises glasses.
 CAMERA: slow dolly along the table. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, festive: «Ну! За Стахия. Чтоб рос, а мы — смотрели.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: glasses clinking, birds; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K19"></a>
@@ -3676,14 +4357,20 @@ SOUND: glasses clinking, birds; no music (score is added in editing). EDIT: use 
 
 **Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Shura, not smiling, watching her husband with worry hidden behind grumbling.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, grumbling, worried: «Смотрельщик… Таблетку выпил?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K20"></a>
@@ -3693,14 +4380,20 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Nadezhda.jpg · <IMAGE_1> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image2 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Nadezhda studying her father's face, concern growing.
 CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, soft, worried: «Пап… ты какой-то бледный.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K21"></a>
@@ -3710,15 +4403,21 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly-cap.jpg · <IMAGE_2> S6-Anatoly-Head-V2-cap.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий на улице, кепка — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image3 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: the dacha yard at midday: a table under the cherry tree covered with a checkered oilcloth, boiled potatoes with dill, cucumbers, a three-litre jar of compote, faceted glasses, an enamel teapot.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from @Image2 @Image3).
 ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
 SHOT: close-up. Close-up of Anatoly, pale but smiling, while the toddler on his knee reaches up and touches his grandfather's stubbly cheek.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, gentle, reassuring: «Это от счастья, Надюш. Все в сборе.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: birdsong, cutlery; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K22"></a>
@@ -3728,15 +4427,21 @@ SOUND: birdsong, cutlery; no music (score is added in editing). EDIT: use the be
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from @Image2 @Image3).
 ANATOLY RULE: indoors — no cap, no cigarette.
 SHOT: medium shot. Medium shot of the dacha living room: Anatoly, indoors without cap and without cigarette, slowly walks and rocks the drowsy toddler in his arms.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, softly half-singing: «Баю-бай, агроном… Завтра опять в теплицу.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: pendulum clock ticking, crickets outside; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K23"></a>
@@ -3746,15 +4451,21 @@ SOUND: pendulum clock ticking, crickets outside; no music (score is added in edi
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from @Image2 @Image3).
 ANATOLY RULE: indoors — no cap, no cigarette.
 SHOT: close-up. Close-up of the toddler falling asleep on Anatoly's shoulder, babbling sleepily; Anatoly's face beside him, full of love, whispers back.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (sleepy babble), then Anatoly (whisper), tender: Стахий: «Де-да…» Анатолий: «Спи, спи, мой хороший… Дед посидит с тобой.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K24"></a>
@@ -3764,15 +4475,21 @@ SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Anatoly.jpg · <IMAGE_2> S6-Anatoly-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image3 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from @Image2 @Image3).
 ANATOLY RULE: indoors — no cap, no cigarette.
 SHOT: extreme close-up detail. Extreme close-up: Anatoly's fingers hang the pair of joined cherries on the wooden rail of a child's cot, the sleeping toddler soft-focus below.
 CAMERA: macro, static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K25"></a>
@@ -3782,14 +4499,20 @@ SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: extreme close-up detail. Detail shot in the kitchen: a white enamel kettle with painted flowers on a gas stove, steam rising, starting to whistle; Shura's back at the stove, out of focus.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: kettle whistle rising; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K26"></a>
@@ -3799,15 +4522,21 @@ SOUND: kettle whistle rising; no music (score is added in editing). EDIT: use th
 
 **Рефы:** <IMAGE_0> S6-Anatoly.jpg · <IMAGE_1> S6-Anatoly-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image2 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from @Image1 @Image2).
 ANATOLY RULE: indoors — no cap, no cigarette.
 SHOT: close-up. Close-up of Anatoly in the armchair by the window, an unfinished hazel fishing rod and pocket knife on his knees: his hand slowly rises to his chest, he calls out very quietly; calm, not dramatic, no convulsions.
 CAMERA: very slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Anatoly, barely audible, drowned by the kettle whistle: «Шура… Шур…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: loud kettle whistle from the kitchen covering his voice; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K27"></a>
@@ -3815,7 +4544,9 @@ SOUND: loud kettle whistle from the kitchen covering his voice; no music (score 
 
 **Клип:** `S1_v4_1-K27_r1.mp4` в [папке «04 Чайник»](https://yadi.sk/d/wSX18XjFV2jY9A) · **Реплики:** —
 
-**Рефы:** 
+**Рефы:** рука деда; лицо в кадр не входит.
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image2 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой вечерний интерьер дачи 9:16 без людей]
 
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
@@ -3825,6 +4556,10 @@ SHOT: extreme close-up detail. Detail at floor level: an old man's hand slips of
 CAMERA: static, low angle. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: the kettle whistle stops abruptly, silence, pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K28"></a>
@@ -3834,14 +4569,20 @@ SOUND: the kettle whistle stops abruptly, silence, pendulum clock ticking; no mu
 
 **Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: medium to close-up. Shura enters from the kitchen holding two polka-dot cups, smiling; she sees the armchair (only the back of the armchair with a motionless grey-haired figure in it is visible, face not visible), stops, her smile dies, the cups slip from her hands onto the rug.
 CAMERA: push-in to Shura's face. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, casual, then trailing off: «Толь, чай остынет…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: two cups thudding onto the rug, tea splashing; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K29"></a>
@@ -3851,14 +4592,20 @@ SOUND: two cups thudding onto the rug, tea splashing; no music (score is added i
 
 **Рефы:** <IMAGE_0> S6-Shura.jpg · <IMAGE_1> S6-Shura-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Shura: disbelief turns to horror, she screams for her daughter.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, breaking, then a scream: «Толенька… Надя!!!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: the scream, then silence; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K30"></a>
@@ -3868,14 +4615,20 @@ SOUND: the scream, then silence; no music (score is added in editing). EDIT: use
 
 **Рефы:** <IMAGE_0> S6-Arkady.jpg · <IMAGE_1> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image2 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: medium shot. Medium shot: the door bursts open, Arkady stands in the doorway out of breath, one hand on the frame, the other pressed to his chest.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, breathless, urgent: «Скорая едет! Со станции дозвонился!». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: heavy breathing, crickets; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K31"></a>
@@ -3885,14 +4638,20 @@ SOUND: heavy breathing, crickets; no music (score is added in editing). EDIT: us
 
 **Рефы:** <IMAGE_0> S6-Nadezhda.jpg · <IMAGE_1> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image2 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: close-up. Close-up of Nadezhda kneeling by the armchair (seen only from behind, no one's face visible in it), tears streaming, slowly shaking her head.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, broken whisper: «Не надо уже, Аркаш… Не надо.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K32"></a>
@@ -3904,15 +4663,21 @@ SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-Anatoly.jpg · <IMAGE_1> S6-Anatoly-Head-V2.jpg · <IMAGE_2> S6-Shura.jpg · <IMAGE_3> S6-Shura-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Анатолий в помещении, без кепки — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly.webp) · [@Image2 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image3 · Шура, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura.webp) · [@Image4 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+CHARACTERS IN FRAME (no other people): Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face, age, hair and costume ONLY from @Image1 @Image2); Shura (Alexandra) — the maternal grandmother, about 57, dark wavy shoulder-length hair, dark floral blouse, brown pleated skirt, kitchen apron (face, age, hair and costume ONLY from @Image3 @Image4).
 ANATOLY RULE: indoors — no cap, no cigarette.
 SHOT: close-up. Close-up of Shura clutching Anatoly's grey tweed cap to her chest, rocking slightly, whispering.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Shura, whispering through tears: «Ты ж обещал… внуку удочку обещал…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet room tone, clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K33"></a>
@@ -3924,14 +4689,20 @@ SOUND: quiet room tone, clock ticking; no music (score is added in editing). EDI
 
 **Рефы:** <IMAGE_0> S6-Nina.jpg · <IMAGE_1> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image2 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_0> <IMAGE_1>).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image1 @Image2).
 SHOT: extreme close-up detail. Detail: Nina's hands drape a black headscarf over the mirror of the polished sideboard.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: rustle of fabric, clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K34"></a>
@@ -3941,14 +4712,20 @@ SOUND: rustle of fabric, clock ticking; no music (score is added in editing). ED
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap).
 SHOT: close-up. Close-up of toddler Stakhiy awake in his wooden cot, crying and reaching his arms up through the rails, the pair of cherries hanging on the rail above him.
 CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: toddler crying, pendulum clock ticking; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K35"></a>
@@ -3958,14 +4735,20 @@ SOUND: toddler crying, pendulum clock ticking; no music (score is added in editi
 
 **Рефы:** <IMAGE_0> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_1> S6-Nadezhda.jpg · <IMAGE_2> S6-Nadezhda-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image2 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
 LOCATION: interior of the dacha house in the evening, late 1980s: wool rug on the wall, wall pendulum clock (khodiki), a polished sideboard with a mirror and glassware, an old armchair by the window with lace curtains, a sofa with a flannel blanket, warm light from a fabric lampshade; kitchen visible through a doorway with a gas stove.
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_0>; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_1> <IMAGE_2>).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image1; bare head, no cap); Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image2 @Image3).
 SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him.
 CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K36"></a>
@@ -3977,15 +4760,20 @@ SOUND: pendulum clock ticking; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Anatoly-cap.jpg · <IMAGE_4> S6-Anatoly-Head-V2-cap.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · лист Анатолия в кепке: брать только кепку, лицо не переносить — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-cap.webp) · [@Image5 · лист Анатолия в кепке: брать только кепку, лицо не переносить — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image6 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image7 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустая серая твидовая кепка без лица]
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Anatoly — the maternal grandfather, about 60, slim, deeply lined kind face, short greying hair, grey zigzag-pattern knit sweater, dark trousers (face ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
-ANATOLY RULE: outdoors — always wearing his grey tweed flat cap with an unlit hand-rolled cigarette in the corner of his mouth.
-SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; Anatoly's grey tweed cap lies on the rim of the barrel.
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image6 @Image7). Anatoly is NOT in the frame: he has died. @Image4 and @Image5 show him wearing the cap; take ONLY the empty grey tweed cap from those sheets, never his face, head, body or presence.
+SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; the grandfather's EMPTY grey tweed cap lies on the rim of the barrel. No man anywhere in the yard.
 CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: wind, drops falling from the cherry tree, a distant crow; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K37"></a>
@@ -3995,14 +4783,20 @@ SOUND: wind, drops falling from the cherry tree, a distant crow; no music (score
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap).
 SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly.
 CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K38"></a>
@@ -4014,14 +4808,20 @@ SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Nina.jpg · <IMAGE_4> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image5 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image4 @Image5).
 SHOT: close-up. Close-up of Nina with tears in her eyes, pressing her cheek to the toddler's head.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, quiet, through tears: «Нету деды, маленький. Нету.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K39"></a>
@@ -4031,14 +4831,20 @@ SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg · <IMAGE_5> S6-Nina.jpg · <IMAGE_6> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image6 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image7 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_5> <IMAGE_6>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image4 @Image5); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image6 @Image7).
 SHOT: medium shot. Medium shot: Arkady walks up; the toddler stretches both arms towards him; Arkady lifts him from Nina's lap, wincing slightly as he bends; the toddler is whimpering softly.
 CAMERA: slow dolly in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, gentle, cheering him up: «Иди к папке, богатырь. Ну-ну, не реви.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K40"></a>
@@ -4048,14 +4854,20 @@ SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image4 @Image5).
 SHOT: close-up. Close-up of Arkady plucking the pair of joined cherries and showing them to his son, exactly as the grandfather did; the toddler's hand closes around them.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, tender, voice catching: «Гляди. Две вишни — одна ветка. Так дед говорил.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet ambience only (minor guitar theme added in edit); no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K41"></a>
@@ -4065,14 +4877,20 @@ SOUND: quiet ambience only (minor guitar theme added in edit); no music (score i
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Stakhiy-age-1-5-v4.jpg · <IMAGE_3> S6-Arkady.jpg · <IMAGE_4> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image4 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image5 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from <IMAGE_2>; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_3> <IMAGE_4>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Stakhiy — a Soviet toddler about one and a half years old (cannot talk, only babbles, laughs and cries), light-blond hair, grey-blue eyes, red-and-navy striped knit sweater, maroon shorts, red tights, small sandals (face, hair and costume ONLY from @Image3; bare head, no cap); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image4 @Image5).
 SHOT: close-up. Close-up: Arkady hugs the toddler tightly; over the boy's shoulder Arkady's face twists in pain he hides, his free hand pressing hard into his side, but he says nothing.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K42"></a>
@@ -4082,14 +4900,20 @@ SOUND: wind; no music (score is added in editing). EDIT: use the best 4 s of the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nina.jpg · <IMAGE_3> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image4 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Nina on the bench, seeing her son's grimace, slowly raising her hand to her lips.
 CAMERA: static, long lens. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K43"></a>
@@ -4101,14 +4925,20 @@ SOUND: wind; no music (score is added in editing). EDIT: use the best 3 s of the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg · <IMAGE_4> S6-Nina.jpg · <IMAGE_5> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image5 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image6 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image3 @Image4); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image5 @Image6).
 SHOT: medium shot. Medium shot at dusk: Arkady leans on the same wooden post of the greenhouse door, breathing heavily; Nina approaches from behind.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, firm, quiet: «Аркаша. Третий раз за день за бок хватаешься.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K44"></a>
@@ -4120,14 +4950,20 @@ SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the bes
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Arkady with a tired forced smile in the blue dusk light.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, dismissive, tired: «Мам, пустяки. Не выспался.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K45"></a>
@@ -4137,14 +4973,20 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nina.jpg · <IMAGE_3> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image4 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Nina, eyes glistening, voice hard as iron.
 CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nina, hard, frightened: «У Толи тоже были пустяки. Завтра же — к врачу.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K46"></a>
@@ -4154,14 +4996,20 @@ SOUND: crickets at dusk; no music (score is added in editing). EDIT: use the bes
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Arkady giving in, lowering his eyes, speaking very quietly.
 CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Arkady, very quiet: «Схожу. Только Наде — ни слова. Ей сейчас не до меня.». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use the best 4 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K47"></a>
@@ -4171,14 +5019,20 @@ SOUND: quiet natural ambience; no music (score is added in editing). EDIT: use t
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Nadezhda.jpg · <IMAGE_3> S6-Nadezhda-Head-V2.jpg · <IMAGE_4> S6-Arkady.jpg · <IMAGE_5> S6-Arkady-Head-V2.jpg · <IMAGE_6> S6-Nina.jpg · <IMAGE_7> S6-Nina-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Надежда, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image5 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image6 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image7 · Нина, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina.webp) · [@Image8 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_4> <IMAGE_5>); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from <IMAGE_6> <IMAGE_7>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Nadezhda — the mother, about 27, short light-blond curly hair, freckles, cream T-shirt with a grey diagonal stripe, light trousers (face, age, hair and costume ONLY from @Image3 @Image4); Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image5 @Image6); Nina — the paternal grandmother, about 60, stout, cream headscarf, grey light dust coat over a floral dress, brown shoes (face, age, hair and costume ONLY from @Image7 @Image8).
 SHOT: medium shot. Medium shot: behind them Nadezhda stands frozen holding an enamel bowl of cucumbers; focus racks from Arkady and Nina to her.
 CAMERA: rack focus to Nadezhda. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH (Russian, on screen, lips synced, starts at ~1 s): Nadezhda, quiet, shaken: «Что — ни слова, Аркаш?». No other words; before and after the line everyone stays silent and keeps acting naturally (only ambience).
 SOUND: crickets fall silent; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-K48"></a>
@@ -4188,14 +5042,20 @@ SOUND: crickets fall silent; no music (score is added in editing). EDIT: use the
 
 **Рефы:** <IMAGE_0> S6-LOC01-dacha-v3.jpg · <IMAGE_1> S6-LOC-dacha-shower.jpg · <IMAGE_2> S6-Arkady.jpg · <IMAGE_3> S6-Arkady-Head-V2.jpg
 
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, рост и костюм — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady.webp) · [@Image4 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp)
+
 ```text
 Vertical 9:16, 15-second clip, photorealistic, late-1980s Soviet Union, 35mm film look, soft natural light, slight film grain, muted warm colours, shallow depth of field. Characters keep exactly the same faces, ages, hair and costumes as in their reference sheets in every shot; no identity swaps; no other people in frame. No narration, no voice-over, no burned-in subtitles, no text, no logos.
-LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from <IMAGE_0> <IMAGE_1>; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
-CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from <IMAGE_2> <IMAGE_3>).
+LOCATION: Soviet dacha plot, late August 1988: wooden house with a veranda, a big dark rain barrel under a cherry tree with ripe dark-red cherries, a plastic-film greenhouse with tomatoes and cucumbers just to the right of the barrel, a wooden fence, enamel buckets, a laundry line (location look from @Image1 @Image2; the rain barrel stands under the cherry tree, the film greenhouse is just to the RIGHT of the barrel; no outhouses or booths in frame).
+CHARACTERS IN FRAME (no other people): Arkady — the father, about 30, slim, dark-brown hair with a fringe, narrow clean-shaven face, cream shirt with rolled-up sleeves, dark trousers, wristwatch (face, age, hair and costume ONLY from @Image3 @Image4).
 SHOT: close-up. Close-up of Arkady slowly turning around, his face frozen; hold, then cut to black.
 CAMERA: static, then fade to black. Emotion on faces must read clearly; eyes in sharp focus.
 SPEECH: none — no dialogue in this shot.
 SOUND: crickets stop, total silence; no music (score is added in editing). EDIT: use the best 3 s of the 15 s render.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-v4-wan"></a>
@@ -4207,6 +5067,8 @@ SOUND: crickets stop, total silence; no music (score is added in editing). EDIT:
 #### 1-W401 · 30 с · READY · Wan 3.0 v4 · сцена 1 «У тебя опять руки трясутся»
 
 **Входы:** @Image1 [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) · @Image2 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image3 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image4 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image5 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image6 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K01, 1-K02, 1-K03, 1-K04, 1-K05, 1-K06, 1-K07
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image4 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image5 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image6 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 1 «У тебя опять руки трясутся». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 27 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4226,12 +5088,18 @@ REFERENCES: @Image1 = S6-LOC01-dacha-v3.webp — location; @Image2 = S6-LOC-dach
 [21.6–27.1 s] SHOT: wide to medium. Shura on the veranda steps in her apron with a kitchen towel shouts across the yard; pan to Anatoly by the barrel holding the toddler, spreading his free hand innocently, the unlit cigarette still in his mouth; Nadezhda laughs. CAMERA: pan from veranda to barrel. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, then Anatoly, Shura sharp and worried; Anatoly playful: Шура: «Толя! С ребёнком — и с самокруткой?!» Анатолий: «Да не горит она, Шур! Для вида!». SOUND: child giggling, birdsong.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W402"></a>
 #### 1-W402 · 30 с · READY · Wan 3.0 v4 · сцена 2 «Духота просто»
 
 **Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image3 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K08, 1-K09, 1-K10, 1-K11, 1-K12, 1-K13
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 2 «Духота просто». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 22 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4250,12 +5118,18 @@ REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Anatol
 [18.5–22.5 s] SHOT: medium shot. Medium shot: Anatoly straightens up, forces a smile and rocks the whimpering toddler until he calms down. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, soothing, forcing lightness: «Тихо, тихо… Духота просто.». SOUND: ambience returns, a bumblebee.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W403"></a>
 #### 1-W403 · 30 с · READY · Wan 3.0 v4 · сцена 3 «Пустяки, мам»
 
 **Входы:** @Image1 [S6-LOC01-dacha-v3](projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp) · @Image2 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image5 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image6 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · @Image7 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image8 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K14, 1-K15, 1-K16, 1-K17, 1-K18, 1-K19, 1-K20, 1-K21
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · летняя дача, фасад — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.png) · [@Image2 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image5 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image6 · Анатолий на улице, кепка, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [@Image7 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image8 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp)
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 3 «Пустяки, мам». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4276,12 +5150,18 @@ REFERENCES: @Image1 = S6-LOC01-dacha-v3.webp — location; @Image2 = S6-LOC-dach
 [24.3–27.5 s] SHOT: close-up. Close-up of Anatoly, pale but smiling, while the toddler on his knee reaches up and touches his grandfather's stubbly cheek. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Anatoly, gentle, reassuring: «Это от счастья, Надюш. Все в сборе.». SOUND: birdsong, cutlery.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W404"></a>
 #### 1-W404 · 30 с · READY · Wan 3.0 v4 · сцена 4 Чайник
 
 **Входы:** @Image1 [S6-Anatoly-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · @Image2 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image3 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K22, 1-K23, 1-K24, 1-K25, 1-K26, 1-K27, 1-K28, 1-K29
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Анатолий в помещении, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp) · [@Image2 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image3 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 4 Чайник. Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 28 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4302,12 +5182,18 @@ REFERENCES: @Image1 = S6-Anatoly-Head-V2.webp — Anatoly indoors (no cap); @Ima
 [25.1–28.1 s] SHOT: close-up. Close-up of Shura: disbelief turns to horror, she screams for her daughter. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, breaking, then a scream: «Толенька… Надя!!!». SOUND: the scream, then silence.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W405"></a>
 #### 1-W405 · 30 с · READY · Wan 3.0 v4 · сцена 5 «Не надо уже»
 
 **Входы:** @Image1 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image2 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · @Image3 [S6-Shura-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · @Image4 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image5 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K30, 1-K31, 1-K32, 1-K33, 1-K34, 1-K35
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image2 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · [@Image3 · Шура, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp) · [@Image4 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image5 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустой интерьер этой локации 9:16 без людей]
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 5 «Не надо уже». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 21 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4326,12 +5212,18 @@ REFERENCES: @Image1 = S6-Arkady-Head-V2.webp — Arkady; @Image2 = S6-Nadezhda-H
 [17.0–21.0 s] SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». SOUND: pendulum clock ticking.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W406"></a>
 #### 1-W406 · 30 с · READY · Wan 3.0 v4 · сцена 6 «Иди к папке»
 
-**Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · **Шоты:** 1-K36, 1-K37, 1-K38, 1-K39, 1-K40, 1-K41, 1-K42
+**Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image3 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image4 [S6-Stakhiy-age-1-5-v4](projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · @Image5 [S6-Anatoly-Head-V2-cap](projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · **Шоты:** 1-K36, 1-K37, 1-K38, 1-K39, 1-K40, 1-K41, 1-K42
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image3 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image4 · Стахий около 1,5 лет — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp) · [@Image5 · лист Анатолия в кепке: брать только кепку, лицо не переносить — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp) · [ТРЕБУЕТСЯ РЕФЕРЕНС: пустая серая твидовая кепка без лица]
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 6 «Иди к папке». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 25 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4340,7 +5232,7 @@ STYLE: Photorealistic Russian TV drama series; staged period reconstruction of t
 
 RULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.
 
-REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-Head-V2.webp — Nina; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: the dacha yard by the rain barrel, overcast day, three days later.
+REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-Head-V2.webp — Nina; @Image3 = S6-Arkady-Head-V2.webp — Arkady; @Image4 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. @Image5 is Anatoly's head turnaround wearing the grey tweed flat cap, not a cap-only prop. Take ONLY the cap shape, grey tweed fabric and low fit. Do NOT take his face, head, body, sweater or presence: the grandfather is dead and must not appear. A separate empty-cap plate does not exist yet. Location: the dacha yard by the rain barrel, overcast day, three days later.
 
 [0.0–3.0 s] SHOT: wide shot. Wide shot, overcast day: the empty dacha yard; Nina sits on a bench by the rain barrel with the toddler on her lap; the grandfather is NOT in the frame (he has died); his EMPTY grey tweed flat cap lies on the top rim of the barrel right beside Nina, large, sharp and clearly visible as a memory object; NO other person in the yard. CAMERA: static wide. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind, drops falling from the cherry tree, a distant crow.
 [3.0–6.0 s] SHOT: extreme close-up detail. Extreme close-up: the toddler's little hand reaches towards a pair of joined cherries hanging on a branch above the barrel; he babbles softly. CAMERA: macro. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Stakhiy (soft babble, not a word), soft, searching: «Де-да…». SOUND: wind.
@@ -4351,12 +5243,18 @@ REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Nina-H
 [22.1–25.1 s] SHOT: close-up. Close-up of Nina on the bench, seeing her son's grimace, slowly raising her hand to her lips. CAMERA: static, long lens. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: wind.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="1-W407"></a>
 #### 1-W407 · 30 с · READY · Wan 3.0 v4 · сцена 7 «Только Наде — ни слова»
 
 **Входы:** @Image1 [S6-LOC-dacha-shower](projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp) · @Image2 [S6-Arkady-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · @Image3 [S6-Nina-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · @Image4 [S6-Nadezhda-Head-V2](projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp) · **Шоты:** 1-K43, 1-K44, 1-K45, 1-K46, 1-K47, 1-K48
+
+**Референсы для прикрепления (порядок @Image):** [@Image1 · двор дачи: душевая, бочка, вишня — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.png) · [@Image2 · Аркадий, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp) · [@Image3 · Нина, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp) · [@Image4 · Надежда, ракурсы головы — скачать](https://raw.githubusercontent.com/virudik/ai-film-prompts/main/projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp)
 
 ```text
 Stakhiy, scene 1 v4 «Одна ветка» — scene 7 «Только Наде — ни слова». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 20 s; join segments with one clear cut each; after the last segment a calm hold.
@@ -4375,6 +5273,10 @@ REFERENCES: @Image1 = S6-LOC-dacha-shower.webp — location; @Image2 = S6-Arkady
 [17.0–20.0 s] SHOT: close-up. Close-up of Arkady slowly turning around, his face frozen; hold, then cut to black. CAMERA: static, then fade to black. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: crickets stop, total silence.
 
 AUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.
+
+FRAME FILL / NO BARS:
+Fill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.
+
 ```
 
 <a id="scene-1-video"></a>

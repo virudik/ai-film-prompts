@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/stikhiy/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-27T00:52:17Z",
-  "revision_date": "17.12.2026",
+  "synced_at": "2026-12-27T02:12:16Z",
+  "revision_date": "27.12.2026",
   "master_declared_last_full_sync": "27.11.2026 · ответы владельца (конец 1980-х; брат и сёстры; Юлия вне серии 1; две Ольги не схлопнуты; лица без фото — не блокер). Анатолий на улице — кепка и самокрутка; в помещении самокрутки нет. Развёртки, кроме правки кепки Анатолия, не перерисовывать. Бриф для Dot по пустым локациям дачи 9:16. 25 DRAFT-промтов. Исходные семейные фото не опубликованы. Запуск не разрешён.",
-  "canonical_master_sha256": "59b69483650ef7b4385b480b3332b71ab479a4f7580b9170c31352b13cb5fa8d",
-  "canonical_revision_sha256": "4cfe60c8b4d60df4b4028aca1492bcce1b2e434131a4b1df25dbc3b2ce77e5d3",
-  "canonical_master_bytes": 600241,
+  "canonical_master_sha256": "f29ce22febf1951135294565dd807bfe57def97bab6255de5cd80aa60a146794",
+  "canonical_revision_sha256": "f50e92c7641e074d48043aa4a7f08fae0b050d25feed2d5e9deb221a94695f78",
+  "canonical_master_bytes": 790675,
   "scenes": 1,
   "prompt_texts": 155,
   "work_items": [],
@@ -22,19 +22,19 @@
   "reserved_scene_ids": [],
   "instruction_sync": {
     "health": "ok",
-    "snapshot_at": "2026-12-26T22:34:23.292Z",
+    "snapshot_at": "2026-12-27T01:55:35.012Z",
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 2.298,
+    "age_hours_at_status_build": 0.278,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
         "drive_copy_sha256": "1feae56c2f8f805e82baff89a67cd61b3487e8852657410befee95eebc7fa0c6",
         "drive_copy_checked_at": "2026-12-26T10:00:51.505Z",
         "drive_copy_modified_at": "2026-12-20T09:24:40.397Z",
-        "github_blob": "39eb1b7f74c35b510a96ba725b0eae7080b155f6",
-        "mirror_sha256": "e961d3fbbcba29875c8fb8ae10f9fe2d25d5e31fe865e84884d9d77cd79b6dcc",
+        "github_blob": "1e7339faccdd4ac6ca3f25cdc1a363b3aef19c75",
+        "mirror_sha256": "69273d392ef64fbe3fec9401ba480797effb0124cf62e67f1a966d00a99cf082",
         "match": true,
         "drive_copy_match": false
       },
@@ -63,10 +63,10 @@
         "drive_copy_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
         "drive_copy_checked_at": "2026-12-26T10:00:51.505Z",
         "drive_copy_modified_at": "2026-11-17T11:53:59.858Z",
-        "github_blob": "3c55bf952794e3cdcea0608d94a2a75bb4f69f08",
-        "mirror_sha256": "e9cce20ce71adf45093dc9f6feaa01b1c056e15a0a219da90ec6870744d6a9b1",
+        "github_blob": "0c441e561e5fdd8ddb10c8dd29f2fc262ac38eb7",
+        "mirror_sha256": "5f2e14bbbf0b0970800e7d615b818dac0032cce69530099c61828123a9995492",
         "match": true,
-        "drive_copy_match": true
+        "drive_copy_match": false
       },
       "USER-GUIDE.md": {
         "drive_file_id": "1rEmigK5FEznmzo9g3yANlXRwNiPRwvbO",
@@ -104,7 +104,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 2.298,
+      "age_hours": 0.278,
       "blocking": false
     },
     "topview_task_map": {
@@ -137,10 +137,10 @@
     }
   },
   "audit_fingerprint": {
-    "revision_date": "17.12.2026",
-    "synced_at": "2026-12-27T00:52:17Z",
-    "canonical_master_sha256": "59b69483650ef7b4385b480b3332b71ab479a4f7580b9170c31352b13cb5fa8d",
-    "canonical_revision_sha256": "4cfe60c8b4d60df4b4028aca1492bcce1b2e434131a4b1df25dbc3b2ce77e5d3",
+    "revision_date": "27.12.2026",
+    "synced_at": "2026-12-27T02:12:16Z",
+    "canonical_master_sha256": "f29ce22febf1951135294565dd807bfe57def97bab6255de5cd80aa60a146794",
+    "canonical_revision_sha256": "f50e92c7641e074d48043aa4a7f08fae0b050d25feed2d5e9deb221a94695f78",
     "scene_count": 1,
     "prompt_count": 155,
     "scene_ids": [
