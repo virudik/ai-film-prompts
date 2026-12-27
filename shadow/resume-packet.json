@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "seregius",
   "project_name": "Серёгиус",
-  "checked_at": "2026-12-27T11:23:19+00:00",
-  "source_head": "104c6fb5506345d593e82f629307dbdbd109f418",
-  "source_fingerprint": "3e97bda4d8aff201c3879f8f0b12f475ed9fe16ccb53ff8febf94d6fcdd4afda",
+  "checked_at": "2026-12-27T11:33:06+00:00",
+  "source_head": "e6662188e6f21dbb9c65fd59b363f79b841e70b1",
+  "source_fingerprint": "96fc7f924e8017ee2ae11875297de674b48aac1689749db256ea3c746e5f98d6",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -233,18 +233,6 @@
         "task_id": "261224_0004_video_edit_1020"
       },
       {
-        "item_id": "1-W401-WAN30",
-        "task_id": "d6129446bc6e4fbea8d456aaec3e4959"
-      },
-      {
-        "item_id": "1-W402-WAN30",
-        "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f"
-      },
-      {
-        "item_id": "1-W403-WAN30",
-        "task_id": "59e634345ec743608594cc52f78abff7"
-      },
-      {
         "item_id": "S49F",
         "task_id": "faf2aa38db484f4caae06eeb13c7d166"
       },
@@ -269,6 +257,22 @@
         "task_id": "bfdb6d9fad7a4ab29492f7bb95c78033"
       },
       {
+        "item_id": "S51G",
+        "task_id": "8c6d92662d1043c7a651168b2b8280ae"
+      },
+      {
+        "item_id": "1-W401-WAN30",
+        "task_id": "d6129446bc6e4fbea8d456aaec3e4959"
+      },
+      {
+        "item_id": "1-W402-WAN30",
+        "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f"
+      },
+      {
+        "item_id": "1-W403-WAN30",
+        "task_id": "59e634345ec743608594cc52f78abff7"
+      },
+      {
         "item_id": "15-S06-SEED20",
         "task_id": "5892b72cedc5409d83b8db8c60501e40"
       },
@@ -279,10 +283,6 @@
       {
         "item_id": "15v3-S08-SEED20",
         "task_id": "b19b26d4ccac49598dd7aa1f99530bfa"
-      },
-      {
-        "item_id": "S51G",
-        "task_id": "8c6d92662d1043c7a651168b2b8280ae"
       },
       {
         "item_id": "15v3-S04-SEED20",
@@ -923,8 +923,8 @@
     },
     {
       "file": "ops/topview-launch-queue.json",
-      "sha256": "7c5e44319e7547a80ddd58567199be5e97aebeb96b9f4bbe0368d7c7b8ea9f1b",
-      "bytes": 394608
+      "sha256": "f08943890bfcacf1997bac38d2adc9cf65b014649b9ff11ef0e4c2d9487bc094",
+      "bytes": 370797
     },
     {
       "file": "project-status.json",
