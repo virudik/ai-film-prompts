@@ -3,12 +3,12 @@
   "source_of_truth": "GitHub main/projects/radist/video-prompts.md",
   "instruction_source_of_truth": "GitHub main canonical instruction files",
   "automation": "GitHub main project master -> scripts/projects.py (validator of build_project_status.py) -> status -> Pages",
-  "synced_at": "2026-12-27T01:54:05Z",
+  "synced_at": "2026-12-27T02:09:06Z",
   "revision_date": "27.12.2026",
-  "master_declared_last_full_sync": "27.12.2026 · промты и блоки «Референсы для прикрепления» всех сцен Радиста кроме новогодних доведены до полного стандарта; Сцены 2 и 20 не менялись; уже отправленные шоты не перезапускаются.",
-  "canonical_master_sha256": "10b1048efa77a9bf7dd88e3b6601fa6ad20c33a8ba0afe6cc2364f3ae85949f8",
-  "canonical_revision_sha256": "12b66f1fee9bbf591881c14527a2447843b05cc0b02a7a12364db0e24f2760b9",
-  "canonical_master_bytes": 1439684,
+  "master_declared_last_full_sync": "27.12.2026 · к сценам 6–19 подключены 28 эпохальных референсов; пометки о недостающих кадрах сняты; Сцены 2 и 20 не менялись; запуск по-прежнему только после «да» владельца.",
+  "canonical_master_sha256": "58acd2bdf0eac7e887b3b5ad87e97dad7a9bf4201e3ded45b720ac5589a37f00",
+  "canonical_revision_sha256": "6d6b4b2664866b175cb00c7640e84fec3e9a52570eded522764904a42297ce71",
+  "canonical_master_bytes": 1500110,
   "scenes": 20,
   "prompt_texts": 175,
   "work_items": [],
@@ -45,7 +45,7 @@
     "source_of_truth": "GitHub main canonical instruction files (Drive = read-only copy)",
     "verification_mode": "github_canonical_blob_check",
     "freshness_max_hours": 48.0,
-    "age_hours_at_status_build": 0.145,
+    "age_hours_at_status_build": 0.396,
     "files": {
       "NEW-CHAT-HANDOFF.md": {
         "drive_file_id": "1lRLQZkxo6Kh6MDx8StS_c5M8cjfHDxnD",
@@ -123,7 +123,7 @@
   "maintenance": {
     "instruction_verification": {
       "state": "ok",
-      "age_hours": 0.145,
+      "age_hours": 0.396,
       "blocking": false
     },
     "topview_task_map": {
@@ -618,9 +618,9 @@
   },
   "audit_fingerprint": {
     "revision_date": "27.12.2026",
-    "synced_at": "2026-12-27T01:54:05Z",
-    "canonical_master_sha256": "10b1048efa77a9bf7dd88e3b6601fa6ad20c33a8ba0afe6cc2364f3ae85949f8",
-    "canonical_revision_sha256": "12b66f1fee9bbf591881c14527a2447843b05cc0b02a7a12364db0e24f2760b9",
+    "synced_at": "2026-12-27T02:09:06Z",
+    "canonical_master_sha256": "58acd2bdf0eac7e887b3b5ad87e97dad7a9bf4201e3ded45b720ac5589a37f00",
+    "canonical_revision_sha256": "6d6b4b2664866b175cb00c7640e84fec3e9a52570eded522764904a42297ce71",
     "scene_count": 20,
     "prompt_count": 175,
     "scene_ids": [

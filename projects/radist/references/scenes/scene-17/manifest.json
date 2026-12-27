@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 17,
   "scene_title": "Почтальон Печкин / Советская 2D-анимация",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "33-S07",
         "33-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "da7106481352f830d691313a7694cfb065386aee",
+      "sha256": "431aa5c6f06e1675afe39f8f14ce8774ae94782879c2c6c029d23a99cf76eee9",
+      "yandex_public_url": "https://yadi.sk/i/yHHs4bqNU7OOWA",
+      "caption": "Евгений в советской деревне",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "33-S01",
+        "33-S02",
+        "33-S03",
+        "33-S04",
+        "33-S05",
+        "33-S06",
+        "33-S07",
+        "33-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "3615db4a458bb3b0b894500bc154c5a84fda8366",
+      "sha256": "1a5c723b09ba0ee3fe6714a6f9d1c7f525c00163d2c8dc6077b36e661cd134b3",
+      "yandex_public_url": "https://yadi.sk/i/82fd_jn_4g-5Jg",
+      "caption": "DeLorean советской деревни с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "33-S01",
+        "33-S02",
+        "33-S03",
+        "33-S04",
+        "33-S05",
+        "33-S06",
+        "33-S07",
+        "33-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Почтальон Печкин / Советская 2D-анимация (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Почтальон Печкин / Советская 2D-анимация (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-17/S33-EVGENY-SOVIET-VILLAGE-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/yHHs4bqNU7OOWA"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-17/S33-DELOREAN-SOVIET-VILLAGE-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/82fd_jn_4g-5Jg"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true
