@@ -230,7 +230,12 @@
       "result:3bde46225cc84443a8061ce7f99eb90c",
       "result:4ed49abe79c44556a650e1ac3fc3d473",
       "result:509225c120ec4bcd8c6c4bb0a5360b2a",
-      "result:77ef578bd6d344c1840643e2805ee057"
+      "result:77ef578bd6d344c1840643e2805ee057",
+      "unmapped:687d93a649d44ba494c58dbf2e5037c7",
+      "unmapped:7fdc14c575d44f469d5ffed10e7b39fd",
+      "unmapped:94305cfede384940a72128b1f16d2a98",
+      "unmapped:a68fff1f16f04b37955ae84515db01cb",
+      "result:759c8fe6fbf44280a5606a7ffe6f98bf"
     ],
     "robot_wake_keys": [
       "result:56e5e07c85df4af583c62665c51ed563",
@@ -375,7 +380,7 @@
   },
   "phases": {
     "topview": {
-      "checked_at": "2026-12-27T00:30:39Z",
+      "checked_at": "2026-12-27T01:20:57Z",
       "source": "robot; число слотов — topview-status.json"
     },
     "deep_audit": {
@@ -393,8 +398,8 @@
   },
   "health": "degraded",
   "last_scheduled_cycle": {
-    "started_at": "2026-12-27T00:30:44Z",
-    "completed_at": "2026-12-27T00:30:44Z",
+    "started_at": "2026-12-27T01:21:02Z",
+    "completed_at": "2026-12-27T01:21:02Z",
     "health": "degraded",
     "phases_completed": [
       "topview_scan"
@@ -462,7 +467,7 @@
       "checked_at": "2026-10-13T19:02:02.187Z"
     }
   },
-  "last_completed_cycle_at": "2026-12-27T00:30:44Z",
+  "last_completed_cycle_at": "2026-12-27T01:21:02Z",
   "last_successful_cycle_at": "2026-12-26T22:40:43Z",
   "standby_automation": {
     "id": "6aac794245e481919ee7155c461cc77e",
@@ -478,7 +483,7 @@
   "last_completed_by_runner": {
     "claude": "2026-10-11T03:11:59Z",
     "chatgpt": "2026-10-13T19:06:30.299Z",
-    "robot": "2026-12-27T00:30:44Z"
+    "robot": "2026-12-27T01:21:02Z"
   },
   "last_successful_cycle_runner": "robot_scheduled_task",
   "last_successful_by_runner": {
