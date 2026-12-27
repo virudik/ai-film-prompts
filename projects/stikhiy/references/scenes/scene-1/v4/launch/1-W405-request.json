@@ -27,40 +27,52 @@
   },
   "prompt": {
    "source": "projects/stikhiy/video-prompts.md#scene-1-v4-wan",
-   "sha256": "4173a3333e5995d2d2a25ff52e5b16cc865bd384c218cac10bd0179303dee0eb",
-   "normalized_sha256": "0736df70af2c5266ea07bfa0e5de55b3f11727d7dc76a7c80fe9abe684e7a41c",
-   "chars": 4217,
-   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 5 «Не надо уже». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 21 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-Arkady-Head-V2.webp — Arkady; @Image2 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image3 = S6-Shura-Head-V2.webp — Shura; @Image4 = S6-Nina-Head-V2.webp — Nina; @Image5 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy. Location: interior of the dacha house at night, warm lampshade light.\n\n[0.0–3.0 s] SHOT: medium shot. Medium shot: the door bursts open, Arkady stands in the doorway out of breath, one hand on the frame, the other pressed to his chest. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, breathless, urgent: «Скорая едет! Со станции дозвонился!». SOUND: heavy breathing, crickets.\n[3.0–7.0 s] SHOT: close-up. Close-up of Nadezhda kneeling by the armchair (seen only from behind, no one's face visible in it), tears streaming, slowly shaking her head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, broken whisper: «Не надо уже, Аркаш… Не надо.». SOUND: pendulum clock ticking.\n[7.0–11.0 s] SHOT: close-up. Close-up of Shura clutching Anatoly's grey tweed cap to her chest, rocking slightly, whispering. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, whispering through tears: «Ты ж обещал… внуку удочку обещал…». SOUND: quiet room tone, clock ticking.\n[11.0–14.0 s] SHOT: extreme close-up detail. Detail: Nina's hands drape a black headscarf over the mirror of the polished sideboard. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: rustle of fabric, clock ticking.\n[14.0–17.0 s] SHOT: close-up. Close-up of toddler Stakhiy awake in his wooden cot, crying and reaching his arms up through the rails, the pair of cherries hanging on the rail above him. CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: toddler crying, pendulum clock ticking.\n[17.0–21.0 s] SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». SOUND: pendulum clock ticking.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.\n\nFRAME FILL / NO BARS:\nFill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins."
+   "sha256": "4a36b32f3f38bcf4c9dbe38e11e80ad7782c2d794ce38cc761cc4543e7e61ab1",
+   "normalized_sha256": "5e189c4cae8a3acf52cedb5a1b8b2bf526921af7f77a32e045dde062b0e8ba63",
+   "chars": 4664,
+   "text": "Stakhiy, scene 1 v4 «Одна ветка» — scene 5 «Не надо уже». Wan 3.0 omni reference, 30 s, 720p, 9:16, native audio ON. Story lasts 21 s; join segments with one clear cut each; after the last segment a calm hold.\n\nSTYLE: Photorealistic Russian TV drama series; staged period reconstruction of the late 1980s in the USSR (end of August 1988), not documentary. 35mm film look, soft grain, muted warm palette, natural skin texture, motivated cuts, many close-ups with clear emotions on faces. Vertical 9:16 frame filled edge to edge; no on-screen text, subtitles, logos or watermarks.\n\nRULES: Faces come only from the listed reference sheets; keep every face, age and costume consistent, no identity swaps; nobody else appears. Stakhiy is a toddler of about one and a half years: he never speaks, only babbles, laughs, cries and reaches out; light-blond bare head, red-and-navy striped sweater, maroon shorts, red tights. Anatoly (grandfather): outdoors always a grey tweed flat cap and an UNLIT hand-rolled cigarette in the corner of his mouth; indoors no cap and no cigarette. No narration, no voice-over, no music. No weapons. Late-1980s Soviet clothes and objects only.\n\nREFERENCES: @Image1 = S6-Arkady-Head-V2.webp — Arkady; @Image2 = S6-Nadezhda-Head-V2.webp — Nadezhda; @Image3 = S6-Shura-Head-V2.webp — Shura; @Image4 = S6-Nina-Head-V2.webp — Nina; @Image5 = S6-Stakhiy-age-1-5-v4.webp — Stakhiy; @Image6 = S6-LOC-dacha-interior-evening.png — empty dacha interior; @Image7 = S6-PROP-two-cherries.webp — two joined cherries. Location: interior of the dacha house at night, warm lampshade light.\n\n[0.0–3.0 s] SHOT: medium shot. Medium shot: the door bursts open, Arkady stands in the doorway out of breath, one hand on the frame, the other pressed to his chest. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Arkady, breathless, urgent: «Скорая едет! Со станции дозвонился!». SOUND: heavy breathing, crickets.\n[3.0–7.0 s] SHOT: close-up. Close-up of Nadezhda kneeling by the armchair (seen only from behind, no one's face visible in it), tears streaming, slowly shaking her head. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, broken whisper: «Не надо уже, Аркаш… Не надо.». SOUND: pendulum clock ticking.\n[7.0–11.0 s] SHOT: close-up. Close-up of Shura clutching Anatoly's grey tweed cap to her chest, rocking slightly, whispering. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Shura, whispering through tears: «Ты ж обещал… внуку удочку обещал…». SOUND: quiet room tone, clock ticking.\n[11.0–14.0 s] SHOT: extreme close-up detail. Detail: Nina's hands drape a black headscarf over the mirror of the polished sideboard. CAMERA: static. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: rustle of fabric, clock ticking.\n[14.0–17.0 s] SHOT: close-up. Close-up of toddler Stakhiy awake in his wooden cot, crying and reaching his arms up through the rails, the pair of cherries hanging on the rail above him. CAMERA: static, slight push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH: none, only natural sound. SOUND: toddler crying, pendulum clock ticking.\n[17.0–21.0 s] SHOT: close-up. Close-up: Nadezhda lifts the crying toddler from the cot and holds him tight; her face over his shoulder crumples while she whispers to soothe him. CAMERA: slow push-in. Emotion on faces must read clearly; eyes in sharp focus. SPEECH (Russian, on screen, lip-synced, begins about 0.4 s into the segment): Nadezhda, whispering through tears: «Тш-ш… Мама тут. Мама тут.». SOUND: pendulum clock ticking.\n\nAUDIO: native audio ON. Speech is Russian only, word for word as written, spoken by the named speaker on screen with matching lip movement; one voice at a time, the next starts only after the previous line ends; no extra words, no translation, no music, only quiet natural ambience.\n\nLOCATION LOCK: empty evening dacha interior from @Image6 (S6-LOC-dacha-interior-evening.png) only: geometry, furniture and warm lamp light; no people in that plate.\n\nPROP LOCK: the pair of ripe dark-red cherries joined on one stem comes from @Image7 (S6-PROP-two-cherries.webp); exactly two cherries, no extra fruit.\n\nFRAME FILL / NO BARS:\nFill the entire generated 9:16 frame edge-to-edge, full-bleed. No black bars, no letterbox, no pillarbox, no side bars, no decorative borders, no empty margins.\n\n"
   },
   "references": [
    {
     "slot": "@Image1",
     "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
-    "role": "Arkady",
+    "role": "Аркадий, ракурсы головы",
     "required": true
    },
    {
     "slot": "@Image2",
     "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
-    "role": "Nadezhda",
+    "role": "Надежда, ракурсы головы",
     "required": true
    },
    {
     "slot": "@Image3",
     "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
-    "role": "Shura",
+    "role": "Шура, ракурсы головы",
     "required": true
    },
    {
     "slot": "@Image4",
     "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
-    "role": "Nina",
+    "role": "Нина, ракурсы головы",
     "required": true
    },
    {
     "slot": "@Image5",
     "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
-    "role": "Stakhiy",
+    "role": "Стахий около 1,5 лет",
+    "required": true
+   },
+   {
+    "slot": "@Image6",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-interior-evening.png",
+    "role": "пустой вечерний интерьер дачи 9:16",
+    "required": true
+   },
+   {
+    "slot": "@Image7",
+    "path": "projects/stikhiy/references/scenes/scene-1/S6-PROP-two-cherries.webp",
+    "role": "две спелые вишни на черенках",
     "required": true
    }
   ]

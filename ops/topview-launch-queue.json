@@ -2879,8 +2879,8 @@
       "part": "1-W404",
       "prompt_id": "1-W404",
       "canonical_block_label": "1 · Wan 3.0 v4 1-W404",
-      "canonical_prompt_sha256": "82d251ea17143fab4f0210d2d342fb4ae52abf3ae27debb25c84f9910481ce2d",
-      "normalized_prompt_sha256": "e13162cc05c45b80d989cdebe1aa1a9a5f2a57187cbfa8db7c88bb9ada638194",
+      "canonical_prompt_sha256": "2b07e111586e3f883ec0bec0adbd54eb45c8a1cc8320aff5027c1c5e23a2d0a2",
+      "normalized_prompt_sha256": "326dcdcaf1f93110eb28d3ff493658930b69c35958ba0f2aba3aa9492deaad30",
       "priority": -0.97,
       "state": "waiting_for_slot",
       "launch_readiness": "authorized_inputs_available",
@@ -2908,19 +2908,31 @@
         {
           "slot": "@Image1",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2.webp",
-          "role": "Anatoly indoors (no cap)",
+          "role": "Анатолий в помещении, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image2",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
-          "role": "Shura",
+          "role": "Шура, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image3",
           "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
-          "role": "Stakhiy",
+          "role": "Стахий около 1,5 лет",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-interior-evening.png",
+          "role": "пустой вечерний интерьер дачи 9:16",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-PROP-two-cherries.webp",
+          "role": "две спелые вишни на черенках",
           "required": true
         }
       ],
@@ -2939,8 +2951,8 @@
       "part": "1-W405",
       "prompt_id": "1-W405",
       "canonical_block_label": "1 · Wan 3.0 v4 1-W405",
-      "canonical_prompt_sha256": "4173a3333e5995d2d2a25ff52e5b16cc865bd384c218cac10bd0179303dee0eb",
-      "normalized_prompt_sha256": "0736df70af2c5266ea07bfa0e5de55b3f11727d7dc76a7c80fe9abe684e7a41c",
+      "canonical_prompt_sha256": "4a36b32f3f38bcf4c9dbe38e11e80ad7782c2d794ce38cc761cc4543e7e61ab1",
+      "normalized_prompt_sha256": "5e189c4cae8a3acf52cedb5a1b8b2bf526921af7f77a32e045dde062b0e8ba63",
       "priority": -0.96,
       "state": "waiting_for_slot",
       "launch_readiness": "authorized_inputs_available",
@@ -2968,31 +2980,43 @@
         {
           "slot": "@Image1",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
-          "role": "Arkady",
+          "role": "Аркадий, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image2",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
-          "role": "Nadezhda",
+          "role": "Надежда, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image3",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
-          "role": "Shura",
+          "role": "Шура, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image4",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
-          "role": "Nina",
+          "role": "Нина, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image5",
           "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
-          "role": "Stakhiy",
+          "role": "Стахий около 1,5 лет",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-interior-evening.png",
+          "role": "пустой вечерний интерьер дачи 9:16",
+          "required": true
+        },
+        {
+          "slot": "@Image7",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-PROP-two-cherries.webp",
+          "role": "две спелые вишни на черенках",
           "required": true
         }
       ],
@@ -3011,8 +3035,8 @@
       "part": "1-W406",
       "prompt_id": "1-W406",
       "canonical_block_label": "1 · Wan 3.0 v4 1-W406",
-      "canonical_prompt_sha256": "8413cf915d0006cc6cd3c390cea7f51b97ef85caa45ec2b6bf7d622816f92ccd",
-      "normalized_prompt_sha256": "5e732adec3cdddec3cef1478e0df6135bccc18b073afc0c6c063c2c12cd413ef",
+      "canonical_prompt_sha256": "76b193a1cfbacf7bc92f5af59d48c1e661b82f2dd02a9471082ba1b17613fe94",
+      "normalized_prompt_sha256": "f04b4fd026f7f842bfeb520432c5b1910086587f762b71db1c848365ffd4609f",
       "priority": -0.95,
       "state": "waiting_for_slot",
       "launch_readiness": "authorized_inputs_available",
@@ -3039,32 +3063,38 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
-          "role": "location",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-yard-owner-9x16.png",
+          "role": "двор дачи: душевая, бочка, вишня",
           "required": true
         },
         {
           "slot": "@Image2",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
-          "role": "Nina",
+          "role": "Нина, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image3",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
-          "role": "Arkady",
+          "role": "Аркадий, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image4",
           "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
-          "role": "Stakhiy",
+          "role": "Стахий около 1,5 лет",
           "required": true
         },
         {
           "slot": "@Image5",
-          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
-          "role": "Anatoly head turnaround in the grey tweed cap: take only the cap; do not copy his face, the grandfather is not in scene 6",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-PROP-empty-tweed-cap.webp",
+          "role": "пустая серая твидовая кепка без лица",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-PROP-two-cherries.webp",
+          "role": "две спелые вишни на черенках",
           "required": true
         }
       ],
@@ -3084,8 +3114,8 @@
       "part": "1-W407",
       "prompt_id": "1-W407",
       "canonical_block_label": "1 · Wan 3.0 v4 1-W407",
-      "canonical_prompt_sha256": "d8893cffd016215da507a1117a3876341016665563ab15199f11b78e8911fe12",
-      "normalized_prompt_sha256": "005fff8e708e00ecefeee15a0e9d1ae2dd446422498f91ac664e43d7cc98adf6",
+      "canonical_prompt_sha256": "d5e2020ff5c64918a4650089148465cc3c7f9b85412968f13a69bb1bf61657b6",
+      "normalized_prompt_sha256": "e14e3ed23847e73ad1f5268590b2ce74ea1195c80a72bd7e619c7701eda00b3d",
       "priority": -0.94,
       "state": "waiting_for_slot",
       "launch_readiness": "authorized_inputs_available",
@@ -3112,26 +3142,26 @@
       "references": [
         {
           "slot": "@Image1",
-          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
-          "role": "location",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-yard-owner-9x16.png",
+          "role": "двор дачи: душевая, бочка, вишня",
           "required": true
         },
         {
           "slot": "@Image2",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
-          "role": "Arkady",
+          "role": "Аркадий, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image3",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
-          "role": "Nina",
+          "role": "Нина, ракурсы головы",
           "required": true
         },
         {
           "slot": "@Image4",
           "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
-          "role": "Nadezhda",
+          "role": "Надежда, ракурсы головы",
           "required": true
         }
       ],

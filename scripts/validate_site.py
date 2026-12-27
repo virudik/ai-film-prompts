@@ -238,7 +238,23 @@ for _pid, _path in _archives:
     if not _path.exists():
         continue
     _arch = json.loads(_path.read_text(encoding="utf-8"))
-    for _tid, _e in (_arch.get("videos") or {}).items():
+    _videos = _arch.get("videos") or {}
+    if isinstance(_videos, list):
+        # Radist stores submission snapshots as a list. Rows without a published
+        # file are telemetry, not site videos.
+        _video_items = []
+        for _e in _videos:
+            if not isinstance(_e, dict):
+                raise SystemExit(f"{_path.name} ({_pid}): video row must be an object")
+            if not _e.get("yandex_public_key") and not _e.get("file_id"):
+                continue
+            _tid = str(_e.get("topview_task_id") or _e.get("queue_item_id") or "")
+            _video_items.append((_tid, _e))
+    elif isinstance(_videos, dict):
+        _video_items = list(_videos.items())
+    else:
+        raise SystemExit(f"{_path.name} ({_pid}): videos must be an object or a list")
+    for _tid, _e in _video_items:
         # Key: Topview task id, or a short id for a video made elsewhere (other projects' Yandex uploads).
         if not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", _tid):
             raise SystemExit(f"{_path.name} ({_pid}): bad video key {_tid}")
