@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-27T02:34:44Z",
+  "updated_at": "2026-12-27T02:40:17Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612130549",
@@ -1346,9 +1346,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот сканирует, но статус Topview на сайте не обновлялся 158 мин. Последнее решение робота: «hold — published_task_gone_without_result:3bde4622,4ed49abe,77ef578b». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации. Робот уже запустил полный скан Topview 2026-12-27T00:49:24Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот сканирует, но статус Topview на сайте не обновлялся 218 мин. Последнее решение робота: «hold — published_task_gone_without_result:3bde4622,4ed49abe,77ef578b». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации.",
+      "result_commit": null,
+      "closed_at": "2026-12-27T02:40:17Z"
     }
   ]
 }
