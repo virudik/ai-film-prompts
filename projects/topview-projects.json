@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T06:00:40Z",
+  "checked_at": "2026-12-27T06:50:38Z",
   "updated_by": "GitHub robot (robot_telemetry.py)",
   "rules": "projects/README.md",
   "note": "Задачи Topview других проектов (не Серёгиуса). Слоты общие: занято на аккаунте = topview-status.json.occupied_slots + число active здесь. Технический success ≠ одобрение.",
@@ -12,8 +12,8 @@
       "model": "Seedance 2.0",
       "status": "init",
       "started_at": "2026-12-24T00:39:37Z",
-      "queue_count": 590,
-      "wait_seconds": 14831,
+      "queue_count": 485,
+      "wait_seconds": 11832,
       "label": "2",
       "part": null,
       "confidence": "prompt normalized match with project radist master block 2 (robot)"
