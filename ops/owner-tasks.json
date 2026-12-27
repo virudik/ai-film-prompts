@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-27T00:49:24Z",
+  "updated_at": "2026-12-27T01:19:14Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612130119",
@@ -1340,6 +1340,18 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Сайт показывает статус от 2026-12-26T23:52:19Z, а в main уже 2026-12-27T00:32:17Z (отставание 39 мин). Робот уже пересобрал сайт на GitHub Pages 2026-12-27T00:19:15Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
+    },
+    {
+      "id": "self-heal-telemetry-stale-202612270119",
+      "heal_key": "telemetry-stale",
+      "created_at": "2026-12-27T01:19:14Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Робот сканирует, но статус Topview на сайте не обновлялся 158 мин. Последнее решение робота: «hold — published_task_gone_without_result:3bde4622,4ed49abe,77ef578b». Обычно это пауза робота (hold): задача без сцены, неполный скан или сбой проверки публикации. Робот уже запустил полный скан Topview 2026-12-27T00:49:24Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
       "status": "open",
       "taken_by": null,
       "taken_at": null
