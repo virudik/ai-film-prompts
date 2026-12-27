@@ -3,6 +3,599 @@
   "description": "Finished launch-queue items moved verbatim at the weekly cleanup; newest first. History only: never relaunch from here.",
   "items": [
     {
+      "id": "1-W401-WAN30",
+      "scene_id": 1,
+      "part": "1-W401",
+      "prompt_id": "1-W401",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W401",
+      "canonical_prompt_sha256": "66e4292492f8a17d98e8aad9efb5d4ac5e544e02aca8096710b056c6f802fd3b",
+      "normalized_prompt_sha256": "3f449e131b324a23797b66dda8b2aee6f1cdeb2d927aeb65a5bb93ccfe34c552",
+      "priority": -1,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "stikhiy",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": "d6129446bc6e4fbea8d456aaec3e4959",
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W401-request.json",
+      "submitted_at": "2026-12-14T20:13:38Z",
+      "receipt": "reports/topview-queue-2026-12-14/1-W401-WAN30-20261214T201338Z.json",
+      "reconciliation": {
+        "at": "2026-12-14T20:16:38Z",
+        "method": "board_card_details_after_create",
+        "status_at_reconciliation": "init/queued",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click; launcher_entry claim/intent NOT run: the executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1633 held and ACK saved before Create."
+      }
+    },
+    {
+      "id": "1-W402-WAN30",
+      "scene_id": 1,
+      "part": "1-W402",
+      "prompt_id": "1-W402",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W402",
+      "canonical_prompt_sha256": "be09a71b5aa66f6a8a60186eb94a08aa9d1d2b35d04f71100a4ed648dd821ee0",
+      "normalized_prompt_sha256": "7355aec4a059f11bacfff7669b36e81b98d80579b48ace60b7d3b5cac4d8ed29",
+      "priority": -0.99,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "stikhiy",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": "3fa1c6a0cf2444288c0cb07008e78e3f",
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W402-request.json",
+      "submitted_at": "2026-12-15T20:20:18Z",
+      "receipt": "reports/topview-queue-2026-12-15/1-W402-WAN30-20261215T202018Z.json",
+      "reconciliation": {
+        "at": "2026-12-15T20:21:10Z",
+        "method": "board_card_details_after_create",
+        "status_at_reconciliation": "init/queued",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click; launcher_entry claim/intent NOT run: executor host ids are sand-subagent-* which scripts/launcher_run_ledger.py rejects (executor_or_cloud_id_is_not_parent), no scheduled automation id; canon lock grok:wake-1660 held and ACK saved before Create."
+      }
+    },
+    {
+      "id": "1-W403-WAN30",
+      "scene_id": 1,
+      "part": "1-W403",
+      "prompt_id": "1-W403",
+      "canonical_block_label": "1 · Wan 3.0 v4 1-W403",
+      "canonical_prompt_sha256": "0918a82b11356be82498e18c54fcc31cf4e578844a43daf57f64eb861eceee14",
+      "normalized_prompt_sha256": "0ad03ea7d6215edbab7a84afdbf7f65ac9c0088b8736b225a2f7cffca3e40ff7",
+      "priority": -0.98,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Wan 3.0",
+      "model_id": "qwen-wan3.0-video",
+      "duration_seconds": 30,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "9:16",
+      "quantity": 1,
+      "mode": "omni_reference",
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "stikhiy",
+      "board_id": "e4156a8c422a4904b88b7bce6018b796",
+      "board_name": "Стахий",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC01-dacha-v3.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-LOC-dacha-shower.webp",
+          "role": "location",
+          "required": true
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Arkady-Head-V2.webp",
+          "role": "Arkady",
+          "required": true
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nina-Head-V2.webp",
+          "role": "Nina",
+          "required": true
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Nadezhda-Head-V2.webp",
+          "role": "Nadezhda",
+          "required": true
+        },
+        {
+          "slot": "@Image6",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Anatoly-Head-V2-cap.webp",
+          "role": "Anatoly outdoors (cap)",
+          "required": true
+        },
+        {
+          "slot": "@Image7",
+          "path": "projects/stikhiy/references/scenes/scene-1/S6-Shura-Head-V2.webp",
+          "role": "Shura",
+          "required": true
+        },
+        {
+          "slot": "@Image8",
+          "path": "projects/stikhiy/references/scenes/scene-1/v4/S6-Stakhiy-age-1-5-v4.webp",
+          "role": "Stakhiy",
+          "required": true
+        }
+      ],
+      "task_id": "59e634345ec743608594cc52f78abff7",
+      "claim": null,
+      "blocker": null,
+      "story_not_music": true,
+      "authorization": "Owner 14.12.2026 (родительский агент): «собрать… Wan-версию в Topview, первой в очереди». Only website Unlimited, 0 credits, one Create per item, no paid MCP.",
+      "owner_source": "stikhiy v4 task 14.12.2026",
+      "created_at": "2026-12-14T00:03:42Z",
+      "request_file": "projects/stikhiy/references/scenes/scene-1/v4/launch/1-W403-request.json",
+      "submitted_at": "2026-12-16T20:18:25Z",
+      "receipt": "reports/topview-queue-2026-12-16/1-W403-WAN30-20261216T201825Z.json"
+    },
+    {
+      "id": "15-S06-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15-S06",
+      "part": "Ш06",
+      "canonical_block_label": "15 · Ш06 «Сквозь метель» · Seedance 2.0",
+      "canonical_prompt_sha256": "c424deacbc4cd67cf9811001b0ef609ca059b9b48f6557d0d0ccbbb391508b5c",
+      "priority": 0.2006,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G06_brigada-mashiny-metel-v1.jpg",
+          "sha256": "eca6064e191697d9ae34a9e28cd576fdef6329cc32b50f92d992f45e62dd272e",
+          "required": true,
+          "role": "G06"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg",
+          "sha256": "4ccef4958ee529cec842886714b529bdbf0cea0d0273dc6b7b6d55d6a82d56cc",
+          "required": true,
+          "role": "G01"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230",
+          "required": true,
+          "role": "B01"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": "5892b72cedc5409d83b8db8c60501e40",
+      "claim": null,
+      "blocker": null,
+      "authorization": "Owner pt1336u 10.12.2026 ~23:11 MSK: «Следующими в сиденс в очередь ставь сцену россетей. И своим генератором тоже делай её.» Seedance 2.0, 15 s, 720p, 16:9, website Unlimited 0 credits only (read-only MCP estimate 10.12: unlimitedAvailable=true, payable 0). One Create per part, no auto-retry; Topview error 7000 → same inputs as is. Paid fallback forbidden.",
+      "owner_source": "pt1336u",
+      "owner_launch_authorized_at": "2026-12-10T20:11:00Z",
+      "created_at": "2026-12-10T20:20:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15-S06",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "submitted_at": "2026-12-12T05:19:39Z",
+      "receipt": "reports/topview-queue-2026-12-12/15-S06-SEED20-20261212T051939Z.json",
+      "reconciliation": {
+        "at": "2026-12-12T05:21:22Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261212_0001_video_edit_5103",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
+    },
+    {
+      "id": "15v3-S07-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S07",
+      "part": "Ш07 v3",
+      "canonical_block_label": "15 v3 · Ш07 «Место обрыва» · Seedance 2.0",
+      "canonical_prompt_sha256": "43e9a7693b1588101daeae78b1442dac717614543dbee1cee5b80865e5325f1a",
+      "priority": 0.20071,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg",
+          "required": true,
+          "role": "L01",
+          "sha256": "475055d20569097c9fec979b8bd133c7451e0fb419a3f9e3a07290b492452fc6"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/L10_brigadnyj-avto.jpg",
+          "required": true,
+          "role": "L10",
+          "sha256": "d4cebb696da44a372d3957974814644fc0f4dca552e55390ede62badf3af3ded"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": "f5bc32694f18457aa1dd55de627c95d9",
+      "claim": null,
+      "blocker": null,
+      "authorization": "Владелец t1360u 11.12.2026 12:08 МСК: «Ок» на план версии 3 (правки Стаса: обрыв провода у изолятора, высоковольтная ЛЭП, схемы ЦУС). Seedance 2.0, 15 с, 720p, только Unlimited 0 кредитов, платный запасной вариант запрещён, один Create на часть, без автоповторов.",
+      "owner_source": "t1360u",
+      "owner_launch_authorized_at": "2026-12-11T09:08:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S07",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S07-SEED20",
+      "version": "v3",
+      "submitted_at": "2026-12-12T19:55:16Z",
+      "receipt": "reports/topview-queue-2026-12-12/15v3-S07-SEED20-20261212T195516Z.json",
+      "reconciliation": {
+        "at": "2026-12-12T19:57:02Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261212_0002_video_edit_4528",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся"
+      }
+    },
+    {
+      "id": "15v3-S08-SEED20",
+      "scene_id": 15,
+      "prompt_id": "15v3-S08",
+      "part": "Ш08 v3",
+      "canonical_block_label": "15 v3 · Ш08 «Наверх» · Seedance 2.0",
+      "canonical_prompt_sha256": "7798f97232270a9a6787a20c3521e2cc64c87d4cbd426b146820e8872f931dd1",
+      "priority": 0.20081,
+      "state": "submitted",
+      "launch_readiness": "authorized_inputs_available",
+      "model": "Seedance 2.0",
+      "model_id": "seedance-2.0-style",
+      "mode": "omni_reference",
+      "duration_seconds": 15,
+      "actual_resolution": 720,
+      "prompt_text_resolution": 720,
+      "aspect_ratio": "16:9",
+      "quantity": 1,
+      "native_audio": true,
+      "max_new_submissions": 1,
+      "max_credits": 0,
+      "credits_cost": 0,
+      "unlimited_mode_required": true,
+      "paid_fallback_forbidden": true,
+      "automatic_retry": false,
+      "depends_on_submitted": [],
+      "depends_on_completed": [],
+      "project": "raznoe",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "board_name": "Разное",
+      "references": [
+        {
+          "slot": "@Image1",
+          "path": "projects/raznoe/references/scenes/scene-15/G01_geroy-andrey-montyor-sheet-v1.jpg",
+          "required": true,
+          "role": "G01",
+          "sha256": "4ccef4958ee529cec842886714b529bdbf0cea0d0273dc6b7b6d55d6a82d56cc"
+        },
+        {
+          "slot": "@Image2",
+          "path": "projects/raznoe/references/scenes/scene-15/L01_avtovyshka-opora-lep.jpg",
+          "required": true,
+          "role": "L01",
+          "sha256": "475055d20569097c9fec979b8bd133c7451e0fb419a3f9e3a07290b492452fc6"
+        },
+        {
+          "slot": "@Image3",
+          "path": "projects/raznoe/references/scenes/scene-15/L04_lyulka-gidropodemnika-izolyatory.jpg",
+          "required": true,
+          "role": "L04",
+          "sha256": "1d345392f27401fe3225d7e199d03c539cab072adf3d58c70a8390d0aaee2ba5"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/raznoe/references/scenes/scene-15/B01_forma-elektromontyor.jpg",
+          "required": true,
+          "role": "B01",
+          "sha256": "c931c915a33e7fc5561808f0ff3f40cf35840da665987e857dc4ca9f5e4f2230"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+          "sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+          "required": true,
+          "role": "B05",
+          "upload_derivative": {
+            "path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy__pad-blue-1280x720.jpg",
+            "sha256": "c1fc74949397b616443be46f9933199a761189315c0c8570b8539b6e1c54b333",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "bytes": 115245,
+            "source_path": "projects/raznoe/references/scenes/scene-15/B05_logo-rosseti-centr-belyy.jpg",
+            "source_sha256": "30311711a4ec0f3fd75fb1a22d49bfaa815871ce1e3f2c9fffab7dbcf25478e8",
+            "source_dimensions": [
+              1280,
+              404
+            ],
+            "method": "Non-generative PIL canvas 1280x720 filled with the logo background blue (RGB 31,57,141), original 1280x404 pasted centered at y=158, JPEG q95. Original preserved without scaling/cropping; transport padding only. No AI redraw. Padding is not part of the logo.",
+            "reason": "Topview UI rejected original B05 on Seedance 2.0 upload for 15-S01 (11.12.2026 03:23 MSK): «Максимум: 2.50, текущее: 3.17» (aspect 1280/404 = 3.17 > 2.50). Used as @Image4 in 15-S01-SEED20 task f7c86896e52b476cb9928d70da3d1e8f.",
+            "use_for": "Upload this file instead of the original B05 in the B05 slot of 15-S02-SEED20 … 15-S12-SEED20 (and any repeat of 15-S01). Original stays the canonical reference.",
+            "checked_at": "2026-12-11T00:26:00Z"
+          }
+        }
+      ],
+      "task_id": "b19b26d4ccac49598dd7aa1f99530bfa",
+      "claim": null,
+      "blocker": null,
+      "authorization": "Владелец t1360u 11.12.2026 12:08 МСК: «Ок» на план версии 3 (правки Стаса: обрыв провода у изолятора, высоковольтная ЛЭП, схемы ЦУС). Seedance 2.0, 15 с, 720p, только Unlimited 0 кредитов, платный запасной вариант запрещён, один Create на часть, без автоповторов.",
+      "owner_source": "t1360u",
+      "owner_launch_authorized_at": "2026-12-11T09:08:00Z",
+      "created_at": "2026-12-11T09:00:00Z",
+      "result_group": "Сцена 15 · Россети · Seedance 2.0",
+      "result_review_required": true,
+      "prompt_source": {
+        "path": "projects/raznoe/video-prompts.md",
+        "anchor": "15v3-S08",
+        "fence": "first ```text block after the anchor",
+        "sha256_of": "fence body rstrip"
+      },
+      "story_not_music": true,
+      "supersedes": "15-S08-SEED20",
+      "version": "v3",
+      "submitted_at": "2026-12-13T20:05:55Z",
+      "receipt": "reports/topview-queue-2026-12-13/15v3-S08-SEED20-20261213T200555Z.json",
+      "reconciliation": {
+        "at": "2026-12-13T20:07:43Z",
+        "method": "live_board_scan_prompt",
+        "status_at_reconciliation": "init",
+        "credits_cost": 0,
+        "useUnlimitMode": true,
+        "custom_name": "261213_0001_video_edit_8786",
+        "claim_id": null,
+        "submission_intent_id": null,
+        "claim_intent_note": "browser click, launcher_entry не выполнялся",
+        "image_mentions_inserted_as_text": true
+      }
+    },
+    {
       "id": "15v3-S04-SEED20",
       "scene_id": 15,
       "prompt_id": "15v3-S04",
