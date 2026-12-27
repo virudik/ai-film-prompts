@@ -102,14 +102,14 @@ class RegistryTests(unittest.TestCase):
 
     def test_stikhiy_scene_split_preserves_catalog_and_references(self):
         projects = prj.projects(ROOT, include_root=True)
-        self.assertEqual([x["id"] for x in projects][-3:], ["roscosmos", "stikhiy", "raznoe"])
+        self.assertEqual([x["id"] for x in projects][-4:], ["roscosmos", "stikhiy", "radist", "raznoe"])
         candidate = prj.get(ROOT, "stikhiy")
         self.assertEqual((candidate["name"], candidate["emoji"]), ("Стахий", "📷"))
         switcher = (ROOT / "projects.js").read_text(encoding="utf-8")
         self.assertIn("id:'stikhiy',name:'Стахий',emoji:'📷'", switcher)
         status = json.loads((ROOT / candidate["status"]).read_text())
-        # 53 промта до v3; 08.12.2026 v3 «как в сериале» добавила 41 шот 1-V01…1-V41 (коммит 2cb173413) → 94.
-        self.assertEqual((status["scene_ids"], status["prompt_texts"]), ([1], 94))
+        # 17.12.2026 мастер Стахия: 1 сцена, 155 полных текстов промта.
+        self.assertEqual((status["scene_ids"], status["prompt_texts"]), ([1], 155))
         refs = json.loads((ROOT / candidate["references"]).read_text())
         self.assertEqual((len(refs["characters"]), len(refs["assets"])), (13, 14))
         sheets = {c["id"]: c["model_sheet"]["gallery"] for c in refs["characters"]}
@@ -120,7 +120,7 @@ class RegistryTests(unittest.TestCase):
                          ["S6-Stakhiy-age-1-Head-V2", "S6-Stakhiy-age-2-Head-V2", "S6-Stakhiy-age-3-Head-V2"])
         raznoe = prj.get(ROOT, "raznoe")
         old = json.loads((ROOT / raznoe["status"]).read_text())
-        self.assertEqual(old["scene_ids"], list(range(1, 16)))
+        self.assertEqual(old["scene_ids"], list(range(1, 17)))
         self.assertEqual(old["reserved_scene_ids"], [])
         for sid in range(6, 16):
             self.assertTrue((ROOT / f"projects/raznoe/references/scenes/scene-{sid}/storyboard-and-prompts.md").is_file())
