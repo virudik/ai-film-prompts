@@ -3,12 +3,12 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-27T00:50:03Z",
+  "checked_at": "2026-12-27T00:51:27Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "full",
     "reasons": [
-      "forced"
+      "board c934cec563ea45e1b37d12657821ebd5 count 105 -> 107"
     ],
     "boards": 16,
     "board_task_counts": {
@@ -16,7 +16,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 105,
+      "c934cec563ea45e1b37d12657821ebd5": 107,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -30,8 +30,8 @@
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
     "pages_scanned": 19,
-    "tasks_seen": 786,
-    "api_requests": 27,
+    "tasks_seen": 788,
+    "api_requests": 29,
     "detail_failed": []
   },
   "cursor": {
@@ -40,7 +40,7 @@
       "e4156a8c422a4904b88b7bce6018b796": 13,
       "3db83056ccef4361a9563a4f77afa1d5": 56,
       "6b246f75715f43be945f17b06bff9d88": 16,
-      "c934cec563ea45e1b37d12657821ebd5": 105,
+      "c934cec563ea45e1b37d12657821ebd5": 107,
       "1cb8d0f6d11440ce9740bbafab36a6a5": 0,
       "d3bdcbe509594dcf82f8eddcaabe17fe": 11,
       "86c6cb46bf76400f93fea9c82d8e9b0f": 4,
@@ -53,17 +53,30 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 811
     },
-    "last_full_scan_at": "2026-12-27T00:50:03Z"
+    "last_full_scan_at": "2026-12-27T00:51:27Z"
   },
   "slots": {
     "capacity": 6,
-    "occupied": 1,
-    "free": 5,
+    "occupied": 3,
+    "free": 3,
     "basis": "active unlimited video tasks on all owned boards",
     "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [
+    {
+      "task_id": "61ad92992b6b4298b76e0172364e2f96",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-27 00:50:31",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2184,
+      "wait_seconds": 85221,
+      "process_seconds": null
+    },
     {
       "task_id": "77d7b14fcbca4916bd8444262933e5c4",
       "board_id": "c934cec563ea45e1b37d12657821ebd5",
@@ -73,12 +86,44 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "project_map",
-      "queue_count": 1361,
-      "wait_seconds": 42104,
+      "queue_count": 1359,
+      "wait_seconds": 42021,
+      "process_seconds": null
+    },
+    {
+      "task_id": "7fdc14c575d44f469d5ffed10e7b39fd",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "unlimited": true,
+      "created_at": "2026-12-27 00:51:07",
+      "model": "Seedance 2.0",
+      "scene_id": null,
+      "mapping": "unknown_new",
+      "queue_count": 2911,
+      "wait_seconds": 128421,
       "process_seconds": null
     }
   ],
-  "unknown_new": [],
+  "unknown_new": [
+    {
+      "task_id": "61ad92992b6b4298b76e0172364e2f96",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-27 00:50:31",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Cinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealistic, warm Russian winter holiday mood.\nREFERENCES:\n- <<<Image1>>> : Evgeny Radist (exact face, short "
+    },
+    {
+      "task_id": "7fdc14c575d44f469d5ffed10e7b39fd",
+      "board_id": "c934cec563ea45e1b37d12657821ebd5",
+      "status": "init",
+      "created_at": "2026-12-27 00:51:07",
+      "model": "Seedance 2.0",
+      "unlimited": true,
+      "prompt_head": "Mode: reference-to-video | Duration: 15s | Resolution: 720p | Aspect ratio: 16:9 | Native audio: on\nCinematic festive New Year comedy live-action film, full-bleed 16:9 edge-to-edge, 720p, photorealist"
+    }
+  ],
   "finished_known": [
     {
       "task_id": "3bde46225cc84443a8061ce7f99eb90c",
@@ -163,9 +208,9 @@
   ],
   "comparison": {
     "monitor_checked_at": "2026-12-26T22:40:36Z",
-    "monitor_age_minutes": 129,
+    "monitor_age_minutes": 131,
     "monitor_occupied": 3,
-    "robot_occupied": 1,
+    "robot_occupied": 3,
     "consistent": false,
     "monitor_may_lag": true,
     "differences": [
@@ -186,14 +231,21 @@
       },
       {
         "type": "only_in_robot",
+        "task_id": "61ad92992b6b4298b76e0172364e2f96",
+        "scene_id": null,
+        "mapping": "unknown_new"
+      },
+      {
+        "type": "only_in_robot",
         "task_id": "77d7b14fcbca4916bd8444262933e5c4",
         "scene_id": null,
         "mapping": "project_map"
       },
       {
-        "type": "occupied_differs",
-        "monitor": 3,
-        "robot": 1
+        "type": "only_in_robot",
+        "task_id": "7fdc14c575d44f469d5ffed10e7b39fd",
+        "scene_id": null,
+        "mapping": "unknown_new"
       }
     ]
   }
