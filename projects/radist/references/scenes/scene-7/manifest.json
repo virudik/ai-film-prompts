@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 7,
   "scene_title": "Эпоха динозавров",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "23-S07",
         "23-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "a891a0c1ee2b66c1f23470b2537873d057ccd49d",
+      "sha256": "8b6ee17ca6392ccdfa57b30603e47c2aae1c20c22f9f4965d4f2dddc24522cff",
+      "yandex_public_url": "https://yadi.sk/i/CtxgyFd_kSSGCA",
+      "caption": "Евгений в меловых джунглях",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "23-S01",
+        "23-S02",
+        "23-S03",
+        "23-S04",
+        "23-S05",
+        "23-S06",
+        "23-S07",
+        "23-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "d9221437de1a59d725e4f28212d2c661c6b5e24f",
+      "sha256": "dcaa70a97b53f69c839e32b1698f01430b0d70b6d3e869875642be318da4c31c",
+      "yandex_public_url": "https://yadi.sk/i/8uyfwHDxmXFIoQ",
+      "caption": "DeLorean в меловых джунглях с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "23-S01",
+        "23-S02",
+        "23-S03",
+        "23-S04",
+        "23-S05",
+        "23-S06",
+        "23-S07",
+        "23-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Эпоха динозавров (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Эпоха динозавров (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-7/S23-EVGENY-CRETACEOUS-JUNGLE-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/CtxgyFd_kSSGCA"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-7/S23-DELOREAN-CRETACEOUS-JUNGLE-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/8uyfwHDxmXFIoQ"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

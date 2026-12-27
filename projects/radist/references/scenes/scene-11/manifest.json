@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 11,
   "scene_title": "80-е / VHS-боевик",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "27-S07",
         "27-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "3c9f539daac61a68cb11cfdee2c80c958ddcfc19",
+      "sha256": "dbdc31011ba43cf1907f3731b4b2d1c890cc52157d863dc17b69ef2052356bd2",
+      "yandex_public_url": "https://yadi.sk/i/0je8jM35slgjlw",
+      "caption": "Евгений в Майами 1984",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "27-S01",
+        "27-S02",
+        "27-S03",
+        "27-S04",
+        "27-S05",
+        "27-S06",
+        "27-S07",
+        "27-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "df9afeaa45c75f032745caebcc9143b9b4a8338a",
+      "sha256": "5ae1321d0bbbbf55c651b80f496e451c6a6311f51a4427ed88fb2c2272aabf94",
+      "yandex_public_url": "https://yadi.sk/i/ujuDgyxk9PqdlA",
+      "caption": "DeLorean Майами 1984 с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "27-S01",
+        "27-S02",
+        "27-S03",
+        "27-S04",
+        "27-S05",
+        "27-S06",
+        "27-S07",
+        "27-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for 80-е / VHS-боевик (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for 80-е / VHS-боевик (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-11/S27-EVGENY-MIAMI-1984-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/0je8jM35slgjlw"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-11/S27-DELOREAN-MIAMI-1984-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/ujuDgyxk9PqdlA"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 14,
   "scene_title": "Симпсоны → Футурама",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "30-S07",
         "30-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "0a18b8fe35f3bf9faee41ced1681bd2803f0fbe8",
+      "sha256": "ee066593dab7a8ef06c82381238665b705150f038e04093facac96b6adae91c1",
+      "yandex_public_url": "https://yadi.sk/i/zgPS4O3BmQLfHg",
+      "caption": "Евгений в мультмире 3000",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "30-S01",
+        "30-S02",
+        "30-S03",
+        "30-S04",
+        "30-S05",
+        "30-S06",
+        "30-S07",
+        "30-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "1bb0f5ba97332411abaae7148e92310c68804216",
+      "sha256": "496cab8026c1e7be9bfe725020a0252d7472adfeb7eadea2babd7cdc739fe093",
+      "yandex_public_url": "https://yadi.sk/i/gwCpYrREU9AxNA",
+      "caption": "DeLorean мультмира 3000 с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "30-S01",
+        "30-S02",
+        "30-S03",
+        "30-S04",
+        "30-S05",
+        "30-S06",
+        "30-S07",
+        "30-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Симпсоны → Футурама (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Симпсоны → Футурама (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-14/S30-EVGENY-CARTOON-3000-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/zgPS4O3BmQLfHg"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-14/S30-DELOREAN-CARTOON-3000-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/gwCpYrREU9AxNA"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

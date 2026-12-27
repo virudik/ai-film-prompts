@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 12,
   "scene_title": "Подводный мир",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "28-S07",
         "28-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "21df49b2ee4b46e5dd40016b57eb292a19e21cde",
+      "sha256": "b30f75239d8ef08c628111b689a4ac753c4077193f990292cfab24290acc7296",
+      "yandex_public_url": "https://yadi.sk/i/qTeTuQ3wDmN93Q",
+      "caption": "Евгений в подводной бездне",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "28-S01",
+        "28-S02",
+        "28-S03",
+        "28-S04",
+        "28-S05",
+        "28-S06",
+        "28-S07",
+        "28-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "df73bd81c4ad4347501e246ea9d76ecef2795d80",
+      "sha256": "9668abdd34bf881ad651bb0c08d4e614898b9758b60931eca1035946796e7f91",
+      "yandex_public_url": "https://yadi.sk/i/HIZtTA5gadsIMQ",
+      "caption": "DeLorean подводной бездны с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "28-S01",
+        "28-S02",
+        "28-S03",
+        "28-S04",
+        "28-S05",
+        "28-S06",
+        "28-S07",
+        "28-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Подводный мир (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Подводный мир (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-12/S28-EVGENY-UNDERWATER-ABYSS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/qTeTuQ3wDmN93Q"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-12/S28-DELOREAN-UNDERWATER-ABYSS-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/HIZtTA5gadsIMQ"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

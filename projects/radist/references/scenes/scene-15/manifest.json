@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 15,
   "scene_title": "Штирлиц / Шпионский нуар",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "31-S07",
         "31-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "eb674686b3548d021c96ee9b50e2bb44756aa620",
+      "sha256": "d2d999feec393d2efa23f66c1c11710ba4394362b5af7bd486ed4a651dcee7fb",
+      "yandex_public_url": "https://yadi.sk/i/-iSz1rQMGsnc_Q",
+      "caption": "Евгений в Берлине 1945",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "31-S01",
+        "31-S02",
+        "31-S03",
+        "31-S04",
+        "31-S05",
+        "31-S06",
+        "31-S07",
+        "31-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "d3a523cf31db474353cad006bf861e960e4c8806",
+      "sha256": "91c3e494dc4206f3b8604644c5243d995255204525241875ae8585e0e6c8c979",
+      "yandex_public_url": "https://yadi.sk/i/Y2SGHpo8mxiUBQ",
+      "caption": "DeLorean Берлина 1945 с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "31-S01",
+        "31-S02",
+        "31-S03",
+        "31-S04",
+        "31-S05",
+        "31-S06",
+        "31-S07",
+        "31-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Штирлиц / Шпионский нуар (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Штирлиц / Шпионский нуар (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-15/S31-EVGENY-BERLIN-1945-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/-iSz1rQMGsnc_Q"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-15/S31-DELOREAN-BERLIN-1945-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/Y2SGHpo8mxiUBQ"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

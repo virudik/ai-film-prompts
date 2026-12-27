@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 8,
   "scene_title": "Далёкая галактика",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "24-S07",
         "24-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "020808c7a39e07205477b2db005b752bde9f17f7",
+      "sha256": "d3eaa495e7387cf56de7d00e04399892f6253c3fd84a42f17d4b52eff1942754",
+      "yandex_public_url": "https://yadi.sk/i/iQu_B7uz9a_WQA",
+      "caption": "Евгений на ледяном космопорте",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "24-S01",
+        "24-S02",
+        "24-S03",
+        "24-S04",
+        "24-S05",
+        "24-S06",
+        "24-S07",
+        "24-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "dd85540586f245c9114ad7efc8b2a8dc50c1ee61",
+      "sha256": "aa2f0111f170e99df7f495393885ec012800ef966587e60440e841200d108161",
+      "yandex_public_url": "https://yadi.sk/i/BlkBwvs9ZhM8mw",
+      "caption": "DeLorean ледяного космопорта с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "24-S01",
+        "24-S02",
+        "24-S03",
+        "24-S04",
+        "24-S05",
+        "24-S06",
+        "24-S07",
+        "24-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Далёкая галактика (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Далёкая галактика (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-8/S24-EVGENY-ICE-SPACEPORT-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/iQu_B7uz9a_WQA"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-8/S24-DELOREAN-ICE-SPACEPORT-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/BlkBwvs9ZhM8mw"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true

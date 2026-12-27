@@ -3,7 +3,7 @@
   "project": "radist",
   "scene_id": 13,
   "scene_title": "Постапокалипсис / Киборги",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-27",
   "master_source": "projects/radist/video-prompts.md",
   "reference_assets": [
     {
@@ -62,6 +62,48 @@
         "29-S07",
         "29-S08"
       ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg",
+      "role": "era costume/location/style anchor; face identity remains the head sheet",
+      "git_blob_sha": "adfa1f6928ed1b3951f292a8647e7c494927d04e",
+      "sha256": "1ec2d6cca13ce79f57f9616665bba838aed60c058512b8fa67c6eb2bdaa948b0",
+      "yandex_public_url": "https://yadi.sk/i/btz4sGeUNug0EA",
+      "caption": "Евгений в постапокалипсисе киборгов",
+      "used_as": [
+        "@Image4"
+      ],
+      "shot_ids": [
+        "29-S01",
+        "29-S02",
+        "29-S03",
+        "29-S04",
+        "29-S05",
+        "29-S06",
+        "29-S07",
+        "29-S08"
+      ]
+    },
+    {
+      "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg",
+      "role": "era-specific DeLorean and VARIUS placement",
+      "git_blob_sha": "23b98198f65d596e713df4fca957d8f4035c1fb8",
+      "sha256": "68eee2d2949c09fe959d052a88d4974c97b42943b98d6691c5f4c4391cabd68a",
+      "yandex_public_url": "https://yadi.sk/i/feo3NTMRFgs3Dg",
+      "caption": "DeLorean постапокалипсиса с VARIUS",
+      "used_as": [
+        "@Image5"
+      ],
+      "shot_ids": [
+        "29-S01",
+        "29-S02",
+        "29-S03",
+        "29-S04",
+        "29-S05",
+        "29-S06",
+        "29-S07",
+        "29-S08"
+      ]
     }
   ],
   "shots": [
@@ -80,6 +122,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -98,6 +148,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -116,6 +174,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -134,6 +200,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -152,6 +226,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -170,6 +252,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -188,6 +278,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     },
@@ -206,6 +304,14 @@
         {
           "slot": "@Image3",
           "path": "projects/radist/references/scenes/scene-3/S19-DELOREAN-VARIUS-2026-REF.jpg"
+        },
+        {
+          "slot": "@Image4",
+          "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg"
+        },
+        {
+          "slot": "@Image5",
+          "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg"
         }
       ]
     }
@@ -214,21 +320,25 @@
     {
       "id": "era-style-location-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved visual anchor for Постапокалипсис / Киборги (environment, lighting, palette, production design and intended art medium)."
+      "status": "present",
+      "description": "Approved visual anchor for Постапокалипсис / Киборги (environment, lighting, palette, production design and intended art medium).",
+      "path": "projects/radist/references/scenes/scene-13/S29-EVGENY-CYBORG-APOCALYPSE-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/btz4sGeUNug0EA"
     },
     {
       "id": "era-specific-delorean-anchor",
       "required": true,
-      "status": "missing",
-      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount."
+      "status": "present",
+      "description": "Approved DeLorean variant/composition for this era; preserve canonical car identity and VARIUS mount.",
+      "path": "projects/radist/references/scenes/scene-13/S29-DELOREAN-CYBORG-APOCALYPSE-VARIUS-REF.jpg",
+      "yandex_public_url": "https://yadi.sk/i/feo3NTMRFgs3Dg"
     }
   ],
   "visual_qc": {
-    "state": "not_ready_missing_era_specific_assets",
-    "note": "Do not mark READY or launch until required era-specific images exist, are visually reviewed, and are saved with manifest hashes."
+    "state": "era_assets_present_owner_launch_still_required",
+    "note": "Era references saved and linked 27.12.2026. Owner reported visual QC. Scenes stay deferred until an explicit launch yes. Technical presence is not editorial approval."
   },
-  "launch_readiness": "blocked_missing_reference_pack",
+  "launch_readiness": "deferred_for_later",
   "history": {
     "do_not_overwrite_source_images": true,
     "technical_success_is_not_approval": true
