@@ -238,7 +238,12 @@ for _pid, _path in _archives:
     if not _path.exists():
         continue
     _arch = json.loads(_path.read_text(encoding="utf-8"))
-    for _tid, _e in (_arch.get("videos") or {}).items():
+    _videos = _arch.get("videos") or {}
+    if isinstance(_videos, list):
+        raise SystemExit(f"{_path} ({_pid}): videos must be an object keyed by task id, not a list")
+    if not isinstance(_videos, dict):
+        raise SystemExit(f"{_path} ({_pid}): videos must be an object keyed by task id")
+    for _tid, _e in _videos.items():
         # Key: Topview task id, or a short id for a video made elsewhere (other projects' Yandex uploads).
         if not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", _tid):
             raise SystemExit(f"{_path.name} ({_pid}): bad video key {_tid}")
@@ -255,7 +260,10 @@ for _pid, _path in _archives:
             raise SystemExit(f"{_pid} {_tid}: yandex_public_key needs yandex_path")
         if _e.get("project") not in (None, _pid):
             raise SystemExit(f"{_pid} {_tid}: project field {_e.get('project')!r} does not match folder")
+        # Historical prompt snapshots stay in the archive without a playable copy.
         if not _key and not re.fullmatch(r"[A-Za-z0-9_-]{15,}", str(_e.get("file_id") or "")):
+            if _e.get("historical_prompt_saved_verbatim"):
+                continue
             raise SystemExit(f"{_pid} {_tid}: video has neither Yandex key nor Drive file_id")
 # Status lines (owner 20.10.2026): canon lock, tasks, canon health and self-heal sit once, in the top status panel.
 _ctl = html[html.index('<section class="control">'):html.index('<section id="now-view"')]

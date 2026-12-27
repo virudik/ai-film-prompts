@@ -302,7 +302,13 @@ def plan_cycle(scan, root, now, *, resolver=None, project_resolver=None):
     new_ids = sorted(tid for tid in cur if tid not in prev_rows or prev_rows[tid].get("scene_id") is None)
     gone_ids = sorted(set(prev_rows) - set(accounted))
     fin_ids = {f["task_id"] for f in finished}
-    vanished = [t for t in gone_ids if t not in fin_ids and t not in processed]
+    # A slot first published without a scene may later match another project's master.
+    # That task leaves the root snapshot because it now belongs to projects/topview-projects.json,
+    # not because it vanished without a result.
+    fcur = {a["task_id"]: a for a in foreign}
+    f_fin = {f["task_id"] for f in foreign_finished}
+    vanished = [t for t in gone_ids if t not in fin_ids and t not in processed
+                and t not in f_fin and t not in fcur]
     if vanished:
         reasons.append("published_task_gone_without_result:" + ",".join(t[:8] for t in vanished[:5]))
     status_changed = sorted(t for t in set(accounted) & set(prev_rows)
@@ -312,10 +318,8 @@ def plan_cycle(scan, root, now, *, resolver=None, project_resolver=None):
     changes = {"new": new_ids, "gone": gone_ids, "finished": sorted(fin_ids), "status_changed": status_changed,
                "unmapped": sorted(still_by_id)}
 
-    fcur = {a["task_id"]: a for a in foreign}
     f_new = sorted(set(fcur) - set(prj_known))
     f_gone = sorted(set(prj_known) - set(fcur))
-    f_fin = {f["task_id"] for f in foreign_finished}
     f_vanished = [t for t in f_gone if t not in f_fin]
     if f_vanished:
         reasons.append("project_task_gone_without_result:" + ",".join(t[:8] for t in f_vanished[:5]))
