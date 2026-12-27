@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-27T17:00:44Z",
+  "checked_at": "2026-12-27T17:10:37Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -71,8 +71,8 @@
       "model": "Seedance 2.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 745,
-      "wait_seconds": 19201,
+      "queue_count": 727,
+      "wait_seconds": 18607,
       "process_seconds": null
     },
     {
@@ -84,8 +84,8 @@
       "model": "Wan 3.0",
       "scene_id": null,
       "mapping": "unknown_new",
-      "queue_count": 1249,
-      "wait_seconds": 36481,
+      "queue_count": 1240,
+      "wait_seconds": 35887,
       "process_seconds": null
     }
   ],
@@ -114,7 +114,7 @@
   "recent_completions": [],
   "comparison": {
     "monitor_checked_at": "2026-12-27T16:40:40Z",
-    "monitor_age_minutes": 20,
+    "monitor_age_minutes": 30,
     "monitor_occupied": 2,
     "robot_occupied": 2,
     "consistent": true,
