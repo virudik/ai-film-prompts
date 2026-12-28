@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-28T05:50:35Z",
+  "checked_at": "2026-12-28T06:00:39Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -29,7 +29,7 @@
     },
     "pages_scanned": 1,
     "tasks_seen": 20,
-    "api_requests": 3,
+    "api_requests": 2,
     "detail_failed": []
   },
   "cursor": {
@@ -63,35 +63,16 @@
   },
   "active_tasks": [],
   "unknown_new": [],
-  "finished_known": [
-    {
-      "task_id": "a68fff1f16f04b37955ae84515db01cb",
-      "scene_id": null,
-      "final_status": "success",
-      "completed_at": "2026-12-28 05:43:11",
-      "error_code": null
-    }
-  ],
+  "finished_known": [],
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-28T05:40:30Z",
+    "monitor_checked_at": "2026-12-28T05:50:35Z",
     "monitor_age_minutes": 10,
-    "monitor_occupied": 1,
+    "monitor_occupied": 0,
     "robot_occupied": 0,
-    "consistent": false,
+    "consistent": true,
     "monitor_may_lag": false,
-    "differences": [
-      {
-        "type": "only_in_monitor",
-        "task_id": "a68fff1f16f04b37955ae84515db01cb",
-        "scene_id": null
-      },
-      {
-        "type": "occupied_differs",
-        "monitor": 1,
-        "robot": 0
-      }
-    ]
+    "differences": []
   }
 }
