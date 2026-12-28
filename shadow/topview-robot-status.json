@@ -3,11 +3,13 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-28T07:50:33Z",
+  "checked_at": "2026-12-28T10:40:57Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
-    "mode": "light",
-    "reasons": [],
+    "mode": "full",
+    "reasons": [
+      "last full scan 179 min ago"
+    ],
     "boards": 16,
     "board_task_counts": {
       "0764f7c68c6a4c2daf023b1b52e633f7": 0,
@@ -27,9 +29,9 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 825
     },
-    "pages_scanned": 1,
-    "tasks_seen": 20,
-    "api_requests": 2,
+    "pages_scanned": 19,
+    "tasks_seen": 791,
+    "api_requests": 21,
     "detail_failed": []
   },
   "cursor": {
@@ -51,24 +53,39 @@
       "caa5d8898f14442ea37c3278d156b3fe": 59,
       "1a6244cf1ae747ef847d949a80d6133c": 825
     },
-    "last_full_scan_at": "2026-12-28T07:41:05Z"
+    "last_full_scan_at": "2026-12-28T10:40:57Z"
   },
   "slots": {
     "capacity": 6,
     "occupied": 0,
     "free": 6,
     "basis": "active unlimited video tasks on all owned boards",
-    "complete": false,
+    "complete": true,
     "active_not_unlimited": 0
   },
   "active_tasks": [],
   "unknown_new": [],
   "finished_known": [],
   "missing_known_active": [],
-  "recent_completions": [],
+  "recent_completions": [
+    {
+      "task_id": "a68fff1f16f04b37955ae84515db01cb",
+      "scene_id": null,
+      "mapping": "task_map",
+      "final_status": "success",
+      "completed_at": "2026-12-28 05:43:11"
+    },
+    {
+      "task_id": "7fdc14c575d44f469d5ffed10e7b39fd",
+      "scene_id": null,
+      "mapping": "task_map",
+      "final_status": "success",
+      "completed_at": "2026-12-27 22:27:41"
+    }
+  ],
   "comparison": {
     "monitor_checked_at": "2026-12-28T07:41:05Z",
-    "monitor_age_minutes": 9,
+    "monitor_age_minutes": 180,
     "monitor_occupied": 0,
     "robot_occupied": 0,
     "consistent": true,
