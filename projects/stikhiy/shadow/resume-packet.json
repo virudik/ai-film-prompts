@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "stikhiy",
   "project_name": "Стахий",
-  "checked_at": "2026-12-29T07:43:09+00:00",
-  "source_head": "fc99c4a1d8b53fb2a7fdaf3d353962823c803894",
-  "source_fingerprint": "8606dddbb2a4cc1d52cf9715e53375b18de432ff94003cc1b1cd57334fb97acf",
+  "checked_at": "2026-12-29T08:03:23+00:00",
+  "source_head": "9b5c95f6010a3734877cb8c442ade18e879b8b89",
+  "source_fingerprint": "758b1f87944ede3e5466850815a57c29af274cf5528c9e5e6de32f9b93ac0e1a",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -203,8 +203,8 @@
     },
     {
       "file": "projects/stikhiy/project-status.json",
-      "sha256": "100d8a29bb99d3e97e4d0648e0d98d54fb1d6bf881ac1eba4acb73da1dda1ddd",
-      "bytes": 8337
+      "sha256": "eaac511379de73e47c0b39ed44d822f3d6d64a1c0fc7316cbc5fe10a8b79255a",
+      "bytes": 8335
     },
     {
       "file": "projects/stikhiy/reports/current-work-checkpoint.md",
