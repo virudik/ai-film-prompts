@@ -3,7 +3,7 @@
   "mode": "shadow",
   "source": "topview public API (read-only)",
   "generated_by": "scripts/topview_api_scan.py",
-  "checked_at": "2026-12-29T08:18:41Z",
+  "checked_at": "2026-12-29T08:30:34Z",
   "note": "ТЕНЕВОЙ режим: не источник истины. Телеметрию публикует монитор; сравнение — в comparison.",
   "scan": {
     "mode": "light",
@@ -67,8 +67,8 @@
   "missing_known_active": [],
   "recent_completions": [],
   "comparison": {
-    "monitor_checked_at": "2026-12-29T07:10:42Z",
-    "monitor_age_minutes": 68,
+    "monitor_checked_at": "2026-12-29T08:18:41Z",
+    "monitor_age_minutes": 12,
     "monitor_occupied": 0,
     "robot_occupied": 0,
     "consistent": true,
