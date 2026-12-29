@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-28T14:42:33Z",
+  "checked_at": "2026-12-29T13:49:45Z",
   "window_hours": 24,
   "verdict": "launch_stalled",
   "launches": [],
@@ -13,103 +13,48 @@
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-28T05:50:43Z",
+      "at": "2026-12-29T13:00:55Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T05:40:36Z",
-      "occupied": 1,
+      "at": "2026-12-29T10:01:59Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T05:20:51Z",
-      "occupied": 1,
+      "at": "2026-12-29T08:18:46Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T04:30:49Z",
-      "occupied": 1,
+      "at": "2026-12-29T07:10:53Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T03:40:42Z",
-      "occupied": 1,
+      "at": "2026-12-29T04:10:58Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T02:50:43Z",
-      "occupied": 1,
+      "at": "2026-12-29T01:20:43Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T01:50:48Z",
-      "occupied": 1,
+      "at": "2026-12-28T22:20:58Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T01:00:40Z",
-      "occupied": 1,
+      "at": "2026-12-28T19:30:46Z",
+      "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T00:10:41Z",
-      "occupied": 1,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T23:20:45Z",
-      "occupied": 1,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T22:30:49Z",
-      "occupied": 1,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T22:00:45Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T21:10:42Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T20:10:57Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T19:20:43Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T18:30:38Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T17:31:00Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T16:40:49Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T15:50:45Z",
-      "occupied": 2,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-27T15:00:46Z",
-      "occupied": 2,
+      "at": "2026-12-28T16:40:45Z",
+      "occupied": 0,
       "capacity": 6
     }
   ],
@@ -143,7 +88,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:da39a3ee:399",
+    "last_event_id": "slots:da39a3ee:408",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -155,7 +100,7 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "da39a3ee",
-    "checked_at": "2026-12-28T13:50:33Z"
+    "checked_at": "2026-12-29T13:12:08Z"
   },
   "launcher_observation_stale": false,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
