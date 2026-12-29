@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T13:22:06Z",
+  "checked_at": "2026-12-29T12:47:18Z",
   "status": "ok",
   "warnings": 0,
-  "info": 35,
+  "info": 39,
   "rules": "scripts/canon_health.py; проверка ежедневно и при каждом изменении main. Одни пороги для корня и для каждого projects/<id>/ из реестра; Серёгиус — корневой проект, не отдельная схема. Устаревание по состоянию проекта, даты только сигнал. Чистка и еженедельная сверка копий роликов — ops/HANDOFF-CLEANUP.md.",
   "problems": [
     {
@@ -123,6 +123,12 @@
     {
       "level": "info",
       "code": "ops-stale",
+      "text": "ops/PROJECT-CONTINUE.md: проверялся 15.12.2026, больше 14 дней назад.",
+      "file": "ops/PROJECT-CONTINUE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
       "text": "ops/QUEST-THREE-KEYS.md: проверялся 14.12.2026, больше 14 дней назад.",
       "file": "ops/QUEST-THREE-KEYS.md"
     },
@@ -159,6 +165,12 @@
     {
       "level": "info",
       "code": "ops-stale",
+      "text": "ops/SHIFT-HANDOVER-CANON.md: проверялся 15.12.2026, больше 14 дней назад.",
+      "file": "ops/SHIFT-HANDOVER-CANON.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
       "text": "ops/SITE-ALERT-ACCEPTANCE.md: проверялся 07.12.2026, больше 14 дней назад.",
       "file": "ops/SITE-ALERT-ACCEPTANCE.md"
     },
@@ -173,6 +185,12 @@
       "code": "ops-stale",
       "text": "ops/STORY-QUEUE.md: проверялся 14.12.2026, больше 14 дней назад.",
       "file": "ops/STORY-QUEUE.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/TELEGRAM-RELAY.md: проверялся 15.12.2026, больше 14 дней назад.",
+      "file": "ops/TELEGRAM-RELAY.md"
     },
     {
       "level": "info",
@@ -209,6 +227,12 @@
       "code": "ops-stale",
       "text": "ops/VALIDATOR-AND-CONTROL-CENTER.md: проверялся 14.12.2026, больше 14 дней назад.",
       "file": "ops/VALIDATOR-AND-CONTROL-CENTER.md"
+    },
+    {
+      "level": "info",
+      "code": "ops-stale",
+      "text": "ops/YANDEX-DISK-CLEANUP.md: проверялся 15.12.2026, больше 14 дней назад.",
+      "file": "ops/YANDEX-DISK-CLEANUP.md"
     },
     {
       "level": "info",
