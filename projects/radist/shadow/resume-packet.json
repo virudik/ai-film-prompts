@@ -3,9 +3,9 @@
   "generator": "continue-2.0",
   "project": "radist",
   "project_name": "Радист",
-  "checked_at": "2026-12-30T13:33:18+00:00",
-  "source_head": "9d9257de9b06a65414bb8ea1d04d035d1a2ee0c4",
-  "source_fingerprint": "7835862cbd76628df511a5e42577cfc20496ffc0b8bbeeaf24adb901be7dab44",
+  "checked_at": "2026-12-30T13:53:10+00:00",
+  "source_head": "1c2f6058adf7a44b270e88b6e32b9748800477ca",
+  "source_fingerprint": "106ad42f06c6ef9301644674d5d9759612a7b1e3b06d2ca3ce416ac50fa60697",
   "status": "needs_recovery",
   "ready_for_resume": false,
   "execution_authorized": false,
@@ -203,8 +203,8 @@
     },
     {
       "file": "projects/radist/project-status.json",
-      "sha256": "74a58a018c629c3de994799833af34cc9c945bac48ab895c980d288ba0126bb8",
-      "bytes": 19462
+      "sha256": "d52d9d075e984547aa1fb3c80a63669946a8fa97660c0d55f94cb7017bc80b22",
+      "bytes": 19460
     },
     {
       "file": "projects/radist/reports/current-work-checkpoint.md",
