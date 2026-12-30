@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-30T18:19:20Z",
+  "updated_at": "2026-12-30T19:19:16Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-sync-from-drive-202612161349",
@@ -1544,6 +1544,18 @@
       "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот Topview не сканировал 158 мин (норма — каждые 10 минут).",
       "result_commit": null,
       "closed_at": "2026-12-30T18:19:20Z"
+    },
+    {
+      "id": "self-heal-scan-stale-202612301919",
+      "heal_key": "scan-stale",
+      "created_at": "2026-12-30T19:19:16Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Робот Topview не сканировал 78 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2026-12-30T18:49:14Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
     }
   ]
 }
