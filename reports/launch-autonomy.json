@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-29T13:49:45Z",
+  "checked_at": "2026-12-30T13:01:20Z",
   "window_hours": 24,
   "verdict": "launch_stalled",
   "launches": [],
@@ -13,47 +13,42 @@
   "historical_opportunity_note": "Past free-slot observations are not joined to historical queue readiness, authorization or leases; no idle-launch incident inferred from them.",
   "free_slot_observations": [
     {
-      "at": "2026-12-29T13:00:55Z",
+      "at": "2026-12-30T12:01:13Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-29T10:01:59Z",
+      "at": "2026-12-30T09:10:48Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-29T08:18:46Z",
+      "at": "2026-12-30T06:20:53Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-29T07:10:53Z",
+      "at": "2026-12-30T03:30:45Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-29T04:10:58Z",
+      "at": "2026-12-30T00:40:48Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-29T01:20:43Z",
+      "at": "2026-12-29T21:40:53Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T22:20:58Z",
+      "at": "2026-12-29T18:41:05Z",
       "occupied": 0,
       "capacity": 6
     },
     {
-      "at": "2026-12-28T19:30:46Z",
-      "occupied": 0,
-      "capacity": 6
-    },
-    {
-      "at": "2026-12-28T16:40:45Z",
+      "at": "2026-12-29T15:50:52Z",
       "occupied": 0,
       "capacity": 6
     }
@@ -88,7 +83,7 @@
       "S89F-WAN30",
       "S89F-WAN30-R2"
     ],
-    "last_event_id": "slots:da39a3ee:408",
+    "last_event_id": "slots:da39a3ee:416",
     "receipt_present": false,
     "handler_outcome": null,
     "execution_stage": null,
@@ -100,7 +95,7 @@
       "289129545eb14ff29a50078ac44e2eb8"
     ],
     "escalation_attempted_episode": "da39a3ee",
-    "checked_at": "2026-12-29T13:12:08Z"
+    "checked_at": "2026-12-30T12:10:39Z"
   },
   "launcher_observation_stale": false,
   "note": "Source requires a task/execution-bound trigger receipt; legacy prefixes retained as labelled evidence. Missing runtime ID never implies chat."
