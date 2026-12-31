@@ -1,23 +1,8 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-31T02:49:16Z",
+  "updated_at": "2026-12-31T03:22:42Z",
   "tasks": [
-    {
-      "id": "self-heal-run-failed-validate-site-202612170019",
-      "heal_key": "run-failed-validate-site",
-      "created_at": "2026-12-17T00:19:12Z",
-      "scene_id": null,
-      "to": "any",
-      "source": "self-heal",
-      "text": "Самопроверка: Последний запуск «проверка сайта» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503 Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "done",
-      "taken_by": null,
-      "taken_at": null,
-      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «проверка сайта» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503",
-      "result_commit": null,
-      "closed_at": "2026-12-17T03:19:16Z"
-    },
     {
       "id": "self-heal-run-failed-canon-health-202612170049",
       "heal_key": "run-failed-canon-health",
