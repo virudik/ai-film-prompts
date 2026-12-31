@@ -2245,6 +2245,21 @@
       "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «проверка сайта» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49931016503",
       "result_commit": null,
       "closed_at": "2026-12-17T03:19:16Z"
+    },
+    {
+      "id": "self-heal-run-failed-canon-health-202612170049",
+      "heal_key": "run-failed-canon-health",
+      "created_at": "2026-12-17T00:49:15Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49937139152 Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "done",
+      "taken_by": null,
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/49937139152",
+      "result_commit": null,
+      "closed_at": "2026-12-17T03:49:13Z"
     }
   ]
 }
