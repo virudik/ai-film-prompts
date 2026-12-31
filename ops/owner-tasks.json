@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2026-12-31T12:49:22Z",
+  "updated_at": "2026-12-31T13:19:17Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612171319",
@@ -1511,6 +1511,18 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот Topview не сканировал 88 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2026-12-31T12:19:16Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
+    },
+    {
+      "id": "self-heal-run-failed-canon-health-202612311319",
+      "heal_key": "run-failed-canon-health",
+      "created_at": "2026-12-31T13:19:17Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Последний запуск «здоровье канона» на GitHub упал (попытка 2): https://github.com/virudik/ai-film-prompts/actions/runs/52964623935 Найти причину и починить; правила — ops/SELF-HEAL.md.",
       "status": "open",
       "taken_by": null,
       "taken_at": null
