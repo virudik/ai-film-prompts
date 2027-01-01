@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2027-01-01T15:22:50Z",
+  "updated_at": "2027-01-01T15:49:10Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612181819",
@@ -1661,6 +1661,18 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Сайт показывает статус от 2027-01-01T13:22:12Z, а в main уже 2027-01-01T14:00:47Z (отставание 38 мин). Робот уже пересобрал сайт на GitHub Pages 2027-01-01T13:49:10Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
+      "status": "open",
+      "taken_by": null,
+      "taken_at": null
+    },
+    {
+      "id": "self-heal-scan-stale-202701011549",
+      "heal_key": "scan-stale",
+      "created_at": "2027-01-01T15:49:10Z",
+      "scene_id": null,
+      "to": "any",
+      "source": "self-heal",
+      "text": "Самопроверка: Робот Topview не сканировал 98 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2027-01-01T15:19:32Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
       "status": "open",
       "taken_by": null,
       "taken_at": null
