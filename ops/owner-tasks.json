@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2027-01-02T11:49:10Z",
+  "updated_at": "2027-01-02T13:49:12Z",
   "tasks": [
     {
       "id": "self-heal-run-failed-canon-health-202612191049",
@@ -1766,9 +1766,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот Topview не сканировал 78 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2027-01-02T11:19:21Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот Topview не сканировал 168 мин (норма — каждые 10 минут).",
+      "result_commit": null,
+      "closed_at": "2027-01-02T13:49:12Z"
     },
     {
       "id": "self-heal-pages-lag-202701021149",
