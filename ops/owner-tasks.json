@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "rules": "ops/OWNER-TASKS.md",
-  "updated_at": "2027-01-02T03:19:30Z",
+  "updated_at": "2027-01-02T04:49:10Z",
   "tasks": [
     {
       "id": "self-heal-pages-lag-202612190219",
@@ -1748,9 +1748,12 @@
       "to": "any",
       "source": "self-heal",
       "text": "Самопроверка: Робот Topview не сканировал 98 мин (норма — каждые 10 минут). Робот уже перезапустил робота Topview 2027-01-02T02:49:11Z, не помогло. Найти причину и починить; правила — ops/SELF-HEAL.md.",
-      "status": "open",
+      "status": "done",
       "taken_by": null,
-      "taken_at": null
+      "taken_at": null,
+      "result": "Закрыто автоматически: самопроверка уже отметила, что предупреждение прошло. Прошло: Робот Topview не сканировал 158 мин (норма — каждые 10 минут).",
+      "result_commit": null,
+      "closed_at": "2027-01-02T04:49:10Z"
     }
   ]
 }
